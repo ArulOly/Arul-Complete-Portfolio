@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006258 | [Cisco Packet Tracer: Data Import — Recovery for Small Business](Project_006258/README.md) |
 | 006259 | [Cisco Packet Tracer: Data Import — Reporting for Small Business](Project_006259/README.md) |
 | 006260 | [Cisco Packet Tracer: Data Import — Usability Improvement for Small Business](Project_006260/README.md) |
+| 006261 | [Cisco Packet Tracer: Data Import — Baseline Setup for Home Development](Project_006261/README.md) |
+| 006262 | [Cisco Packet Tracer: Data Import — Automation for Home Development](Project_006262/README.md) |
+| 006263 | [Cisco Packet Tracer: Data Import — Recovery for Home Development](Project_006263/README.md) |
+| 006264 | [Cisco Packet Tracer: Data Import — Reporting for Home Development](Project_006264/README.md) |
+| 006265 | [Cisco Packet Tracer: Data Import — Usability Improvement for Home Development](Project_006265/README.md) |
+| 006266 | [Cisco Packet Tracer: Data Import — Baseline Setup for Public Dataset](Project_006266/README.md) |
+| 006267 | [Cisco Packet Tracer: Data Import — Automation for Public Dataset](Project_006267/README.md) |
+| 006268 | [Cisco Packet Tracer: Data Import — Recovery for Public Dataset](Project_006268/README.md) |
+| 006269 | [Cisco Packet Tracer: Data Import — Reporting for Public Dataset](Project_006269/README.md) |
+| 006270 | [Cisco Packet Tracer: Data Import — Usability Improvement for Public Dataset](Project_006270/README.md) |
+| 006271 | [Cisco Packet Tracer: Data Import — Baseline Setup for Branch Office Simulator](Project_006271/README.md) |
+| 006272 | [Cisco Packet Tracer: Data Import — Automation for Branch Office Simulator](Project_006272/README.md) |
+| 006273 | [Cisco Packet Tracer: Data Import — Recovery for Branch Office Simulator](Project_006273/README.md) |
+| 006274 | [Cisco Packet Tracer: Data Import — Reporting for Branch Office Simulator](Project_006274/README.md) |
+| 006275 | [Cisco Packet Tracer: Data Import — Usability Improvement for Branch Office Simulator](Project_006275/README.md) |
+| 006276 | [Cisco Packet Tracer: Data Import — Baseline Setup for Offline Classroom](Project_006276/README.md) |
+| 006277 | [Cisco Packet Tracer: Data Import — Automation for Offline Classroom](Project_006277/README.md) |
+| 006278 | [Cisco Packet Tracer: Data Import — Recovery for Offline Classroom](Project_006278/README.md) |
+| 006279 | [Cisco Packet Tracer: Data Import — Reporting for Offline Classroom](Project_006279/README.md) |
+| 006280 | [Cisco Packet Tracer: Data Import — Usability Improvement for Offline Classroom](Project_006280/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
