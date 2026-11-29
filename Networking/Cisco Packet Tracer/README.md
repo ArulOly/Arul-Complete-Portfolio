@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006018 | [Cisco Packet Tracer: Inventory — Recovery for Public Dataset](Project_006018/README.md) |
 | 006019 | [Cisco Packet Tracer: Inventory — Reporting for Public Dataset](Project_006019/README.md) |
 | 006020 | [Cisco Packet Tracer: Inventory — Usability Improvement for Public Dataset](Project_006020/README.md) |
+| 006021 | [Cisco Packet Tracer: Inventory — Baseline Setup for Branch Office Simulator](Project_006021/README.md) |
+| 006022 | [Cisco Packet Tracer: Inventory — Automation for Branch Office Simulator](Project_006022/README.md) |
+| 006023 | [Cisco Packet Tracer: Inventory — Recovery for Branch Office Simulator](Project_006023/README.md) |
+| 006024 | [Cisco Packet Tracer: Inventory — Reporting for Branch Office Simulator](Project_006024/README.md) |
+| 006025 | [Cisco Packet Tracer: Inventory — Usability Improvement for Branch Office Simulator](Project_006025/README.md) |
+| 006026 | [Cisco Packet Tracer: Inventory — Baseline Setup for Offline Classroom](Project_006026/README.md) |
+| 006027 | [Cisco Packet Tracer: Inventory — Automation for Offline Classroom](Project_006027/README.md) |
+| 006028 | [Cisco Packet Tracer: Inventory — Recovery for Offline Classroom](Project_006028/README.md) |
+| 006029 | [Cisco Packet Tracer: Inventory — Reporting for Offline Classroom](Project_006029/README.md) |
+| 006030 | [Cisco Packet Tracer: Inventory — Usability Improvement for Offline Classroom](Project_006030/README.md) |
+| 006031 | [Cisco Packet Tracer: Inventory — Baseline Setup for Single-Host Lab](Project_006031/README.md) |
+| 006032 | [Cisco Packet Tracer: Inventory — Automation for Single-Host Lab](Project_006032/README.md) |
+| 006033 | [Cisco Packet Tracer: Inventory — Recovery for Single-Host Lab](Project_006033/README.md) |
+| 006034 | [Cisco Packet Tracer: Inventory — Reporting for Single-Host Lab](Project_006034/README.md) |
+| 006035 | [Cisco Packet Tracer: Inventory — Usability Improvement for Single-Host Lab](Project_006035/README.md) |
+| 006036 | [Cisco Packet Tracer: Inventory — Baseline Setup for Two-Node Lab](Project_006036/README.md) |
+| 006037 | [Cisco Packet Tracer: Inventory — Automation for Two-Node Lab](Project_006037/README.md) |
+| 006038 | [Cisco Packet Tracer: Inventory — Recovery for Two-Node Lab](Project_006038/README.md) |
+| 006039 | [Cisco Packet Tracer: Inventory — Reporting for Two-Node Lab](Project_006039/README.md) |
+| 006040 | [Cisco Packet Tracer: Inventory — Usability Improvement for Two-Node Lab](Project_006040/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
