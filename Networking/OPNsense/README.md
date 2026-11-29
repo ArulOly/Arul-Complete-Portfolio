@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012858 | [OPNsense: Automation — Recovery for Small Business](Project_012858/README.md) |
 | 012859 | [OPNsense: Automation — Reporting for Small Business](Project_012859/README.md) |
 | 012860 | [OPNsense: Automation — Usability Improvement for Small Business](Project_012860/README.md) |
+| 012861 | [OPNsense: Automation — Baseline Setup for Home Development](Project_012861/README.md) |
+| 012862 | [OPNsense: Automation — Automation for Home Development](Project_012862/README.md) |
+| 012863 | [OPNsense: Automation — Recovery for Home Development](Project_012863/README.md) |
+| 012864 | [OPNsense: Automation — Reporting for Home Development](Project_012864/README.md) |
+| 012865 | [OPNsense: Automation — Usability Improvement for Home Development](Project_012865/README.md) |
+| 012866 | [OPNsense: Automation — Baseline Setup for Public Dataset](Project_012866/README.md) |
+| 012867 | [OPNsense: Automation — Automation for Public Dataset](Project_012867/README.md) |
+| 012868 | [OPNsense: Automation — Recovery for Public Dataset](Project_012868/README.md) |
+| 012869 | [OPNsense: Automation — Reporting for Public Dataset](Project_012869/README.md) |
+| 012870 | [OPNsense: Automation — Usability Improvement for Public Dataset](Project_012870/README.md) |
+| 012871 | [OPNsense: Automation — Baseline Setup for Branch Office Simulator](Project_012871/README.md) |
+| 012872 | [OPNsense: Automation — Automation for Branch Office Simulator](Project_012872/README.md) |
+| 012873 | [OPNsense: Automation — Recovery for Branch Office Simulator](Project_012873/README.md) |
+| 012874 | [OPNsense: Automation — Reporting for Branch Office Simulator](Project_012874/README.md) |
+| 012875 | [OPNsense: Automation — Usability Improvement for Branch Office Simulator](Project_012875/README.md) |
+| 012876 | [OPNsense: Automation — Baseline Setup for Offline Classroom](Project_012876/README.md) |
+| 012877 | [OPNsense: Automation — Automation for Offline Classroom](Project_012877/README.md) |
+| 012878 | [OPNsense: Automation — Recovery for Offline Classroom](Project_012878/README.md) |
+| 012879 | [OPNsense: Automation — Reporting for Offline Classroom](Project_012879/README.md) |
+| 012880 | [OPNsense: Automation — Usability Improvement for Offline Classroom](Project_012880/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
