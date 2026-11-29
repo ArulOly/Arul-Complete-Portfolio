@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011418 | [pfSense: Alerting — Recovery for Public Dataset](Project_011418/README.md) |
 | 011419 | [pfSense: Alerting — Reporting for Public Dataset](Project_011419/README.md) |
 | 011420 | [pfSense: Alerting — Usability Improvement for Public Dataset](Project_011420/README.md) |
+| 011421 | [pfSense: Alerting — Baseline Setup for Branch Office Simulator](Project_011421/README.md) |
+| 011422 | [pfSense: Alerting — Automation for Branch Office Simulator](Project_011422/README.md) |
+| 011423 | [pfSense: Alerting — Recovery for Branch Office Simulator](Project_011423/README.md) |
+| 011424 | [pfSense: Alerting — Reporting for Branch Office Simulator](Project_011424/README.md) |
+| 011425 | [pfSense: Alerting — Usability Improvement for Branch Office Simulator](Project_011425/README.md) |
+| 011426 | [pfSense: Alerting — Baseline Setup for Offline Classroom](Project_011426/README.md) |
+| 011427 | [pfSense: Alerting — Automation for Offline Classroom](Project_011427/README.md) |
+| 011428 | [pfSense: Alerting — Recovery for Offline Classroom](Project_011428/README.md) |
+| 011429 | [pfSense: Alerting — Reporting for Offline Classroom](Project_011429/README.md) |
+| 011430 | [pfSense: Alerting — Usability Improvement for Offline Classroom](Project_011430/README.md) |
+| 011431 | [pfSense: Alerting — Baseline Setup for Single-Host Lab](Project_011431/README.md) |
+| 011432 | [pfSense: Alerting — Automation for Single-Host Lab](Project_011432/README.md) |
+| 011433 | [pfSense: Alerting — Recovery for Single-Host Lab](Project_011433/README.md) |
+| 011434 | [pfSense: Alerting — Reporting for Single-Host Lab](Project_011434/README.md) |
+| 011435 | [pfSense: Alerting — Usability Improvement for Single-Host Lab](Project_011435/README.md) |
+| 011436 | [pfSense: Alerting — Baseline Setup for Two-Node Lab](Project_011436/README.md) |
+| 011437 | [pfSense: Alerting — Automation for Two-Node Lab](Project_011437/README.md) |
+| 011438 | [pfSense: Alerting — Recovery for Two-Node Lab](Project_011438/README.md) |
+| 011439 | [pfSense: Alerting — Reporting for Two-Node Lab](Project_011439/README.md) |
+| 011440 | [pfSense: Alerting — Usability Improvement for Two-Node Lab](Project_011440/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
