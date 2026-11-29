@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006278 | [Cisco Packet Tracer: Data Import — Recovery for Offline Classroom](Project_006278/README.md) |
 | 006279 | [Cisco Packet Tracer: Data Import — Reporting for Offline Classroom](Project_006279/README.md) |
 | 006280 | [Cisco Packet Tracer: Data Import — Usability Improvement for Offline Classroom](Project_006280/README.md) |
+| 006281 | [Cisco Packet Tracer: Data Import — Baseline Setup for Single-Host Lab](Project_006281/README.md) |
+| 006282 | [Cisco Packet Tracer: Data Import — Automation for Single-Host Lab](Project_006282/README.md) |
+| 006283 | [Cisco Packet Tracer: Data Import — Recovery for Single-Host Lab](Project_006283/README.md) |
+| 006284 | [Cisco Packet Tracer: Data Import — Reporting for Single-Host Lab](Project_006284/README.md) |
+| 006285 | [Cisco Packet Tracer: Data Import — Usability Improvement for Single-Host Lab](Project_006285/README.md) |
+| 006286 | [Cisco Packet Tracer: Data Import — Baseline Setup for Two-Node Lab](Project_006286/README.md) |
+| 006287 | [Cisco Packet Tracer: Data Import — Automation for Two-Node Lab](Project_006287/README.md) |
+| 006288 | [Cisco Packet Tracer: Data Import — Recovery for Two-Node Lab](Project_006288/README.md) |
+| 006289 | [Cisco Packet Tracer: Data Import — Reporting for Two-Node Lab](Project_006289/README.md) |
+| 006290 | [Cisco Packet Tracer: Data Import — Usability Improvement for Two-Node Lab](Project_006290/README.md) |
+| 006291 | [Cisco Packet Tracer: Data Import — Baseline Setup for Help Desk](Project_006291/README.md) |
+| 006292 | [Cisco Packet Tracer: Data Import — Automation for Help Desk](Project_006292/README.md) |
+| 006293 | [Cisco Packet Tracer: Data Import — Recovery for Help Desk](Project_006293/README.md) |
+| 006294 | [Cisco Packet Tracer: Data Import — Reporting for Help Desk](Project_006294/README.md) |
+| 006295 | [Cisco Packet Tracer: Data Import — Usability Improvement for Help Desk](Project_006295/README.md) |
+| 006296 | [Cisco Packet Tracer: Data Import — Baseline Setup for Portfolio Demo](Project_006296/README.md) |
+| 006297 | [Cisco Packet Tracer: Data Import — Automation for Portfolio Demo](Project_006297/README.md) |
+| 006298 | [Cisco Packet Tracer: Data Import — Recovery for Portfolio Demo](Project_006298/README.md) |
+| 006299 | [Cisco Packet Tracer: Data Import — Reporting for Portfolio Demo](Project_006299/README.md) |
+| 006300 | [Cisco Packet Tracer: Data Import — Usability Improvement for Portfolio Demo](Project_006300/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
