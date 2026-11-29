@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013038 | [MikroTik: Inventory — Recovery for Two-Node Lab](Project_013038/README.md) |
 | 013039 | [MikroTik: Inventory — Reporting for Two-Node Lab](Project_013039/README.md) |
 | 013040 | [MikroTik: Inventory — Usability Improvement for Two-Node Lab](Project_013040/README.md) |
+| 013041 | [MikroTik: Inventory — Baseline Setup for Help Desk](Project_013041/README.md) |
+| 013042 | [MikroTik: Inventory — Automation for Help Desk](Project_013042/README.md) |
+| 013043 | [MikroTik: Inventory — Recovery for Help Desk](Project_013043/README.md) |
+| 013044 | [MikroTik: Inventory — Reporting for Help Desk](Project_013044/README.md) |
+| 013045 | [MikroTik: Inventory — Usability Improvement for Help Desk](Project_013045/README.md) |
+| 013046 | [MikroTik: Inventory — Baseline Setup for Portfolio Demo](Project_013046/README.md) |
+| 013047 | [MikroTik: Inventory — Automation for Portfolio Demo](Project_013047/README.md) |
+| 013048 | [MikroTik: Inventory — Recovery for Portfolio Demo](Project_013048/README.md) |
+| 013049 | [MikroTik: Inventory — Reporting for Portfolio Demo](Project_013049/README.md) |
+| 013050 | [MikroTik: Inventory — Usability Improvement for Portfolio Demo](Project_013050/README.md) |
+| 013051 | [MikroTik: Monitoring — Baseline Setup for School Lab](Project_013051/README.md) |
+| 013052 | [MikroTik: Monitoring — Automation for School Lab](Project_013052/README.md) |
+| 013053 | [MikroTik: Monitoring — Recovery for School Lab](Project_013053/README.md) |
+| 013054 | [MikroTik: Monitoring — Reporting for School Lab](Project_013054/README.md) |
+| 013055 | [MikroTik: Monitoring — Usability Improvement for School Lab](Project_013055/README.md) |
+| 013056 | [MikroTik: Monitoring — Baseline Setup for Small Business](Project_013056/README.md) |
+| 013057 | [MikroTik: Monitoring — Automation for Small Business](Project_013057/README.md) |
+| 013058 | [MikroTik: Monitoring — Recovery for Small Business](Project_013058/README.md) |
+| 013059 | [MikroTik: Monitoring — Reporting for Small Business](Project_013059/README.md) |
+| 013060 | [MikroTik: Monitoring — Usability Improvement for Small Business](Project_013060/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
