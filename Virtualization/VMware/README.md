@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009518 | [VMware: Access Review — Recovery for Public Dataset](Project_009518/README.md) |
 | 009519 | [VMware: Access Review — Reporting for Public Dataset](Project_009519/README.md) |
 | 009520 | [VMware: Access Review — Usability Improvement for Public Dataset](Project_009520/README.md) |
+| 009521 | [VMware: Access Review — Baseline Setup for Branch Office Simulator](Project_009521/README.md) |
+| 009522 | [VMware: Access Review — Automation for Branch Office Simulator](Project_009522/README.md) |
+| 009523 | [VMware: Access Review — Recovery for Branch Office Simulator](Project_009523/README.md) |
+| 009524 | [VMware: Access Review — Reporting for Branch Office Simulator](Project_009524/README.md) |
+| 009525 | [VMware: Access Review — Usability Improvement for Branch Office Simulator](Project_009525/README.md) |
+| 009526 | [VMware: Access Review — Baseline Setup for Offline Classroom](Project_009526/README.md) |
+| 009527 | [VMware: Access Review — Automation for Offline Classroom](Project_009527/README.md) |
+| 009528 | [VMware: Access Review — Recovery for Offline Classroom](Project_009528/README.md) |
+| 009529 | [VMware: Access Review — Reporting for Offline Classroom](Project_009529/README.md) |
+| 009530 | [VMware: Access Review — Usability Improvement for Offline Classroom](Project_009530/README.md) |
+| 009531 | [VMware: Access Review — Baseline Setup for Single-Host Lab](Project_009531/README.md) |
+| 009532 | [VMware: Access Review — Automation for Single-Host Lab](Project_009532/README.md) |
+| 009533 | [VMware: Access Review — Recovery for Single-Host Lab](Project_009533/README.md) |
+| 009534 | [VMware: Access Review — Reporting for Single-Host Lab](Project_009534/README.md) |
+| 009535 | [VMware: Access Review — Usability Improvement for Single-Host Lab](Project_009535/README.md) |
+| 009536 | [VMware: Access Review — Baseline Setup for Two-Node Lab](Project_009536/README.md) |
+| 009537 | [VMware: Access Review — Automation for Two-Node Lab](Project_009537/README.md) |
+| 009538 | [VMware: Access Review — Recovery for Two-Node Lab](Project_009538/README.md) |
+| 009539 | [VMware: Access Review — Reporting for Two-Node Lab](Project_009539/README.md) |
+| 009540 | [VMware: Access Review — Usability Improvement for Two-Node Lab](Project_009540/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
