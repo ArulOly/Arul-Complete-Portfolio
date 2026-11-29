@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006478 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Offline Classroom](Project_006478/README.md) |
 | 006479 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Offline Classroom](Project_006479/README.md) |
 | 006480 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_006480/README.md) |
+| 006481 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_006481/README.md) |
+| 006482 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Single-Host Lab](Project_006482/README.md) |
+| 006483 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Single-Host Lab](Project_006483/README.md) |
+| 006484 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Single-Host Lab](Project_006484/README.md) |
+| 006485 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_006485/README.md) |
+| 006486 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_006486/README.md) |
+| 006487 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Two-Node Lab](Project_006487/README.md) |
+| 006488 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Two-Node Lab](Project_006488/README.md) |
+| 006489 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Two-Node Lab](Project_006489/README.md) |
+| 006490 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_006490/README.md) |
+| 006491 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Help Desk](Project_006491/README.md) |
+| 006492 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Help Desk](Project_006492/README.md) |
+| 006493 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Help Desk](Project_006493/README.md) |
+| 006494 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Help Desk](Project_006494/README.md) |
+| 006495 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Help Desk](Project_006495/README.md) |
+| 006496 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_006496/README.md) |
+| 006497 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Portfolio Demo](Project_006497/README.md) |
+| 006498 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Portfolio Demo](Project_006498/README.md) |
+| 006499 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Portfolio Demo](Project_006499/README.md) |
+| 006500 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_006500/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
