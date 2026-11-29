@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012218 | [OPNsense: Backup Verification — Recovery for Public Dataset](Project_012218/README.md) |
 | 012219 | [OPNsense: Backup Verification — Reporting for Public Dataset](Project_012219/README.md) |
 | 012220 | [OPNsense: Backup Verification — Usability Improvement for Public Dataset](Project_012220/README.md) |
+| 012221 | [OPNsense: Backup Verification — Baseline Setup for Branch Office Simulator](Project_012221/README.md) |
+| 012222 | [OPNsense: Backup Verification — Automation for Branch Office Simulator](Project_012222/README.md) |
+| 012223 | [OPNsense: Backup Verification — Recovery for Branch Office Simulator](Project_012223/README.md) |
+| 012224 | [OPNsense: Backup Verification — Reporting for Branch Office Simulator](Project_012224/README.md) |
+| 012225 | [OPNsense: Backup Verification — Usability Improvement for Branch Office Simulator](Project_012225/README.md) |
+| 012226 | [OPNsense: Backup Verification — Baseline Setup for Offline Classroom](Project_012226/README.md) |
+| 012227 | [OPNsense: Backup Verification — Automation for Offline Classroom](Project_012227/README.md) |
+| 012228 | [OPNsense: Backup Verification — Recovery for Offline Classroom](Project_012228/README.md) |
+| 012229 | [OPNsense: Backup Verification — Reporting for Offline Classroom](Project_012229/README.md) |
+| 012230 | [OPNsense: Backup Verification — Usability Improvement for Offline Classroom](Project_012230/README.md) |
+| 012231 | [OPNsense: Backup Verification — Baseline Setup for Single-Host Lab](Project_012231/README.md) |
+| 012232 | [OPNsense: Backup Verification — Automation for Single-Host Lab](Project_012232/README.md) |
+| 012233 | [OPNsense: Backup Verification — Recovery for Single-Host Lab](Project_012233/README.md) |
+| 012234 | [OPNsense: Backup Verification — Reporting for Single-Host Lab](Project_012234/README.md) |
+| 012235 | [OPNsense: Backup Verification — Usability Improvement for Single-Host Lab](Project_012235/README.md) |
+| 012236 | [OPNsense: Backup Verification — Baseline Setup for Two-Node Lab](Project_012236/README.md) |
+| 012237 | [OPNsense: Backup Verification — Automation for Two-Node Lab](Project_012237/README.md) |
+| 012238 | [OPNsense: Backup Verification — Recovery for Two-Node Lab](Project_012238/README.md) |
+| 012239 | [OPNsense: Backup Verification — Reporting for Two-Node Lab](Project_012239/README.md) |
+| 012240 | [OPNsense: Backup Verification — Usability Improvement for Two-Node Lab](Project_012240/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
