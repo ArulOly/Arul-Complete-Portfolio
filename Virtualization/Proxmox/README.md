@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010298 | [Proxmox: Data Import — Recovery for Portfolio Demo](Project_010298/README.md) |
 | 010299 | [Proxmox: Data Import — Reporting for Portfolio Demo](Project_010299/README.md) |
 | 010300 | [Proxmox: Data Import — Usability Improvement for Portfolio Demo](Project_010300/README.md) |
+| 010301 | [Proxmox: Data Export — Baseline Setup for School Lab](Project_010301/README.md) |
+| 010302 | [Proxmox: Data Export — Automation for School Lab](Project_010302/README.md) |
+| 010303 | [Proxmox: Data Export — Recovery for School Lab](Project_010303/README.md) |
+| 010304 | [Proxmox: Data Export — Reporting for School Lab](Project_010304/README.md) |
+| 010305 | [Proxmox: Data Export — Usability Improvement for School Lab](Project_010305/README.md) |
+| 010306 | [Proxmox: Data Export — Baseline Setup for Small Business](Project_010306/README.md) |
+| 010307 | [Proxmox: Data Export — Automation for Small Business](Project_010307/README.md) |
+| 010308 | [Proxmox: Data Export — Recovery for Small Business](Project_010308/README.md) |
+| 010309 | [Proxmox: Data Export — Reporting for Small Business](Project_010309/README.md) |
+| 010310 | [Proxmox: Data Export — Usability Improvement for Small Business](Project_010310/README.md) |
+| 010311 | [Proxmox: Data Export — Baseline Setup for Home Development](Project_010311/README.md) |
+| 010312 | [Proxmox: Data Export — Automation for Home Development](Project_010312/README.md) |
+| 010313 | [Proxmox: Data Export — Recovery for Home Development](Project_010313/README.md) |
+| 010314 | [Proxmox: Data Export — Reporting for Home Development](Project_010314/README.md) |
+| 010315 | [Proxmox: Data Export — Usability Improvement for Home Development](Project_010315/README.md) |
+| 010316 | [Proxmox: Data Export — Baseline Setup for Public Dataset](Project_010316/README.md) |
+| 010317 | [Proxmox: Data Export — Automation for Public Dataset](Project_010317/README.md) |
+| 010318 | [Proxmox: Data Export — Recovery for Public Dataset](Project_010318/README.md) |
+| 010319 | [Proxmox: Data Export — Reporting for Public Dataset](Project_010319/README.md) |
+| 010320 | [Proxmox: Data Export — Usability Improvement for Public Dataset](Project_010320/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
