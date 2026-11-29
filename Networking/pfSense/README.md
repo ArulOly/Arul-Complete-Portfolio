@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011618 | [pfSense: Service Check — Recovery for Public Dataset](Project_011618/README.md) |
 | 011619 | [pfSense: Service Check — Reporting for Public Dataset](Project_011619/README.md) |
 | 011620 | [pfSense: Service Check — Usability Improvement for Public Dataset](Project_011620/README.md) |
+| 011621 | [pfSense: Service Check — Baseline Setup for Branch Office Simulator](Project_011621/README.md) |
+| 011622 | [pfSense: Service Check — Automation for Branch Office Simulator](Project_011622/README.md) |
+| 011623 | [pfSense: Service Check — Recovery for Branch Office Simulator](Project_011623/README.md) |
+| 011624 | [pfSense: Service Check — Reporting for Branch Office Simulator](Project_011624/README.md) |
+| 011625 | [pfSense: Service Check — Usability Improvement for Branch Office Simulator](Project_011625/README.md) |
+| 011626 | [pfSense: Service Check — Baseline Setup for Offline Classroom](Project_011626/README.md) |
+| 011627 | [pfSense: Service Check — Automation for Offline Classroom](Project_011627/README.md) |
+| 011628 | [pfSense: Service Check — Recovery for Offline Classroom](Project_011628/README.md) |
+| 011629 | [pfSense: Service Check — Reporting for Offline Classroom](Project_011629/README.md) |
+| 011630 | [pfSense: Service Check — Usability Improvement for Offline Classroom](Project_011630/README.md) |
+| 011631 | [pfSense: Service Check — Baseline Setup for Single-Host Lab](Project_011631/README.md) |
+| 011632 | [pfSense: Service Check — Automation for Single-Host Lab](Project_011632/README.md) |
+| 011633 | [pfSense: Service Check — Recovery for Single-Host Lab](Project_011633/README.md) |
+| 011634 | [pfSense: Service Check — Reporting for Single-Host Lab](Project_011634/README.md) |
+| 011635 | [pfSense: Service Check — Usability Improvement for Single-Host Lab](Project_011635/README.md) |
+| 011636 | [pfSense: Service Check — Baseline Setup for Two-Node Lab](Project_011636/README.md) |
+| 011637 | [pfSense: Service Check — Automation for Two-Node Lab](Project_011637/README.md) |
+| 011638 | [pfSense: Service Check — Recovery for Two-Node Lab](Project_011638/README.md) |
+| 011639 | [pfSense: Service Check — Reporting for Two-Node Lab](Project_011639/README.md) |
+| 011640 | [pfSense: Service Check — Usability Improvement for Two-Node Lab](Project_011640/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
