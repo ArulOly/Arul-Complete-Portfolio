@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006578 | [Cisco Packet Tracer: Performance Baseline — Recovery for Offline Classroom](Project_006578/README.md) |
 | 006579 | [Cisco Packet Tracer: Performance Baseline — Reporting for Offline Classroom](Project_006579/README.md) |
 | 006580 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Offline Classroom](Project_006580/README.md) |
+| 006581 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Single-Host Lab](Project_006581/README.md) |
+| 006582 | [Cisco Packet Tracer: Performance Baseline — Automation for Single-Host Lab](Project_006582/README.md) |
+| 006583 | [Cisco Packet Tracer: Performance Baseline — Recovery for Single-Host Lab](Project_006583/README.md) |
+| 006584 | [Cisco Packet Tracer: Performance Baseline — Reporting for Single-Host Lab](Project_006584/README.md) |
+| 006585 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Single-Host Lab](Project_006585/README.md) |
+| 006586 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Two-Node Lab](Project_006586/README.md) |
+| 006587 | [Cisco Packet Tracer: Performance Baseline — Automation for Two-Node Lab](Project_006587/README.md) |
+| 006588 | [Cisco Packet Tracer: Performance Baseline — Recovery for Two-Node Lab](Project_006588/README.md) |
+| 006589 | [Cisco Packet Tracer: Performance Baseline — Reporting for Two-Node Lab](Project_006589/README.md) |
+| 006590 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Two-Node Lab](Project_006590/README.md) |
+| 006591 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Help Desk](Project_006591/README.md) |
+| 006592 | [Cisco Packet Tracer: Performance Baseline — Automation for Help Desk](Project_006592/README.md) |
+| 006593 | [Cisco Packet Tracer: Performance Baseline — Recovery for Help Desk](Project_006593/README.md) |
+| 006594 | [Cisco Packet Tracer: Performance Baseline — Reporting for Help Desk](Project_006594/README.md) |
+| 006595 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Help Desk](Project_006595/README.md) |
+| 006596 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Portfolio Demo](Project_006596/README.md) |
+| 006597 | [Cisco Packet Tracer: Performance Baseline — Automation for Portfolio Demo](Project_006597/README.md) |
+| 006598 | [Cisco Packet Tracer: Performance Baseline — Recovery for Portfolio Demo](Project_006598/README.md) |
+| 006599 | [Cisco Packet Tracer: Performance Baseline — Reporting for Portfolio Demo](Project_006599/README.md) |
+| 006600 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Portfolio Demo](Project_006600/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
