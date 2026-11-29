@@ -1,0 +1,144 @@
+# Windows Server 2025: Scheduled Reporting — Baseline Setup for Two-Node Lab (Project 001486)
+
+## Project overview
+
+A two-node lab simulation provides the setting for this scheduled reporting exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The two-node lab setting needs a repeatable check for scheduled reporting using a documented sample.
+
+## Project objectives
+
+- Check days since last report with a local sample and a documented threshold.
+- Record a reference observation and its threshold.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+PowerShell 7, local collections, and JSON.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check days since last report with a local sample and a documented threshold.
+- Record a reference observation and its threshold.
+
+## Prerequisites
+
+Use PowerShell 7.5 or a compatible PowerShell 7 release. Use a text editor and a local practice directory.
+
+## Complete Windows Server 2025 source code
+
+```powershell
+param([string[]]$Reading)
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+
+$mode = 'baseline'
+$rule = 'ge'
+$threshold = 7
+$primary = @(8)
+$fallback = @()
+if ($PSBoundParameters.ContainsKey('Reading')) { $primary = @($Reading) }
+$source = 'primary'
+$active = $primary
+if ($active.Count -eq 0 -and $mode -eq 'recovery') {
+    $source = 'fallback'
+    $active = $fallback
+}
+if ($active.Count -eq 0) { throw 'Provide a reading.' }
+
+$flagged = 0
+foreach ($item in $active) {
+    if ([string]$item -cnotmatch '^[0-9]{1,9}$') {
+        throw 'Expected a nonnegative integer with at most nine digits.'
+    }
+    $number = [int]$item
+    if (($rule -eq 'lt' -and $number -lt $threshold) -or
+        ($rule -eq 'gt' -and $number -gt $threshold) -or
+        ($rule -eq 'ge' -and $number -ge $threshold)) {
+        $flagged++
+    }
+}
+[ordered]@{source=$source; readings=$active.Count; flagged=$flagged} | ConvertTo-Json -Compress
+```
+
+## Implementation explanation
+
+The cutoff is 7 with comparison ge. A flagged observation means report due.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "001486",
+  "asset": "NODE-B",
+  "metric": "days since last report",
+  "limit": 7,
+  "comparison": "ge",
+  "finding": "report due",
+  "mode": "baseline",
+  "primary": [
+    8
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the source as `practice.ps1` and run `pwsh -NoProfile -File practice.ps1` from a terminal. In PowerShell, try `./practice.ps1 -Reading 2,4` to supply different readings.
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+PowerShell 7.5.4 on Linux executed the embedded script, matched the sample report, and rejected malformed input. The target Windows edition remains unverified.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The project uses portable PowerShell with synthetic readings and does not modify the local machine.
+
+## Learning outcomes
+
+Practice scheduled reporting using Windows Server 2025 and check a repeatable baseline setup workflow in the two-node lab scenario.
+
+## Conclusion
+
+The project records an observable scheduled reporting result for training case `NODE-B`.
+
+[Back to the Windows Server 2025 project index](../README.md)
