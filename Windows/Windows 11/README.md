@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000738 | [Windows 11: Error Handling — Recovery for Two-Node Lab](Project_000738/README.md) |
 | 000739 | [Windows 11: Error Handling — Reporting for Two-Node Lab](Project_000739/README.md) |
 | 000740 | [Windows 11: Error Handling — Usability Improvement for Two-Node Lab](Project_000740/README.md) |
+| 000741 | [Windows 11: Error Handling — Baseline Setup for Help Desk](Project_000741/README.md) |
+| 000742 | [Windows 11: Error Handling — Automation for Help Desk](Project_000742/README.md) |
+| 000743 | [Windows 11: Error Handling — Recovery for Help Desk](Project_000743/README.md) |
+| 000744 | [Windows 11: Error Handling — Reporting for Help Desk](Project_000744/README.md) |
+| 000745 | [Windows 11: Error Handling — Usability Improvement for Help Desk](Project_000745/README.md) |
+| 000746 | [Windows 11: Error Handling — Baseline Setup for Portfolio Demo](Project_000746/README.md) |
+| 000747 | [Windows 11: Error Handling — Automation for Portfolio Demo](Project_000747/README.md) |
+| 000748 | [Windows 11: Error Handling — Recovery for Portfolio Demo](Project_000748/README.md) |
+| 000749 | [Windows 11: Error Handling — Reporting for Portfolio Demo](Project_000749/README.md) |
+| 000750 | [Windows 11: Error Handling — Usability Improvement for Portfolio Demo](Project_000750/README.md) |
+| 000751 | [Windows 11: Data Validation — Baseline Setup for School Lab](Project_000751/README.md) |
+| 000752 | [Windows 11: Data Validation — Automation for School Lab](Project_000752/README.md) |
+| 000753 | [Windows 11: Data Validation — Recovery for School Lab](Project_000753/README.md) |
+| 000754 | [Windows 11: Data Validation — Reporting for School Lab](Project_000754/README.md) |
+| 000755 | [Windows 11: Data Validation — Usability Improvement for School Lab](Project_000755/README.md) |
+| 000756 | [Windows 11: Data Validation — Baseline Setup for Small Business](Project_000756/README.md) |
+| 000757 | [Windows 11: Data Validation — Automation for Small Business](Project_000757/README.md) |
+| 000758 | [Windows 11: Data Validation — Recovery for Small Business](Project_000758/README.md) |
+| 000759 | [Windows 11: Data Validation — Reporting for Small Business](Project_000759/README.md) |
+| 000760 | [Windows 11: Data Validation — Usability Improvement for Small Business](Project_000760/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
