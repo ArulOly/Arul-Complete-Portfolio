@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010678 | [Proxmox: Configuration Comparison — Recovery for Offline Classroom](Project_010678/README.md) |
 | 010679 | [Proxmox: Configuration Comparison — Reporting for Offline Classroom](Project_010679/README.md) |
 | 010680 | [Proxmox: Configuration Comparison — Usability Improvement for Offline Classroom](Project_010680/README.md) |
+| 010681 | [Proxmox: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_010681/README.md) |
+| 010682 | [Proxmox: Configuration Comparison — Automation for Single-Host Lab](Project_010682/README.md) |
+| 010683 | [Proxmox: Configuration Comparison — Recovery for Single-Host Lab](Project_010683/README.md) |
+| 010684 | [Proxmox: Configuration Comparison — Reporting for Single-Host Lab](Project_010684/README.md) |
+| 010685 | [Proxmox: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_010685/README.md) |
+| 010686 | [Proxmox: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_010686/README.md) |
+| 010687 | [Proxmox: Configuration Comparison — Automation for Two-Node Lab](Project_010687/README.md) |
+| 010688 | [Proxmox: Configuration Comparison — Recovery for Two-Node Lab](Project_010688/README.md) |
+| 010689 | [Proxmox: Configuration Comparison — Reporting for Two-Node Lab](Project_010689/README.md) |
+| 010690 | [Proxmox: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_010690/README.md) |
+| 010691 | [Proxmox: Configuration Comparison — Baseline Setup for Help Desk](Project_010691/README.md) |
+| 010692 | [Proxmox: Configuration Comparison — Automation for Help Desk](Project_010692/README.md) |
+| 010693 | [Proxmox: Configuration Comparison — Recovery for Help Desk](Project_010693/README.md) |
+| 010694 | [Proxmox: Configuration Comparison — Reporting for Help Desk](Project_010694/README.md) |
+| 010695 | [Proxmox: Configuration Comparison — Usability Improvement for Help Desk](Project_010695/README.md) |
+| 010696 | [Proxmox: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_010696/README.md) |
+| 010697 | [Proxmox: Configuration Comparison — Automation for Portfolio Demo](Project_010697/README.md) |
+| 010698 | [Proxmox: Configuration Comparison — Recovery for Portfolio Demo](Project_010698/README.md) |
+| 010699 | [Proxmox: Configuration Comparison — Reporting for Portfolio Demo](Project_010699/README.md) |
+| 010700 | [Proxmox: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_010700/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
