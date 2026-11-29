@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000438 | [Windows 11: Alerting — Recovery for Two-Node Lab](Project_000438/README.md) |
 | 000439 | [Windows 11: Alerting — Reporting for Two-Node Lab](Project_000439/README.md) |
 | 000440 | [Windows 11: Alerting — Usability Improvement for Two-Node Lab](Project_000440/README.md) |
+| 000441 | [Windows 11: Alerting — Baseline Setup for Help Desk](Project_000441/README.md) |
+| 000442 | [Windows 11: Alerting — Automation for Help Desk](Project_000442/README.md) |
+| 000443 | [Windows 11: Alerting — Recovery for Help Desk](Project_000443/README.md) |
+| 000444 | [Windows 11: Alerting — Reporting for Help Desk](Project_000444/README.md) |
+| 000445 | [Windows 11: Alerting — Usability Improvement for Help Desk](Project_000445/README.md) |
+| 000446 | [Windows 11: Alerting — Baseline Setup for Portfolio Demo](Project_000446/README.md) |
+| 000447 | [Windows 11: Alerting — Automation for Portfolio Demo](Project_000447/README.md) |
+| 000448 | [Windows 11: Alerting — Recovery for Portfolio Demo](Project_000448/README.md) |
+| 000449 | [Windows 11: Alerting — Reporting for Portfolio Demo](Project_000449/README.md) |
+| 000450 | [Windows 11: Alerting — Usability Improvement for Portfolio Demo](Project_000450/README.md) |
+| 000451 | [Windows 11: Scheduled Reporting — Baseline Setup for School Lab](Project_000451/README.md) |
+| 000452 | [Windows 11: Scheduled Reporting — Automation for School Lab](Project_000452/README.md) |
+| 000453 | [Windows 11: Scheduled Reporting — Recovery for School Lab](Project_000453/README.md) |
+| 000454 | [Windows 11: Scheduled Reporting — Reporting for School Lab](Project_000454/README.md) |
+| 000455 | [Windows 11: Scheduled Reporting — Usability Improvement for School Lab](Project_000455/README.md) |
+| 000456 | [Windows 11: Scheduled Reporting — Baseline Setup for Small Business](Project_000456/README.md) |
+| 000457 | [Windows 11: Scheduled Reporting — Automation for Small Business](Project_000457/README.md) |
+| 000458 | [Windows 11: Scheduled Reporting — Recovery for Small Business](Project_000458/README.md) |
+| 000459 | [Windows 11: Scheduled Reporting — Reporting for Small Business](Project_000459/README.md) |
+| 000460 | [Windows 11: Scheduled Reporting — Usability Improvement for Small Business](Project_000460/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
