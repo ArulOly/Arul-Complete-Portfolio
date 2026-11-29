@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001738 | [Windows Server 2025: Error Handling — Recovery for Two-Node Lab](Project_001738/README.md) |
 | 001739 | [Windows Server 2025: Error Handling — Reporting for Two-Node Lab](Project_001739/README.md) |
 | 001740 | [Windows Server 2025: Error Handling — Usability Improvement for Two-Node Lab](Project_001740/README.md) |
+| 001741 | [Windows Server 2025: Error Handling — Baseline Setup for Help Desk](Project_001741/README.md) |
+| 001742 | [Windows Server 2025: Error Handling — Automation for Help Desk](Project_001742/README.md) |
+| 001743 | [Windows Server 2025: Error Handling — Recovery for Help Desk](Project_001743/README.md) |
+| 001744 | [Windows Server 2025: Error Handling — Reporting for Help Desk](Project_001744/README.md) |
+| 001745 | [Windows Server 2025: Error Handling — Usability Improvement for Help Desk](Project_001745/README.md) |
+| 001746 | [Windows Server 2025: Error Handling — Baseline Setup for Portfolio Demo](Project_001746/README.md) |
+| 001747 | [Windows Server 2025: Error Handling — Automation for Portfolio Demo](Project_001747/README.md) |
+| 001748 | [Windows Server 2025: Error Handling — Recovery for Portfolio Demo](Project_001748/README.md) |
+| 001749 | [Windows Server 2025: Error Handling — Reporting for Portfolio Demo](Project_001749/README.md) |
+| 001750 | [Windows Server 2025: Error Handling — Usability Improvement for Portfolio Demo](Project_001750/README.md) |
+| 001751 | [Windows Server 2025: Data Validation — Baseline Setup for School Lab](Project_001751/README.md) |
+| 001752 | [Windows Server 2025: Data Validation — Automation for School Lab](Project_001752/README.md) |
+| 001753 | [Windows Server 2025: Data Validation — Recovery for School Lab](Project_001753/README.md) |
+| 001754 | [Windows Server 2025: Data Validation — Reporting for School Lab](Project_001754/README.md) |
+| 001755 | [Windows Server 2025: Data Validation — Usability Improvement for School Lab](Project_001755/README.md) |
+| 001756 | [Windows Server 2025: Data Validation — Baseline Setup for Small Business](Project_001756/README.md) |
+| 001757 | [Windows Server 2025: Data Validation — Automation for Small Business](Project_001757/README.md) |
+| 001758 | [Windows Server 2025: Data Validation — Recovery for Small Business](Project_001758/README.md) |
+| 001759 | [Windows Server 2025: Data Validation — Reporting for Small Business](Project_001759/README.md) |
+| 001760 | [Windows Server 2025: Data Validation — Usability Improvement for Small Business](Project_001760/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
