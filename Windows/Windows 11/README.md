@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000458 | [Windows 11: Scheduled Reporting — Recovery for Small Business](Project_000458/README.md) |
 | 000459 | [Windows 11: Scheduled Reporting — Reporting for Small Business](Project_000459/README.md) |
 | 000460 | [Windows 11: Scheduled Reporting — Usability Improvement for Small Business](Project_000460/README.md) |
+| 000461 | [Windows 11: Scheduled Reporting — Baseline Setup for Home Development](Project_000461/README.md) |
+| 000462 | [Windows 11: Scheduled Reporting — Automation for Home Development](Project_000462/README.md) |
+| 000463 | [Windows 11: Scheduled Reporting — Recovery for Home Development](Project_000463/README.md) |
+| 000464 | [Windows 11: Scheduled Reporting — Reporting for Home Development](Project_000464/README.md) |
+| 000465 | [Windows 11: Scheduled Reporting — Usability Improvement for Home Development](Project_000465/README.md) |
+| 000466 | [Windows 11: Scheduled Reporting — Baseline Setup for Public Dataset](Project_000466/README.md) |
+| 000467 | [Windows 11: Scheduled Reporting — Automation for Public Dataset](Project_000467/README.md) |
+| 000468 | [Windows 11: Scheduled Reporting — Recovery for Public Dataset](Project_000468/README.md) |
+| 000469 | [Windows 11: Scheduled Reporting — Reporting for Public Dataset](Project_000469/README.md) |
+| 000470 | [Windows 11: Scheduled Reporting — Usability Improvement for Public Dataset](Project_000470/README.md) |
+| 000471 | [Windows 11: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_000471/README.md) |
+| 000472 | [Windows 11: Scheduled Reporting — Automation for Branch Office Simulator](Project_000472/README.md) |
+| 000473 | [Windows 11: Scheduled Reporting — Recovery for Branch Office Simulator](Project_000473/README.md) |
+| 000474 | [Windows 11: Scheduled Reporting — Reporting for Branch Office Simulator](Project_000474/README.md) |
+| 000475 | [Windows 11: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_000475/README.md) |
+| 000476 | [Windows 11: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_000476/README.md) |
+| 000477 | [Windows 11: Scheduled Reporting — Automation for Offline Classroom](Project_000477/README.md) |
+| 000478 | [Windows 11: Scheduled Reporting — Recovery for Offline Classroom](Project_000478/README.md) |
+| 000479 | [Windows 11: Scheduled Reporting — Reporting for Offline Classroom](Project_000479/README.md) |
+| 000480 | [Windows 11: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_000480/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
