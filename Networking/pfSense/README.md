@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011278 | [pfSense: Data Import — Recovery for Offline Classroom](Project_011278/README.md) |
 | 011279 | [pfSense: Data Import — Reporting for Offline Classroom](Project_011279/README.md) |
 | 011280 | [pfSense: Data Import — Usability Improvement for Offline Classroom](Project_011280/README.md) |
+| 011281 | [pfSense: Data Import — Baseline Setup for Single-Host Lab](Project_011281/README.md) |
+| 011282 | [pfSense: Data Import — Automation for Single-Host Lab](Project_011282/README.md) |
+| 011283 | [pfSense: Data Import — Recovery for Single-Host Lab](Project_011283/README.md) |
+| 011284 | [pfSense: Data Import — Reporting for Single-Host Lab](Project_011284/README.md) |
+| 011285 | [pfSense: Data Import — Usability Improvement for Single-Host Lab](Project_011285/README.md) |
+| 011286 | [pfSense: Data Import — Baseline Setup for Two-Node Lab](Project_011286/README.md) |
+| 011287 | [pfSense: Data Import — Automation for Two-Node Lab](Project_011287/README.md) |
+| 011288 | [pfSense: Data Import — Recovery for Two-Node Lab](Project_011288/README.md) |
+| 011289 | [pfSense: Data Import — Reporting for Two-Node Lab](Project_011289/README.md) |
+| 011290 | [pfSense: Data Import — Usability Improvement for Two-Node Lab](Project_011290/README.md) |
+| 011291 | [pfSense: Data Import — Baseline Setup for Help Desk](Project_011291/README.md) |
+| 011292 | [pfSense: Data Import — Automation for Help Desk](Project_011292/README.md) |
+| 011293 | [pfSense: Data Import — Recovery for Help Desk](Project_011293/README.md) |
+| 011294 | [pfSense: Data Import — Reporting for Help Desk](Project_011294/README.md) |
+| 011295 | [pfSense: Data Import — Usability Improvement for Help Desk](Project_011295/README.md) |
+| 011296 | [pfSense: Data Import — Baseline Setup for Portfolio Demo](Project_011296/README.md) |
+| 011297 | [pfSense: Data Import — Automation for Portfolio Demo](Project_011297/README.md) |
+| 011298 | [pfSense: Data Import — Recovery for Portfolio Demo](Project_011298/README.md) |
+| 011299 | [pfSense: Data Import — Reporting for Portfolio Demo](Project_011299/README.md) |
+| 011300 | [pfSense: Data Import — Usability Improvement for Portfolio Demo](Project_011300/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
