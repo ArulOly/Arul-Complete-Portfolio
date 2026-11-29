@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013258 | [MikroTik: Data Import — Recovery for Small Business](Project_013258/README.md) |
 | 013259 | [MikroTik: Data Import — Reporting for Small Business](Project_013259/README.md) |
 | 013260 | [MikroTik: Data Import — Usability Improvement for Small Business](Project_013260/README.md) |
+| 013261 | [MikroTik: Data Import — Baseline Setup for Home Development](Project_013261/README.md) |
+| 013262 | [MikroTik: Data Import — Automation for Home Development](Project_013262/README.md) |
+| 013263 | [MikroTik: Data Import — Recovery for Home Development](Project_013263/README.md) |
+| 013264 | [MikroTik: Data Import — Reporting for Home Development](Project_013264/README.md) |
+| 013265 | [MikroTik: Data Import — Usability Improvement for Home Development](Project_013265/README.md) |
+| 013266 | [MikroTik: Data Import — Baseline Setup for Public Dataset](Project_013266/README.md) |
+| 013267 | [MikroTik: Data Import — Automation for Public Dataset](Project_013267/README.md) |
+| 013268 | [MikroTik: Data Import — Recovery for Public Dataset](Project_013268/README.md) |
+| 013269 | [MikroTik: Data Import — Reporting for Public Dataset](Project_013269/README.md) |
+| 013270 | [MikroTik: Data Import — Usability Improvement for Public Dataset](Project_013270/README.md) |
+| 013271 | [MikroTik: Data Import — Baseline Setup for Branch Office Simulator](Project_013271/README.md) |
+| 013272 | [MikroTik: Data Import — Automation for Branch Office Simulator](Project_013272/README.md) |
+| 013273 | [MikroTik: Data Import — Recovery for Branch Office Simulator](Project_013273/README.md) |
+| 013274 | [MikroTik: Data Import — Reporting for Branch Office Simulator](Project_013274/README.md) |
+| 013275 | [MikroTik: Data Import — Usability Improvement for Branch Office Simulator](Project_013275/README.md) |
+| 013276 | [MikroTik: Data Import — Baseline Setup for Offline Classroom](Project_013276/README.md) |
+| 013277 | [MikroTik: Data Import — Automation for Offline Classroom](Project_013277/README.md) |
+| 013278 | [MikroTik: Data Import — Recovery for Offline Classroom](Project_013278/README.md) |
+| 013279 | [MikroTik: Data Import — Reporting for Offline Classroom](Project_013279/README.md) |
+| 013280 | [MikroTik: Data Import — Usability Improvement for Offline Classroom](Project_013280/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
