@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013338 | [MikroTik: Data Export — Recovery for Two-Node Lab](Project_013338/README.md) |
 | 013339 | [MikroTik: Data Export — Reporting for Two-Node Lab](Project_013339/README.md) |
 | 013340 | [MikroTik: Data Export — Usability Improvement for Two-Node Lab](Project_013340/README.md) |
+| 013341 | [MikroTik: Data Export — Baseline Setup for Help Desk](Project_013341/README.md) |
+| 013342 | [MikroTik: Data Export — Automation for Help Desk](Project_013342/README.md) |
+| 013343 | [MikroTik: Data Export — Recovery for Help Desk](Project_013343/README.md) |
+| 013344 | [MikroTik: Data Export — Reporting for Help Desk](Project_013344/README.md) |
+| 013345 | [MikroTik: Data Export — Usability Improvement for Help Desk](Project_013345/README.md) |
+| 013346 | [MikroTik: Data Export — Baseline Setup for Portfolio Demo](Project_013346/README.md) |
+| 013347 | [MikroTik: Data Export — Automation for Portfolio Demo](Project_013347/README.md) |
+| 013348 | [MikroTik: Data Export — Recovery for Portfolio Demo](Project_013348/README.md) |
+| 013349 | [MikroTik: Data Export — Reporting for Portfolio Demo](Project_013349/README.md) |
+| 013350 | [MikroTik: Data Export — Usability Improvement for Portfolio Demo](Project_013350/README.md) |
+| 013351 | [MikroTik: Dashboard — Baseline Setup for School Lab](Project_013351/README.md) |
+| 013352 | [MikroTik: Dashboard — Automation for School Lab](Project_013352/README.md) |
+| 013353 | [MikroTik: Dashboard — Recovery for School Lab](Project_013353/README.md) |
+| 013354 | [MikroTik: Dashboard — Reporting for School Lab](Project_013354/README.md) |
+| 013355 | [MikroTik: Dashboard — Usability Improvement for School Lab](Project_013355/README.md) |
+| 013356 | [MikroTik: Dashboard — Baseline Setup for Small Business](Project_013356/README.md) |
+| 013357 | [MikroTik: Dashboard — Automation for Small Business](Project_013357/README.md) |
+| 013358 | [MikroTik: Dashboard — Recovery for Small Business](Project_013358/README.md) |
+| 013359 | [MikroTik: Dashboard — Reporting for Small Business](Project_013359/README.md) |
+| 013360 | [MikroTik: Dashboard — Usability Improvement for Small Business](Project_013360/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
