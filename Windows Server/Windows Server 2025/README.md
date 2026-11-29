@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001618 | [Windows Server 2025: Service Check — Recovery for Public Dataset](Project_001618/README.md) |
 | 001619 | [Windows Server 2025: Service Check — Reporting for Public Dataset](Project_001619/README.md) |
 | 001620 | [Windows Server 2025: Service Check — Usability Improvement for Public Dataset](Project_001620/README.md) |
+| 001621 | [Windows Server 2025: Service Check — Baseline Setup for Branch Office Simulator](Project_001621/README.md) |
+| 001622 | [Windows Server 2025: Service Check — Automation for Branch Office Simulator](Project_001622/README.md) |
+| 001623 | [Windows Server 2025: Service Check — Recovery for Branch Office Simulator](Project_001623/README.md) |
+| 001624 | [Windows Server 2025: Service Check — Reporting for Branch Office Simulator](Project_001624/README.md) |
+| 001625 | [Windows Server 2025: Service Check — Usability Improvement for Branch Office Simulator](Project_001625/README.md) |
+| 001626 | [Windows Server 2025: Service Check — Baseline Setup for Offline Classroom](Project_001626/README.md) |
+| 001627 | [Windows Server 2025: Service Check — Automation for Offline Classroom](Project_001627/README.md) |
+| 001628 | [Windows Server 2025: Service Check — Recovery for Offline Classroom](Project_001628/README.md) |
+| 001629 | [Windows Server 2025: Service Check — Reporting for Offline Classroom](Project_001629/README.md) |
+| 001630 | [Windows Server 2025: Service Check — Usability Improvement for Offline Classroom](Project_001630/README.md) |
+| 001631 | [Windows Server 2025: Service Check — Baseline Setup for Single-Host Lab](Project_001631/README.md) |
+| 001632 | [Windows Server 2025: Service Check — Automation for Single-Host Lab](Project_001632/README.md) |
+| 001633 | [Windows Server 2025: Service Check — Recovery for Single-Host Lab](Project_001633/README.md) |
+| 001634 | [Windows Server 2025: Service Check — Reporting for Single-Host Lab](Project_001634/README.md) |
+| 001635 | [Windows Server 2025: Service Check — Usability Improvement for Single-Host Lab](Project_001635/README.md) |
+| 001636 | [Windows Server 2025: Service Check — Baseline Setup for Two-Node Lab](Project_001636/README.md) |
+| 001637 | [Windows Server 2025: Service Check — Automation for Two-Node Lab](Project_001637/README.md) |
+| 001638 | [Windows Server 2025: Service Check — Recovery for Two-Node Lab](Project_001638/README.md) |
+| 001639 | [Windows Server 2025: Service Check — Reporting for Two-Node Lab](Project_001639/README.md) |
+| 001640 | [Windows Server 2025: Service Check — Usability Improvement for Two-Node Lab](Project_001640/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
