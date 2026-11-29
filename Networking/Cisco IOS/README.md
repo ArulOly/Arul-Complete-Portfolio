@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007258 | [Cisco IOS: Data Import — Recovery for Small Business](Project_007258/README.md) |
 | 007259 | [Cisco IOS: Data Import — Reporting for Small Business](Project_007259/README.md) |
 | 007260 | [Cisco IOS: Data Import — Usability Improvement for Small Business](Project_007260/README.md) |
+| 007261 | [Cisco IOS: Data Import — Baseline Setup for Home Development](Project_007261/README.md) |
+| 007262 | [Cisco IOS: Data Import — Automation for Home Development](Project_007262/README.md) |
+| 007263 | [Cisco IOS: Data Import — Recovery for Home Development](Project_007263/README.md) |
+| 007264 | [Cisco IOS: Data Import — Reporting for Home Development](Project_007264/README.md) |
+| 007265 | [Cisco IOS: Data Import — Usability Improvement for Home Development](Project_007265/README.md) |
+| 007266 | [Cisco IOS: Data Import — Baseline Setup for Public Dataset](Project_007266/README.md) |
+| 007267 | [Cisco IOS: Data Import — Automation for Public Dataset](Project_007267/README.md) |
+| 007268 | [Cisco IOS: Data Import — Recovery for Public Dataset](Project_007268/README.md) |
+| 007269 | [Cisco IOS: Data Import — Reporting for Public Dataset](Project_007269/README.md) |
+| 007270 | [Cisco IOS: Data Import — Usability Improvement for Public Dataset](Project_007270/README.md) |
+| 007271 | [Cisco IOS: Data Import — Baseline Setup for Branch Office Simulator](Project_007271/README.md) |
+| 007272 | [Cisco IOS: Data Import — Automation for Branch Office Simulator](Project_007272/README.md) |
+| 007273 | [Cisco IOS: Data Import — Recovery for Branch Office Simulator](Project_007273/README.md) |
+| 007274 | [Cisco IOS: Data Import — Reporting for Branch Office Simulator](Project_007274/README.md) |
+| 007275 | [Cisco IOS: Data Import — Usability Improvement for Branch Office Simulator](Project_007275/README.md) |
+| 007276 | [Cisco IOS: Data Import — Baseline Setup for Offline Classroom](Project_007276/README.md) |
+| 007277 | [Cisco IOS: Data Import — Automation for Offline Classroom](Project_007277/README.md) |
+| 007278 | [Cisco IOS: Data Import — Recovery for Offline Classroom](Project_007278/README.md) |
+| 007279 | [Cisco IOS: Data Import — Reporting for Offline Classroom](Project_007279/README.md) |
+| 007280 | [Cisco IOS: Data Import — Usability Improvement for Offline Classroom](Project_007280/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
