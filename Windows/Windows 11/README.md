@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000598 | [Windows 11: Performance Baseline — Recovery for Portfolio Demo](Project_000598/README.md) |
 | 000599 | [Windows 11: Performance Baseline — Reporting for Portfolio Demo](Project_000599/README.md) |
 | 000600 | [Windows 11: Performance Baseline — Usability Improvement for Portfolio Demo](Project_000600/README.md) |
+| 000601 | [Windows 11: Service Check — Baseline Setup for School Lab](Project_000601/README.md) |
+| 000602 | [Windows 11: Service Check — Automation for School Lab](Project_000602/README.md) |
+| 000603 | [Windows 11: Service Check — Recovery for School Lab](Project_000603/README.md) |
+| 000604 | [Windows 11: Service Check — Reporting for School Lab](Project_000604/README.md) |
+| 000605 | [Windows 11: Service Check — Usability Improvement for School Lab](Project_000605/README.md) |
+| 000606 | [Windows 11: Service Check — Baseline Setup for Small Business](Project_000606/README.md) |
+| 000607 | [Windows 11: Service Check — Automation for Small Business](Project_000607/README.md) |
+| 000608 | [Windows 11: Service Check — Recovery for Small Business](Project_000608/README.md) |
+| 000609 | [Windows 11: Service Check — Reporting for Small Business](Project_000609/README.md) |
+| 000610 | [Windows 11: Service Check — Usability Improvement for Small Business](Project_000610/README.md) |
+| 000611 | [Windows 11: Service Check — Baseline Setup for Home Development](Project_000611/README.md) |
+| 000612 | [Windows 11: Service Check — Automation for Home Development](Project_000612/README.md) |
+| 000613 | [Windows 11: Service Check — Recovery for Home Development](Project_000613/README.md) |
+| 000614 | [Windows 11: Service Check — Reporting for Home Development](Project_000614/README.md) |
+| 000615 | [Windows 11: Service Check — Usability Improvement for Home Development](Project_000615/README.md) |
+| 000616 | [Windows 11: Service Check — Baseline Setup for Public Dataset](Project_000616/README.md) |
+| 000617 | [Windows 11: Service Check — Automation for Public Dataset](Project_000617/README.md) |
+| 000618 | [Windows 11: Service Check — Recovery for Public Dataset](Project_000618/README.md) |
+| 000619 | [Windows 11: Service Check — Reporting for Public Dataset](Project_000619/README.md) |
+| 000620 | [Windows 11: Service Check — Usability Improvement for Public Dataset](Project_000620/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
