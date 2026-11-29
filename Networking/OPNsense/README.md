@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012818 | [OPNsense: Documentation Generation — Recovery for Public Dataset](Project_012818/README.md) |
 | 012819 | [OPNsense: Documentation Generation — Reporting for Public Dataset](Project_012819/README.md) |
 | 012820 | [OPNsense: Documentation Generation — Usability Improvement for Public Dataset](Project_012820/README.md) |
+| 012821 | [OPNsense: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_012821/README.md) |
+| 012822 | [OPNsense: Documentation Generation — Automation for Branch Office Simulator](Project_012822/README.md) |
+| 012823 | [OPNsense: Documentation Generation — Recovery for Branch Office Simulator](Project_012823/README.md) |
+| 012824 | [OPNsense: Documentation Generation — Reporting for Branch Office Simulator](Project_012824/README.md) |
+| 012825 | [OPNsense: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_012825/README.md) |
+| 012826 | [OPNsense: Documentation Generation — Baseline Setup for Offline Classroom](Project_012826/README.md) |
+| 012827 | [OPNsense: Documentation Generation — Automation for Offline Classroom](Project_012827/README.md) |
+| 012828 | [OPNsense: Documentation Generation — Recovery for Offline Classroom](Project_012828/README.md) |
+| 012829 | [OPNsense: Documentation Generation — Reporting for Offline Classroom](Project_012829/README.md) |
+| 012830 | [OPNsense: Documentation Generation — Usability Improvement for Offline Classroom](Project_012830/README.md) |
+| 012831 | [OPNsense: Documentation Generation — Baseline Setup for Single-Host Lab](Project_012831/README.md) |
+| 012832 | [OPNsense: Documentation Generation — Automation for Single-Host Lab](Project_012832/README.md) |
+| 012833 | [OPNsense: Documentation Generation — Recovery for Single-Host Lab](Project_012833/README.md) |
+| 012834 | [OPNsense: Documentation Generation — Reporting for Single-Host Lab](Project_012834/README.md) |
+| 012835 | [OPNsense: Documentation Generation — Usability Improvement for Single-Host Lab](Project_012835/README.md) |
+| 012836 | [OPNsense: Documentation Generation — Baseline Setup for Two-Node Lab](Project_012836/README.md) |
+| 012837 | [OPNsense: Documentation Generation — Automation for Two-Node Lab](Project_012837/README.md) |
+| 012838 | [OPNsense: Documentation Generation — Recovery for Two-Node Lab](Project_012838/README.md) |
+| 012839 | [OPNsense: Documentation Generation — Reporting for Two-Node Lab](Project_012839/README.md) |
+| 012840 | [OPNsense: Documentation Generation — Usability Improvement for Two-Node Lab](Project_012840/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
