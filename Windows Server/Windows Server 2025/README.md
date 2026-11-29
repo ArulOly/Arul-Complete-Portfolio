@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001858 | [Windows Server 2025: Automation — Recovery for Small Business](Project_001858/README.md) |
 | 001859 | [Windows Server 2025: Automation — Reporting for Small Business](Project_001859/README.md) |
 | 001860 | [Windows Server 2025: Automation — Usability Improvement for Small Business](Project_001860/README.md) |
+| 001861 | [Windows Server 2025: Automation — Baseline Setup for Home Development](Project_001861/README.md) |
+| 001862 | [Windows Server 2025: Automation — Automation for Home Development](Project_001862/README.md) |
+| 001863 | [Windows Server 2025: Automation — Recovery for Home Development](Project_001863/README.md) |
+| 001864 | [Windows Server 2025: Automation — Reporting for Home Development](Project_001864/README.md) |
+| 001865 | [Windows Server 2025: Automation — Usability Improvement for Home Development](Project_001865/README.md) |
+| 001866 | [Windows Server 2025: Automation — Baseline Setup for Public Dataset](Project_001866/README.md) |
+| 001867 | [Windows Server 2025: Automation — Automation for Public Dataset](Project_001867/README.md) |
+| 001868 | [Windows Server 2025: Automation — Recovery for Public Dataset](Project_001868/README.md) |
+| 001869 | [Windows Server 2025: Automation — Reporting for Public Dataset](Project_001869/README.md) |
+| 001870 | [Windows Server 2025: Automation — Usability Improvement for Public Dataset](Project_001870/README.md) |
+| 001871 | [Windows Server 2025: Automation — Baseline Setup for Branch Office Simulator](Project_001871/README.md) |
+| 001872 | [Windows Server 2025: Automation — Automation for Branch Office Simulator](Project_001872/README.md) |
+| 001873 | [Windows Server 2025: Automation — Recovery for Branch Office Simulator](Project_001873/README.md) |
+| 001874 | [Windows Server 2025: Automation — Reporting for Branch Office Simulator](Project_001874/README.md) |
+| 001875 | [Windows Server 2025: Automation — Usability Improvement for Branch Office Simulator](Project_001875/README.md) |
+| 001876 | [Windows Server 2025: Automation — Baseline Setup for Offline Classroom](Project_001876/README.md) |
+| 001877 | [Windows Server 2025: Automation — Automation for Offline Classroom](Project_001877/README.md) |
+| 001878 | [Windows Server 2025: Automation — Recovery for Offline Classroom](Project_001878/README.md) |
+| 001879 | [Windows Server 2025: Automation — Reporting for Offline Classroom](Project_001879/README.md) |
+| 001880 | [Windows Server 2025: Automation — Usability Improvement for Offline Classroom](Project_001880/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
