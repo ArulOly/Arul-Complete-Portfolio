@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010258 | [Proxmox: Data Import — Recovery for Small Business](Project_010258/README.md) |
 | 010259 | [Proxmox: Data Import — Reporting for Small Business](Project_010259/README.md) |
 | 010260 | [Proxmox: Data Import — Usability Improvement for Small Business](Project_010260/README.md) |
+| 010261 | [Proxmox: Data Import — Baseline Setup for Home Development](Project_010261/README.md) |
+| 010262 | [Proxmox: Data Import — Automation for Home Development](Project_010262/README.md) |
+| 010263 | [Proxmox: Data Import — Recovery for Home Development](Project_010263/README.md) |
+| 010264 | [Proxmox: Data Import — Reporting for Home Development](Project_010264/README.md) |
+| 010265 | [Proxmox: Data Import — Usability Improvement for Home Development](Project_010265/README.md) |
+| 010266 | [Proxmox: Data Import — Baseline Setup for Public Dataset](Project_010266/README.md) |
+| 010267 | [Proxmox: Data Import — Automation for Public Dataset](Project_010267/README.md) |
+| 010268 | [Proxmox: Data Import — Recovery for Public Dataset](Project_010268/README.md) |
+| 010269 | [Proxmox: Data Import — Reporting for Public Dataset](Project_010269/README.md) |
+| 010270 | [Proxmox: Data Import — Usability Improvement for Public Dataset](Project_010270/README.md) |
+| 010271 | [Proxmox: Data Import — Baseline Setup for Branch Office Simulator](Project_010271/README.md) |
+| 010272 | [Proxmox: Data Import — Automation for Branch Office Simulator](Project_010272/README.md) |
+| 010273 | [Proxmox: Data Import — Recovery for Branch Office Simulator](Project_010273/README.md) |
+| 010274 | [Proxmox: Data Import — Reporting for Branch Office Simulator](Project_010274/README.md) |
+| 010275 | [Proxmox: Data Import — Usability Improvement for Branch Office Simulator](Project_010275/README.md) |
+| 010276 | [Proxmox: Data Import — Baseline Setup for Offline Classroom](Project_010276/README.md) |
+| 010277 | [Proxmox: Data Import — Automation for Offline Classroom](Project_010277/README.md) |
+| 010278 | [Proxmox: Data Import — Recovery for Offline Classroom](Project_010278/README.md) |
+| 010279 | [Proxmox: Data Import — Reporting for Offline Classroom](Project_010279/README.md) |
+| 010280 | [Proxmox: Data Import — Usability Improvement for Offline Classroom](Project_010280/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
