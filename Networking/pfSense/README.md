@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011098 | [pfSense: Monitoring — Recovery for Portfolio Demo](Project_011098/README.md) |
 | 011099 | [pfSense: Monitoring — Reporting for Portfolio Demo](Project_011099/README.md) |
 | 011100 | [pfSense: Monitoring — Usability Improvement for Portfolio Demo](Project_011100/README.md) |
+| 011101 | [pfSense: Audit — Baseline Setup for School Lab](Project_011101/README.md) |
+| 011102 | [pfSense: Audit — Automation for School Lab](Project_011102/README.md) |
+| 011103 | [pfSense: Audit — Recovery for School Lab](Project_011103/README.md) |
+| 011104 | [pfSense: Audit — Reporting for School Lab](Project_011104/README.md) |
+| 011105 | [pfSense: Audit — Usability Improvement for School Lab](Project_011105/README.md) |
+| 011106 | [pfSense: Audit — Baseline Setup for Small Business](Project_011106/README.md) |
+| 011107 | [pfSense: Audit — Automation for Small Business](Project_011107/README.md) |
+| 011108 | [pfSense: Audit — Recovery for Small Business](Project_011108/README.md) |
+| 011109 | [pfSense: Audit — Reporting for Small Business](Project_011109/README.md) |
+| 011110 | [pfSense: Audit — Usability Improvement for Small Business](Project_011110/README.md) |
+| 011111 | [pfSense: Audit — Baseline Setup for Home Development](Project_011111/README.md) |
+| 011112 | [pfSense: Audit — Automation for Home Development](Project_011112/README.md) |
+| 011113 | [pfSense: Audit — Recovery for Home Development](Project_011113/README.md) |
+| 011114 | [pfSense: Audit — Reporting for Home Development](Project_011114/README.md) |
+| 011115 | [pfSense: Audit — Usability Improvement for Home Development](Project_011115/README.md) |
+| 011116 | [pfSense: Audit — Baseline Setup for Public Dataset](Project_011116/README.md) |
+| 011117 | [pfSense: Audit — Automation for Public Dataset](Project_011117/README.md) |
+| 011118 | [pfSense: Audit — Recovery for Public Dataset](Project_011118/README.md) |
+| 011119 | [pfSense: Audit — Reporting for Public Dataset](Project_011119/README.md) |
+| 011120 | [pfSense: Audit — Usability Improvement for Public Dataset](Project_011120/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
