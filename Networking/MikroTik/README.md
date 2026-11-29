@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013738 | [MikroTik: Error Handling — Recovery for Two-Node Lab](Project_013738/README.md) |
 | 013739 | [MikroTik: Error Handling — Reporting for Two-Node Lab](Project_013739/README.md) |
 | 013740 | [MikroTik: Error Handling — Usability Improvement for Two-Node Lab](Project_013740/README.md) |
+| 013741 | [MikroTik: Error Handling — Baseline Setup for Help Desk](Project_013741/README.md) |
+| 013742 | [MikroTik: Error Handling — Automation for Help Desk](Project_013742/README.md) |
+| 013743 | [MikroTik: Error Handling — Recovery for Help Desk](Project_013743/README.md) |
+| 013744 | [MikroTik: Error Handling — Reporting for Help Desk](Project_013744/README.md) |
+| 013745 | [MikroTik: Error Handling — Usability Improvement for Help Desk](Project_013745/README.md) |
+| 013746 | [MikroTik: Error Handling — Baseline Setup for Portfolio Demo](Project_013746/README.md) |
+| 013747 | [MikroTik: Error Handling — Automation for Portfolio Demo](Project_013747/README.md) |
+| 013748 | [MikroTik: Error Handling — Recovery for Portfolio Demo](Project_013748/README.md) |
+| 013749 | [MikroTik: Error Handling — Reporting for Portfolio Demo](Project_013749/README.md) |
+| 013750 | [MikroTik: Error Handling — Usability Improvement for Portfolio Demo](Project_013750/README.md) |
+| 013751 | [MikroTik: Data Validation — Baseline Setup for School Lab](Project_013751/README.md) |
+| 013752 | [MikroTik: Data Validation — Automation for School Lab](Project_013752/README.md) |
+| 013753 | [MikroTik: Data Validation — Recovery for School Lab](Project_013753/README.md) |
+| 013754 | [MikroTik: Data Validation — Reporting for School Lab](Project_013754/README.md) |
+| 013755 | [MikroTik: Data Validation — Usability Improvement for School Lab](Project_013755/README.md) |
+| 013756 | [MikroTik: Data Validation — Baseline Setup for Small Business](Project_013756/README.md) |
+| 013757 | [MikroTik: Data Validation — Automation for Small Business](Project_013757/README.md) |
+| 013758 | [MikroTik: Data Validation — Recovery for Small Business](Project_013758/README.md) |
+| 013759 | [MikroTik: Data Validation — Reporting for Small Business](Project_013759/README.md) |
+| 013760 | [MikroTik: Data Validation — Usability Improvement for Small Business](Project_013760/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
