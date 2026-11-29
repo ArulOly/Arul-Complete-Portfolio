@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011678 | [pfSense: Configuration Comparison — Recovery for Offline Classroom](Project_011678/README.md) |
 | 011679 | [pfSense: Configuration Comparison — Reporting for Offline Classroom](Project_011679/README.md) |
 | 011680 | [pfSense: Configuration Comparison — Usability Improvement for Offline Classroom](Project_011680/README.md) |
+| 011681 | [pfSense: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_011681/README.md) |
+| 011682 | [pfSense: Configuration Comparison — Automation for Single-Host Lab](Project_011682/README.md) |
+| 011683 | [pfSense: Configuration Comparison — Recovery for Single-Host Lab](Project_011683/README.md) |
+| 011684 | [pfSense: Configuration Comparison — Reporting for Single-Host Lab](Project_011684/README.md) |
+| 011685 | [pfSense: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_011685/README.md) |
+| 011686 | [pfSense: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_011686/README.md) |
+| 011687 | [pfSense: Configuration Comparison — Automation for Two-Node Lab](Project_011687/README.md) |
+| 011688 | [pfSense: Configuration Comparison — Recovery for Two-Node Lab](Project_011688/README.md) |
+| 011689 | [pfSense: Configuration Comparison — Reporting for Two-Node Lab](Project_011689/README.md) |
+| 011690 | [pfSense: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_011690/README.md) |
+| 011691 | [pfSense: Configuration Comparison — Baseline Setup for Help Desk](Project_011691/README.md) |
+| 011692 | [pfSense: Configuration Comparison — Automation for Help Desk](Project_011692/README.md) |
+| 011693 | [pfSense: Configuration Comparison — Recovery for Help Desk](Project_011693/README.md) |
+| 011694 | [pfSense: Configuration Comparison — Reporting for Help Desk](Project_011694/README.md) |
+| 011695 | [pfSense: Configuration Comparison — Usability Improvement for Help Desk](Project_011695/README.md) |
+| 011696 | [pfSense: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_011696/README.md) |
+| 011697 | [pfSense: Configuration Comparison — Automation for Portfolio Demo](Project_011697/README.md) |
+| 011698 | [pfSense: Configuration Comparison — Recovery for Portfolio Demo](Project_011698/README.md) |
+| 011699 | [pfSense: Configuration Comparison — Reporting for Portfolio Demo](Project_011699/README.md) |
+| 011700 | [pfSense: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_011700/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
