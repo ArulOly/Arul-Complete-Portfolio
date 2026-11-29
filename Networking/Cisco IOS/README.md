@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007518 | [Cisco IOS: Access Review — Recovery for Public Dataset](Project_007518/README.md) |
 | 007519 | [Cisco IOS: Access Review — Reporting for Public Dataset](Project_007519/README.md) |
 | 007520 | [Cisco IOS: Access Review — Usability Improvement for Public Dataset](Project_007520/README.md) |
+| 007521 | [Cisco IOS: Access Review — Baseline Setup for Branch Office Simulator](Project_007521/README.md) |
+| 007522 | [Cisco IOS: Access Review — Automation for Branch Office Simulator](Project_007522/README.md) |
+| 007523 | [Cisco IOS: Access Review — Recovery for Branch Office Simulator](Project_007523/README.md) |
+| 007524 | [Cisco IOS: Access Review — Reporting for Branch Office Simulator](Project_007524/README.md) |
+| 007525 | [Cisco IOS: Access Review — Usability Improvement for Branch Office Simulator](Project_007525/README.md) |
+| 007526 | [Cisco IOS: Access Review — Baseline Setup for Offline Classroom](Project_007526/README.md) |
+| 007527 | [Cisco IOS: Access Review — Automation for Offline Classroom](Project_007527/README.md) |
+| 007528 | [Cisco IOS: Access Review — Recovery for Offline Classroom](Project_007528/README.md) |
+| 007529 | [Cisco IOS: Access Review — Reporting for Offline Classroom](Project_007529/README.md) |
+| 007530 | [Cisco IOS: Access Review — Usability Improvement for Offline Classroom](Project_007530/README.md) |
+| 007531 | [Cisco IOS: Access Review — Baseline Setup for Single-Host Lab](Project_007531/README.md) |
+| 007532 | [Cisco IOS: Access Review — Automation for Single-Host Lab](Project_007532/README.md) |
+| 007533 | [Cisco IOS: Access Review — Recovery for Single-Host Lab](Project_007533/README.md) |
+| 007534 | [Cisco IOS: Access Review — Reporting for Single-Host Lab](Project_007534/README.md) |
+| 007535 | [Cisco IOS: Access Review — Usability Improvement for Single-Host Lab](Project_007535/README.md) |
+| 007536 | [Cisco IOS: Access Review — Baseline Setup for Two-Node Lab](Project_007536/README.md) |
+| 007537 | [Cisco IOS: Access Review — Automation for Two-Node Lab](Project_007537/README.md) |
+| 007538 | [Cisco IOS: Access Review — Recovery for Two-Node Lab](Project_007538/README.md) |
+| 007539 | [Cisco IOS: Access Review — Reporting for Two-Node Lab](Project_007539/README.md) |
+| 007540 | [Cisco IOS: Access Review — Usability Improvement for Two-Node Lab](Project_007540/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
