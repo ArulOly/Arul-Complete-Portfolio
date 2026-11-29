@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012158 | [OPNsense: Log Analysis — Recovery for Small Business](Project_012158/README.md) |
 | 012159 | [OPNsense: Log Analysis — Reporting for Small Business](Project_012159/README.md) |
 | 012160 | [OPNsense: Log Analysis — Usability Improvement for Small Business](Project_012160/README.md) |
+| 012161 | [OPNsense: Log Analysis — Baseline Setup for Home Development](Project_012161/README.md) |
+| 012162 | [OPNsense: Log Analysis — Automation for Home Development](Project_012162/README.md) |
+| 012163 | [OPNsense: Log Analysis — Recovery for Home Development](Project_012163/README.md) |
+| 012164 | [OPNsense: Log Analysis — Reporting for Home Development](Project_012164/README.md) |
+| 012165 | [OPNsense: Log Analysis — Usability Improvement for Home Development](Project_012165/README.md) |
+| 012166 | [OPNsense: Log Analysis — Baseline Setup for Public Dataset](Project_012166/README.md) |
+| 012167 | [OPNsense: Log Analysis — Automation for Public Dataset](Project_012167/README.md) |
+| 012168 | [OPNsense: Log Analysis — Recovery for Public Dataset](Project_012168/README.md) |
+| 012169 | [OPNsense: Log Analysis — Reporting for Public Dataset](Project_012169/README.md) |
+| 012170 | [OPNsense: Log Analysis — Usability Improvement for Public Dataset](Project_012170/README.md) |
+| 012171 | [OPNsense: Log Analysis — Baseline Setup for Branch Office Simulator](Project_012171/README.md) |
+| 012172 | [OPNsense: Log Analysis — Automation for Branch Office Simulator](Project_012172/README.md) |
+| 012173 | [OPNsense: Log Analysis — Recovery for Branch Office Simulator](Project_012173/README.md) |
+| 012174 | [OPNsense: Log Analysis — Reporting for Branch Office Simulator](Project_012174/README.md) |
+| 012175 | [OPNsense: Log Analysis — Usability Improvement for Branch Office Simulator](Project_012175/README.md) |
+| 012176 | [OPNsense: Log Analysis — Baseline Setup for Offline Classroom](Project_012176/README.md) |
+| 012177 | [OPNsense: Log Analysis — Automation for Offline Classroom](Project_012177/README.md) |
+| 012178 | [OPNsense: Log Analysis — Recovery for Offline Classroom](Project_012178/README.md) |
+| 012179 | [OPNsense: Log Analysis — Reporting for Offline Classroom](Project_012179/README.md) |
+| 012180 | [OPNsense: Log Analysis — Usability Improvement for Offline Classroom](Project_012180/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
