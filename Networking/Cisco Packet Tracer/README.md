@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006718 | [Cisco Packet Tracer: Error Handling — Recovery for Public Dataset](Project_006718/README.md) |
 | 006719 | [Cisco Packet Tracer: Error Handling — Reporting for Public Dataset](Project_006719/README.md) |
 | 006720 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Public Dataset](Project_006720/README.md) |
+| 006721 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Branch Office Simulator](Project_006721/README.md) |
+| 006722 | [Cisco Packet Tracer: Error Handling — Automation for Branch Office Simulator](Project_006722/README.md) |
+| 006723 | [Cisco Packet Tracer: Error Handling — Recovery for Branch Office Simulator](Project_006723/README.md) |
+| 006724 | [Cisco Packet Tracer: Error Handling — Reporting for Branch Office Simulator](Project_006724/README.md) |
+| 006725 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Branch Office Simulator](Project_006725/README.md) |
+| 006726 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Offline Classroom](Project_006726/README.md) |
+| 006727 | [Cisco Packet Tracer: Error Handling — Automation for Offline Classroom](Project_006727/README.md) |
+| 006728 | [Cisco Packet Tracer: Error Handling — Recovery for Offline Classroom](Project_006728/README.md) |
+| 006729 | [Cisco Packet Tracer: Error Handling — Reporting for Offline Classroom](Project_006729/README.md) |
+| 006730 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Offline Classroom](Project_006730/README.md) |
+| 006731 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Single-Host Lab](Project_006731/README.md) |
+| 006732 | [Cisco Packet Tracer: Error Handling — Automation for Single-Host Lab](Project_006732/README.md) |
+| 006733 | [Cisco Packet Tracer: Error Handling — Recovery for Single-Host Lab](Project_006733/README.md) |
+| 006734 | [Cisco Packet Tracer: Error Handling — Reporting for Single-Host Lab](Project_006734/README.md) |
+| 006735 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Single-Host Lab](Project_006735/README.md) |
+| 006736 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Two-Node Lab](Project_006736/README.md) |
+| 006737 | [Cisco Packet Tracer: Error Handling — Automation for Two-Node Lab](Project_006737/README.md) |
+| 006738 | [Cisco Packet Tracer: Error Handling — Recovery for Two-Node Lab](Project_006738/README.md) |
+| 006739 | [Cisco Packet Tracer: Error Handling — Reporting for Two-Node Lab](Project_006739/README.md) |
+| 006740 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Two-Node Lab](Project_006740/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
