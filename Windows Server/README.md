@@ -2,6 +2,8 @@
 
 Windows Server administration exercises.
 
-This category is ready for project indexes.
+| Technology | Project index |
+| --- | --- |
+| Windows Server 2025 | [Browse projects](./Windows%20Server%202025/README.md) |
 
 [Back to the portfolio](../README.md)
