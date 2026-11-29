@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012498 | [OPNsense: Scheduled Reporting — Recovery for Portfolio Demo](Project_012498/README.md) |
 | 012499 | [OPNsense: Scheduled Reporting — Reporting for Portfolio Demo](Project_012499/README.md) |
 | 012500 | [OPNsense: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_012500/README.md) |
+| 012501 | [OPNsense: Access Review — Baseline Setup for School Lab](Project_012501/README.md) |
+| 012502 | [OPNsense: Access Review — Automation for School Lab](Project_012502/README.md) |
+| 012503 | [OPNsense: Access Review — Recovery for School Lab](Project_012503/README.md) |
+| 012504 | [OPNsense: Access Review — Reporting for School Lab](Project_012504/README.md) |
+| 012505 | [OPNsense: Access Review — Usability Improvement for School Lab](Project_012505/README.md) |
+| 012506 | [OPNsense: Access Review — Baseline Setup for Small Business](Project_012506/README.md) |
+| 012507 | [OPNsense: Access Review — Automation for Small Business](Project_012507/README.md) |
+| 012508 | [OPNsense: Access Review — Recovery for Small Business](Project_012508/README.md) |
+| 012509 | [OPNsense: Access Review — Reporting for Small Business](Project_012509/README.md) |
+| 012510 | [OPNsense: Access Review — Usability Improvement for Small Business](Project_012510/README.md) |
+| 012511 | [OPNsense: Access Review — Baseline Setup for Home Development](Project_012511/README.md) |
+| 012512 | [OPNsense: Access Review — Automation for Home Development](Project_012512/README.md) |
+| 012513 | [OPNsense: Access Review — Recovery for Home Development](Project_012513/README.md) |
+| 012514 | [OPNsense: Access Review — Reporting for Home Development](Project_012514/README.md) |
+| 012515 | [OPNsense: Access Review — Usability Improvement for Home Development](Project_012515/README.md) |
+| 012516 | [OPNsense: Access Review — Baseline Setup for Public Dataset](Project_012516/README.md) |
+| 012517 | [OPNsense: Access Review — Automation for Public Dataset](Project_012517/README.md) |
+| 012518 | [OPNsense: Access Review — Recovery for Public Dataset](Project_012518/README.md) |
+| 012519 | [OPNsense: Access Review — Reporting for Public Dataset](Project_012519/README.md) |
+| 012520 | [OPNsense: Access Review — Usability Improvement for Public Dataset](Project_012520/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
