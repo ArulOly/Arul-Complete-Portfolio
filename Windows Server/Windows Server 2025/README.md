@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001798 | [Windows Server 2025: Data Validation — Recovery for Portfolio Demo](Project_001798/README.md) |
 | 001799 | [Windows Server 2025: Data Validation — Reporting for Portfolio Demo](Project_001799/README.md) |
 | 001800 | [Windows Server 2025: Data Validation — Usability Improvement for Portfolio Demo](Project_001800/README.md) |
+| 001801 | [Windows Server 2025: Documentation Generation — Baseline Setup for School Lab](Project_001801/README.md) |
+| 001802 | [Windows Server 2025: Documentation Generation — Automation for School Lab](Project_001802/README.md) |
+| 001803 | [Windows Server 2025: Documentation Generation — Recovery for School Lab](Project_001803/README.md) |
+| 001804 | [Windows Server 2025: Documentation Generation — Reporting for School Lab](Project_001804/README.md) |
+| 001805 | [Windows Server 2025: Documentation Generation — Usability Improvement for School Lab](Project_001805/README.md) |
+| 001806 | [Windows Server 2025: Documentation Generation — Baseline Setup for Small Business](Project_001806/README.md) |
+| 001807 | [Windows Server 2025: Documentation Generation — Automation for Small Business](Project_001807/README.md) |
+| 001808 | [Windows Server 2025: Documentation Generation — Recovery for Small Business](Project_001808/README.md) |
+| 001809 | [Windows Server 2025: Documentation Generation — Reporting for Small Business](Project_001809/README.md) |
+| 001810 | [Windows Server 2025: Documentation Generation — Usability Improvement for Small Business](Project_001810/README.md) |
+| 001811 | [Windows Server 2025: Documentation Generation — Baseline Setup for Home Development](Project_001811/README.md) |
+| 001812 | [Windows Server 2025: Documentation Generation — Automation for Home Development](Project_001812/README.md) |
+| 001813 | [Windows Server 2025: Documentation Generation — Recovery for Home Development](Project_001813/README.md) |
+| 001814 | [Windows Server 2025: Documentation Generation — Reporting for Home Development](Project_001814/README.md) |
+| 001815 | [Windows Server 2025: Documentation Generation — Usability Improvement for Home Development](Project_001815/README.md) |
+| 001816 | [Windows Server 2025: Documentation Generation — Baseline Setup for Public Dataset](Project_001816/README.md) |
+| 001817 | [Windows Server 2025: Documentation Generation — Automation for Public Dataset](Project_001817/README.md) |
+| 001818 | [Windows Server 2025: Documentation Generation — Recovery for Public Dataset](Project_001818/README.md) |
+| 001819 | [Windows Server 2025: Documentation Generation — Reporting for Public Dataset](Project_001819/README.md) |
+| 001820 | [Windows Server 2025: Documentation Generation — Usability Improvement for Public Dataset](Project_001820/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
