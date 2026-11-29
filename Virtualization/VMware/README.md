@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009558 | [VMware: Performance Baseline — Recovery for Small Business](Project_009558/README.md) |
 | 009559 | [VMware: Performance Baseline — Reporting for Small Business](Project_009559/README.md) |
 | 009560 | [VMware: Performance Baseline — Usability Improvement for Small Business](Project_009560/README.md) |
+| 009561 | [VMware: Performance Baseline — Baseline Setup for Home Development](Project_009561/README.md) |
+| 009562 | [VMware: Performance Baseline — Automation for Home Development](Project_009562/README.md) |
+| 009563 | [VMware: Performance Baseline — Recovery for Home Development](Project_009563/README.md) |
+| 009564 | [VMware: Performance Baseline — Reporting for Home Development](Project_009564/README.md) |
+| 009565 | [VMware: Performance Baseline — Usability Improvement for Home Development](Project_009565/README.md) |
+| 009566 | [VMware: Performance Baseline — Baseline Setup for Public Dataset](Project_009566/README.md) |
+| 009567 | [VMware: Performance Baseline — Automation for Public Dataset](Project_009567/README.md) |
+| 009568 | [VMware: Performance Baseline — Recovery for Public Dataset](Project_009568/README.md) |
+| 009569 | [VMware: Performance Baseline — Reporting for Public Dataset](Project_009569/README.md) |
+| 009570 | [VMware: Performance Baseline — Usability Improvement for Public Dataset](Project_009570/README.md) |
+| 009571 | [VMware: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_009571/README.md) |
+| 009572 | [VMware: Performance Baseline — Automation for Branch Office Simulator](Project_009572/README.md) |
+| 009573 | [VMware: Performance Baseline — Recovery for Branch Office Simulator](Project_009573/README.md) |
+| 009574 | [VMware: Performance Baseline — Reporting for Branch Office Simulator](Project_009574/README.md) |
+| 009575 | [VMware: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_009575/README.md) |
+| 009576 | [VMware: Performance Baseline — Baseline Setup for Offline Classroom](Project_009576/README.md) |
+| 009577 | [VMware: Performance Baseline — Automation for Offline Classroom](Project_009577/README.md) |
+| 009578 | [VMware: Performance Baseline — Recovery for Offline Classroom](Project_009578/README.md) |
+| 009579 | [VMware: Performance Baseline — Reporting for Offline Classroom](Project_009579/README.md) |
+| 009580 | [VMware: Performance Baseline — Usability Improvement for Offline Classroom](Project_009580/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
