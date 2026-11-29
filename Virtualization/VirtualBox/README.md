@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008498 | [VirtualBox: Scheduled Reporting — Recovery for Portfolio Demo](Project_008498/README.md) |
 | 008499 | [VirtualBox: Scheduled Reporting — Reporting for Portfolio Demo](Project_008499/README.md) |
 | 008500 | [VirtualBox: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_008500/README.md) |
+| 008501 | [VirtualBox: Access Review — Baseline Setup for School Lab](Project_008501/README.md) |
+| 008502 | [VirtualBox: Access Review — Automation for School Lab](Project_008502/README.md) |
+| 008503 | [VirtualBox: Access Review — Recovery for School Lab](Project_008503/README.md) |
+| 008504 | [VirtualBox: Access Review — Reporting for School Lab](Project_008504/README.md) |
+| 008505 | [VirtualBox: Access Review — Usability Improvement for School Lab](Project_008505/README.md) |
+| 008506 | [VirtualBox: Access Review — Baseline Setup for Small Business](Project_008506/README.md) |
+| 008507 | [VirtualBox: Access Review — Automation for Small Business](Project_008507/README.md) |
+| 008508 | [VirtualBox: Access Review — Recovery for Small Business](Project_008508/README.md) |
+| 008509 | [VirtualBox: Access Review — Reporting for Small Business](Project_008509/README.md) |
+| 008510 | [VirtualBox: Access Review — Usability Improvement for Small Business](Project_008510/README.md) |
+| 008511 | [VirtualBox: Access Review — Baseline Setup for Home Development](Project_008511/README.md) |
+| 008512 | [VirtualBox: Access Review — Automation for Home Development](Project_008512/README.md) |
+| 008513 | [VirtualBox: Access Review — Recovery for Home Development](Project_008513/README.md) |
+| 008514 | [VirtualBox: Access Review — Reporting for Home Development](Project_008514/README.md) |
+| 008515 | [VirtualBox: Access Review — Usability Improvement for Home Development](Project_008515/README.md) |
+| 008516 | [VirtualBox: Access Review — Baseline Setup for Public Dataset](Project_008516/README.md) |
+| 008517 | [VirtualBox: Access Review — Automation for Public Dataset](Project_008517/README.md) |
+| 008518 | [VirtualBox: Access Review — Recovery for Public Dataset](Project_008518/README.md) |
+| 008519 | [VirtualBox: Access Review — Reporting for Public Dataset](Project_008519/README.md) |
+| 008520 | [VirtualBox: Access Review — Usability Improvement for Public Dataset](Project_008520/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
