@@ -6,18 +6,18 @@ This review covered the main embedded implementations in the 23,000 project READ
 
 | Category | Example | Verification |
 |---|---|---|
-| Ubuntu | [Package inventory with dpkg-query](Ubuntu/Project_002001/README.md) | Ubuntu 24.04 container |
-| Debian | [Package inventory with dpkg-query](Debian/Project_003001/README.md) | Debian 12 container |
-| Fedora | [Package inventory with rpm](Fedora/Project_004001/README.md) | Fedora 43 container |
-| FreeBSD | [Base system inventory with freebsd-version](FreeBSD/Project_005001/README.md) | FreeBSD 14.2 VM |
-| PostgreSQL | [Temporary tables and a SQL reorder query](PostgreSQL/Project_025001/README.md) | PostgreSQL 17 |
-| MySQL | [Temporary tables and a SQL reorder query](MySQL/Project_026001/README.md) | MySQL 8.4 |
-| SQLite | [In-memory inventory and SQL constraints](SQLite/Project_028001/README.md) | SQLite engine |
-| MongoDB | [Inventory aggregation in mongosh](MongoDB/Project_027001/README.md) | MongoDB 8.0 and mongosh |
-| Redis | [Inventory hash and Lua script](Redis/Project_045001/README.md) | Redis 7 |
-| AWS | [S3 inventory declaration in CloudFormation](AWS/Project_014001/README.md) | Local cfn-lint validation |
-| Azure | [Storage inventory declaration in ARM JSON](Azure/Project_015001/README.md) | Storage account resource checked against the ARM schema |
-| Google Cloud | [Bucket inventory declaration in Terraform](Google%20Cloud/Project_016001/README.md) | Local HCL parsing and configuration assertions |
+| Ubuntu | [Package inventory with dpkg-query](Linux%20and%20Unix/Ubuntu/Project_002001/README.md) | Ubuntu 24.04 container |
+| Debian | [Package inventory with dpkg-query](Linux%20and%20Unix/Debian/Project_003001/README.md) | Debian 12 container |
+| Fedora | [Package inventory with rpm](Linux%20and%20Unix/Fedora/Project_004001/README.md) | Fedora 43 container |
+| FreeBSD | [Base system inventory with freebsd-version](Linux%20and%20Unix/FreeBSD/Project_005001/README.md) | FreeBSD 14.2 VM |
+| PostgreSQL | [Temporary tables and a SQL reorder query](Databases/PostgreSQL/Project_025001/README.md) | PostgreSQL 17 |
+| MySQL | [Temporary tables and a SQL reorder query](Databases/MySQL/Project_026001/README.md) | MySQL 8.4 |
+| SQLite | [In-memory inventory and SQL constraints](Databases/SQLite/Project_028001/README.md) | SQLite engine |
+| MongoDB | [Inventory aggregation in mongosh](Databases/MongoDB/Project_027001/README.md) | MongoDB 8.0 and mongosh |
+| Redis | [Inventory hash and Lua script](Databases/Redis/Project_045001/README.md) | Redis 7 |
+| AWS | [S3 inventory declaration in CloudFormation](Cloud/AWS/Project_014001/README.md) | Local cfn-lint validation |
+| Azure | [Storage inventory declaration in ARM JSON](Cloud/Azure/Project_015001/README.md) | Storage account resource checked against the ARM schema |
+| Google Cloud | [Bucket inventory declaration in Terraform](Cloud/Google%20Cloud/Project_016001/README.md) | Local HCL parsing and configuration assertions |
 
 The cloud examples describe configurations. Live cloud deployment and provider-side behavior were outside this verification.
 
