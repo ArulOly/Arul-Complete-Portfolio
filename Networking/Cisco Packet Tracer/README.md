@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006178 | [Cisco Packet Tracer: Log Analysis — Recovery for Offline Classroom](Project_006178/README.md) |
 | 006179 | [Cisco Packet Tracer: Log Analysis — Reporting for Offline Classroom](Project_006179/README.md) |
 | 006180 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Offline Classroom](Project_006180/README.md) |
+| 006181 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Single-Host Lab](Project_006181/README.md) |
+| 006182 | [Cisco Packet Tracer: Log Analysis — Automation for Single-Host Lab](Project_006182/README.md) |
+| 006183 | [Cisco Packet Tracer: Log Analysis — Recovery for Single-Host Lab](Project_006183/README.md) |
+| 006184 | [Cisco Packet Tracer: Log Analysis — Reporting for Single-Host Lab](Project_006184/README.md) |
+| 006185 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Single-Host Lab](Project_006185/README.md) |
+| 006186 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Two-Node Lab](Project_006186/README.md) |
+| 006187 | [Cisco Packet Tracer: Log Analysis — Automation for Two-Node Lab](Project_006187/README.md) |
+| 006188 | [Cisco Packet Tracer: Log Analysis — Recovery for Two-Node Lab](Project_006188/README.md) |
+| 006189 | [Cisco Packet Tracer: Log Analysis — Reporting for Two-Node Lab](Project_006189/README.md) |
+| 006190 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Two-Node Lab](Project_006190/README.md) |
+| 006191 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Help Desk](Project_006191/README.md) |
+| 006192 | [Cisco Packet Tracer: Log Analysis — Automation for Help Desk](Project_006192/README.md) |
+| 006193 | [Cisco Packet Tracer: Log Analysis — Recovery for Help Desk](Project_006193/README.md) |
+| 006194 | [Cisco Packet Tracer: Log Analysis — Reporting for Help Desk](Project_006194/README.md) |
+| 006195 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Help Desk](Project_006195/README.md) |
+| 006196 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Portfolio Demo](Project_006196/README.md) |
+| 006197 | [Cisco Packet Tracer: Log Analysis — Automation for Portfolio Demo](Project_006197/README.md) |
+| 006198 | [Cisco Packet Tracer: Log Analysis — Recovery for Portfolio Demo](Project_006198/README.md) |
+| 006199 | [Cisco Packet Tracer: Log Analysis — Reporting for Portfolio Demo](Project_006199/README.md) |
+| 006200 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Portfolio Demo](Project_006200/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
