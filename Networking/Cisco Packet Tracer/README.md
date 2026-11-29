@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006398 | [Cisco Packet Tracer: Dashboard — Recovery for Portfolio Demo](Project_006398/README.md) |
 | 006399 | [Cisco Packet Tracer: Dashboard — Reporting for Portfolio Demo](Project_006399/README.md) |
 | 006400 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Portfolio Demo](Project_006400/README.md) |
+| 006401 | [Cisco Packet Tracer: Alerting — Baseline Setup for School Lab](Project_006401/README.md) |
+| 006402 | [Cisco Packet Tracer: Alerting — Automation for School Lab](Project_006402/README.md) |
+| 006403 | [Cisco Packet Tracer: Alerting — Recovery for School Lab](Project_006403/README.md) |
+| 006404 | [Cisco Packet Tracer: Alerting — Reporting for School Lab](Project_006404/README.md) |
+| 006405 | [Cisco Packet Tracer: Alerting — Usability Improvement for School Lab](Project_006405/README.md) |
+| 006406 | [Cisco Packet Tracer: Alerting — Baseline Setup for Small Business](Project_006406/README.md) |
+| 006407 | [Cisco Packet Tracer: Alerting — Automation for Small Business](Project_006407/README.md) |
+| 006408 | [Cisco Packet Tracer: Alerting — Recovery for Small Business](Project_006408/README.md) |
+| 006409 | [Cisco Packet Tracer: Alerting — Reporting for Small Business](Project_006409/README.md) |
+| 006410 | [Cisco Packet Tracer: Alerting — Usability Improvement for Small Business](Project_006410/README.md) |
+| 006411 | [Cisco Packet Tracer: Alerting — Baseline Setup for Home Development](Project_006411/README.md) |
+| 006412 | [Cisco Packet Tracer: Alerting — Automation for Home Development](Project_006412/README.md) |
+| 006413 | [Cisco Packet Tracer: Alerting — Recovery for Home Development](Project_006413/README.md) |
+| 006414 | [Cisco Packet Tracer: Alerting — Reporting for Home Development](Project_006414/README.md) |
+| 006415 | [Cisco Packet Tracer: Alerting — Usability Improvement for Home Development](Project_006415/README.md) |
+| 006416 | [Cisco Packet Tracer: Alerting — Baseline Setup for Public Dataset](Project_006416/README.md) |
+| 006417 | [Cisco Packet Tracer: Alerting — Automation for Public Dataset](Project_006417/README.md) |
+| 006418 | [Cisco Packet Tracer: Alerting — Recovery for Public Dataset](Project_006418/README.md) |
+| 006419 | [Cisco Packet Tracer: Alerting — Reporting for Public Dataset](Project_006419/README.md) |
+| 006420 | [Cisco Packet Tracer: Alerting — Usability Improvement for Public Dataset](Project_006420/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
