@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009178 | [VMware: Log Analysis — Recovery for Offline Classroom](Project_009178/README.md) |
 | 009179 | [VMware: Log Analysis — Reporting for Offline Classroom](Project_009179/README.md) |
 | 009180 | [VMware: Log Analysis — Usability Improvement for Offline Classroom](Project_009180/README.md) |
+| 009181 | [VMware: Log Analysis — Baseline Setup for Single-Host Lab](Project_009181/README.md) |
+| 009182 | [VMware: Log Analysis — Automation for Single-Host Lab](Project_009182/README.md) |
+| 009183 | [VMware: Log Analysis — Recovery for Single-Host Lab](Project_009183/README.md) |
+| 009184 | [VMware: Log Analysis — Reporting for Single-Host Lab](Project_009184/README.md) |
+| 009185 | [VMware: Log Analysis — Usability Improvement for Single-Host Lab](Project_009185/README.md) |
+| 009186 | [VMware: Log Analysis — Baseline Setup for Two-Node Lab](Project_009186/README.md) |
+| 009187 | [VMware: Log Analysis — Automation for Two-Node Lab](Project_009187/README.md) |
+| 009188 | [VMware: Log Analysis — Recovery for Two-Node Lab](Project_009188/README.md) |
+| 009189 | [VMware: Log Analysis — Reporting for Two-Node Lab](Project_009189/README.md) |
+| 009190 | [VMware: Log Analysis — Usability Improvement for Two-Node Lab](Project_009190/README.md) |
+| 009191 | [VMware: Log Analysis — Baseline Setup for Help Desk](Project_009191/README.md) |
+| 009192 | [VMware: Log Analysis — Automation for Help Desk](Project_009192/README.md) |
+| 009193 | [VMware: Log Analysis — Recovery for Help Desk](Project_009193/README.md) |
+| 009194 | [VMware: Log Analysis — Reporting for Help Desk](Project_009194/README.md) |
+| 009195 | [VMware: Log Analysis — Usability Improvement for Help Desk](Project_009195/README.md) |
+| 009196 | [VMware: Log Analysis — Baseline Setup for Portfolio Demo](Project_009196/README.md) |
+| 009197 | [VMware: Log Analysis — Automation for Portfolio Demo](Project_009197/README.md) |
+| 009198 | [VMware: Log Analysis — Recovery for Portfolio Demo](Project_009198/README.md) |
+| 009199 | [VMware: Log Analysis — Reporting for Portfolio Demo](Project_009199/README.md) |
+| 009200 | [VMware: Log Analysis — Usability Improvement for Portfolio Demo](Project_009200/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
