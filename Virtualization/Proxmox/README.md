@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010518 | [Proxmox: Access Review — Recovery for Public Dataset](Project_010518/README.md) |
 | 010519 | [Proxmox: Access Review — Reporting for Public Dataset](Project_010519/README.md) |
 | 010520 | [Proxmox: Access Review — Usability Improvement for Public Dataset](Project_010520/README.md) |
+| 010521 | [Proxmox: Access Review — Baseline Setup for Branch Office Simulator](Project_010521/README.md) |
+| 010522 | [Proxmox: Access Review — Automation for Branch Office Simulator](Project_010522/README.md) |
+| 010523 | [Proxmox: Access Review — Recovery for Branch Office Simulator](Project_010523/README.md) |
+| 010524 | [Proxmox: Access Review — Reporting for Branch Office Simulator](Project_010524/README.md) |
+| 010525 | [Proxmox: Access Review — Usability Improvement for Branch Office Simulator](Project_010525/README.md) |
+| 010526 | [Proxmox: Access Review — Baseline Setup for Offline Classroom](Project_010526/README.md) |
+| 010527 | [Proxmox: Access Review — Automation for Offline Classroom](Project_010527/README.md) |
+| 010528 | [Proxmox: Access Review — Recovery for Offline Classroom](Project_010528/README.md) |
+| 010529 | [Proxmox: Access Review — Reporting for Offline Classroom](Project_010529/README.md) |
+| 010530 | [Proxmox: Access Review — Usability Improvement for Offline Classroom](Project_010530/README.md) |
+| 010531 | [Proxmox: Access Review — Baseline Setup for Single-Host Lab](Project_010531/README.md) |
+| 010532 | [Proxmox: Access Review — Automation for Single-Host Lab](Project_010532/README.md) |
+| 010533 | [Proxmox: Access Review — Recovery for Single-Host Lab](Project_010533/README.md) |
+| 010534 | [Proxmox: Access Review — Reporting for Single-Host Lab](Project_010534/README.md) |
+| 010535 | [Proxmox: Access Review — Usability Improvement for Single-Host Lab](Project_010535/README.md) |
+| 010536 | [Proxmox: Access Review — Baseline Setup for Two-Node Lab](Project_010536/README.md) |
+| 010537 | [Proxmox: Access Review — Automation for Two-Node Lab](Project_010537/README.md) |
+| 010538 | [Proxmox: Access Review — Recovery for Two-Node Lab](Project_010538/README.md) |
+| 010539 | [Proxmox: Access Review — Reporting for Two-Node Lab](Project_010539/README.md) |
+| 010540 | [Proxmox: Access Review — Usability Improvement for Two-Node Lab](Project_010540/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
