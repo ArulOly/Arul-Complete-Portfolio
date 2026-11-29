@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008218 | [VirtualBox: Backup Verification — Recovery for Public Dataset](Project_008218/README.md) |
 | 008219 | [VirtualBox: Backup Verification — Reporting for Public Dataset](Project_008219/README.md) |
 | 008220 | [VirtualBox: Backup Verification — Usability Improvement for Public Dataset](Project_008220/README.md) |
+| 008221 | [VirtualBox: Backup Verification — Baseline Setup for Branch Office Simulator](Project_008221/README.md) |
+| 008222 | [VirtualBox: Backup Verification — Automation for Branch Office Simulator](Project_008222/README.md) |
+| 008223 | [VirtualBox: Backup Verification — Recovery for Branch Office Simulator](Project_008223/README.md) |
+| 008224 | [VirtualBox: Backup Verification — Reporting for Branch Office Simulator](Project_008224/README.md) |
+| 008225 | [VirtualBox: Backup Verification — Usability Improvement for Branch Office Simulator](Project_008225/README.md) |
+| 008226 | [VirtualBox: Backup Verification — Baseline Setup for Offline Classroom](Project_008226/README.md) |
+| 008227 | [VirtualBox: Backup Verification — Automation for Offline Classroom](Project_008227/README.md) |
+| 008228 | [VirtualBox: Backup Verification — Recovery for Offline Classroom](Project_008228/README.md) |
+| 008229 | [VirtualBox: Backup Verification — Reporting for Offline Classroom](Project_008229/README.md) |
+| 008230 | [VirtualBox: Backup Verification — Usability Improvement for Offline Classroom](Project_008230/README.md) |
+| 008231 | [VirtualBox: Backup Verification — Baseline Setup for Single-Host Lab](Project_008231/README.md) |
+| 008232 | [VirtualBox: Backup Verification — Automation for Single-Host Lab](Project_008232/README.md) |
+| 008233 | [VirtualBox: Backup Verification — Recovery for Single-Host Lab](Project_008233/README.md) |
+| 008234 | [VirtualBox: Backup Verification — Reporting for Single-Host Lab](Project_008234/README.md) |
+| 008235 | [VirtualBox: Backup Verification — Usability Improvement for Single-Host Lab](Project_008235/README.md) |
+| 008236 | [VirtualBox: Backup Verification — Baseline Setup for Two-Node Lab](Project_008236/README.md) |
+| 008237 | [VirtualBox: Backup Verification — Automation for Two-Node Lab](Project_008237/README.md) |
+| 008238 | [VirtualBox: Backup Verification — Recovery for Two-Node Lab](Project_008238/README.md) |
+| 008239 | [VirtualBox: Backup Verification — Reporting for Two-Node Lab](Project_008239/README.md) |
+| 008240 | [VirtualBox: Backup Verification — Usability Improvement for Two-Node Lab](Project_008240/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
