@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007898 | [Cisco IOS: Automation — Recovery for Portfolio Demo](Project_007898/README.md) |
 | 007899 | [Cisco IOS: Automation — Reporting for Portfolio Demo](Project_007899/README.md) |
 | 007900 | [Cisco IOS: Automation — Usability Improvement for Portfolio Demo](Project_007900/README.md) |
+| 007901 | [Cisco IOS: Visual Reporting — Baseline Setup for School Lab](Project_007901/README.md) |
+| 007902 | [Cisco IOS: Visual Reporting — Automation for School Lab](Project_007902/README.md) |
+| 007903 | [Cisco IOS: Visual Reporting — Recovery for School Lab](Project_007903/README.md) |
+| 007904 | [Cisco IOS: Visual Reporting — Reporting for School Lab](Project_007904/README.md) |
+| 007905 | [Cisco IOS: Visual Reporting — Usability Improvement for School Lab](Project_007905/README.md) |
+| 007906 | [Cisco IOS: Visual Reporting — Baseline Setup for Small Business](Project_007906/README.md) |
+| 007907 | [Cisco IOS: Visual Reporting — Automation for Small Business](Project_007907/README.md) |
+| 007908 | [Cisco IOS: Visual Reporting — Recovery for Small Business](Project_007908/README.md) |
+| 007909 | [Cisco IOS: Visual Reporting — Reporting for Small Business](Project_007909/README.md) |
+| 007910 | [Cisco IOS: Visual Reporting — Usability Improvement for Small Business](Project_007910/README.md) |
+| 007911 | [Cisco IOS: Visual Reporting — Baseline Setup for Home Development](Project_007911/README.md) |
+| 007912 | [Cisco IOS: Visual Reporting — Automation for Home Development](Project_007912/README.md) |
+| 007913 | [Cisco IOS: Visual Reporting — Recovery for Home Development](Project_007913/README.md) |
+| 007914 | [Cisco IOS: Visual Reporting — Reporting for Home Development](Project_007914/README.md) |
+| 007915 | [Cisco IOS: Visual Reporting — Usability Improvement for Home Development](Project_007915/README.md) |
+| 007916 | [Cisco IOS: Visual Reporting — Baseline Setup for Public Dataset](Project_007916/README.md) |
+| 007917 | [Cisco IOS: Visual Reporting — Automation for Public Dataset](Project_007917/README.md) |
+| 007918 | [Cisco IOS: Visual Reporting — Recovery for Public Dataset](Project_007918/README.md) |
+| 007919 | [Cisco IOS: Visual Reporting — Reporting for Public Dataset](Project_007919/README.md) |
+| 007920 | [Cisco IOS: Visual Reporting — Usability Improvement for Public Dataset](Project_007920/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
