@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,000 of 2,000
+**Documented** 1,200 of 2,000
 
 ## Projects
 
@@ -1008,5 +1008,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 094998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_094998/README.md) |
 | 094999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_094999/README.md) |
 | 095000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_095000/README.md) |
+| 095001 | [Create A Tagging And Filtering Interface — School Library](Project_095001/README.md) |
+| 095002 | [Create A Tagging And Filtering Interface — Community Garden](Project_095002/README.md) |
+| 095003 | [Create A Tagging And Filtering Interface — Public Transport Timetable](Project_095003/README.md) |
+| 095004 | [Create A Tagging And Filtering Interface — Museum Exhibit](Project_095004/README.md) |
+| 095005 | [Create A Tagging And Filtering Interface — Local Weather Archive](Project_095005/README.md) |
+| 095006 | [Create A Tagging And Filtering Interface — Student Club](Project_095006/README.md) |
+| 095007 | [Create A Tagging And Filtering Interface — Sports Tournament](Project_095007/README.md) |
+| 095008 | [Create A Tagging And Filtering Interface — Recycling Program](Project_095008/README.md) |
+| 095009 | [Create A Tagging And Filtering Interface — City Tree Inventory](Project_095009/README.md) |
+| 095010 | [Create A Tagging And Filtering Interface — Classroom Attendance](Project_095010/README.md) |
+| 095011 | [Create A Tagging And Filtering Interface — Volunteer Roster](Project_095011/README.md) |
+| 095012 | [Create A Tagging And Filtering Interface — Small Bookstore](Project_095012/README.md) |
+| 095013 | [Create A Tagging And Filtering Interface — Campus Cafeteria](Project_095013/README.md) |
+| 095014 | [Create A Tagging And Filtering Interface — Science Fair](Project_095014/README.md) |
+| 095015 | [Create A Tagging And Filtering Interface — Animal Shelter](Project_095015/README.md) |
+| 095016 | [Create A Tagging And Filtering Interface — Local History Archive](Project_095016/README.md) |
+| 095017 | [Create A Tagging And Filtering Interface — Neighborhood Events](Project_095017/README.md) |
+| 095018 | [Create A Tagging And Filtering Interface — Bike Share Station](Project_095018/README.md) |
+| 095019 | [Create A Tagging And Filtering Interface — School Timetable](Project_095019/README.md) |
+| 095020 | [Create A Tagging And Filtering Interface — Art Gallery](Project_095020/README.md) |
+| 095021 | [Create A Tagging And Filtering Interface — Community Health Education](Project_095021/README.md) |
+| 095022 | [Create A Tagging And Filtering Interface — Food Donation Inventory](Project_095022/README.md) |
+| 095023 | [Create A Tagging And Filtering Interface — Language Learning Group](Project_095023/README.md) |
+| 095024 | [Create A Tagging And Filtering Interface — Public Park Maintenance](Project_095024/README.md) |
+| 095025 | [Create A Tagging And Filtering Interface — Energy Usage Sample](Project_095025/README.md) |
+| 095026 | [Create A Tagging And Filtering Interface — Water Consumption Sample](Project_095026/README.md) |
+| 095027 | [Create A Tagging And Filtering Interface — School Equipment Checkout](Project_095027/README.md) |
+| 095028 | [Create A Tagging And Filtering Interface — Charity Fundraiser](Project_095028/README.md) |
+| 095029 | [Create A Tagging And Filtering Interface — Music Practice Log](Project_095029/README.md) |
+| 095030 | [Create A Tagging And Filtering Interface — Reading Challenge](Project_095030/README.md) |
+| 095031 | [Create A Tagging And Filtering Interface — Online Course Catalog](Project_095031/README.md) |
+| 095032 | [Create A Tagging And Filtering Interface — Farmers Market](Project_095032/README.md) |
+| 095033 | [Create A Tagging And Filtering Interface — Accessible Travel Guide](Project_095033/README.md) |
+| 095034 | [Create A Tagging And Filtering Interface — Wildlife Observation](Project_095034/README.md) |
+| 095035 | [Create A Tagging And Filtering Interface — Campus Room Booking](Project_095035/README.md) |
+| 095036 | [Create A Tagging And Filtering Interface — Photography Collection](Project_095036/README.md) |
+| 095037 | [Create A Tagging And Filtering Interface — Study Planner](Project_095037/README.md) |
+| 095038 | [Create A Tagging And Filtering Interface — Plant Nursery](Project_095038/README.md) |
+| 095039 | [Create A Tagging And Filtering Interface — Makerspace Equipment](Project_095039/README.md) |
+| 095040 | [Create A Tagging And Filtering Interface — Heritage Trail](Project_095040/README.md) |
+| 095041 | [Create A Tagging And Filtering Interface — Community Workshop](Project_095041/README.md) |
+| 095042 | [Create A Tagging And Filtering Interface — Movie Review Collection](Project_095042/README.md) |
+| 095043 | [Create A Tagging And Filtering Interface — Digital Recipe Book](Project_095043/README.md) |
+| 095044 | [Create A Tagging And Filtering Interface — School Newsletter](Project_095044/README.md) |
+| 095045 | [Create A Tagging And Filtering Interface — Science Experiment Log](Project_095045/README.md) |
+| 095046 | [Create A Tagging And Filtering Interface — Fictional Retail Store](Project_095046/README.md) |
+| 095047 | [Create A Tagging And Filtering Interface — Board Game Collection](Project_095047/README.md) |
+| 095048 | [Create A Tagging And Filtering Interface — Conference Schedule](Project_095048/README.md) |
+| 095049 | [Create A Tagging And Filtering Interface — Public Datasets Catalog](Project_095049/README.md) |
+| 095050 | [Create A Tagging And Filtering Interface — Personal Knowledge Base](Project_095050/README.md) |
+| 095051 | [Design An Audit Log Viewer — School Library](Project_095051/README.md) |
+| 095052 | [Design An Audit Log Viewer — Community Garden](Project_095052/README.md) |
+| 095053 | [Design An Audit Log Viewer — Public Transport Timetable](Project_095053/README.md) |
+| 095054 | [Design An Audit Log Viewer — Museum Exhibit](Project_095054/README.md) |
+| 095055 | [Design An Audit Log Viewer — Local Weather Archive](Project_095055/README.md) |
+| 095056 | [Design An Audit Log Viewer — Student Club](Project_095056/README.md) |
+| 095057 | [Design An Audit Log Viewer — Sports Tournament](Project_095057/README.md) |
+| 095058 | [Design An Audit Log Viewer — Recycling Program](Project_095058/README.md) |
+| 095059 | [Design An Audit Log Viewer — City Tree Inventory](Project_095059/README.md) |
+| 095060 | [Design An Audit Log Viewer — Classroom Attendance](Project_095060/README.md) |
+| 095061 | [Design An Audit Log Viewer — Volunteer Roster](Project_095061/README.md) |
+| 095062 | [Design An Audit Log Viewer — Small Bookstore](Project_095062/README.md) |
+| 095063 | [Design An Audit Log Viewer — Campus Cafeteria](Project_095063/README.md) |
+| 095064 | [Design An Audit Log Viewer — Science Fair](Project_095064/README.md) |
+| 095065 | [Design An Audit Log Viewer — Animal Shelter](Project_095065/README.md) |
+| 095066 | [Design An Audit Log Viewer — Local History Archive](Project_095066/README.md) |
+| 095067 | [Design An Audit Log Viewer — Neighborhood Events](Project_095067/README.md) |
+| 095068 | [Design An Audit Log Viewer — Bike Share Station](Project_095068/README.md) |
+| 095069 | [Design An Audit Log Viewer — School Timetable](Project_095069/README.md) |
+| 095070 | [Design An Audit Log Viewer — Art Gallery](Project_095070/README.md) |
+| 095071 | [Design An Audit Log Viewer — Community Health Education](Project_095071/README.md) |
+| 095072 | [Design An Audit Log Viewer — Food Donation Inventory](Project_095072/README.md) |
+| 095073 | [Design An Audit Log Viewer — Language Learning Group](Project_095073/README.md) |
+| 095074 | [Design An Audit Log Viewer — Public Park Maintenance](Project_095074/README.md) |
+| 095075 | [Design An Audit Log Viewer — Energy Usage Sample](Project_095075/README.md) |
+| 095076 | [Design An Audit Log Viewer — Water Consumption Sample](Project_095076/README.md) |
+| 095077 | [Design An Audit Log Viewer — School Equipment Checkout](Project_095077/README.md) |
+| 095078 | [Design An Audit Log Viewer — Charity Fundraiser](Project_095078/README.md) |
+| 095079 | [Design An Audit Log Viewer — Music Practice Log](Project_095079/README.md) |
+| 095080 | [Design An Audit Log Viewer — Reading Challenge](Project_095080/README.md) |
+| 095081 | [Design An Audit Log Viewer — Online Course Catalog](Project_095081/README.md) |
+| 095082 | [Design An Audit Log Viewer — Farmers Market](Project_095082/README.md) |
+| 095083 | [Design An Audit Log Viewer — Accessible Travel Guide](Project_095083/README.md) |
+| 095084 | [Design An Audit Log Viewer — Wildlife Observation](Project_095084/README.md) |
+| 095085 | [Design An Audit Log Viewer — Campus Room Booking](Project_095085/README.md) |
+| 095086 | [Design An Audit Log Viewer — Photography Collection](Project_095086/README.md) |
+| 095087 | [Design An Audit Log Viewer — Study Planner](Project_095087/README.md) |
+| 095088 | [Design An Audit Log Viewer — Plant Nursery](Project_095088/README.md) |
+| 095089 | [Design An Audit Log Viewer — Makerspace Equipment](Project_095089/README.md) |
+| 095090 | [Design An Audit Log Viewer — Heritage Trail](Project_095090/README.md) |
+| 095091 | [Design An Audit Log Viewer — Community Workshop](Project_095091/README.md) |
+| 095092 | [Design An Audit Log Viewer — Movie Review Collection](Project_095092/README.md) |
+| 095093 | [Design An Audit Log Viewer — Digital Recipe Book](Project_095093/README.md) |
+| 095094 | [Design An Audit Log Viewer — School Newsletter](Project_095094/README.md) |
+| 095095 | [Design An Audit Log Viewer — Science Experiment Log](Project_095095/README.md) |
+| 095096 | [Design An Audit Log Viewer — Fictional Retail Store](Project_095096/README.md) |
+| 095097 | [Design An Audit Log Viewer — Board Game Collection](Project_095097/README.md) |
+| 095098 | [Design An Audit Log Viewer — Conference Schedule](Project_095098/README.md) |
+| 095099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_095099/README.md) |
+| 095100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_095100/README.md) |
+| 095101 | [Build A Workflow Status Tracker — School Library](Project_095101/README.md) |
+| 095102 | [Build A Workflow Status Tracker — Community Garden](Project_095102/README.md) |
+| 095103 | [Build A Workflow Status Tracker — Public Transport Timetable](Project_095103/README.md) |
+| 095104 | [Build A Workflow Status Tracker — Museum Exhibit](Project_095104/README.md) |
+| 095105 | [Build A Workflow Status Tracker — Local Weather Archive](Project_095105/README.md) |
+| 095106 | [Build A Workflow Status Tracker — Student Club](Project_095106/README.md) |
+| 095107 | [Build A Workflow Status Tracker — Sports Tournament](Project_095107/README.md) |
+| 095108 | [Build A Workflow Status Tracker — Recycling Program](Project_095108/README.md) |
+| 095109 | [Build A Workflow Status Tracker — City Tree Inventory](Project_095109/README.md) |
+| 095110 | [Build A Workflow Status Tracker — Classroom Attendance](Project_095110/README.md) |
+| 095111 | [Build A Workflow Status Tracker — Volunteer Roster](Project_095111/README.md) |
+| 095112 | [Build A Workflow Status Tracker — Small Bookstore](Project_095112/README.md) |
+| 095113 | [Build A Workflow Status Tracker — Campus Cafeteria](Project_095113/README.md) |
+| 095114 | [Build A Workflow Status Tracker — Science Fair](Project_095114/README.md) |
+| 095115 | [Build A Workflow Status Tracker — Animal Shelter](Project_095115/README.md) |
+| 095116 | [Build A Workflow Status Tracker — Local History Archive](Project_095116/README.md) |
+| 095117 | [Build A Workflow Status Tracker — Neighborhood Events](Project_095117/README.md) |
+| 095118 | [Build A Workflow Status Tracker — Bike Share Station](Project_095118/README.md) |
+| 095119 | [Build A Workflow Status Tracker — School Timetable](Project_095119/README.md) |
+| 095120 | [Build A Workflow Status Tracker — Art Gallery](Project_095120/README.md) |
+| 095121 | [Build A Workflow Status Tracker — Community Health Education](Project_095121/README.md) |
+| 095122 | [Build A Workflow Status Tracker — Food Donation Inventory](Project_095122/README.md) |
+| 095123 | [Build A Workflow Status Tracker — Language Learning Group](Project_095123/README.md) |
+| 095124 | [Build A Workflow Status Tracker — Public Park Maintenance](Project_095124/README.md) |
+| 095125 | [Build A Workflow Status Tracker — Energy Usage Sample](Project_095125/README.md) |
+| 095126 | [Build A Workflow Status Tracker — Water Consumption Sample](Project_095126/README.md) |
+| 095127 | [Build A Workflow Status Tracker — School Equipment Checkout](Project_095127/README.md) |
+| 095128 | [Build A Workflow Status Tracker — Charity Fundraiser](Project_095128/README.md) |
+| 095129 | [Build A Workflow Status Tracker — Music Practice Log](Project_095129/README.md) |
+| 095130 | [Build A Workflow Status Tracker — Reading Challenge](Project_095130/README.md) |
+| 095131 | [Build A Workflow Status Tracker — Online Course Catalog](Project_095131/README.md) |
+| 095132 | [Build A Workflow Status Tracker — Farmers Market](Project_095132/README.md) |
+| 095133 | [Build A Workflow Status Tracker — Accessible Travel Guide](Project_095133/README.md) |
+| 095134 | [Build A Workflow Status Tracker — Wildlife Observation](Project_095134/README.md) |
+| 095135 | [Build A Workflow Status Tracker — Campus Room Booking](Project_095135/README.md) |
+| 095136 | [Build A Workflow Status Tracker — Photography Collection](Project_095136/README.md) |
+| 095137 | [Build A Workflow Status Tracker — Study Planner](Project_095137/README.md) |
+| 095138 | [Build A Workflow Status Tracker — Plant Nursery](Project_095138/README.md) |
+| 095139 | [Build A Workflow Status Tracker — Makerspace Equipment](Project_095139/README.md) |
+| 095140 | [Build A Workflow Status Tracker — Heritage Trail](Project_095140/README.md) |
+| 095141 | [Build A Workflow Status Tracker — Community Workshop](Project_095141/README.md) |
+| 095142 | [Build A Workflow Status Tracker — Movie Review Collection](Project_095142/README.md) |
+| 095143 | [Build A Workflow Status Tracker — Digital Recipe Book](Project_095143/README.md) |
+| 095144 | [Build A Workflow Status Tracker — School Newsletter](Project_095144/README.md) |
+| 095145 | [Build A Workflow Status Tracker — Science Experiment Log](Project_095145/README.md) |
+| 095146 | [Build A Workflow Status Tracker — Fictional Retail Store](Project_095146/README.md) |
+| 095147 | [Build A Workflow Status Tracker — Board Game Collection](Project_095147/README.md) |
+| 095148 | [Build A Workflow Status Tracker — Conference Schedule](Project_095148/README.md) |
+| 095149 | [Build A Workflow Status Tracker — Public Datasets Catalog](Project_095149/README.md) |
+| 095150 | [Build A Workflow Status Tracker — Personal Knowledge Base](Project_095150/README.md) |
+| 095151 | [Create A File Consistency Checker — School Library](Project_095151/README.md) |
+| 095152 | [Create A File Consistency Checker — Community Garden](Project_095152/README.md) |
+| 095153 | [Create A File Consistency Checker — Public Transport Timetable](Project_095153/README.md) |
+| 095154 | [Create A File Consistency Checker — Museum Exhibit](Project_095154/README.md) |
+| 095155 | [Create A File Consistency Checker — Local Weather Archive](Project_095155/README.md) |
+| 095156 | [Create A File Consistency Checker — Student Club](Project_095156/README.md) |
+| 095157 | [Create A File Consistency Checker — Sports Tournament](Project_095157/README.md) |
+| 095158 | [Create A File Consistency Checker — Recycling Program](Project_095158/README.md) |
+| 095159 | [Create A File Consistency Checker — City Tree Inventory](Project_095159/README.md) |
+| 095160 | [Create A File Consistency Checker — Classroom Attendance](Project_095160/README.md) |
+| 095161 | [Create A File Consistency Checker — Volunteer Roster](Project_095161/README.md) |
+| 095162 | [Create A File Consistency Checker — Small Bookstore](Project_095162/README.md) |
+| 095163 | [Create A File Consistency Checker — Campus Cafeteria](Project_095163/README.md) |
+| 095164 | [Create A File Consistency Checker — Science Fair](Project_095164/README.md) |
+| 095165 | [Create A File Consistency Checker — Animal Shelter](Project_095165/README.md) |
+| 095166 | [Create A File Consistency Checker — Local History Archive](Project_095166/README.md) |
+| 095167 | [Create A File Consistency Checker — Neighborhood Events](Project_095167/README.md) |
+| 095168 | [Create A File Consistency Checker — Bike Share Station](Project_095168/README.md) |
+| 095169 | [Create A File Consistency Checker — School Timetable](Project_095169/README.md) |
+| 095170 | [Create A File Consistency Checker — Art Gallery](Project_095170/README.md) |
+| 095171 | [Create A File Consistency Checker — Community Health Education](Project_095171/README.md) |
+| 095172 | [Create A File Consistency Checker — Food Donation Inventory](Project_095172/README.md) |
+| 095173 | [Create A File Consistency Checker — Language Learning Group](Project_095173/README.md) |
+| 095174 | [Create A File Consistency Checker — Public Park Maintenance](Project_095174/README.md) |
+| 095175 | [Create A File Consistency Checker — Energy Usage Sample](Project_095175/README.md) |
+| 095176 | [Create A File Consistency Checker — Water Consumption Sample](Project_095176/README.md) |
+| 095177 | [Create A File Consistency Checker — School Equipment Checkout](Project_095177/README.md) |
+| 095178 | [Create A File Consistency Checker — Charity Fundraiser](Project_095178/README.md) |
+| 095179 | [Create A File Consistency Checker — Music Practice Log](Project_095179/README.md) |
+| 095180 | [Create A File Consistency Checker — Reading Challenge](Project_095180/README.md) |
+| 095181 | [Create A File Consistency Checker — Online Course Catalog](Project_095181/README.md) |
+| 095182 | [Create A File Consistency Checker — Farmers Market](Project_095182/README.md) |
+| 095183 | [Create A File Consistency Checker — Accessible Travel Guide](Project_095183/README.md) |
+| 095184 | [Create A File Consistency Checker — Wildlife Observation](Project_095184/README.md) |
+| 095185 | [Create A File Consistency Checker — Campus Room Booking](Project_095185/README.md) |
+| 095186 | [Create A File Consistency Checker — Photography Collection](Project_095186/README.md) |
+| 095187 | [Create A File Consistency Checker — Study Planner](Project_095187/README.md) |
+| 095188 | [Create A File Consistency Checker — Plant Nursery](Project_095188/README.md) |
+| 095189 | [Create A File Consistency Checker — Makerspace Equipment](Project_095189/README.md) |
+| 095190 | [Create A File Consistency Checker — Heritage Trail](Project_095190/README.md) |
+| 095191 | [Create A File Consistency Checker — Community Workshop](Project_095191/README.md) |
+| 095192 | [Create A File Consistency Checker — Movie Review Collection](Project_095192/README.md) |
+| 095193 | [Create A File Consistency Checker — Digital Recipe Book](Project_095193/README.md) |
+| 095194 | [Create A File Consistency Checker — School Newsletter](Project_095194/README.md) |
+| 095195 | [Create A File Consistency Checker — Science Experiment Log](Project_095195/README.md) |
+| 095196 | [Create A File Consistency Checker — Fictional Retail Store](Project_095196/README.md) |
+| 095197 | [Create A File Consistency Checker — Board Game Collection](Project_095197/README.md) |
+| 095198 | [Create A File Consistency Checker — Conference Schedule](Project_095198/README.md) |
+| 095199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_095199/README.md) |
+| 095200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_095200/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
