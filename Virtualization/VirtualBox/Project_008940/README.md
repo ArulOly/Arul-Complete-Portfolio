@@ -1,0 +1,154 @@
+# VirtualBox: Visual Reporting — Usability Improvement for Two-Node Lab (Project 008940)
+
+## Project overview
+
+A two-node lab simulation provides the setting for this visual reporting exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The two-node lab setting needs a repeatable check for visual reporting using a documented sample.
+
+## Project objectives
+
+- Check summary categories with a local sample and a documented threshold.
+- Use a concise result that labels the metric and its flagged count.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+VirtualBox practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check summary categories with a local sample and a documented threshold.
+- Use a concise result that labels the metric and its flagged count.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated VirtualBox practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete VirtualBox source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=summary
+threshold=5
+operator=gt
+primary=(6)
+fallback=()
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 5 with comparison gt. A flagged observation means chart needs a larger display.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "008940",
+  "asset": "NODE-B",
+  "metric": "summary categories",
+  "limit": 5,
+  "comparison": "gt",
+  "finding": "chart needs a larger display",
+  "mode": "summary",
+  "primary": [
+    6
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+Replace `portfolio-practice` with a VM you already own in your local VirtualBox lab. The command prints that VM's settings.
+
+```sh
+VBoxManage showvminfo "portfolio-practice" --machinereadable
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate VirtualBox example has not been executed on the target platform.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice visual reporting using VirtualBox and check a repeatable usability improvement workflow in the two-node lab scenario.
+
+## Conclusion
+
+The project records an observable visual reporting result for training case `NODE-B`.
+
+[Back to the VirtualBox project index](../README.md)
