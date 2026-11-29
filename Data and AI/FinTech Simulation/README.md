@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,000 of 2,000
+**Documented** 1,100 of 2,000
 
 ## Projects
 
@@ -1008,5 +1008,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 076998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_076998/README.md) |
 | 076999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_076999/README.md) |
 | 077000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_077000/README.md) |
+| 077001 | [Create A Tagging And Filtering Interface — School Library](Project_077001/README.md) |
+| 077002 | [Create A Tagging And Filtering Interface — Community Garden](Project_077002/README.md) |
+| 077003 | [Create A Tagging And Filtering Interface — Public Transport Timetable](Project_077003/README.md) |
+| 077004 | [Create A Tagging And Filtering Interface — Museum Exhibit](Project_077004/README.md) |
+| 077005 | [Create A Tagging And Filtering Interface — Local Weather Archive](Project_077005/README.md) |
+| 077006 | [Create A Tagging And Filtering Interface — Student Club](Project_077006/README.md) |
+| 077007 | [Create A Tagging And Filtering Interface — Sports Tournament](Project_077007/README.md) |
+| 077008 | [Create A Tagging And Filtering Interface — Recycling Program](Project_077008/README.md) |
+| 077009 | [Create A Tagging And Filtering Interface — City Tree Inventory](Project_077009/README.md) |
+| 077010 | [Create A Tagging And Filtering Interface — Classroom Attendance](Project_077010/README.md) |
+| 077011 | [Create A Tagging And Filtering Interface — Volunteer Roster](Project_077011/README.md) |
+| 077012 | [Create A Tagging And Filtering Interface — Small Bookstore](Project_077012/README.md) |
+| 077013 | [Create A Tagging And Filtering Interface — Campus Cafeteria](Project_077013/README.md) |
+| 077014 | [Create A Tagging And Filtering Interface — Science Fair](Project_077014/README.md) |
+| 077015 | [Create A Tagging And Filtering Interface — Animal Shelter](Project_077015/README.md) |
+| 077016 | [Create A Tagging And Filtering Interface — Local History Archive](Project_077016/README.md) |
+| 077017 | [Create A Tagging And Filtering Interface — Neighborhood Events](Project_077017/README.md) |
+| 077018 | [Create A Tagging And Filtering Interface — Bike Share Station](Project_077018/README.md) |
+| 077019 | [Create A Tagging And Filtering Interface — School Timetable](Project_077019/README.md) |
+| 077020 | [Create A Tagging And Filtering Interface — Art Gallery](Project_077020/README.md) |
+| 077021 | [Create A Tagging And Filtering Interface — Community Health Education](Project_077021/README.md) |
+| 077022 | [Create A Tagging And Filtering Interface — Food Donation Inventory](Project_077022/README.md) |
+| 077023 | [Create A Tagging And Filtering Interface — Language Learning Group](Project_077023/README.md) |
+| 077024 | [Create A Tagging And Filtering Interface — Public Park Maintenance](Project_077024/README.md) |
+| 077025 | [Create A Tagging And Filtering Interface — Energy Usage Sample](Project_077025/README.md) |
+| 077026 | [Create A Tagging And Filtering Interface — Water Consumption Sample](Project_077026/README.md) |
+| 077027 | [Create A Tagging And Filtering Interface — School Equipment Checkout](Project_077027/README.md) |
+| 077028 | [Create A Tagging And Filtering Interface — Charity Fundraiser](Project_077028/README.md) |
+| 077029 | [Create A Tagging And Filtering Interface — Music Practice Log](Project_077029/README.md) |
+| 077030 | [Create A Tagging And Filtering Interface — Reading Challenge](Project_077030/README.md) |
+| 077031 | [Create A Tagging And Filtering Interface — Online Course Catalog](Project_077031/README.md) |
+| 077032 | [Create A Tagging And Filtering Interface — Farmers Market](Project_077032/README.md) |
+| 077033 | [Create A Tagging And Filtering Interface — Accessible Travel Guide](Project_077033/README.md) |
+| 077034 | [Create A Tagging And Filtering Interface — Wildlife Observation](Project_077034/README.md) |
+| 077035 | [Create A Tagging And Filtering Interface — Campus Room Booking](Project_077035/README.md) |
+| 077036 | [Create A Tagging And Filtering Interface — Photography Collection](Project_077036/README.md) |
+| 077037 | [Create A Tagging And Filtering Interface — Study Planner](Project_077037/README.md) |
+| 077038 | [Create A Tagging And Filtering Interface — Plant Nursery](Project_077038/README.md) |
+| 077039 | [Create A Tagging And Filtering Interface — Makerspace Equipment](Project_077039/README.md) |
+| 077040 | [Create A Tagging And Filtering Interface — Heritage Trail](Project_077040/README.md) |
+| 077041 | [Create A Tagging And Filtering Interface — Community Workshop](Project_077041/README.md) |
+| 077042 | [Create A Tagging And Filtering Interface — Movie Review Collection](Project_077042/README.md) |
+| 077043 | [Create A Tagging And Filtering Interface — Digital Recipe Book](Project_077043/README.md) |
+| 077044 | [Create A Tagging And Filtering Interface — School Newsletter](Project_077044/README.md) |
+| 077045 | [Create A Tagging And Filtering Interface — Science Experiment Log](Project_077045/README.md) |
+| 077046 | [Create A Tagging And Filtering Interface — Fictional Retail Store](Project_077046/README.md) |
+| 077047 | [Create A Tagging And Filtering Interface — Board Game Collection](Project_077047/README.md) |
+| 077048 | [Create A Tagging And Filtering Interface — Conference Schedule](Project_077048/README.md) |
+| 077049 | [Create A Tagging And Filtering Interface — Public Datasets Catalog](Project_077049/README.md) |
+| 077050 | [Create A Tagging And Filtering Interface — Personal Knowledge Base](Project_077050/README.md) |
+| 077051 | [Design An Audit Log Viewer — School Library](Project_077051/README.md) |
+| 077052 | [Design An Audit Log Viewer — Community Garden](Project_077052/README.md) |
+| 077053 | [Design An Audit Log Viewer — Public Transport Timetable](Project_077053/README.md) |
+| 077054 | [Design An Audit Log Viewer — Museum Exhibit](Project_077054/README.md) |
+| 077055 | [Design An Audit Log Viewer — Local Weather Archive](Project_077055/README.md) |
+| 077056 | [Design An Audit Log Viewer — Student Club](Project_077056/README.md) |
+| 077057 | [Design An Audit Log Viewer — Sports Tournament](Project_077057/README.md) |
+| 077058 | [Design An Audit Log Viewer — Recycling Program](Project_077058/README.md) |
+| 077059 | [Design An Audit Log Viewer — City Tree Inventory](Project_077059/README.md) |
+| 077060 | [Design An Audit Log Viewer — Classroom Attendance](Project_077060/README.md) |
+| 077061 | [Design An Audit Log Viewer — Volunteer Roster](Project_077061/README.md) |
+| 077062 | [Design An Audit Log Viewer — Small Bookstore](Project_077062/README.md) |
+| 077063 | [Design An Audit Log Viewer — Campus Cafeteria](Project_077063/README.md) |
+| 077064 | [Design An Audit Log Viewer — Science Fair](Project_077064/README.md) |
+| 077065 | [Design An Audit Log Viewer — Animal Shelter](Project_077065/README.md) |
+| 077066 | [Design An Audit Log Viewer — Local History Archive](Project_077066/README.md) |
+| 077067 | [Design An Audit Log Viewer — Neighborhood Events](Project_077067/README.md) |
+| 077068 | [Design An Audit Log Viewer — Bike Share Station](Project_077068/README.md) |
+| 077069 | [Design An Audit Log Viewer — School Timetable](Project_077069/README.md) |
+| 077070 | [Design An Audit Log Viewer — Art Gallery](Project_077070/README.md) |
+| 077071 | [Design An Audit Log Viewer — Community Health Education](Project_077071/README.md) |
+| 077072 | [Design An Audit Log Viewer — Food Donation Inventory](Project_077072/README.md) |
+| 077073 | [Design An Audit Log Viewer — Language Learning Group](Project_077073/README.md) |
+| 077074 | [Design An Audit Log Viewer — Public Park Maintenance](Project_077074/README.md) |
+| 077075 | [Design An Audit Log Viewer — Energy Usage Sample](Project_077075/README.md) |
+| 077076 | [Design An Audit Log Viewer — Water Consumption Sample](Project_077076/README.md) |
+| 077077 | [Design An Audit Log Viewer — School Equipment Checkout](Project_077077/README.md) |
+| 077078 | [Design An Audit Log Viewer — Charity Fundraiser](Project_077078/README.md) |
+| 077079 | [Design An Audit Log Viewer — Music Practice Log](Project_077079/README.md) |
+| 077080 | [Design An Audit Log Viewer — Reading Challenge](Project_077080/README.md) |
+| 077081 | [Design An Audit Log Viewer — Online Course Catalog](Project_077081/README.md) |
+| 077082 | [Design An Audit Log Viewer — Farmers Market](Project_077082/README.md) |
+| 077083 | [Design An Audit Log Viewer — Accessible Travel Guide](Project_077083/README.md) |
+| 077084 | [Design An Audit Log Viewer — Wildlife Observation](Project_077084/README.md) |
+| 077085 | [Design An Audit Log Viewer — Campus Room Booking](Project_077085/README.md) |
+| 077086 | [Design An Audit Log Viewer — Photography Collection](Project_077086/README.md) |
+| 077087 | [Design An Audit Log Viewer — Study Planner](Project_077087/README.md) |
+| 077088 | [Design An Audit Log Viewer — Plant Nursery](Project_077088/README.md) |
+| 077089 | [Design An Audit Log Viewer — Makerspace Equipment](Project_077089/README.md) |
+| 077090 | [Design An Audit Log Viewer — Heritage Trail](Project_077090/README.md) |
+| 077091 | [Design An Audit Log Viewer — Community Workshop](Project_077091/README.md) |
+| 077092 | [Design An Audit Log Viewer — Movie Review Collection](Project_077092/README.md) |
+| 077093 | [Design An Audit Log Viewer — Digital Recipe Book](Project_077093/README.md) |
+| 077094 | [Design An Audit Log Viewer — School Newsletter](Project_077094/README.md) |
+| 077095 | [Design An Audit Log Viewer — Science Experiment Log](Project_077095/README.md) |
+| 077096 | [Design An Audit Log Viewer — Fictional Retail Store](Project_077096/README.md) |
+| 077097 | [Design An Audit Log Viewer — Board Game Collection](Project_077097/README.md) |
+| 077098 | [Design An Audit Log Viewer — Conference Schedule](Project_077098/README.md) |
+| 077099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_077099/README.md) |
+| 077100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_077100/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
