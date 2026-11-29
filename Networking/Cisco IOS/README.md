@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007758 | [Cisco IOS: Data Validation — Recovery for Small Business](Project_007758/README.md) |
 | 007759 | [Cisco IOS: Data Validation — Reporting for Small Business](Project_007759/README.md) |
 | 007760 | [Cisco IOS: Data Validation — Usability Improvement for Small Business](Project_007760/README.md) |
+| 007761 | [Cisco IOS: Data Validation — Baseline Setup for Home Development](Project_007761/README.md) |
+| 007762 | [Cisco IOS: Data Validation — Automation for Home Development](Project_007762/README.md) |
+| 007763 | [Cisco IOS: Data Validation — Recovery for Home Development](Project_007763/README.md) |
+| 007764 | [Cisco IOS: Data Validation — Reporting for Home Development](Project_007764/README.md) |
+| 007765 | [Cisco IOS: Data Validation — Usability Improvement for Home Development](Project_007765/README.md) |
+| 007766 | [Cisco IOS: Data Validation — Baseline Setup for Public Dataset](Project_007766/README.md) |
+| 007767 | [Cisco IOS: Data Validation — Automation for Public Dataset](Project_007767/README.md) |
+| 007768 | [Cisco IOS: Data Validation — Recovery for Public Dataset](Project_007768/README.md) |
+| 007769 | [Cisco IOS: Data Validation — Reporting for Public Dataset](Project_007769/README.md) |
+| 007770 | [Cisco IOS: Data Validation — Usability Improvement for Public Dataset](Project_007770/README.md) |
+| 007771 | [Cisco IOS: Data Validation — Baseline Setup for Branch Office Simulator](Project_007771/README.md) |
+| 007772 | [Cisco IOS: Data Validation — Automation for Branch Office Simulator](Project_007772/README.md) |
+| 007773 | [Cisco IOS: Data Validation — Recovery for Branch Office Simulator](Project_007773/README.md) |
+| 007774 | [Cisco IOS: Data Validation — Reporting for Branch Office Simulator](Project_007774/README.md) |
+| 007775 | [Cisco IOS: Data Validation — Usability Improvement for Branch Office Simulator](Project_007775/README.md) |
+| 007776 | [Cisco IOS: Data Validation — Baseline Setup for Offline Classroom](Project_007776/README.md) |
+| 007777 | [Cisco IOS: Data Validation — Automation for Offline Classroom](Project_007777/README.md) |
+| 007778 | [Cisco IOS: Data Validation — Recovery for Offline Classroom](Project_007778/README.md) |
+| 007779 | [Cisco IOS: Data Validation — Reporting for Offline Classroom](Project_007779/README.md) |
+| 007780 | [Cisco IOS: Data Validation — Usability Improvement for Offline Classroom](Project_007780/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
