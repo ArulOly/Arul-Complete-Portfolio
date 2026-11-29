@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 600 of 2,000
+**Documented** 700 of 2,000
 
 ## Projects
 
@@ -608,5 +608,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 068598 | [Implement An Import-Export Utility — Conference Schedule](Project_068598/README.md) |
 | 068599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_068599/README.md) |
 | 068600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_068600/README.md) |
+| 068601 | [Build A Metadata Index — School Library](Project_068601/README.md) |
+| 068602 | [Build A Metadata Index — Community Garden](Project_068602/README.md) |
+| 068603 | [Build A Metadata Index — Public Transport Timetable](Project_068603/README.md) |
+| 068604 | [Build A Metadata Index — Museum Exhibit](Project_068604/README.md) |
+| 068605 | [Build A Metadata Index — Local Weather Archive](Project_068605/README.md) |
+| 068606 | [Build A Metadata Index — Student Club](Project_068606/README.md) |
+| 068607 | [Build A Metadata Index — Sports Tournament](Project_068607/README.md) |
+| 068608 | [Build A Metadata Index — Recycling Program](Project_068608/README.md) |
+| 068609 | [Build A Metadata Index — City Tree Inventory](Project_068609/README.md) |
+| 068610 | [Build A Metadata Index — Classroom Attendance](Project_068610/README.md) |
+| 068611 | [Build A Metadata Index — Volunteer Roster](Project_068611/README.md) |
+| 068612 | [Build A Metadata Index — Small Bookstore](Project_068612/README.md) |
+| 068613 | [Build A Metadata Index — Campus Cafeteria](Project_068613/README.md) |
+| 068614 | [Build A Metadata Index — Science Fair](Project_068614/README.md) |
+| 068615 | [Build A Metadata Index — Animal Shelter](Project_068615/README.md) |
+| 068616 | [Build A Metadata Index — Local History Archive](Project_068616/README.md) |
+| 068617 | [Build A Metadata Index — Neighborhood Events](Project_068617/README.md) |
+| 068618 | [Build A Metadata Index — Bike Share Station](Project_068618/README.md) |
+| 068619 | [Build A Metadata Index — School Timetable](Project_068619/README.md) |
+| 068620 | [Build A Metadata Index — Art Gallery](Project_068620/README.md) |
+| 068621 | [Build A Metadata Index — Community Health Education](Project_068621/README.md) |
+| 068622 | [Build A Metadata Index — Food Donation Inventory](Project_068622/README.md) |
+| 068623 | [Build A Metadata Index — Language Learning Group](Project_068623/README.md) |
+| 068624 | [Build A Metadata Index — Public Park Maintenance](Project_068624/README.md) |
+| 068625 | [Build A Metadata Index — Energy Usage Sample](Project_068625/README.md) |
+| 068626 | [Build A Metadata Index — Water Consumption Sample](Project_068626/README.md) |
+| 068627 | [Build A Metadata Index — School Equipment Checkout](Project_068627/README.md) |
+| 068628 | [Build A Metadata Index — Charity Fundraiser](Project_068628/README.md) |
+| 068629 | [Build A Metadata Index — Music Practice Log](Project_068629/README.md) |
+| 068630 | [Build A Metadata Index — Reading Challenge](Project_068630/README.md) |
+| 068631 | [Build A Metadata Index — Online Course Catalog](Project_068631/README.md) |
+| 068632 | [Build A Metadata Index — Farmers Market](Project_068632/README.md) |
+| 068633 | [Build A Metadata Index — Accessible Travel Guide](Project_068633/README.md) |
+| 068634 | [Build A Metadata Index — Wildlife Observation](Project_068634/README.md) |
+| 068635 | [Build A Metadata Index — Campus Room Booking](Project_068635/README.md) |
+| 068636 | [Build A Metadata Index — Photography Collection](Project_068636/README.md) |
+| 068637 | [Build A Metadata Index — Study Planner](Project_068637/README.md) |
+| 068638 | [Build A Metadata Index — Plant Nursery](Project_068638/README.md) |
+| 068639 | [Build A Metadata Index — Makerspace Equipment](Project_068639/README.md) |
+| 068640 | [Build A Metadata Index — Heritage Trail](Project_068640/README.md) |
+| 068641 | [Build A Metadata Index — Community Workshop](Project_068641/README.md) |
+| 068642 | [Build A Metadata Index — Movie Review Collection](Project_068642/README.md) |
+| 068643 | [Build A Metadata Index — Digital Recipe Book](Project_068643/README.md) |
+| 068644 | [Build A Metadata Index — School Newsletter](Project_068644/README.md) |
+| 068645 | [Build A Metadata Index — Science Experiment Log](Project_068645/README.md) |
+| 068646 | [Build A Metadata Index — Fictional Retail Store](Project_068646/README.md) |
+| 068647 | [Build A Metadata Index — Board Game Collection](Project_068647/README.md) |
+| 068648 | [Build A Metadata Index — Conference Schedule](Project_068648/README.md) |
+| 068649 | [Build A Metadata Index — Public Datasets Catalog](Project_068649/README.md) |
+| 068650 | [Build A Metadata Index — Personal Knowledge Base](Project_068650/README.md) |
+| 068651 | [Create A Batch-Processing Workflow — School Library](Project_068651/README.md) |
+| 068652 | [Create A Batch-Processing Workflow — Community Garden](Project_068652/README.md) |
+| 068653 | [Create A Batch-Processing Workflow — Public Transport Timetable](Project_068653/README.md) |
+| 068654 | [Create A Batch-Processing Workflow — Museum Exhibit](Project_068654/README.md) |
+| 068655 | [Create A Batch-Processing Workflow — Local Weather Archive](Project_068655/README.md) |
+| 068656 | [Create A Batch-Processing Workflow — Student Club](Project_068656/README.md) |
+| 068657 | [Create A Batch-Processing Workflow — Sports Tournament](Project_068657/README.md) |
+| 068658 | [Create A Batch-Processing Workflow — Recycling Program](Project_068658/README.md) |
+| 068659 | [Create A Batch-Processing Workflow — City Tree Inventory](Project_068659/README.md) |
+| 068660 | [Create A Batch-Processing Workflow — Classroom Attendance](Project_068660/README.md) |
+| 068661 | [Create A Batch-Processing Workflow — Volunteer Roster](Project_068661/README.md) |
+| 068662 | [Create A Batch-Processing Workflow — Small Bookstore](Project_068662/README.md) |
+| 068663 | [Create A Batch-Processing Workflow — Campus Cafeteria](Project_068663/README.md) |
+| 068664 | [Create A Batch-Processing Workflow — Science Fair](Project_068664/README.md) |
+| 068665 | [Create A Batch-Processing Workflow — Animal Shelter](Project_068665/README.md) |
+| 068666 | [Create A Batch-Processing Workflow — Local History Archive](Project_068666/README.md) |
+| 068667 | [Create A Batch-Processing Workflow — Neighborhood Events](Project_068667/README.md) |
+| 068668 | [Create A Batch-Processing Workflow — Bike Share Station](Project_068668/README.md) |
+| 068669 | [Create A Batch-Processing Workflow — School Timetable](Project_068669/README.md) |
+| 068670 | [Create A Batch-Processing Workflow — Art Gallery](Project_068670/README.md) |
+| 068671 | [Create A Batch-Processing Workflow — Community Health Education](Project_068671/README.md) |
+| 068672 | [Create A Batch-Processing Workflow — Food Donation Inventory](Project_068672/README.md) |
+| 068673 | [Create A Batch-Processing Workflow — Language Learning Group](Project_068673/README.md) |
+| 068674 | [Create A Batch-Processing Workflow — Public Park Maintenance](Project_068674/README.md) |
+| 068675 | [Create A Batch-Processing Workflow — Energy Usage Sample](Project_068675/README.md) |
+| 068676 | [Create A Batch-Processing Workflow — Water Consumption Sample](Project_068676/README.md) |
+| 068677 | [Create A Batch-Processing Workflow — School Equipment Checkout](Project_068677/README.md) |
+| 068678 | [Create A Batch-Processing Workflow — Charity Fundraiser](Project_068678/README.md) |
+| 068679 | [Create A Batch-Processing Workflow — Music Practice Log](Project_068679/README.md) |
+| 068680 | [Create A Batch-Processing Workflow — Reading Challenge](Project_068680/README.md) |
+| 068681 | [Create A Batch-Processing Workflow — Online Course Catalog](Project_068681/README.md) |
+| 068682 | [Create A Batch-Processing Workflow — Farmers Market](Project_068682/README.md) |
+| 068683 | [Create A Batch-Processing Workflow — Accessible Travel Guide](Project_068683/README.md) |
+| 068684 | [Create A Batch-Processing Workflow — Wildlife Observation](Project_068684/README.md) |
+| 068685 | [Create A Batch-Processing Workflow — Campus Room Booking](Project_068685/README.md) |
+| 068686 | [Create A Batch-Processing Workflow — Photography Collection](Project_068686/README.md) |
+| 068687 | [Create A Batch-Processing Workflow — Study Planner](Project_068687/README.md) |
+| 068688 | [Create A Batch-Processing Workflow — Plant Nursery](Project_068688/README.md) |
+| 068689 | [Create A Batch-Processing Workflow — Makerspace Equipment](Project_068689/README.md) |
+| 068690 | [Create A Batch-Processing Workflow — Heritage Trail](Project_068690/README.md) |
+| 068691 | [Create A Batch-Processing Workflow — Community Workshop](Project_068691/README.md) |
+| 068692 | [Create A Batch-Processing Workflow — Movie Review Collection](Project_068692/README.md) |
+| 068693 | [Create A Batch-Processing Workflow — Digital Recipe Book](Project_068693/README.md) |
+| 068694 | [Create A Batch-Processing Workflow — School Newsletter](Project_068694/README.md) |
+| 068695 | [Create A Batch-Processing Workflow — Science Experiment Log](Project_068695/README.md) |
+| 068696 | [Create A Batch-Processing Workflow — Fictional Retail Store](Project_068696/README.md) |
+| 068697 | [Create A Batch-Processing Workflow — Board Game Collection](Project_068697/README.md) |
+| 068698 | [Create A Batch-Processing Workflow — Conference Schedule](Project_068698/README.md) |
+| 068699 | [Create A Batch-Processing Workflow — Public Datasets Catalog](Project_068699/README.md) |
+| 068700 | [Create A Batch-Processing Workflow — Personal Knowledge Base](Project_068700/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
