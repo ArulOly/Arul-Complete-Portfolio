@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006518 | [Cisco Packet Tracer: Access Review — Recovery for Public Dataset](Project_006518/README.md) |
 | 006519 | [Cisco Packet Tracer: Access Review — Reporting for Public Dataset](Project_006519/README.md) |
 | 006520 | [Cisco Packet Tracer: Access Review — Usability Improvement for Public Dataset](Project_006520/README.md) |
+| 006521 | [Cisco Packet Tracer: Access Review — Baseline Setup for Branch Office Simulator](Project_006521/README.md) |
+| 006522 | [Cisco Packet Tracer: Access Review — Automation for Branch Office Simulator](Project_006522/README.md) |
+| 006523 | [Cisco Packet Tracer: Access Review — Recovery for Branch Office Simulator](Project_006523/README.md) |
+| 006524 | [Cisco Packet Tracer: Access Review — Reporting for Branch Office Simulator](Project_006524/README.md) |
+| 006525 | [Cisco Packet Tracer: Access Review — Usability Improvement for Branch Office Simulator](Project_006525/README.md) |
+| 006526 | [Cisco Packet Tracer: Access Review — Baseline Setup for Offline Classroom](Project_006526/README.md) |
+| 006527 | [Cisco Packet Tracer: Access Review — Automation for Offline Classroom](Project_006527/README.md) |
+| 006528 | [Cisco Packet Tracer: Access Review — Recovery for Offline Classroom](Project_006528/README.md) |
+| 006529 | [Cisco Packet Tracer: Access Review — Reporting for Offline Classroom](Project_006529/README.md) |
+| 006530 | [Cisco Packet Tracer: Access Review — Usability Improvement for Offline Classroom](Project_006530/README.md) |
+| 006531 | [Cisco Packet Tracer: Access Review — Baseline Setup for Single-Host Lab](Project_006531/README.md) |
+| 006532 | [Cisco Packet Tracer: Access Review — Automation for Single-Host Lab](Project_006532/README.md) |
+| 006533 | [Cisco Packet Tracer: Access Review — Recovery for Single-Host Lab](Project_006533/README.md) |
+| 006534 | [Cisco Packet Tracer: Access Review — Reporting for Single-Host Lab](Project_006534/README.md) |
+| 006535 | [Cisco Packet Tracer: Access Review — Usability Improvement for Single-Host Lab](Project_006535/README.md) |
+| 006536 | [Cisco Packet Tracer: Access Review — Baseline Setup for Two-Node Lab](Project_006536/README.md) |
+| 006537 | [Cisco Packet Tracer: Access Review — Automation for Two-Node Lab](Project_006537/README.md) |
+| 006538 | [Cisco Packet Tracer: Access Review — Recovery for Two-Node Lab](Project_006538/README.md) |
+| 006539 | [Cisco Packet Tracer: Access Review — Reporting for Two-Node Lab](Project_006539/README.md) |
+| 006540 | [Cisco Packet Tracer: Access Review — Usability Improvement for Two-Node Lab](Project_006540/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
