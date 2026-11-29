@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006058 | [Cisco Packet Tracer: Monitoring — Recovery for Small Business](Project_006058/README.md) |
 | 006059 | [Cisco Packet Tracer: Monitoring — Reporting for Small Business](Project_006059/README.md) |
 | 006060 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Small Business](Project_006060/README.md) |
+| 006061 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Home Development](Project_006061/README.md) |
+| 006062 | [Cisco Packet Tracer: Monitoring — Automation for Home Development](Project_006062/README.md) |
+| 006063 | [Cisco Packet Tracer: Monitoring — Recovery for Home Development](Project_006063/README.md) |
+| 006064 | [Cisco Packet Tracer: Monitoring — Reporting for Home Development](Project_006064/README.md) |
+| 006065 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Home Development](Project_006065/README.md) |
+| 006066 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Public Dataset](Project_006066/README.md) |
+| 006067 | [Cisco Packet Tracer: Monitoring — Automation for Public Dataset](Project_006067/README.md) |
+| 006068 | [Cisco Packet Tracer: Monitoring — Recovery for Public Dataset](Project_006068/README.md) |
+| 006069 | [Cisco Packet Tracer: Monitoring — Reporting for Public Dataset](Project_006069/README.md) |
+| 006070 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Public Dataset](Project_006070/README.md) |
+| 006071 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Branch Office Simulator](Project_006071/README.md) |
+| 006072 | [Cisco Packet Tracer: Monitoring — Automation for Branch Office Simulator](Project_006072/README.md) |
+| 006073 | [Cisco Packet Tracer: Monitoring — Recovery for Branch Office Simulator](Project_006073/README.md) |
+| 006074 | [Cisco Packet Tracer: Monitoring — Reporting for Branch Office Simulator](Project_006074/README.md) |
+| 006075 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Branch Office Simulator](Project_006075/README.md) |
+| 006076 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Offline Classroom](Project_006076/README.md) |
+| 006077 | [Cisco Packet Tracer: Monitoring — Automation for Offline Classroom](Project_006077/README.md) |
+| 006078 | [Cisco Packet Tracer: Monitoring — Recovery for Offline Classroom](Project_006078/README.md) |
+| 006079 | [Cisco Packet Tracer: Monitoring — Reporting for Offline Classroom](Project_006079/README.md) |
+| 006080 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Offline Classroom](Project_006080/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
