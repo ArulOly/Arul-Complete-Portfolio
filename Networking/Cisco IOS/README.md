@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007118 | [Cisco IOS: Audit — Recovery for Public Dataset](Project_007118/README.md) |
 | 007119 | [Cisco IOS: Audit — Reporting for Public Dataset](Project_007119/README.md) |
 | 007120 | [Cisco IOS: Audit — Usability Improvement for Public Dataset](Project_007120/README.md) |
+| 007121 | [Cisco IOS: Audit — Baseline Setup for Branch Office Simulator](Project_007121/README.md) |
+| 007122 | [Cisco IOS: Audit — Automation for Branch Office Simulator](Project_007122/README.md) |
+| 007123 | [Cisco IOS: Audit — Recovery for Branch Office Simulator](Project_007123/README.md) |
+| 007124 | [Cisco IOS: Audit — Reporting for Branch Office Simulator](Project_007124/README.md) |
+| 007125 | [Cisco IOS: Audit — Usability Improvement for Branch Office Simulator](Project_007125/README.md) |
+| 007126 | [Cisco IOS: Audit — Baseline Setup for Offline Classroom](Project_007126/README.md) |
+| 007127 | [Cisco IOS: Audit — Automation for Offline Classroom](Project_007127/README.md) |
+| 007128 | [Cisco IOS: Audit — Recovery for Offline Classroom](Project_007128/README.md) |
+| 007129 | [Cisco IOS: Audit — Reporting for Offline Classroom](Project_007129/README.md) |
+| 007130 | [Cisco IOS: Audit — Usability Improvement for Offline Classroom](Project_007130/README.md) |
+| 007131 | [Cisco IOS: Audit — Baseline Setup for Single-Host Lab](Project_007131/README.md) |
+| 007132 | [Cisco IOS: Audit — Automation for Single-Host Lab](Project_007132/README.md) |
+| 007133 | [Cisco IOS: Audit — Recovery for Single-Host Lab](Project_007133/README.md) |
+| 007134 | [Cisco IOS: Audit — Reporting for Single-Host Lab](Project_007134/README.md) |
+| 007135 | [Cisco IOS: Audit — Usability Improvement for Single-Host Lab](Project_007135/README.md) |
+| 007136 | [Cisco IOS: Audit — Baseline Setup for Two-Node Lab](Project_007136/README.md) |
+| 007137 | [Cisco IOS: Audit — Automation for Two-Node Lab](Project_007137/README.md) |
+| 007138 | [Cisco IOS: Audit — Recovery for Two-Node Lab](Project_007138/README.md) |
+| 007139 | [Cisco IOS: Audit — Reporting for Two-Node Lab](Project_007139/README.md) |
+| 007140 | [Cisco IOS: Audit — Usability Improvement for Two-Node Lab](Project_007140/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
