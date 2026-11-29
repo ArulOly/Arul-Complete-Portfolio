@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009438 | [VMware: Alerting — Recovery for Two-Node Lab](Project_009438/README.md) |
 | 009439 | [VMware: Alerting — Reporting for Two-Node Lab](Project_009439/README.md) |
 | 009440 | [VMware: Alerting — Usability Improvement for Two-Node Lab](Project_009440/README.md) |
+| 009441 | [VMware: Alerting — Baseline Setup for Help Desk](Project_009441/README.md) |
+| 009442 | [VMware: Alerting — Automation for Help Desk](Project_009442/README.md) |
+| 009443 | [VMware: Alerting — Recovery for Help Desk](Project_009443/README.md) |
+| 009444 | [VMware: Alerting — Reporting for Help Desk](Project_009444/README.md) |
+| 009445 | [VMware: Alerting — Usability Improvement for Help Desk](Project_009445/README.md) |
+| 009446 | [VMware: Alerting — Baseline Setup for Portfolio Demo](Project_009446/README.md) |
+| 009447 | [VMware: Alerting — Automation for Portfolio Demo](Project_009447/README.md) |
+| 009448 | [VMware: Alerting — Recovery for Portfolio Demo](Project_009448/README.md) |
+| 009449 | [VMware: Alerting — Reporting for Portfolio Demo](Project_009449/README.md) |
+| 009450 | [VMware: Alerting — Usability Improvement for Portfolio Demo](Project_009450/README.md) |
+| 009451 | [VMware: Scheduled Reporting — Baseline Setup for School Lab](Project_009451/README.md) |
+| 009452 | [VMware: Scheduled Reporting — Automation for School Lab](Project_009452/README.md) |
+| 009453 | [VMware: Scheduled Reporting — Recovery for School Lab](Project_009453/README.md) |
+| 009454 | [VMware: Scheduled Reporting — Reporting for School Lab](Project_009454/README.md) |
+| 009455 | [VMware: Scheduled Reporting — Usability Improvement for School Lab](Project_009455/README.md) |
+| 009456 | [VMware: Scheduled Reporting — Baseline Setup for Small Business](Project_009456/README.md) |
+| 009457 | [VMware: Scheduled Reporting — Automation for Small Business](Project_009457/README.md) |
+| 009458 | [VMware: Scheduled Reporting — Recovery for Small Business](Project_009458/README.md) |
+| 009459 | [VMware: Scheduled Reporting — Reporting for Small Business](Project_009459/README.md) |
+| 009460 | [VMware: Scheduled Reporting — Usability Improvement for Small Business](Project_009460/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
