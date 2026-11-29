@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011958 | [pfSense: Recovery Test — Recovery for Small Business](Project_011958/README.md) |
 | 011959 | [pfSense: Recovery Test — Reporting for Small Business](Project_011959/README.md) |
 | 011960 | [pfSense: Recovery Test — Usability Improvement for Small Business](Project_011960/README.md) |
+| 011961 | [pfSense: Recovery Test — Baseline Setup for Home Development](Project_011961/README.md) |
+| 011962 | [pfSense: Recovery Test — Automation for Home Development](Project_011962/README.md) |
+| 011963 | [pfSense: Recovery Test — Recovery for Home Development](Project_011963/README.md) |
+| 011964 | [pfSense: Recovery Test — Reporting for Home Development](Project_011964/README.md) |
+| 011965 | [pfSense: Recovery Test — Usability Improvement for Home Development](Project_011965/README.md) |
+| 011966 | [pfSense: Recovery Test — Baseline Setup for Public Dataset](Project_011966/README.md) |
+| 011967 | [pfSense: Recovery Test — Automation for Public Dataset](Project_011967/README.md) |
+| 011968 | [pfSense: Recovery Test — Recovery for Public Dataset](Project_011968/README.md) |
+| 011969 | [pfSense: Recovery Test — Reporting for Public Dataset](Project_011969/README.md) |
+| 011970 | [pfSense: Recovery Test — Usability Improvement for Public Dataset](Project_011970/README.md) |
+| 011971 | [pfSense: Recovery Test — Baseline Setup for Branch Office Simulator](Project_011971/README.md) |
+| 011972 | [pfSense: Recovery Test — Automation for Branch Office Simulator](Project_011972/README.md) |
+| 011973 | [pfSense: Recovery Test — Recovery for Branch Office Simulator](Project_011973/README.md) |
+| 011974 | [pfSense: Recovery Test — Reporting for Branch Office Simulator](Project_011974/README.md) |
+| 011975 | [pfSense: Recovery Test — Usability Improvement for Branch Office Simulator](Project_011975/README.md) |
+| 011976 | [pfSense: Recovery Test — Baseline Setup for Offline Classroom](Project_011976/README.md) |
+| 011977 | [pfSense: Recovery Test — Automation for Offline Classroom](Project_011977/README.md) |
+| 011978 | [pfSense: Recovery Test — Recovery for Offline Classroom](Project_011978/README.md) |
+| 011979 | [pfSense: Recovery Test — Reporting for Offline Classroom](Project_011979/README.md) |
+| 011980 | [pfSense: Recovery Test — Usability Improvement for Offline Classroom](Project_011980/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
