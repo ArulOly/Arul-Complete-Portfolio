@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006498 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Portfolio Demo](Project_006498/README.md) |
 | 006499 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Portfolio Demo](Project_006499/README.md) |
 | 006500 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_006500/README.md) |
+| 006501 | [Cisco Packet Tracer: Access Review — Baseline Setup for School Lab](Project_006501/README.md) |
+| 006502 | [Cisco Packet Tracer: Access Review — Automation for School Lab](Project_006502/README.md) |
+| 006503 | [Cisco Packet Tracer: Access Review — Recovery for School Lab](Project_006503/README.md) |
+| 006504 | [Cisco Packet Tracer: Access Review — Reporting for School Lab](Project_006504/README.md) |
+| 006505 | [Cisco Packet Tracer: Access Review — Usability Improvement for School Lab](Project_006505/README.md) |
+| 006506 | [Cisco Packet Tracer: Access Review — Baseline Setup for Small Business](Project_006506/README.md) |
+| 006507 | [Cisco Packet Tracer: Access Review — Automation for Small Business](Project_006507/README.md) |
+| 006508 | [Cisco Packet Tracer: Access Review — Recovery for Small Business](Project_006508/README.md) |
+| 006509 | [Cisco Packet Tracer: Access Review — Reporting for Small Business](Project_006509/README.md) |
+| 006510 | [Cisco Packet Tracer: Access Review — Usability Improvement for Small Business](Project_006510/README.md) |
+| 006511 | [Cisco Packet Tracer: Access Review — Baseline Setup for Home Development](Project_006511/README.md) |
+| 006512 | [Cisco Packet Tracer: Access Review — Automation for Home Development](Project_006512/README.md) |
+| 006513 | [Cisco Packet Tracer: Access Review — Recovery for Home Development](Project_006513/README.md) |
+| 006514 | [Cisco Packet Tracer: Access Review — Reporting for Home Development](Project_006514/README.md) |
+| 006515 | [Cisco Packet Tracer: Access Review — Usability Improvement for Home Development](Project_006515/README.md) |
+| 006516 | [Cisco Packet Tracer: Access Review — Baseline Setup for Public Dataset](Project_006516/README.md) |
+| 006517 | [Cisco Packet Tracer: Access Review — Automation for Public Dataset](Project_006517/README.md) |
+| 006518 | [Cisco Packet Tracer: Access Review — Recovery for Public Dataset](Project_006518/README.md) |
+| 006519 | [Cisco Packet Tracer: Access Review — Reporting for Public Dataset](Project_006519/README.md) |
+| 006520 | [Cisco Packet Tracer: Access Review — Usability Improvement for Public Dataset](Project_006520/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
