@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007098 | [Cisco IOS: Monitoring — Recovery for Portfolio Demo](Project_007098/README.md) |
 | 007099 | [Cisco IOS: Monitoring — Reporting for Portfolio Demo](Project_007099/README.md) |
 | 007100 | [Cisco IOS: Monitoring — Usability Improvement for Portfolio Demo](Project_007100/README.md) |
+| 007101 | [Cisco IOS: Audit — Baseline Setup for School Lab](Project_007101/README.md) |
+| 007102 | [Cisco IOS: Audit — Automation for School Lab](Project_007102/README.md) |
+| 007103 | [Cisco IOS: Audit — Recovery for School Lab](Project_007103/README.md) |
+| 007104 | [Cisco IOS: Audit — Reporting for School Lab](Project_007104/README.md) |
+| 007105 | [Cisco IOS: Audit — Usability Improvement for School Lab](Project_007105/README.md) |
+| 007106 | [Cisco IOS: Audit — Baseline Setup for Small Business](Project_007106/README.md) |
+| 007107 | [Cisco IOS: Audit — Automation for Small Business](Project_007107/README.md) |
+| 007108 | [Cisco IOS: Audit — Recovery for Small Business](Project_007108/README.md) |
+| 007109 | [Cisco IOS: Audit — Reporting for Small Business](Project_007109/README.md) |
+| 007110 | [Cisco IOS: Audit — Usability Improvement for Small Business](Project_007110/README.md) |
+| 007111 | [Cisco IOS: Audit — Baseline Setup for Home Development](Project_007111/README.md) |
+| 007112 | [Cisco IOS: Audit — Automation for Home Development](Project_007112/README.md) |
+| 007113 | [Cisco IOS: Audit — Recovery for Home Development](Project_007113/README.md) |
+| 007114 | [Cisco IOS: Audit — Reporting for Home Development](Project_007114/README.md) |
+| 007115 | [Cisco IOS: Audit — Usability Improvement for Home Development](Project_007115/README.md) |
+| 007116 | [Cisco IOS: Audit — Baseline Setup for Public Dataset](Project_007116/README.md) |
+| 007117 | [Cisco IOS: Audit — Automation for Public Dataset](Project_007117/README.md) |
+| 007118 | [Cisco IOS: Audit — Recovery for Public Dataset](Project_007118/README.md) |
+| 007119 | [Cisco IOS: Audit — Reporting for Public Dataset](Project_007119/README.md) |
+| 007120 | [Cisco IOS: Audit — Usability Improvement for Public Dataset](Project_007120/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
