@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013578 | [MikroTik: Performance Baseline — Recovery for Offline Classroom](Project_013578/README.md) |
 | 013579 | [MikroTik: Performance Baseline — Reporting for Offline Classroom](Project_013579/README.md) |
 | 013580 | [MikroTik: Performance Baseline — Usability Improvement for Offline Classroom](Project_013580/README.md) |
+| 013581 | [MikroTik: Performance Baseline — Baseline Setup for Single-Host Lab](Project_013581/README.md) |
+| 013582 | [MikroTik: Performance Baseline — Automation for Single-Host Lab](Project_013582/README.md) |
+| 013583 | [MikroTik: Performance Baseline — Recovery for Single-Host Lab](Project_013583/README.md) |
+| 013584 | [MikroTik: Performance Baseline — Reporting for Single-Host Lab](Project_013584/README.md) |
+| 013585 | [MikroTik: Performance Baseline — Usability Improvement for Single-Host Lab](Project_013585/README.md) |
+| 013586 | [MikroTik: Performance Baseline — Baseline Setup for Two-Node Lab](Project_013586/README.md) |
+| 013587 | [MikroTik: Performance Baseline — Automation for Two-Node Lab](Project_013587/README.md) |
+| 013588 | [MikroTik: Performance Baseline — Recovery for Two-Node Lab](Project_013588/README.md) |
+| 013589 | [MikroTik: Performance Baseline — Reporting for Two-Node Lab](Project_013589/README.md) |
+| 013590 | [MikroTik: Performance Baseline — Usability Improvement for Two-Node Lab](Project_013590/README.md) |
+| 013591 | [MikroTik: Performance Baseline — Baseline Setup for Help Desk](Project_013591/README.md) |
+| 013592 | [MikroTik: Performance Baseline — Automation for Help Desk](Project_013592/README.md) |
+| 013593 | [MikroTik: Performance Baseline — Recovery for Help Desk](Project_013593/README.md) |
+| 013594 | [MikroTik: Performance Baseline — Reporting for Help Desk](Project_013594/README.md) |
+| 013595 | [MikroTik: Performance Baseline — Usability Improvement for Help Desk](Project_013595/README.md) |
+| 013596 | [MikroTik: Performance Baseline — Baseline Setup for Portfolio Demo](Project_013596/README.md) |
+| 013597 | [MikroTik: Performance Baseline — Automation for Portfolio Demo](Project_013597/README.md) |
+| 013598 | [MikroTik: Performance Baseline — Recovery for Portfolio Demo](Project_013598/README.md) |
+| 013599 | [MikroTik: Performance Baseline — Reporting for Portfolio Demo](Project_013599/README.md) |
+| 013600 | [MikroTik: Performance Baseline — Usability Improvement for Portfolio Demo](Project_013600/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
