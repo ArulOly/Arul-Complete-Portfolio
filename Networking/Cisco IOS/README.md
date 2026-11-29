@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007578 | [Cisco IOS: Performance Baseline — Recovery for Offline Classroom](Project_007578/README.md) |
 | 007579 | [Cisco IOS: Performance Baseline — Reporting for Offline Classroom](Project_007579/README.md) |
 | 007580 | [Cisco IOS: Performance Baseline — Usability Improvement for Offline Classroom](Project_007580/README.md) |
+| 007581 | [Cisco IOS: Performance Baseline — Baseline Setup for Single-Host Lab](Project_007581/README.md) |
+| 007582 | [Cisco IOS: Performance Baseline — Automation for Single-Host Lab](Project_007582/README.md) |
+| 007583 | [Cisco IOS: Performance Baseline — Recovery for Single-Host Lab](Project_007583/README.md) |
+| 007584 | [Cisco IOS: Performance Baseline — Reporting for Single-Host Lab](Project_007584/README.md) |
+| 007585 | [Cisco IOS: Performance Baseline — Usability Improvement for Single-Host Lab](Project_007585/README.md) |
+| 007586 | [Cisco IOS: Performance Baseline — Baseline Setup for Two-Node Lab](Project_007586/README.md) |
+| 007587 | [Cisco IOS: Performance Baseline — Automation for Two-Node Lab](Project_007587/README.md) |
+| 007588 | [Cisco IOS: Performance Baseline — Recovery for Two-Node Lab](Project_007588/README.md) |
+| 007589 | [Cisco IOS: Performance Baseline — Reporting for Two-Node Lab](Project_007589/README.md) |
+| 007590 | [Cisco IOS: Performance Baseline — Usability Improvement for Two-Node Lab](Project_007590/README.md) |
+| 007591 | [Cisco IOS: Performance Baseline — Baseline Setup for Help Desk](Project_007591/README.md) |
+| 007592 | [Cisco IOS: Performance Baseline — Automation for Help Desk](Project_007592/README.md) |
+| 007593 | [Cisco IOS: Performance Baseline — Recovery for Help Desk](Project_007593/README.md) |
+| 007594 | [Cisco IOS: Performance Baseline — Reporting for Help Desk](Project_007594/README.md) |
+| 007595 | [Cisco IOS: Performance Baseline — Usability Improvement for Help Desk](Project_007595/README.md) |
+| 007596 | [Cisco IOS: Performance Baseline — Baseline Setup for Portfolio Demo](Project_007596/README.md) |
+| 007597 | [Cisco IOS: Performance Baseline — Automation for Portfolio Demo](Project_007597/README.md) |
+| 007598 | [Cisco IOS: Performance Baseline — Recovery for Portfolio Demo](Project_007598/README.md) |
+| 007599 | [Cisco IOS: Performance Baseline — Reporting for Portfolio Demo](Project_007599/README.md) |
+| 007600 | [Cisco IOS: Performance Baseline — Usability Improvement for Portfolio Demo](Project_007600/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
