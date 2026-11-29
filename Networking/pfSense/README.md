@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011338 | [pfSense: Data Export — Recovery for Two-Node Lab](Project_011338/README.md) |
 | 011339 | [pfSense: Data Export — Reporting for Two-Node Lab](Project_011339/README.md) |
 | 011340 | [pfSense: Data Export — Usability Improvement for Two-Node Lab](Project_011340/README.md) |
+| 011341 | [pfSense: Data Export — Baseline Setup for Help Desk](Project_011341/README.md) |
+| 011342 | [pfSense: Data Export — Automation for Help Desk](Project_011342/README.md) |
+| 011343 | [pfSense: Data Export — Recovery for Help Desk](Project_011343/README.md) |
+| 011344 | [pfSense: Data Export — Reporting for Help Desk](Project_011344/README.md) |
+| 011345 | [pfSense: Data Export — Usability Improvement for Help Desk](Project_011345/README.md) |
+| 011346 | [pfSense: Data Export — Baseline Setup for Portfolio Demo](Project_011346/README.md) |
+| 011347 | [pfSense: Data Export — Automation for Portfolio Demo](Project_011347/README.md) |
+| 011348 | [pfSense: Data Export — Recovery for Portfolio Demo](Project_011348/README.md) |
+| 011349 | [pfSense: Data Export — Reporting for Portfolio Demo](Project_011349/README.md) |
+| 011350 | [pfSense: Data Export — Usability Improvement for Portfolio Demo](Project_011350/README.md) |
+| 011351 | [pfSense: Dashboard — Baseline Setup for School Lab](Project_011351/README.md) |
+| 011352 | [pfSense: Dashboard — Automation for School Lab](Project_011352/README.md) |
+| 011353 | [pfSense: Dashboard — Recovery for School Lab](Project_011353/README.md) |
+| 011354 | [pfSense: Dashboard — Reporting for School Lab](Project_011354/README.md) |
+| 011355 | [pfSense: Dashboard — Usability Improvement for School Lab](Project_011355/README.md) |
+| 011356 | [pfSense: Dashboard — Baseline Setup for Small Business](Project_011356/README.md) |
+| 011357 | [pfSense: Dashboard — Automation for Small Business](Project_011357/README.md) |
+| 011358 | [pfSense: Dashboard — Recovery for Small Business](Project_011358/README.md) |
+| 011359 | [pfSense: Dashboard — Reporting for Small Business](Project_011359/README.md) |
+| 011360 | [pfSense: Dashboard — Usability Improvement for Small Business](Project_011360/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
