@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013858 | [MikroTik: Automation — Recovery for Small Business](Project_013858/README.md) |
 | 013859 | [MikroTik: Automation — Reporting for Small Business](Project_013859/README.md) |
 | 013860 | [MikroTik: Automation — Usability Improvement for Small Business](Project_013860/README.md) |
+| 013861 | [MikroTik: Automation — Baseline Setup for Home Development](Project_013861/README.md) |
+| 013862 | [MikroTik: Automation — Automation for Home Development](Project_013862/README.md) |
+| 013863 | [MikroTik: Automation — Recovery for Home Development](Project_013863/README.md) |
+| 013864 | [MikroTik: Automation — Reporting for Home Development](Project_013864/README.md) |
+| 013865 | [MikroTik: Automation — Usability Improvement for Home Development](Project_013865/README.md) |
+| 013866 | [MikroTik: Automation — Baseline Setup for Public Dataset](Project_013866/README.md) |
+| 013867 | [MikroTik: Automation — Automation for Public Dataset](Project_013867/README.md) |
+| 013868 | [MikroTik: Automation — Recovery for Public Dataset](Project_013868/README.md) |
+| 013869 | [MikroTik: Automation — Reporting for Public Dataset](Project_013869/README.md) |
+| 013870 | [MikroTik: Automation — Usability Improvement for Public Dataset](Project_013870/README.md) |
+| 013871 | [MikroTik: Automation — Baseline Setup for Branch Office Simulator](Project_013871/README.md) |
+| 013872 | [MikroTik: Automation — Automation for Branch Office Simulator](Project_013872/README.md) |
+| 013873 | [MikroTik: Automation — Recovery for Branch Office Simulator](Project_013873/README.md) |
+| 013874 | [MikroTik: Automation — Reporting for Branch Office Simulator](Project_013874/README.md) |
+| 013875 | [MikroTik: Automation — Usability Improvement for Branch Office Simulator](Project_013875/README.md) |
+| 013876 | [MikroTik: Automation — Baseline Setup for Offline Classroom](Project_013876/README.md) |
+| 013877 | [MikroTik: Automation — Automation for Offline Classroom](Project_013877/README.md) |
+| 013878 | [MikroTik: Automation — Recovery for Offline Classroom](Project_013878/README.md) |
+| 013879 | [MikroTik: Automation — Reporting for Offline Classroom](Project_013879/README.md) |
+| 013880 | [MikroTik: Automation — Usability Improvement for Offline Classroom](Project_013880/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
