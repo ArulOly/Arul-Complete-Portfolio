@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013218 | [MikroTik: Backup Verification — Recovery for Public Dataset](Project_013218/README.md) |
 | 013219 | [MikroTik: Backup Verification — Reporting for Public Dataset](Project_013219/README.md) |
 | 013220 | [MikroTik: Backup Verification — Usability Improvement for Public Dataset](Project_013220/README.md) |
+| 013221 | [MikroTik: Backup Verification — Baseline Setup for Branch Office Simulator](Project_013221/README.md) |
+| 013222 | [MikroTik: Backup Verification — Automation for Branch Office Simulator](Project_013222/README.md) |
+| 013223 | [MikroTik: Backup Verification — Recovery for Branch Office Simulator](Project_013223/README.md) |
+| 013224 | [MikroTik: Backup Verification — Reporting for Branch Office Simulator](Project_013224/README.md) |
+| 013225 | [MikroTik: Backup Verification — Usability Improvement for Branch Office Simulator](Project_013225/README.md) |
+| 013226 | [MikroTik: Backup Verification — Baseline Setup for Offline Classroom](Project_013226/README.md) |
+| 013227 | [MikroTik: Backup Verification — Automation for Offline Classroom](Project_013227/README.md) |
+| 013228 | [MikroTik: Backup Verification — Recovery for Offline Classroom](Project_013228/README.md) |
+| 013229 | [MikroTik: Backup Verification — Reporting for Offline Classroom](Project_013229/README.md) |
+| 013230 | [MikroTik: Backup Verification — Usability Improvement for Offline Classroom](Project_013230/README.md) |
+| 013231 | [MikroTik: Backup Verification — Baseline Setup for Single-Host Lab](Project_013231/README.md) |
+| 013232 | [MikroTik: Backup Verification — Automation for Single-Host Lab](Project_013232/README.md) |
+| 013233 | [MikroTik: Backup Verification — Recovery for Single-Host Lab](Project_013233/README.md) |
+| 013234 | [MikroTik: Backup Verification — Reporting for Single-Host Lab](Project_013234/README.md) |
+| 013235 | [MikroTik: Backup Verification — Usability Improvement for Single-Host Lab](Project_013235/README.md) |
+| 013236 | [MikroTik: Backup Verification — Baseline Setup for Two-Node Lab](Project_013236/README.md) |
+| 013237 | [MikroTik: Backup Verification — Automation for Two-Node Lab](Project_013237/README.md) |
+| 013238 | [MikroTik: Backup Verification — Recovery for Two-Node Lab](Project_013238/README.md) |
+| 013239 | [MikroTik: Backup Verification — Reporting for Two-Node Lab](Project_013239/README.md) |
+| 013240 | [MikroTik: Backup Verification — Usability Improvement for Two-Node Lab](Project_013240/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
