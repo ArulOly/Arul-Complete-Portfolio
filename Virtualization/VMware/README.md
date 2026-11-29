@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009678 | [VMware: Configuration Comparison — Recovery for Offline Classroom](Project_009678/README.md) |
 | 009679 | [VMware: Configuration Comparison — Reporting for Offline Classroom](Project_009679/README.md) |
 | 009680 | [VMware: Configuration Comparison — Usability Improvement for Offline Classroom](Project_009680/README.md) |
+| 009681 | [VMware: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_009681/README.md) |
+| 009682 | [VMware: Configuration Comparison — Automation for Single-Host Lab](Project_009682/README.md) |
+| 009683 | [VMware: Configuration Comparison — Recovery for Single-Host Lab](Project_009683/README.md) |
+| 009684 | [VMware: Configuration Comparison — Reporting for Single-Host Lab](Project_009684/README.md) |
+| 009685 | [VMware: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_009685/README.md) |
+| 009686 | [VMware: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_009686/README.md) |
+| 009687 | [VMware: Configuration Comparison — Automation for Two-Node Lab](Project_009687/README.md) |
+| 009688 | [VMware: Configuration Comparison — Recovery for Two-Node Lab](Project_009688/README.md) |
+| 009689 | [VMware: Configuration Comparison — Reporting for Two-Node Lab](Project_009689/README.md) |
+| 009690 | [VMware: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_009690/README.md) |
+| 009691 | [VMware: Configuration Comparison — Baseline Setup for Help Desk](Project_009691/README.md) |
+| 009692 | [VMware: Configuration Comparison — Automation for Help Desk](Project_009692/README.md) |
+| 009693 | [VMware: Configuration Comparison — Recovery for Help Desk](Project_009693/README.md) |
+| 009694 | [VMware: Configuration Comparison — Reporting for Help Desk](Project_009694/README.md) |
+| 009695 | [VMware: Configuration Comparison — Usability Improvement for Help Desk](Project_009695/README.md) |
+| 009696 | [VMware: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_009696/README.md) |
+| 009697 | [VMware: Configuration Comparison — Automation for Portfolio Demo](Project_009697/README.md) |
+| 009698 | [VMware: Configuration Comparison — Recovery for Portfolio Demo](Project_009698/README.md) |
+| 009699 | [VMware: Configuration Comparison — Reporting for Portfolio Demo](Project_009699/README.md) |
+| 009700 | [VMware: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_009700/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
