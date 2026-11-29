@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001198 | [Windows Server 2025: Log Analysis — Recovery for Portfolio Demo](Project_001198/README.md) |
 | 001199 | [Windows Server 2025: Log Analysis — Reporting for Portfolio Demo](Project_001199/README.md) |
 | 001200 | [Windows Server 2025: Log Analysis — Usability Improvement for Portfolio Demo](Project_001200/README.md) |
+| 001201 | [Windows Server 2025: Backup Verification — Baseline Setup for School Lab](Project_001201/README.md) |
+| 001202 | [Windows Server 2025: Backup Verification — Automation for School Lab](Project_001202/README.md) |
+| 001203 | [Windows Server 2025: Backup Verification — Recovery for School Lab](Project_001203/README.md) |
+| 001204 | [Windows Server 2025: Backup Verification — Reporting for School Lab](Project_001204/README.md) |
+| 001205 | [Windows Server 2025: Backup Verification — Usability Improvement for School Lab](Project_001205/README.md) |
+| 001206 | [Windows Server 2025: Backup Verification — Baseline Setup for Small Business](Project_001206/README.md) |
+| 001207 | [Windows Server 2025: Backup Verification — Automation for Small Business](Project_001207/README.md) |
+| 001208 | [Windows Server 2025: Backup Verification — Recovery for Small Business](Project_001208/README.md) |
+| 001209 | [Windows Server 2025: Backup Verification — Reporting for Small Business](Project_001209/README.md) |
+| 001210 | [Windows Server 2025: Backup Verification — Usability Improvement for Small Business](Project_001210/README.md) |
+| 001211 | [Windows Server 2025: Backup Verification — Baseline Setup for Home Development](Project_001211/README.md) |
+| 001212 | [Windows Server 2025: Backup Verification — Automation for Home Development](Project_001212/README.md) |
+| 001213 | [Windows Server 2025: Backup Verification — Recovery for Home Development](Project_001213/README.md) |
+| 001214 | [Windows Server 2025: Backup Verification — Reporting for Home Development](Project_001214/README.md) |
+| 001215 | [Windows Server 2025: Backup Verification — Usability Improvement for Home Development](Project_001215/README.md) |
+| 001216 | [Windows Server 2025: Backup Verification — Baseline Setup for Public Dataset](Project_001216/README.md) |
+| 001217 | [Windows Server 2025: Backup Verification — Automation for Public Dataset](Project_001217/README.md) |
+| 001218 | [Windows Server 2025: Backup Verification — Recovery for Public Dataset](Project_001218/README.md) |
+| 001219 | [Windows Server 2025: Backup Verification — Reporting for Public Dataset](Project_001219/README.md) |
+| 001220 | [Windows Server 2025: Backup Verification — Usability Improvement for Public Dataset](Project_001220/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
