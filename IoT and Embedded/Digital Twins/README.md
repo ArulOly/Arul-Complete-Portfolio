@@ -1,0 +1,112 @@
+# Digital Twins
+
+Guide-based projects with source code, synthetic data, run instructions, and observed checks.
+
+**Documented** 100 of 2,000
+
+## Projects
+
+| ID | Project |
+| --- | --- |
+| 064001 | [Build A Searchable Catalog — School Library](Project_064001/README.md) |
+| 064002 | [Build A Searchable Catalog — Community Garden](Project_064002/README.md) |
+| 064003 | [Build A Searchable Catalog — Public Transport Timetable](Project_064003/README.md) |
+| 064004 | [Build A Searchable Catalog — Museum Exhibit](Project_064004/README.md) |
+| 064005 | [Build A Searchable Catalog — Local Weather Archive](Project_064005/README.md) |
+| 064006 | [Build A Searchable Catalog — Student Club](Project_064006/README.md) |
+| 064007 | [Build A Searchable Catalog — Sports Tournament](Project_064007/README.md) |
+| 064008 | [Build A Searchable Catalog — Recycling Program](Project_064008/README.md) |
+| 064009 | [Build A Searchable Catalog — City Tree Inventory](Project_064009/README.md) |
+| 064010 | [Build A Searchable Catalog — Classroom Attendance](Project_064010/README.md) |
+| 064011 | [Build A Searchable Catalog — Volunteer Roster](Project_064011/README.md) |
+| 064012 | [Build A Searchable Catalog — Small Bookstore](Project_064012/README.md) |
+| 064013 | [Build A Searchable Catalog — Campus Cafeteria](Project_064013/README.md) |
+| 064014 | [Build A Searchable Catalog — Science Fair](Project_064014/README.md) |
+| 064015 | [Build A Searchable Catalog — Animal Shelter](Project_064015/README.md) |
+| 064016 | [Build A Searchable Catalog — Local History Archive](Project_064016/README.md) |
+| 064017 | [Build A Searchable Catalog — Neighborhood Events](Project_064017/README.md) |
+| 064018 | [Build A Searchable Catalog — Bike Share Station](Project_064018/README.md) |
+| 064019 | [Build A Searchable Catalog — School Timetable](Project_064019/README.md) |
+| 064020 | [Build A Searchable Catalog — Art Gallery](Project_064020/README.md) |
+| 064021 | [Build A Searchable Catalog — Community Health Education](Project_064021/README.md) |
+| 064022 | [Build A Searchable Catalog — Food Donation Inventory](Project_064022/README.md) |
+| 064023 | [Build A Searchable Catalog — Language Learning Group](Project_064023/README.md) |
+| 064024 | [Build A Searchable Catalog — Public Park Maintenance](Project_064024/README.md) |
+| 064025 | [Build A Searchable Catalog — Energy Usage Sample](Project_064025/README.md) |
+| 064026 | [Build A Searchable Catalog — Water Consumption Sample](Project_064026/README.md) |
+| 064027 | [Build A Searchable Catalog — School Equipment Checkout](Project_064027/README.md) |
+| 064028 | [Build A Searchable Catalog — Charity Fundraiser](Project_064028/README.md) |
+| 064029 | [Build A Searchable Catalog — Music Practice Log](Project_064029/README.md) |
+| 064030 | [Build A Searchable Catalog — Reading Challenge](Project_064030/README.md) |
+| 064031 | [Build A Searchable Catalog — Online Course Catalog](Project_064031/README.md) |
+| 064032 | [Build A Searchable Catalog — Farmers Market](Project_064032/README.md) |
+| 064033 | [Build A Searchable Catalog — Accessible Travel Guide](Project_064033/README.md) |
+| 064034 | [Build A Searchable Catalog — Wildlife Observation](Project_064034/README.md) |
+| 064035 | [Build A Searchable Catalog — Campus Room Booking](Project_064035/README.md) |
+| 064036 | [Build A Searchable Catalog — Photography Collection](Project_064036/README.md) |
+| 064037 | [Build A Searchable Catalog — Study Planner](Project_064037/README.md) |
+| 064038 | [Build A Searchable Catalog — Plant Nursery](Project_064038/README.md) |
+| 064039 | [Build A Searchable Catalog — Makerspace Equipment](Project_064039/README.md) |
+| 064040 | [Build A Searchable Catalog — Heritage Trail](Project_064040/README.md) |
+| 064041 | [Build A Searchable Catalog — Community Workshop](Project_064041/README.md) |
+| 064042 | [Build A Searchable Catalog — Movie Review Collection](Project_064042/README.md) |
+| 064043 | [Build A Searchable Catalog — Digital Recipe Book](Project_064043/README.md) |
+| 064044 | [Build A Searchable Catalog — School Newsletter](Project_064044/README.md) |
+| 064045 | [Build A Searchable Catalog — Science Experiment Log](Project_064045/README.md) |
+| 064046 | [Build A Searchable Catalog — Fictional Retail Store](Project_064046/README.md) |
+| 064047 | [Build A Searchable Catalog — Board Game Collection](Project_064047/README.md) |
+| 064048 | [Build A Searchable Catalog — Conference Schedule](Project_064048/README.md) |
+| 064049 | [Build A Searchable Catalog — Public Datasets Catalog](Project_064049/README.md) |
+| 064050 | [Build A Searchable Catalog — Personal Knowledge Base](Project_064050/README.md) |
+| 064051 | [Create A Validation Pipeline — School Library](Project_064051/README.md) |
+| 064052 | [Create A Validation Pipeline — Community Garden](Project_064052/README.md) |
+| 064053 | [Create A Validation Pipeline — Public Transport Timetable](Project_064053/README.md) |
+| 064054 | [Create A Validation Pipeline — Museum Exhibit](Project_064054/README.md) |
+| 064055 | [Create A Validation Pipeline — Local Weather Archive](Project_064055/README.md) |
+| 064056 | [Create A Validation Pipeline — Student Club](Project_064056/README.md) |
+| 064057 | [Create A Validation Pipeline — Sports Tournament](Project_064057/README.md) |
+| 064058 | [Create A Validation Pipeline — Recycling Program](Project_064058/README.md) |
+| 064059 | [Create A Validation Pipeline — City Tree Inventory](Project_064059/README.md) |
+| 064060 | [Create A Validation Pipeline — Classroom Attendance](Project_064060/README.md) |
+| 064061 | [Create A Validation Pipeline — Volunteer Roster](Project_064061/README.md) |
+| 064062 | [Create A Validation Pipeline — Small Bookstore](Project_064062/README.md) |
+| 064063 | [Create A Validation Pipeline — Campus Cafeteria](Project_064063/README.md) |
+| 064064 | [Create A Validation Pipeline — Science Fair](Project_064064/README.md) |
+| 064065 | [Create A Validation Pipeline — Animal Shelter](Project_064065/README.md) |
+| 064066 | [Create A Validation Pipeline — Local History Archive](Project_064066/README.md) |
+| 064067 | [Create A Validation Pipeline — Neighborhood Events](Project_064067/README.md) |
+| 064068 | [Create A Validation Pipeline — Bike Share Station](Project_064068/README.md) |
+| 064069 | [Create A Validation Pipeline — School Timetable](Project_064069/README.md) |
+| 064070 | [Create A Validation Pipeline — Art Gallery](Project_064070/README.md) |
+| 064071 | [Create A Validation Pipeline — Community Health Education](Project_064071/README.md) |
+| 064072 | [Create A Validation Pipeline — Food Donation Inventory](Project_064072/README.md) |
+| 064073 | [Create A Validation Pipeline — Language Learning Group](Project_064073/README.md) |
+| 064074 | [Create A Validation Pipeline — Public Park Maintenance](Project_064074/README.md) |
+| 064075 | [Create A Validation Pipeline — Energy Usage Sample](Project_064075/README.md) |
+| 064076 | [Create A Validation Pipeline — Water Consumption Sample](Project_064076/README.md) |
+| 064077 | [Create A Validation Pipeline — School Equipment Checkout](Project_064077/README.md) |
+| 064078 | [Create A Validation Pipeline — Charity Fundraiser](Project_064078/README.md) |
+| 064079 | [Create A Validation Pipeline — Music Practice Log](Project_064079/README.md) |
+| 064080 | [Create A Validation Pipeline — Reading Challenge](Project_064080/README.md) |
+| 064081 | [Create A Validation Pipeline — Online Course Catalog](Project_064081/README.md) |
+| 064082 | [Create A Validation Pipeline — Farmers Market](Project_064082/README.md) |
+| 064083 | [Create A Validation Pipeline — Accessible Travel Guide](Project_064083/README.md) |
+| 064084 | [Create A Validation Pipeline — Wildlife Observation](Project_064084/README.md) |
+| 064085 | [Create A Validation Pipeline — Campus Room Booking](Project_064085/README.md) |
+| 064086 | [Create A Validation Pipeline — Photography Collection](Project_064086/README.md) |
+| 064087 | [Create A Validation Pipeline — Study Planner](Project_064087/README.md) |
+| 064088 | [Create A Validation Pipeline — Plant Nursery](Project_064088/README.md) |
+| 064089 | [Create A Validation Pipeline — Makerspace Equipment](Project_064089/README.md) |
+| 064090 | [Create A Validation Pipeline — Heritage Trail](Project_064090/README.md) |
+| 064091 | [Create A Validation Pipeline — Community Workshop](Project_064091/README.md) |
+| 064092 | [Create A Validation Pipeline — Movie Review Collection](Project_064092/README.md) |
+| 064093 | [Create A Validation Pipeline — Digital Recipe Book](Project_064093/README.md) |
+| 064094 | [Create A Validation Pipeline — School Newsletter](Project_064094/README.md) |
+| 064095 | [Create A Validation Pipeline — Science Experiment Log](Project_064095/README.md) |
+| 064096 | [Create A Validation Pipeline — Fictional Retail Store](Project_064096/README.md) |
+| 064097 | [Create A Validation Pipeline — Board Game Collection](Project_064097/README.md) |
+| 064098 | [Create A Validation Pipeline — Conference Schedule](Project_064098/README.md) |
+| 064099 | [Create A Validation Pipeline — Public Datasets Catalog](Project_064099/README.md) |
+| 064100 | [Create A Validation Pipeline — Personal Knowledge Base](Project_064100/README.md) |
+
+[Browse IoT and Embedded](../README.md) · [Portfolio home](../../README.md)
