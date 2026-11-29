@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012978 | [OPNsense: Recovery Test — Recovery for Offline Classroom](Project_012978/README.md) |
 | 012979 | [OPNsense: Recovery Test — Reporting for Offline Classroom](Project_012979/README.md) |
 | 012980 | [OPNsense: Recovery Test — Usability Improvement for Offline Classroom](Project_012980/README.md) |
+| 012981 | [OPNsense: Recovery Test — Baseline Setup for Single-Host Lab](Project_012981/README.md) |
+| 012982 | [OPNsense: Recovery Test — Automation for Single-Host Lab](Project_012982/README.md) |
+| 012983 | [OPNsense: Recovery Test — Recovery for Single-Host Lab](Project_012983/README.md) |
+| 012984 | [OPNsense: Recovery Test — Reporting for Single-Host Lab](Project_012984/README.md) |
+| 012985 | [OPNsense: Recovery Test — Usability Improvement for Single-Host Lab](Project_012985/README.md) |
+| 012986 | [OPNsense: Recovery Test — Baseline Setup for Two-Node Lab](Project_012986/README.md) |
+| 012987 | [OPNsense: Recovery Test — Automation for Two-Node Lab](Project_012987/README.md) |
+| 012988 | [OPNsense: Recovery Test — Recovery for Two-Node Lab](Project_012988/README.md) |
+| 012989 | [OPNsense: Recovery Test — Reporting for Two-Node Lab](Project_012989/README.md) |
+| 012990 | [OPNsense: Recovery Test — Usability Improvement for Two-Node Lab](Project_012990/README.md) |
+| 012991 | [OPNsense: Recovery Test — Baseline Setup for Help Desk](Project_012991/README.md) |
+| 012992 | [OPNsense: Recovery Test — Automation for Help Desk](Project_012992/README.md) |
+| 012993 | [OPNsense: Recovery Test — Recovery for Help Desk](Project_012993/README.md) |
+| 012994 | [OPNsense: Recovery Test — Reporting for Help Desk](Project_012994/README.md) |
+| 012995 | [OPNsense: Recovery Test — Usability Improvement for Help Desk](Project_012995/README.md) |
+| 012996 | [OPNsense: Recovery Test — Baseline Setup for Portfolio Demo](Project_012996/README.md) |
+| 012997 | [OPNsense: Recovery Test — Automation for Portfolio Demo](Project_012997/README.md) |
+| 012998 | [OPNsense: Recovery Test — Recovery for Portfolio Demo](Project_012998/README.md) |
+| 012999 | [OPNsense: Recovery Test — Reporting for Portfolio Demo](Project_012999/README.md) |
+| 013000 | [OPNsense: Recovery Test — Usability Improvement for Portfolio Demo](Project_013000/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
