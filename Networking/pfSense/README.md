@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011798 | [pfSense: Data Validation — Recovery for Portfolio Demo](Project_011798/README.md) |
 | 011799 | [pfSense: Data Validation — Reporting for Portfolio Demo](Project_011799/README.md) |
 | 011800 | [pfSense: Data Validation — Usability Improvement for Portfolio Demo](Project_011800/README.md) |
+| 011801 | [pfSense: Documentation Generation — Baseline Setup for School Lab](Project_011801/README.md) |
+| 011802 | [pfSense: Documentation Generation — Automation for School Lab](Project_011802/README.md) |
+| 011803 | [pfSense: Documentation Generation — Recovery for School Lab](Project_011803/README.md) |
+| 011804 | [pfSense: Documentation Generation — Reporting for School Lab](Project_011804/README.md) |
+| 011805 | [pfSense: Documentation Generation — Usability Improvement for School Lab](Project_011805/README.md) |
+| 011806 | [pfSense: Documentation Generation — Baseline Setup for Small Business](Project_011806/README.md) |
+| 011807 | [pfSense: Documentation Generation — Automation for Small Business](Project_011807/README.md) |
+| 011808 | [pfSense: Documentation Generation — Recovery for Small Business](Project_011808/README.md) |
+| 011809 | [pfSense: Documentation Generation — Reporting for Small Business](Project_011809/README.md) |
+| 011810 | [pfSense: Documentation Generation — Usability Improvement for Small Business](Project_011810/README.md) |
+| 011811 | [pfSense: Documentation Generation — Baseline Setup for Home Development](Project_011811/README.md) |
+| 011812 | [pfSense: Documentation Generation — Automation for Home Development](Project_011812/README.md) |
+| 011813 | [pfSense: Documentation Generation — Recovery for Home Development](Project_011813/README.md) |
+| 011814 | [pfSense: Documentation Generation — Reporting for Home Development](Project_011814/README.md) |
+| 011815 | [pfSense: Documentation Generation — Usability Improvement for Home Development](Project_011815/README.md) |
+| 011816 | [pfSense: Documentation Generation — Baseline Setup for Public Dataset](Project_011816/README.md) |
+| 011817 | [pfSense: Documentation Generation — Automation for Public Dataset](Project_011817/README.md) |
+| 011818 | [pfSense: Documentation Generation — Recovery for Public Dataset](Project_011818/README.md) |
+| 011819 | [pfSense: Documentation Generation — Reporting for Public Dataset](Project_011819/README.md) |
+| 011820 | [pfSense: Documentation Generation — Usability Improvement for Public Dataset](Project_011820/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
