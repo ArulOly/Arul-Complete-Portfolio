@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001818 | [Windows Server 2025: Documentation Generation — Recovery for Public Dataset](Project_001818/README.md) |
 | 001819 | [Windows Server 2025: Documentation Generation — Reporting for Public Dataset](Project_001819/README.md) |
 | 001820 | [Windows Server 2025: Documentation Generation — Usability Improvement for Public Dataset](Project_001820/README.md) |
+| 001821 | [Windows Server 2025: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_001821/README.md) |
+| 001822 | [Windows Server 2025: Documentation Generation — Automation for Branch Office Simulator](Project_001822/README.md) |
+| 001823 | [Windows Server 2025: Documentation Generation — Recovery for Branch Office Simulator](Project_001823/README.md) |
+| 001824 | [Windows Server 2025: Documentation Generation — Reporting for Branch Office Simulator](Project_001824/README.md) |
+| 001825 | [Windows Server 2025: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_001825/README.md) |
+| 001826 | [Windows Server 2025: Documentation Generation — Baseline Setup for Offline Classroom](Project_001826/README.md) |
+| 001827 | [Windows Server 2025: Documentation Generation — Automation for Offline Classroom](Project_001827/README.md) |
+| 001828 | [Windows Server 2025: Documentation Generation — Recovery for Offline Classroom](Project_001828/README.md) |
+| 001829 | [Windows Server 2025: Documentation Generation — Reporting for Offline Classroom](Project_001829/README.md) |
+| 001830 | [Windows Server 2025: Documentation Generation — Usability Improvement for Offline Classroom](Project_001830/README.md) |
+| 001831 | [Windows Server 2025: Documentation Generation — Baseline Setup for Single-Host Lab](Project_001831/README.md) |
+| 001832 | [Windows Server 2025: Documentation Generation — Automation for Single-Host Lab](Project_001832/README.md) |
+| 001833 | [Windows Server 2025: Documentation Generation — Recovery for Single-Host Lab](Project_001833/README.md) |
+| 001834 | [Windows Server 2025: Documentation Generation — Reporting for Single-Host Lab](Project_001834/README.md) |
+| 001835 | [Windows Server 2025: Documentation Generation — Usability Improvement for Single-Host Lab](Project_001835/README.md) |
+| 001836 | [Windows Server 2025: Documentation Generation — Baseline Setup for Two-Node Lab](Project_001836/README.md) |
+| 001837 | [Windows Server 2025: Documentation Generation — Automation for Two-Node Lab](Project_001837/README.md) |
+| 001838 | [Windows Server 2025: Documentation Generation — Recovery for Two-Node Lab](Project_001838/README.md) |
+| 001839 | [Windows Server 2025: Documentation Generation — Reporting for Two-Node Lab](Project_001839/README.md) |
+| 001840 | [Windows Server 2025: Documentation Generation — Usability Improvement for Two-Node Lab](Project_001840/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
