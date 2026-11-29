@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009378 | [VMware: Dashboard — Recovery for Offline Classroom](Project_009378/README.md) |
 | 009379 | [VMware: Dashboard — Reporting for Offline Classroom](Project_009379/README.md) |
 | 009380 | [VMware: Dashboard — Usability Improvement for Offline Classroom](Project_009380/README.md) |
+| 009381 | [VMware: Dashboard — Baseline Setup for Single-Host Lab](Project_009381/README.md) |
+| 009382 | [VMware: Dashboard — Automation for Single-Host Lab](Project_009382/README.md) |
+| 009383 | [VMware: Dashboard — Recovery for Single-Host Lab](Project_009383/README.md) |
+| 009384 | [VMware: Dashboard — Reporting for Single-Host Lab](Project_009384/README.md) |
+| 009385 | [VMware: Dashboard — Usability Improvement for Single-Host Lab](Project_009385/README.md) |
+| 009386 | [VMware: Dashboard — Baseline Setup for Two-Node Lab](Project_009386/README.md) |
+| 009387 | [VMware: Dashboard — Automation for Two-Node Lab](Project_009387/README.md) |
+| 009388 | [VMware: Dashboard — Recovery for Two-Node Lab](Project_009388/README.md) |
+| 009389 | [VMware: Dashboard — Reporting for Two-Node Lab](Project_009389/README.md) |
+| 009390 | [VMware: Dashboard — Usability Improvement for Two-Node Lab](Project_009390/README.md) |
+| 009391 | [VMware: Dashboard — Baseline Setup for Help Desk](Project_009391/README.md) |
+| 009392 | [VMware: Dashboard — Automation for Help Desk](Project_009392/README.md) |
+| 009393 | [VMware: Dashboard — Recovery for Help Desk](Project_009393/README.md) |
+| 009394 | [VMware: Dashboard — Reporting for Help Desk](Project_009394/README.md) |
+| 009395 | [VMware: Dashboard — Usability Improvement for Help Desk](Project_009395/README.md) |
+| 009396 | [VMware: Dashboard — Baseline Setup for Portfolio Demo](Project_009396/README.md) |
+| 009397 | [VMware: Dashboard — Automation for Portfolio Demo](Project_009397/README.md) |
+| 009398 | [VMware: Dashboard — Recovery for Portfolio Demo](Project_009398/README.md) |
+| 009399 | [VMware: Dashboard — Reporting for Portfolio Demo](Project_009399/README.md) |
+| 009400 | [VMware: Dashboard — Usability Improvement for Portfolio Demo](Project_009400/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
