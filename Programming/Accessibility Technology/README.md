@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,500 of 2,000
+**Documented** 1,600 of 2,000
 
 ## Projects
 
@@ -1508,5 +1508,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 069498 | [Create A Data Lineage Map — Conference Schedule](Project_069498/README.md) |
 | 069499 | [Create A Data Lineage Map — Public Datasets Catalog](Project_069499/README.md) |
 | 069500 | [Create A Data Lineage Map — Personal Knowledge Base](Project_069500/README.md) |
+| 069501 | [Build A Resource Usage Estimator — School Library](Project_069501/README.md) |
+| 069502 | [Build A Resource Usage Estimator — Community Garden](Project_069502/README.md) |
+| 069503 | [Build A Resource Usage Estimator — Public Transport Timetable](Project_069503/README.md) |
+| 069504 | [Build A Resource Usage Estimator — Museum Exhibit](Project_069504/README.md) |
+| 069505 | [Build A Resource Usage Estimator — Local Weather Archive](Project_069505/README.md) |
+| 069506 | [Build A Resource Usage Estimator — Student Club](Project_069506/README.md) |
+| 069507 | [Build A Resource Usage Estimator — Sports Tournament](Project_069507/README.md) |
+| 069508 | [Build A Resource Usage Estimator — Recycling Program](Project_069508/README.md) |
+| 069509 | [Build A Resource Usage Estimator — City Tree Inventory](Project_069509/README.md) |
+| 069510 | [Build A Resource Usage Estimator — Classroom Attendance](Project_069510/README.md) |
+| 069511 | [Build A Resource Usage Estimator — Volunteer Roster](Project_069511/README.md) |
+| 069512 | [Build A Resource Usage Estimator — Small Bookstore](Project_069512/README.md) |
+| 069513 | [Build A Resource Usage Estimator — Campus Cafeteria](Project_069513/README.md) |
+| 069514 | [Build A Resource Usage Estimator — Science Fair](Project_069514/README.md) |
+| 069515 | [Build A Resource Usage Estimator — Animal Shelter](Project_069515/README.md) |
+| 069516 | [Build A Resource Usage Estimator — Local History Archive](Project_069516/README.md) |
+| 069517 | [Build A Resource Usage Estimator — Neighborhood Events](Project_069517/README.md) |
+| 069518 | [Build A Resource Usage Estimator — Bike Share Station](Project_069518/README.md) |
+| 069519 | [Build A Resource Usage Estimator — School Timetable](Project_069519/README.md) |
+| 069520 | [Build A Resource Usage Estimator — Art Gallery](Project_069520/README.md) |
+| 069521 | [Build A Resource Usage Estimator — Community Health Education](Project_069521/README.md) |
+| 069522 | [Build A Resource Usage Estimator — Food Donation Inventory](Project_069522/README.md) |
+| 069523 | [Build A Resource Usage Estimator — Language Learning Group](Project_069523/README.md) |
+| 069524 | [Build A Resource Usage Estimator — Public Park Maintenance](Project_069524/README.md) |
+| 069525 | [Build A Resource Usage Estimator — Energy Usage Sample](Project_069525/README.md) |
+| 069526 | [Build A Resource Usage Estimator — Water Consumption Sample](Project_069526/README.md) |
+| 069527 | [Build A Resource Usage Estimator — School Equipment Checkout](Project_069527/README.md) |
+| 069528 | [Build A Resource Usage Estimator — Charity Fundraiser](Project_069528/README.md) |
+| 069529 | [Build A Resource Usage Estimator — Music Practice Log](Project_069529/README.md) |
+| 069530 | [Build A Resource Usage Estimator — Reading Challenge](Project_069530/README.md) |
+| 069531 | [Build A Resource Usage Estimator — Online Course Catalog](Project_069531/README.md) |
+| 069532 | [Build A Resource Usage Estimator — Farmers Market](Project_069532/README.md) |
+| 069533 | [Build A Resource Usage Estimator — Accessible Travel Guide](Project_069533/README.md) |
+| 069534 | [Build A Resource Usage Estimator — Wildlife Observation](Project_069534/README.md) |
+| 069535 | [Build A Resource Usage Estimator — Campus Room Booking](Project_069535/README.md) |
+| 069536 | [Build A Resource Usage Estimator — Photography Collection](Project_069536/README.md) |
+| 069537 | [Build A Resource Usage Estimator — Study Planner](Project_069537/README.md) |
+| 069538 | [Build A Resource Usage Estimator — Plant Nursery](Project_069538/README.md) |
+| 069539 | [Build A Resource Usage Estimator — Makerspace Equipment](Project_069539/README.md) |
+| 069540 | [Build A Resource Usage Estimator — Heritage Trail](Project_069540/README.md) |
+| 069541 | [Build A Resource Usage Estimator — Community Workshop](Project_069541/README.md) |
+| 069542 | [Build A Resource Usage Estimator — Movie Review Collection](Project_069542/README.md) |
+| 069543 | [Build A Resource Usage Estimator — Digital Recipe Book](Project_069543/README.md) |
+| 069544 | [Build A Resource Usage Estimator — School Newsletter](Project_069544/README.md) |
+| 069545 | [Build A Resource Usage Estimator — Science Experiment Log](Project_069545/README.md) |
+| 069546 | [Build A Resource Usage Estimator — Fictional Retail Store](Project_069546/README.md) |
+| 069547 | [Build A Resource Usage Estimator — Board Game Collection](Project_069547/README.md) |
+| 069548 | [Build A Resource Usage Estimator — Conference Schedule](Project_069548/README.md) |
+| 069549 | [Build A Resource Usage Estimator — Public Datasets Catalog](Project_069549/README.md) |
+| 069550 | [Build A Resource Usage Estimator — Personal Knowledge Base](Project_069550/README.md) |
+| 069551 | [Implement A Local Api Client — School Library](Project_069551/README.md) |
+| 069552 | [Implement A Local Api Client — Community Garden](Project_069552/README.md) |
+| 069553 | [Implement A Local Api Client — Public Transport Timetable](Project_069553/README.md) |
+| 069554 | [Implement A Local Api Client — Museum Exhibit](Project_069554/README.md) |
+| 069555 | [Implement A Local Api Client — Local Weather Archive](Project_069555/README.md) |
+| 069556 | [Implement A Local Api Client — Student Club](Project_069556/README.md) |
+| 069557 | [Implement A Local Api Client — Sports Tournament](Project_069557/README.md) |
+| 069558 | [Implement A Local Api Client — Recycling Program](Project_069558/README.md) |
+| 069559 | [Implement A Local Api Client — City Tree Inventory](Project_069559/README.md) |
+| 069560 | [Implement A Local Api Client — Classroom Attendance](Project_069560/README.md) |
+| 069561 | [Implement A Local Api Client — Volunteer Roster](Project_069561/README.md) |
+| 069562 | [Implement A Local Api Client — Small Bookstore](Project_069562/README.md) |
+| 069563 | [Implement A Local Api Client — Campus Cafeteria](Project_069563/README.md) |
+| 069564 | [Implement A Local Api Client — Science Fair](Project_069564/README.md) |
+| 069565 | [Implement A Local Api Client — Animal Shelter](Project_069565/README.md) |
+| 069566 | [Implement A Local Api Client — Local History Archive](Project_069566/README.md) |
+| 069567 | [Implement A Local Api Client — Neighborhood Events](Project_069567/README.md) |
+| 069568 | [Implement A Local Api Client — Bike Share Station](Project_069568/README.md) |
+| 069569 | [Implement A Local Api Client — School Timetable](Project_069569/README.md) |
+| 069570 | [Implement A Local Api Client — Art Gallery](Project_069570/README.md) |
+| 069571 | [Implement A Local Api Client — Community Health Education](Project_069571/README.md) |
+| 069572 | [Implement A Local Api Client — Food Donation Inventory](Project_069572/README.md) |
+| 069573 | [Implement A Local Api Client — Language Learning Group](Project_069573/README.md) |
+| 069574 | [Implement A Local Api Client — Public Park Maintenance](Project_069574/README.md) |
+| 069575 | [Implement A Local Api Client — Energy Usage Sample](Project_069575/README.md) |
+| 069576 | [Implement A Local Api Client — Water Consumption Sample](Project_069576/README.md) |
+| 069577 | [Implement A Local Api Client — School Equipment Checkout](Project_069577/README.md) |
+| 069578 | [Implement A Local Api Client — Charity Fundraiser](Project_069578/README.md) |
+| 069579 | [Implement A Local Api Client — Music Practice Log](Project_069579/README.md) |
+| 069580 | [Implement A Local Api Client — Reading Challenge](Project_069580/README.md) |
+| 069581 | [Implement A Local Api Client — Online Course Catalog](Project_069581/README.md) |
+| 069582 | [Implement A Local Api Client — Farmers Market](Project_069582/README.md) |
+| 069583 | [Implement A Local Api Client — Accessible Travel Guide](Project_069583/README.md) |
+| 069584 | [Implement A Local Api Client — Wildlife Observation](Project_069584/README.md) |
+| 069585 | [Implement A Local Api Client — Campus Room Booking](Project_069585/README.md) |
+| 069586 | [Implement A Local Api Client — Photography Collection](Project_069586/README.md) |
+| 069587 | [Implement A Local Api Client — Study Planner](Project_069587/README.md) |
+| 069588 | [Implement A Local Api Client — Plant Nursery](Project_069588/README.md) |
+| 069589 | [Implement A Local Api Client — Makerspace Equipment](Project_069589/README.md) |
+| 069590 | [Implement A Local Api Client — Heritage Trail](Project_069590/README.md) |
+| 069591 | [Implement A Local Api Client — Community Workshop](Project_069591/README.md) |
+| 069592 | [Implement A Local Api Client — Movie Review Collection](Project_069592/README.md) |
+| 069593 | [Implement A Local Api Client — Digital Recipe Book](Project_069593/README.md) |
+| 069594 | [Implement A Local Api Client — School Newsletter](Project_069594/README.md) |
+| 069595 | [Implement A Local Api Client — Science Experiment Log](Project_069595/README.md) |
+| 069596 | [Implement A Local Api Client — Fictional Retail Store](Project_069596/README.md) |
+| 069597 | [Implement A Local Api Client — Board Game Collection](Project_069597/README.md) |
+| 069598 | [Implement A Local Api Client — Conference Schedule](Project_069598/README.md) |
+| 069599 | [Implement A Local Api Client — Public Datasets Catalog](Project_069599/README.md) |
+| 069600 | [Implement A Local Api Client — Personal Knowledge Base](Project_069600/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
