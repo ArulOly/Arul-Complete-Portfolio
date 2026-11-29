@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006538 | [Cisco Packet Tracer: Access Review — Recovery for Two-Node Lab](Project_006538/README.md) |
 | 006539 | [Cisco Packet Tracer: Access Review — Reporting for Two-Node Lab](Project_006539/README.md) |
 | 006540 | [Cisco Packet Tracer: Access Review — Usability Improvement for Two-Node Lab](Project_006540/README.md) |
+| 006541 | [Cisco Packet Tracer: Access Review — Baseline Setup for Help Desk](Project_006541/README.md) |
+| 006542 | [Cisco Packet Tracer: Access Review — Automation for Help Desk](Project_006542/README.md) |
+| 006543 | [Cisco Packet Tracer: Access Review — Recovery for Help Desk](Project_006543/README.md) |
+| 006544 | [Cisco Packet Tracer: Access Review — Reporting for Help Desk](Project_006544/README.md) |
+| 006545 | [Cisco Packet Tracer: Access Review — Usability Improvement for Help Desk](Project_006545/README.md) |
+| 006546 | [Cisco Packet Tracer: Access Review — Baseline Setup for Portfolio Demo](Project_006546/README.md) |
+| 006547 | [Cisco Packet Tracer: Access Review — Automation for Portfolio Demo](Project_006547/README.md) |
+| 006548 | [Cisco Packet Tracer: Access Review — Recovery for Portfolio Demo](Project_006548/README.md) |
+| 006549 | [Cisco Packet Tracer: Access Review — Reporting for Portfolio Demo](Project_006549/README.md) |
+| 006550 | [Cisco Packet Tracer: Access Review — Usability Improvement for Portfolio Demo](Project_006550/README.md) |
+| 006551 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for School Lab](Project_006551/README.md) |
+| 006552 | [Cisco Packet Tracer: Performance Baseline — Automation for School Lab](Project_006552/README.md) |
+| 006553 | [Cisco Packet Tracer: Performance Baseline — Recovery for School Lab](Project_006553/README.md) |
+| 006554 | [Cisco Packet Tracer: Performance Baseline — Reporting for School Lab](Project_006554/README.md) |
+| 006555 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for School Lab](Project_006555/README.md) |
+| 006556 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Small Business](Project_006556/README.md) |
+| 006557 | [Cisco Packet Tracer: Performance Baseline — Automation for Small Business](Project_006557/README.md) |
+| 006558 | [Cisco Packet Tracer: Performance Baseline — Recovery for Small Business](Project_006558/README.md) |
+| 006559 | [Cisco Packet Tracer: Performance Baseline — Reporting for Small Business](Project_006559/README.md) |
+| 006560 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Small Business](Project_006560/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
