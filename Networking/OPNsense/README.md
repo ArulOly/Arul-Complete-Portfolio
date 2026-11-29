@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012298 | [OPNsense: Data Import — Recovery for Portfolio Demo](Project_012298/README.md) |
 | 012299 | [OPNsense: Data Import — Reporting for Portfolio Demo](Project_012299/README.md) |
 | 012300 | [OPNsense: Data Import — Usability Improvement for Portfolio Demo](Project_012300/README.md) |
+| 012301 | [OPNsense: Data Export — Baseline Setup for School Lab](Project_012301/README.md) |
+| 012302 | [OPNsense: Data Export — Automation for School Lab](Project_012302/README.md) |
+| 012303 | [OPNsense: Data Export — Recovery for School Lab](Project_012303/README.md) |
+| 012304 | [OPNsense: Data Export — Reporting for School Lab](Project_012304/README.md) |
+| 012305 | [OPNsense: Data Export — Usability Improvement for School Lab](Project_012305/README.md) |
+| 012306 | [OPNsense: Data Export — Baseline Setup for Small Business](Project_012306/README.md) |
+| 012307 | [OPNsense: Data Export — Automation for Small Business](Project_012307/README.md) |
+| 012308 | [OPNsense: Data Export — Recovery for Small Business](Project_012308/README.md) |
+| 012309 | [OPNsense: Data Export — Reporting for Small Business](Project_012309/README.md) |
+| 012310 | [OPNsense: Data Export — Usability Improvement for Small Business](Project_012310/README.md) |
+| 012311 | [OPNsense: Data Export — Baseline Setup for Home Development](Project_012311/README.md) |
+| 012312 | [OPNsense: Data Export — Automation for Home Development](Project_012312/README.md) |
+| 012313 | [OPNsense: Data Export — Recovery for Home Development](Project_012313/README.md) |
+| 012314 | [OPNsense: Data Export — Reporting for Home Development](Project_012314/README.md) |
+| 012315 | [OPNsense: Data Export — Usability Improvement for Home Development](Project_012315/README.md) |
+| 012316 | [OPNsense: Data Export — Baseline Setup for Public Dataset](Project_012316/README.md) |
+| 012317 | [OPNsense: Data Export — Automation for Public Dataset](Project_012317/README.md) |
+| 012318 | [OPNsense: Data Export — Recovery for Public Dataset](Project_012318/README.md) |
+| 012319 | [OPNsense: Data Export — Reporting for Public Dataset](Project_012319/README.md) |
+| 012320 | [OPNsense: Data Export — Usability Improvement for Public Dataset](Project_012320/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
