@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012058 | [OPNsense: Monitoring — Recovery for Small Business](Project_012058/README.md) |
 | 012059 | [OPNsense: Monitoring — Reporting for Small Business](Project_012059/README.md) |
 | 012060 | [OPNsense: Monitoring — Usability Improvement for Small Business](Project_012060/README.md) |
+| 012061 | [OPNsense: Monitoring — Baseline Setup for Home Development](Project_012061/README.md) |
+| 012062 | [OPNsense: Monitoring — Automation for Home Development](Project_012062/README.md) |
+| 012063 | [OPNsense: Monitoring — Recovery for Home Development](Project_012063/README.md) |
+| 012064 | [OPNsense: Monitoring — Reporting for Home Development](Project_012064/README.md) |
+| 012065 | [OPNsense: Monitoring — Usability Improvement for Home Development](Project_012065/README.md) |
+| 012066 | [OPNsense: Monitoring — Baseline Setup for Public Dataset](Project_012066/README.md) |
+| 012067 | [OPNsense: Monitoring — Automation for Public Dataset](Project_012067/README.md) |
+| 012068 | [OPNsense: Monitoring — Recovery for Public Dataset](Project_012068/README.md) |
+| 012069 | [OPNsense: Monitoring — Reporting for Public Dataset](Project_012069/README.md) |
+| 012070 | [OPNsense: Monitoring — Usability Improvement for Public Dataset](Project_012070/README.md) |
+| 012071 | [OPNsense: Monitoring — Baseline Setup for Branch Office Simulator](Project_012071/README.md) |
+| 012072 | [OPNsense: Monitoring — Automation for Branch Office Simulator](Project_012072/README.md) |
+| 012073 | [OPNsense: Monitoring — Recovery for Branch Office Simulator](Project_012073/README.md) |
+| 012074 | [OPNsense: Monitoring — Reporting for Branch Office Simulator](Project_012074/README.md) |
+| 012075 | [OPNsense: Monitoring — Usability Improvement for Branch Office Simulator](Project_012075/README.md) |
+| 012076 | [OPNsense: Monitoring — Baseline Setup for Offline Classroom](Project_012076/README.md) |
+| 012077 | [OPNsense: Monitoring — Automation for Offline Classroom](Project_012077/README.md) |
+| 012078 | [OPNsense: Monitoring — Recovery for Offline Classroom](Project_012078/README.md) |
+| 012079 | [OPNsense: Monitoring — Reporting for Offline Classroom](Project_012079/README.md) |
+| 012080 | [OPNsense: Monitoring — Usability Improvement for Offline Classroom](Project_012080/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
