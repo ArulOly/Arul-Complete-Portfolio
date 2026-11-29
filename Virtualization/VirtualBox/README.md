@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008078 | [VirtualBox: Monitoring — Recovery for Offline Classroom](Project_008078/README.md) |
 | 008079 | [VirtualBox: Monitoring — Reporting for Offline Classroom](Project_008079/README.md) |
 | 008080 | [VirtualBox: Monitoring — Usability Improvement for Offline Classroom](Project_008080/README.md) |
+| 008081 | [VirtualBox: Monitoring — Baseline Setup for Single-Host Lab](Project_008081/README.md) |
+| 008082 | [VirtualBox: Monitoring — Automation for Single-Host Lab](Project_008082/README.md) |
+| 008083 | [VirtualBox: Monitoring — Recovery for Single-Host Lab](Project_008083/README.md) |
+| 008084 | [VirtualBox: Monitoring — Reporting for Single-Host Lab](Project_008084/README.md) |
+| 008085 | [VirtualBox: Monitoring — Usability Improvement for Single-Host Lab](Project_008085/README.md) |
+| 008086 | [VirtualBox: Monitoring — Baseline Setup for Two-Node Lab](Project_008086/README.md) |
+| 008087 | [VirtualBox: Monitoring — Automation for Two-Node Lab](Project_008087/README.md) |
+| 008088 | [VirtualBox: Monitoring — Recovery for Two-Node Lab](Project_008088/README.md) |
+| 008089 | [VirtualBox: Monitoring — Reporting for Two-Node Lab](Project_008089/README.md) |
+| 008090 | [VirtualBox: Monitoring — Usability Improvement for Two-Node Lab](Project_008090/README.md) |
+| 008091 | [VirtualBox: Monitoring — Baseline Setup for Help Desk](Project_008091/README.md) |
+| 008092 | [VirtualBox: Monitoring — Automation for Help Desk](Project_008092/README.md) |
+| 008093 | [VirtualBox: Monitoring — Recovery for Help Desk](Project_008093/README.md) |
+| 008094 | [VirtualBox: Monitoring — Reporting for Help Desk](Project_008094/README.md) |
+| 008095 | [VirtualBox: Monitoring — Usability Improvement for Help Desk](Project_008095/README.md) |
+| 008096 | [VirtualBox: Monitoring — Baseline Setup for Portfolio Demo](Project_008096/README.md) |
+| 008097 | [VirtualBox: Monitoring — Automation for Portfolio Demo](Project_008097/README.md) |
+| 008098 | [VirtualBox: Monitoring — Recovery for Portfolio Demo](Project_008098/README.md) |
+| 008099 | [VirtualBox: Monitoring — Reporting for Portfolio Demo](Project_008099/README.md) |
+| 008100 | [VirtualBox: Monitoring — Usability Improvement for Portfolio Demo](Project_008100/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
