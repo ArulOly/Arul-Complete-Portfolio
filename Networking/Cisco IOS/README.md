@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007538 | [Cisco IOS: Access Review — Recovery for Two-Node Lab](Project_007538/README.md) |
 | 007539 | [Cisco IOS: Access Review — Reporting for Two-Node Lab](Project_007539/README.md) |
 | 007540 | [Cisco IOS: Access Review — Usability Improvement for Two-Node Lab](Project_007540/README.md) |
+| 007541 | [Cisco IOS: Access Review — Baseline Setup for Help Desk](Project_007541/README.md) |
+| 007542 | [Cisco IOS: Access Review — Automation for Help Desk](Project_007542/README.md) |
+| 007543 | [Cisco IOS: Access Review — Recovery for Help Desk](Project_007543/README.md) |
+| 007544 | [Cisco IOS: Access Review — Reporting for Help Desk](Project_007544/README.md) |
+| 007545 | [Cisco IOS: Access Review — Usability Improvement for Help Desk](Project_007545/README.md) |
+| 007546 | [Cisco IOS: Access Review — Baseline Setup for Portfolio Demo](Project_007546/README.md) |
+| 007547 | [Cisco IOS: Access Review — Automation for Portfolio Demo](Project_007547/README.md) |
+| 007548 | [Cisco IOS: Access Review — Recovery for Portfolio Demo](Project_007548/README.md) |
+| 007549 | [Cisco IOS: Access Review — Reporting for Portfolio Demo](Project_007549/README.md) |
+| 007550 | [Cisco IOS: Access Review — Usability Improvement for Portfolio Demo](Project_007550/README.md) |
+| 007551 | [Cisco IOS: Performance Baseline — Baseline Setup for School Lab](Project_007551/README.md) |
+| 007552 | [Cisco IOS: Performance Baseline — Automation for School Lab](Project_007552/README.md) |
+| 007553 | [Cisco IOS: Performance Baseline — Recovery for School Lab](Project_007553/README.md) |
+| 007554 | [Cisco IOS: Performance Baseline — Reporting for School Lab](Project_007554/README.md) |
+| 007555 | [Cisco IOS: Performance Baseline — Usability Improvement for School Lab](Project_007555/README.md) |
+| 007556 | [Cisco IOS: Performance Baseline — Baseline Setup for Small Business](Project_007556/README.md) |
+| 007557 | [Cisco IOS: Performance Baseline — Automation for Small Business](Project_007557/README.md) |
+| 007558 | [Cisco IOS: Performance Baseline — Recovery for Small Business](Project_007558/README.md) |
+| 007559 | [Cisco IOS: Performance Baseline — Reporting for Small Business](Project_007559/README.md) |
+| 007560 | [Cisco IOS: Performance Baseline — Usability Improvement for Small Business](Project_007560/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
