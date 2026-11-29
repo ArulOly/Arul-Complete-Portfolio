@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009358 | [VMware: Dashboard — Recovery for Small Business](Project_009358/README.md) |
 | 009359 | [VMware: Dashboard — Reporting for Small Business](Project_009359/README.md) |
 | 009360 | [VMware: Dashboard — Usability Improvement for Small Business](Project_009360/README.md) |
+| 009361 | [VMware: Dashboard — Baseline Setup for Home Development](Project_009361/README.md) |
+| 009362 | [VMware: Dashboard — Automation for Home Development](Project_009362/README.md) |
+| 009363 | [VMware: Dashboard — Recovery for Home Development](Project_009363/README.md) |
+| 009364 | [VMware: Dashboard — Reporting for Home Development](Project_009364/README.md) |
+| 009365 | [VMware: Dashboard — Usability Improvement for Home Development](Project_009365/README.md) |
+| 009366 | [VMware: Dashboard — Baseline Setup for Public Dataset](Project_009366/README.md) |
+| 009367 | [VMware: Dashboard — Automation for Public Dataset](Project_009367/README.md) |
+| 009368 | [VMware: Dashboard — Recovery for Public Dataset](Project_009368/README.md) |
+| 009369 | [VMware: Dashboard — Reporting for Public Dataset](Project_009369/README.md) |
+| 009370 | [VMware: Dashboard — Usability Improvement for Public Dataset](Project_009370/README.md) |
+| 009371 | [VMware: Dashboard — Baseline Setup for Branch Office Simulator](Project_009371/README.md) |
+| 009372 | [VMware: Dashboard — Automation for Branch Office Simulator](Project_009372/README.md) |
+| 009373 | [VMware: Dashboard — Recovery for Branch Office Simulator](Project_009373/README.md) |
+| 009374 | [VMware: Dashboard — Reporting for Branch Office Simulator](Project_009374/README.md) |
+| 009375 | [VMware: Dashboard — Usability Improvement for Branch Office Simulator](Project_009375/README.md) |
+| 009376 | [VMware: Dashboard — Baseline Setup for Offline Classroom](Project_009376/README.md) |
+| 009377 | [VMware: Dashboard — Automation for Offline Classroom](Project_009377/README.md) |
+| 009378 | [VMware: Dashboard — Recovery for Offline Classroom](Project_009378/README.md) |
+| 009379 | [VMware: Dashboard — Reporting for Offline Classroom](Project_009379/README.md) |
+| 009380 | [VMware: Dashboard — Usability Improvement for Offline Classroom](Project_009380/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
