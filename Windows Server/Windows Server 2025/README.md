@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001678 | [Windows Server 2025: Configuration Comparison — Recovery for Offline Classroom](Project_001678/README.md) |
 | 001679 | [Windows Server 2025: Configuration Comparison — Reporting for Offline Classroom](Project_001679/README.md) |
 | 001680 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Offline Classroom](Project_001680/README.md) |
+| 001681 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_001681/README.md) |
+| 001682 | [Windows Server 2025: Configuration Comparison — Automation for Single-Host Lab](Project_001682/README.md) |
+| 001683 | [Windows Server 2025: Configuration Comparison — Recovery for Single-Host Lab](Project_001683/README.md) |
+| 001684 | [Windows Server 2025: Configuration Comparison — Reporting for Single-Host Lab](Project_001684/README.md) |
+| 001685 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_001685/README.md) |
+| 001686 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_001686/README.md) |
+| 001687 | [Windows Server 2025: Configuration Comparison — Automation for Two-Node Lab](Project_001687/README.md) |
+| 001688 | [Windows Server 2025: Configuration Comparison — Recovery for Two-Node Lab](Project_001688/README.md) |
+| 001689 | [Windows Server 2025: Configuration Comparison — Reporting for Two-Node Lab](Project_001689/README.md) |
+| 001690 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_001690/README.md) |
+| 001691 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Help Desk](Project_001691/README.md) |
+| 001692 | [Windows Server 2025: Configuration Comparison — Automation for Help Desk](Project_001692/README.md) |
+| 001693 | [Windows Server 2025: Configuration Comparison — Recovery for Help Desk](Project_001693/README.md) |
+| 001694 | [Windows Server 2025: Configuration Comparison — Reporting for Help Desk](Project_001694/README.md) |
+| 001695 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Help Desk](Project_001695/README.md) |
+| 001696 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_001696/README.md) |
+| 001697 | [Windows Server 2025: Configuration Comparison — Automation for Portfolio Demo](Project_001697/README.md) |
+| 001698 | [Windows Server 2025: Configuration Comparison — Recovery for Portfolio Demo](Project_001698/README.md) |
+| 001699 | [Windows Server 2025: Configuration Comparison — Reporting for Portfolio Demo](Project_001699/README.md) |
+| 001700 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_001700/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
