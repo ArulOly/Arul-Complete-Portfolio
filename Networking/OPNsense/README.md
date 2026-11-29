@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012318 | [OPNsense: Data Export — Recovery for Public Dataset](Project_012318/README.md) |
 | 012319 | [OPNsense: Data Export — Reporting for Public Dataset](Project_012319/README.md) |
 | 012320 | [OPNsense: Data Export — Usability Improvement for Public Dataset](Project_012320/README.md) |
+| 012321 | [OPNsense: Data Export — Baseline Setup for Branch Office Simulator](Project_012321/README.md) |
+| 012322 | [OPNsense: Data Export — Automation for Branch Office Simulator](Project_012322/README.md) |
+| 012323 | [OPNsense: Data Export — Recovery for Branch Office Simulator](Project_012323/README.md) |
+| 012324 | [OPNsense: Data Export — Reporting for Branch Office Simulator](Project_012324/README.md) |
+| 012325 | [OPNsense: Data Export — Usability Improvement for Branch Office Simulator](Project_012325/README.md) |
+| 012326 | [OPNsense: Data Export — Baseline Setup for Offline Classroom](Project_012326/README.md) |
+| 012327 | [OPNsense: Data Export — Automation for Offline Classroom](Project_012327/README.md) |
+| 012328 | [OPNsense: Data Export — Recovery for Offline Classroom](Project_012328/README.md) |
+| 012329 | [OPNsense: Data Export — Reporting for Offline Classroom](Project_012329/README.md) |
+| 012330 | [OPNsense: Data Export — Usability Improvement for Offline Classroom](Project_012330/README.md) |
+| 012331 | [OPNsense: Data Export — Baseline Setup for Single-Host Lab](Project_012331/README.md) |
+| 012332 | [OPNsense: Data Export — Automation for Single-Host Lab](Project_012332/README.md) |
+| 012333 | [OPNsense: Data Export — Recovery for Single-Host Lab](Project_012333/README.md) |
+| 012334 | [OPNsense: Data Export — Reporting for Single-Host Lab](Project_012334/README.md) |
+| 012335 | [OPNsense: Data Export — Usability Improvement for Single-Host Lab](Project_012335/README.md) |
+| 012336 | [OPNsense: Data Export — Baseline Setup for Two-Node Lab](Project_012336/README.md) |
+| 012337 | [OPNsense: Data Export — Automation for Two-Node Lab](Project_012337/README.md) |
+| 012338 | [OPNsense: Data Export — Recovery for Two-Node Lab](Project_012338/README.md) |
+| 012339 | [OPNsense: Data Export — Reporting for Two-Node Lab](Project_012339/README.md) |
+| 012340 | [OPNsense: Data Export — Usability Improvement for Two-Node Lab](Project_012340/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
