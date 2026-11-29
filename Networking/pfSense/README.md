@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011078 | [pfSense: Monitoring — Recovery for Offline Classroom](Project_011078/README.md) |
 | 011079 | [pfSense: Monitoring — Reporting for Offline Classroom](Project_011079/README.md) |
 | 011080 | [pfSense: Monitoring — Usability Improvement for Offline Classroom](Project_011080/README.md) |
+| 011081 | [pfSense: Monitoring — Baseline Setup for Single-Host Lab](Project_011081/README.md) |
+| 011082 | [pfSense: Monitoring — Automation for Single-Host Lab](Project_011082/README.md) |
+| 011083 | [pfSense: Monitoring — Recovery for Single-Host Lab](Project_011083/README.md) |
+| 011084 | [pfSense: Monitoring — Reporting for Single-Host Lab](Project_011084/README.md) |
+| 011085 | [pfSense: Monitoring — Usability Improvement for Single-Host Lab](Project_011085/README.md) |
+| 011086 | [pfSense: Monitoring — Baseline Setup for Two-Node Lab](Project_011086/README.md) |
+| 011087 | [pfSense: Monitoring — Automation for Two-Node Lab](Project_011087/README.md) |
+| 011088 | [pfSense: Monitoring — Recovery for Two-Node Lab](Project_011088/README.md) |
+| 011089 | [pfSense: Monitoring — Reporting for Two-Node Lab](Project_011089/README.md) |
+| 011090 | [pfSense: Monitoring — Usability Improvement for Two-Node Lab](Project_011090/README.md) |
+| 011091 | [pfSense: Monitoring — Baseline Setup for Help Desk](Project_011091/README.md) |
+| 011092 | [pfSense: Monitoring — Automation for Help Desk](Project_011092/README.md) |
+| 011093 | [pfSense: Monitoring — Recovery for Help Desk](Project_011093/README.md) |
+| 011094 | [pfSense: Monitoring — Reporting for Help Desk](Project_011094/README.md) |
+| 011095 | [pfSense: Monitoring — Usability Improvement for Help Desk](Project_011095/README.md) |
+| 011096 | [pfSense: Monitoring — Baseline Setup for Portfolio Demo](Project_011096/README.md) |
+| 011097 | [pfSense: Monitoring — Automation for Portfolio Demo](Project_011097/README.md) |
+| 011098 | [pfSense: Monitoring — Recovery for Portfolio Demo](Project_011098/README.md) |
+| 011099 | [pfSense: Monitoring — Reporting for Portfolio Demo](Project_011099/README.md) |
+| 011100 | [pfSense: Monitoring — Usability Improvement for Portfolio Demo](Project_011100/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
