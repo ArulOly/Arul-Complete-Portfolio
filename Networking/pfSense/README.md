@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011138 | [pfSense: Audit — Recovery for Two-Node Lab](Project_011138/README.md) |
 | 011139 | [pfSense: Audit — Reporting for Two-Node Lab](Project_011139/README.md) |
 | 011140 | [pfSense: Audit — Usability Improvement for Two-Node Lab](Project_011140/README.md) |
+| 011141 | [pfSense: Audit — Baseline Setup for Help Desk](Project_011141/README.md) |
+| 011142 | [pfSense: Audit — Automation for Help Desk](Project_011142/README.md) |
+| 011143 | [pfSense: Audit — Recovery for Help Desk](Project_011143/README.md) |
+| 011144 | [pfSense: Audit — Reporting for Help Desk](Project_011144/README.md) |
+| 011145 | [pfSense: Audit — Usability Improvement for Help Desk](Project_011145/README.md) |
+| 011146 | [pfSense: Audit — Baseline Setup for Portfolio Demo](Project_011146/README.md) |
+| 011147 | [pfSense: Audit — Automation for Portfolio Demo](Project_011147/README.md) |
+| 011148 | [pfSense: Audit — Recovery for Portfolio Demo](Project_011148/README.md) |
+| 011149 | [pfSense: Audit — Reporting for Portfolio Demo](Project_011149/README.md) |
+| 011150 | [pfSense: Audit — Usability Improvement for Portfolio Demo](Project_011150/README.md) |
+| 011151 | [pfSense: Log Analysis — Baseline Setup for School Lab](Project_011151/README.md) |
+| 011152 | [pfSense: Log Analysis — Automation for School Lab](Project_011152/README.md) |
+| 011153 | [pfSense: Log Analysis — Recovery for School Lab](Project_011153/README.md) |
+| 011154 | [pfSense: Log Analysis — Reporting for School Lab](Project_011154/README.md) |
+| 011155 | [pfSense: Log Analysis — Usability Improvement for School Lab](Project_011155/README.md) |
+| 011156 | [pfSense: Log Analysis — Baseline Setup for Small Business](Project_011156/README.md) |
+| 011157 | [pfSense: Log Analysis — Automation for Small Business](Project_011157/README.md) |
+| 011158 | [pfSense: Log Analysis — Recovery for Small Business](Project_011158/README.md) |
+| 011159 | [pfSense: Log Analysis — Reporting for Small Business](Project_011159/README.md) |
+| 011160 | [pfSense: Log Analysis — Usability Improvement for Small Business](Project_011160/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
