@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008778 | [VirtualBox: Data Validation — Recovery for Offline Classroom](Project_008778/README.md) |
 | 008779 | [VirtualBox: Data Validation — Reporting for Offline Classroom](Project_008779/README.md) |
 | 008780 | [VirtualBox: Data Validation — Usability Improvement for Offline Classroom](Project_008780/README.md) |
+| 008781 | [VirtualBox: Data Validation — Baseline Setup for Single-Host Lab](Project_008781/README.md) |
+| 008782 | [VirtualBox: Data Validation — Automation for Single-Host Lab](Project_008782/README.md) |
+| 008783 | [VirtualBox: Data Validation — Recovery for Single-Host Lab](Project_008783/README.md) |
+| 008784 | [VirtualBox: Data Validation — Reporting for Single-Host Lab](Project_008784/README.md) |
+| 008785 | [VirtualBox: Data Validation — Usability Improvement for Single-Host Lab](Project_008785/README.md) |
+| 008786 | [VirtualBox: Data Validation — Baseline Setup for Two-Node Lab](Project_008786/README.md) |
+| 008787 | [VirtualBox: Data Validation — Automation for Two-Node Lab](Project_008787/README.md) |
+| 008788 | [VirtualBox: Data Validation — Recovery for Two-Node Lab](Project_008788/README.md) |
+| 008789 | [VirtualBox: Data Validation — Reporting for Two-Node Lab](Project_008789/README.md) |
+| 008790 | [VirtualBox: Data Validation — Usability Improvement for Two-Node Lab](Project_008790/README.md) |
+| 008791 | [VirtualBox: Data Validation — Baseline Setup for Help Desk](Project_008791/README.md) |
+| 008792 | [VirtualBox: Data Validation — Automation for Help Desk](Project_008792/README.md) |
+| 008793 | [VirtualBox: Data Validation — Recovery for Help Desk](Project_008793/README.md) |
+| 008794 | [VirtualBox: Data Validation — Reporting for Help Desk](Project_008794/README.md) |
+| 008795 | [VirtualBox: Data Validation — Usability Improvement for Help Desk](Project_008795/README.md) |
+| 008796 | [VirtualBox: Data Validation — Baseline Setup for Portfolio Demo](Project_008796/README.md) |
+| 008797 | [VirtualBox: Data Validation — Automation for Portfolio Demo](Project_008797/README.md) |
+| 008798 | [VirtualBox: Data Validation — Recovery for Portfolio Demo](Project_008798/README.md) |
+| 008799 | [VirtualBox: Data Validation — Reporting for Portfolio Demo](Project_008799/README.md) |
+| 008800 | [VirtualBox: Data Validation — Usability Improvement for Portfolio Demo](Project_008800/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
