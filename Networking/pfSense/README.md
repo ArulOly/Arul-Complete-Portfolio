@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011238 | [pfSense: Backup Verification — Recovery for Two-Node Lab](Project_011238/README.md) |
 | 011239 | [pfSense: Backup Verification — Reporting for Two-Node Lab](Project_011239/README.md) |
 | 011240 | [pfSense: Backup Verification — Usability Improvement for Two-Node Lab](Project_011240/README.md) |
+| 011241 | [pfSense: Backup Verification — Baseline Setup for Help Desk](Project_011241/README.md) |
+| 011242 | [pfSense: Backup Verification — Automation for Help Desk](Project_011242/README.md) |
+| 011243 | [pfSense: Backup Verification — Recovery for Help Desk](Project_011243/README.md) |
+| 011244 | [pfSense: Backup Verification — Reporting for Help Desk](Project_011244/README.md) |
+| 011245 | [pfSense: Backup Verification — Usability Improvement for Help Desk](Project_011245/README.md) |
+| 011246 | [pfSense: Backup Verification — Baseline Setup for Portfolio Demo](Project_011246/README.md) |
+| 011247 | [pfSense: Backup Verification — Automation for Portfolio Demo](Project_011247/README.md) |
+| 011248 | [pfSense: Backup Verification — Recovery for Portfolio Demo](Project_011248/README.md) |
+| 011249 | [pfSense: Backup Verification — Reporting for Portfolio Demo](Project_011249/README.md) |
+| 011250 | [pfSense: Backup Verification — Usability Improvement for Portfolio Demo](Project_011250/README.md) |
+| 011251 | [pfSense: Data Import — Baseline Setup for School Lab](Project_011251/README.md) |
+| 011252 | [pfSense: Data Import — Automation for School Lab](Project_011252/README.md) |
+| 011253 | [pfSense: Data Import — Recovery for School Lab](Project_011253/README.md) |
+| 011254 | [pfSense: Data Import — Reporting for School Lab](Project_011254/README.md) |
+| 011255 | [pfSense: Data Import — Usability Improvement for School Lab](Project_011255/README.md) |
+| 011256 | [pfSense: Data Import — Baseline Setup for Small Business](Project_011256/README.md) |
+| 011257 | [pfSense: Data Import — Automation for Small Business](Project_011257/README.md) |
+| 011258 | [pfSense: Data Import — Recovery for Small Business](Project_011258/README.md) |
+| 011259 | [pfSense: Data Import — Reporting for Small Business](Project_011259/README.md) |
+| 011260 | [pfSense: Data Import — Usability Improvement for Small Business](Project_011260/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
