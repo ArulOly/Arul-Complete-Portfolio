@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010698 | [Proxmox: Configuration Comparison — Recovery for Portfolio Demo](Project_010698/README.md) |
 | 010699 | [Proxmox: Configuration Comparison — Reporting for Portfolio Demo](Project_010699/README.md) |
 | 010700 | [Proxmox: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_010700/README.md) |
+| 010701 | [Proxmox: Error Handling — Baseline Setup for School Lab](Project_010701/README.md) |
+| 010702 | [Proxmox: Error Handling — Automation for School Lab](Project_010702/README.md) |
+| 010703 | [Proxmox: Error Handling — Recovery for School Lab](Project_010703/README.md) |
+| 010704 | [Proxmox: Error Handling — Reporting for School Lab](Project_010704/README.md) |
+| 010705 | [Proxmox: Error Handling — Usability Improvement for School Lab](Project_010705/README.md) |
+| 010706 | [Proxmox: Error Handling — Baseline Setup for Small Business](Project_010706/README.md) |
+| 010707 | [Proxmox: Error Handling — Automation for Small Business](Project_010707/README.md) |
+| 010708 | [Proxmox: Error Handling — Recovery for Small Business](Project_010708/README.md) |
+| 010709 | [Proxmox: Error Handling — Reporting for Small Business](Project_010709/README.md) |
+| 010710 | [Proxmox: Error Handling — Usability Improvement for Small Business](Project_010710/README.md) |
+| 010711 | [Proxmox: Error Handling — Baseline Setup for Home Development](Project_010711/README.md) |
+| 010712 | [Proxmox: Error Handling — Automation for Home Development](Project_010712/README.md) |
+| 010713 | [Proxmox: Error Handling — Recovery for Home Development](Project_010713/README.md) |
+| 010714 | [Proxmox: Error Handling — Reporting for Home Development](Project_010714/README.md) |
+| 010715 | [Proxmox: Error Handling — Usability Improvement for Home Development](Project_010715/README.md) |
+| 010716 | [Proxmox: Error Handling — Baseline Setup for Public Dataset](Project_010716/README.md) |
+| 010717 | [Proxmox: Error Handling — Automation for Public Dataset](Project_010717/README.md) |
+| 010718 | [Proxmox: Error Handling — Recovery for Public Dataset](Project_010718/README.md) |
+| 010719 | [Proxmox: Error Handling — Reporting for Public Dataset](Project_010719/README.md) |
+| 010720 | [Proxmox: Error Handling — Usability Improvement for Public Dataset](Project_010720/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
