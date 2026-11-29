@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 600 of 2,000
+**Documented** 800 of 2,000
 
 ## Projects
 
@@ -608,5 +608,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 078598 | [Implement An Import-Export Utility — Conference Schedule](Project_078598/README.md) |
 | 078599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_078599/README.md) |
 | 078600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_078600/README.md) |
+| 078601 | [Build A Metadata Index — School Library](Project_078601/README.md) |
+| 078602 | [Build A Metadata Index — Community Garden](Project_078602/README.md) |
+| 078603 | [Build A Metadata Index — Public Transport Timetable](Project_078603/README.md) |
+| 078604 | [Build A Metadata Index — Museum Exhibit](Project_078604/README.md) |
+| 078605 | [Build A Metadata Index — Local Weather Archive](Project_078605/README.md) |
+| 078606 | [Build A Metadata Index — Student Club](Project_078606/README.md) |
+| 078607 | [Build A Metadata Index — Sports Tournament](Project_078607/README.md) |
+| 078608 | [Build A Metadata Index — Recycling Program](Project_078608/README.md) |
+| 078609 | [Build A Metadata Index — City Tree Inventory](Project_078609/README.md) |
+| 078610 | [Build A Metadata Index — Classroom Attendance](Project_078610/README.md) |
+| 078611 | [Build A Metadata Index — Volunteer Roster](Project_078611/README.md) |
+| 078612 | [Build A Metadata Index — Small Bookstore](Project_078612/README.md) |
+| 078613 | [Build A Metadata Index — Campus Cafeteria](Project_078613/README.md) |
+| 078614 | [Build A Metadata Index — Science Fair](Project_078614/README.md) |
+| 078615 | [Build A Metadata Index — Animal Shelter](Project_078615/README.md) |
+| 078616 | [Build A Metadata Index — Local History Archive](Project_078616/README.md) |
+| 078617 | [Build A Metadata Index — Neighborhood Events](Project_078617/README.md) |
+| 078618 | [Build A Metadata Index — Bike Share Station](Project_078618/README.md) |
+| 078619 | [Build A Metadata Index — School Timetable](Project_078619/README.md) |
+| 078620 | [Build A Metadata Index — Art Gallery](Project_078620/README.md) |
+| 078621 | [Build A Metadata Index — Community Health Education](Project_078621/README.md) |
+| 078622 | [Build A Metadata Index — Food Donation Inventory](Project_078622/README.md) |
+| 078623 | [Build A Metadata Index — Language Learning Group](Project_078623/README.md) |
+| 078624 | [Build A Metadata Index — Public Park Maintenance](Project_078624/README.md) |
+| 078625 | [Build A Metadata Index — Energy Usage Sample](Project_078625/README.md) |
+| 078626 | [Build A Metadata Index — Water Consumption Sample](Project_078626/README.md) |
+| 078627 | [Build A Metadata Index — School Equipment Checkout](Project_078627/README.md) |
+| 078628 | [Build A Metadata Index — Charity Fundraiser](Project_078628/README.md) |
+| 078629 | [Build A Metadata Index — Music Practice Log](Project_078629/README.md) |
+| 078630 | [Build A Metadata Index — Reading Challenge](Project_078630/README.md) |
+| 078631 | [Build A Metadata Index — Online Course Catalog](Project_078631/README.md) |
+| 078632 | [Build A Metadata Index — Farmers Market](Project_078632/README.md) |
+| 078633 | [Build A Metadata Index — Accessible Travel Guide](Project_078633/README.md) |
+| 078634 | [Build A Metadata Index — Wildlife Observation](Project_078634/README.md) |
+| 078635 | [Build A Metadata Index — Campus Room Booking](Project_078635/README.md) |
+| 078636 | [Build A Metadata Index — Photography Collection](Project_078636/README.md) |
+| 078637 | [Build A Metadata Index — Study Planner](Project_078637/README.md) |
+| 078638 | [Build A Metadata Index — Plant Nursery](Project_078638/README.md) |
+| 078639 | [Build A Metadata Index — Makerspace Equipment](Project_078639/README.md) |
+| 078640 | [Build A Metadata Index — Heritage Trail](Project_078640/README.md) |
+| 078641 | [Build A Metadata Index — Community Workshop](Project_078641/README.md) |
+| 078642 | [Build A Metadata Index — Movie Review Collection](Project_078642/README.md) |
+| 078643 | [Build A Metadata Index — Digital Recipe Book](Project_078643/README.md) |
+| 078644 | [Build A Metadata Index — School Newsletter](Project_078644/README.md) |
+| 078645 | [Build A Metadata Index — Science Experiment Log](Project_078645/README.md) |
+| 078646 | [Build A Metadata Index — Fictional Retail Store](Project_078646/README.md) |
+| 078647 | [Build A Metadata Index — Board Game Collection](Project_078647/README.md) |
+| 078648 | [Build A Metadata Index — Conference Schedule](Project_078648/README.md) |
+| 078649 | [Build A Metadata Index — Public Datasets Catalog](Project_078649/README.md) |
+| 078650 | [Build A Metadata Index — Personal Knowledge Base](Project_078650/README.md) |
+| 078651 | [Create A Batch-Processing Workflow — School Library](Project_078651/README.md) |
+| 078652 | [Create A Batch-Processing Workflow — Community Garden](Project_078652/README.md) |
+| 078653 | [Create A Batch-Processing Workflow — Public Transport Timetable](Project_078653/README.md) |
+| 078654 | [Create A Batch-Processing Workflow — Museum Exhibit](Project_078654/README.md) |
+| 078655 | [Create A Batch-Processing Workflow — Local Weather Archive](Project_078655/README.md) |
+| 078656 | [Create A Batch-Processing Workflow — Student Club](Project_078656/README.md) |
+| 078657 | [Create A Batch-Processing Workflow — Sports Tournament](Project_078657/README.md) |
+| 078658 | [Create A Batch-Processing Workflow — Recycling Program](Project_078658/README.md) |
+| 078659 | [Create A Batch-Processing Workflow — City Tree Inventory](Project_078659/README.md) |
+| 078660 | [Create A Batch-Processing Workflow — Classroom Attendance](Project_078660/README.md) |
+| 078661 | [Create A Batch-Processing Workflow — Volunteer Roster](Project_078661/README.md) |
+| 078662 | [Create A Batch-Processing Workflow — Small Bookstore](Project_078662/README.md) |
+| 078663 | [Create A Batch-Processing Workflow — Campus Cafeteria](Project_078663/README.md) |
+| 078664 | [Create A Batch-Processing Workflow — Science Fair](Project_078664/README.md) |
+| 078665 | [Create A Batch-Processing Workflow — Animal Shelter](Project_078665/README.md) |
+| 078666 | [Create A Batch-Processing Workflow — Local History Archive](Project_078666/README.md) |
+| 078667 | [Create A Batch-Processing Workflow — Neighborhood Events](Project_078667/README.md) |
+| 078668 | [Create A Batch-Processing Workflow — Bike Share Station](Project_078668/README.md) |
+| 078669 | [Create A Batch-Processing Workflow — School Timetable](Project_078669/README.md) |
+| 078670 | [Create A Batch-Processing Workflow — Art Gallery](Project_078670/README.md) |
+| 078671 | [Create A Batch-Processing Workflow — Community Health Education](Project_078671/README.md) |
+| 078672 | [Create A Batch-Processing Workflow — Food Donation Inventory](Project_078672/README.md) |
+| 078673 | [Create A Batch-Processing Workflow — Language Learning Group](Project_078673/README.md) |
+| 078674 | [Create A Batch-Processing Workflow — Public Park Maintenance](Project_078674/README.md) |
+| 078675 | [Create A Batch-Processing Workflow — Energy Usage Sample](Project_078675/README.md) |
+| 078676 | [Create A Batch-Processing Workflow — Water Consumption Sample](Project_078676/README.md) |
+| 078677 | [Create A Batch-Processing Workflow — School Equipment Checkout](Project_078677/README.md) |
+| 078678 | [Create A Batch-Processing Workflow — Charity Fundraiser](Project_078678/README.md) |
+| 078679 | [Create A Batch-Processing Workflow — Music Practice Log](Project_078679/README.md) |
+| 078680 | [Create A Batch-Processing Workflow — Reading Challenge](Project_078680/README.md) |
+| 078681 | [Create A Batch-Processing Workflow — Online Course Catalog](Project_078681/README.md) |
+| 078682 | [Create A Batch-Processing Workflow — Farmers Market](Project_078682/README.md) |
+| 078683 | [Create A Batch-Processing Workflow — Accessible Travel Guide](Project_078683/README.md) |
+| 078684 | [Create A Batch-Processing Workflow — Wildlife Observation](Project_078684/README.md) |
+| 078685 | [Create A Batch-Processing Workflow — Campus Room Booking](Project_078685/README.md) |
+| 078686 | [Create A Batch-Processing Workflow — Photography Collection](Project_078686/README.md) |
+| 078687 | [Create A Batch-Processing Workflow — Study Planner](Project_078687/README.md) |
+| 078688 | [Create A Batch-Processing Workflow — Plant Nursery](Project_078688/README.md) |
+| 078689 | [Create A Batch-Processing Workflow — Makerspace Equipment](Project_078689/README.md) |
+| 078690 | [Create A Batch-Processing Workflow — Heritage Trail](Project_078690/README.md) |
+| 078691 | [Create A Batch-Processing Workflow — Community Workshop](Project_078691/README.md) |
+| 078692 | [Create A Batch-Processing Workflow — Movie Review Collection](Project_078692/README.md) |
+| 078693 | [Create A Batch-Processing Workflow — Digital Recipe Book](Project_078693/README.md) |
+| 078694 | [Create A Batch-Processing Workflow — School Newsletter](Project_078694/README.md) |
+| 078695 | [Create A Batch-Processing Workflow — Science Experiment Log](Project_078695/README.md) |
+| 078696 | [Create A Batch-Processing Workflow — Fictional Retail Store](Project_078696/README.md) |
+| 078697 | [Create A Batch-Processing Workflow — Board Game Collection](Project_078697/README.md) |
+| 078698 | [Create A Batch-Processing Workflow — Conference Schedule](Project_078698/README.md) |
+| 078699 | [Create A Batch-Processing Workflow — Public Datasets Catalog](Project_078699/README.md) |
+| 078700 | [Create A Batch-Processing Workflow — Personal Knowledge Base](Project_078700/README.md) |
+| 078701 | [Design A Feedback Collection Tool — School Library](Project_078701/README.md) |
+| 078702 | [Design A Feedback Collection Tool — Community Garden](Project_078702/README.md) |
+| 078703 | [Design A Feedback Collection Tool — Public Transport Timetable](Project_078703/README.md) |
+| 078704 | [Design A Feedback Collection Tool — Museum Exhibit](Project_078704/README.md) |
+| 078705 | [Design A Feedback Collection Tool — Local Weather Archive](Project_078705/README.md) |
+| 078706 | [Design A Feedback Collection Tool — Student Club](Project_078706/README.md) |
+| 078707 | [Design A Feedback Collection Tool — Sports Tournament](Project_078707/README.md) |
+| 078708 | [Design A Feedback Collection Tool — Recycling Program](Project_078708/README.md) |
+| 078709 | [Design A Feedback Collection Tool — City Tree Inventory](Project_078709/README.md) |
+| 078710 | [Design A Feedback Collection Tool — Classroom Attendance](Project_078710/README.md) |
+| 078711 | [Design A Feedback Collection Tool — Volunteer Roster](Project_078711/README.md) |
+| 078712 | [Design A Feedback Collection Tool — Small Bookstore](Project_078712/README.md) |
+| 078713 | [Design A Feedback Collection Tool — Campus Cafeteria](Project_078713/README.md) |
+| 078714 | [Design A Feedback Collection Tool — Science Fair](Project_078714/README.md) |
+| 078715 | [Design A Feedback Collection Tool — Animal Shelter](Project_078715/README.md) |
+| 078716 | [Design A Feedback Collection Tool — Local History Archive](Project_078716/README.md) |
+| 078717 | [Design A Feedback Collection Tool — Neighborhood Events](Project_078717/README.md) |
+| 078718 | [Design A Feedback Collection Tool — Bike Share Station](Project_078718/README.md) |
+| 078719 | [Design A Feedback Collection Tool — School Timetable](Project_078719/README.md) |
+| 078720 | [Design A Feedback Collection Tool — Art Gallery](Project_078720/README.md) |
+| 078721 | [Design A Feedback Collection Tool — Community Health Education](Project_078721/README.md) |
+| 078722 | [Design A Feedback Collection Tool — Food Donation Inventory](Project_078722/README.md) |
+| 078723 | [Design A Feedback Collection Tool — Language Learning Group](Project_078723/README.md) |
+| 078724 | [Design A Feedback Collection Tool — Public Park Maintenance](Project_078724/README.md) |
+| 078725 | [Design A Feedback Collection Tool — Energy Usage Sample](Project_078725/README.md) |
+| 078726 | [Design A Feedback Collection Tool — Water Consumption Sample](Project_078726/README.md) |
+| 078727 | [Design A Feedback Collection Tool — School Equipment Checkout](Project_078727/README.md) |
+| 078728 | [Design A Feedback Collection Tool — Charity Fundraiser](Project_078728/README.md) |
+| 078729 | [Design A Feedback Collection Tool — Music Practice Log](Project_078729/README.md) |
+| 078730 | [Design A Feedback Collection Tool — Reading Challenge](Project_078730/README.md) |
+| 078731 | [Design A Feedback Collection Tool — Online Course Catalog](Project_078731/README.md) |
+| 078732 | [Design A Feedback Collection Tool — Farmers Market](Project_078732/README.md) |
+| 078733 | [Design A Feedback Collection Tool — Accessible Travel Guide](Project_078733/README.md) |
+| 078734 | [Design A Feedback Collection Tool — Wildlife Observation](Project_078734/README.md) |
+| 078735 | [Design A Feedback Collection Tool — Campus Room Booking](Project_078735/README.md) |
+| 078736 | [Design A Feedback Collection Tool — Photography Collection](Project_078736/README.md) |
+| 078737 | [Design A Feedback Collection Tool — Study Planner](Project_078737/README.md) |
+| 078738 | [Design A Feedback Collection Tool — Plant Nursery](Project_078738/README.md) |
+| 078739 | [Design A Feedback Collection Tool — Makerspace Equipment](Project_078739/README.md) |
+| 078740 | [Design A Feedback Collection Tool — Heritage Trail](Project_078740/README.md) |
+| 078741 | [Design A Feedback Collection Tool — Community Workshop](Project_078741/README.md) |
+| 078742 | [Design A Feedback Collection Tool — Movie Review Collection](Project_078742/README.md) |
+| 078743 | [Design A Feedback Collection Tool — Digital Recipe Book](Project_078743/README.md) |
+| 078744 | [Design A Feedback Collection Tool — School Newsletter](Project_078744/README.md) |
+| 078745 | [Design A Feedback Collection Tool — Science Experiment Log](Project_078745/README.md) |
+| 078746 | [Design A Feedback Collection Tool — Fictional Retail Store](Project_078746/README.md) |
+| 078747 | [Design A Feedback Collection Tool — Board Game Collection](Project_078747/README.md) |
+| 078748 | [Design A Feedback Collection Tool — Conference Schedule](Project_078748/README.md) |
+| 078749 | [Design A Feedback Collection Tool — Public Datasets Catalog](Project_078749/README.md) |
+| 078750 | [Design A Feedback Collection Tool — Personal Knowledge Base](Project_078750/README.md) |
+| 078751 | [Build A Synthetic Dataset Generator — School Library](Project_078751/README.md) |
+| 078752 | [Build A Synthetic Dataset Generator — Community Garden](Project_078752/README.md) |
+| 078753 | [Build A Synthetic Dataset Generator — Public Transport Timetable](Project_078753/README.md) |
+| 078754 | [Build A Synthetic Dataset Generator — Museum Exhibit](Project_078754/README.md) |
+| 078755 | [Build A Synthetic Dataset Generator — Local Weather Archive](Project_078755/README.md) |
+| 078756 | [Build A Synthetic Dataset Generator — Student Club](Project_078756/README.md) |
+| 078757 | [Build A Synthetic Dataset Generator — Sports Tournament](Project_078757/README.md) |
+| 078758 | [Build A Synthetic Dataset Generator — Recycling Program](Project_078758/README.md) |
+| 078759 | [Build A Synthetic Dataset Generator — City Tree Inventory](Project_078759/README.md) |
+| 078760 | [Build A Synthetic Dataset Generator — Classroom Attendance](Project_078760/README.md) |
+| 078761 | [Build A Synthetic Dataset Generator — Volunteer Roster](Project_078761/README.md) |
+| 078762 | [Build A Synthetic Dataset Generator — Small Bookstore](Project_078762/README.md) |
+| 078763 | [Build A Synthetic Dataset Generator — Campus Cafeteria](Project_078763/README.md) |
+| 078764 | [Build A Synthetic Dataset Generator — Science Fair](Project_078764/README.md) |
+| 078765 | [Build A Synthetic Dataset Generator — Animal Shelter](Project_078765/README.md) |
+| 078766 | [Build A Synthetic Dataset Generator — Local History Archive](Project_078766/README.md) |
+| 078767 | [Build A Synthetic Dataset Generator — Neighborhood Events](Project_078767/README.md) |
+| 078768 | [Build A Synthetic Dataset Generator — Bike Share Station](Project_078768/README.md) |
+| 078769 | [Build A Synthetic Dataset Generator — School Timetable](Project_078769/README.md) |
+| 078770 | [Build A Synthetic Dataset Generator — Art Gallery](Project_078770/README.md) |
+| 078771 | [Build A Synthetic Dataset Generator — Community Health Education](Project_078771/README.md) |
+| 078772 | [Build A Synthetic Dataset Generator — Food Donation Inventory](Project_078772/README.md) |
+| 078773 | [Build A Synthetic Dataset Generator — Language Learning Group](Project_078773/README.md) |
+| 078774 | [Build A Synthetic Dataset Generator — Public Park Maintenance](Project_078774/README.md) |
+| 078775 | [Build A Synthetic Dataset Generator — Energy Usage Sample](Project_078775/README.md) |
+| 078776 | [Build A Synthetic Dataset Generator — Water Consumption Sample](Project_078776/README.md) |
+| 078777 | [Build A Synthetic Dataset Generator — School Equipment Checkout](Project_078777/README.md) |
+| 078778 | [Build A Synthetic Dataset Generator — Charity Fundraiser](Project_078778/README.md) |
+| 078779 | [Build A Synthetic Dataset Generator — Music Practice Log](Project_078779/README.md) |
+| 078780 | [Build A Synthetic Dataset Generator — Reading Challenge](Project_078780/README.md) |
+| 078781 | [Build A Synthetic Dataset Generator — Online Course Catalog](Project_078781/README.md) |
+| 078782 | [Build A Synthetic Dataset Generator — Farmers Market](Project_078782/README.md) |
+| 078783 | [Build A Synthetic Dataset Generator — Accessible Travel Guide](Project_078783/README.md) |
+| 078784 | [Build A Synthetic Dataset Generator — Wildlife Observation](Project_078784/README.md) |
+| 078785 | [Build A Synthetic Dataset Generator — Campus Room Booking](Project_078785/README.md) |
+| 078786 | [Build A Synthetic Dataset Generator — Photography Collection](Project_078786/README.md) |
+| 078787 | [Build A Synthetic Dataset Generator — Study Planner](Project_078787/README.md) |
+| 078788 | [Build A Synthetic Dataset Generator — Plant Nursery](Project_078788/README.md) |
+| 078789 | [Build A Synthetic Dataset Generator — Makerspace Equipment](Project_078789/README.md) |
+| 078790 | [Build A Synthetic Dataset Generator — Heritage Trail](Project_078790/README.md) |
+| 078791 | [Build A Synthetic Dataset Generator — Community Workshop](Project_078791/README.md) |
+| 078792 | [Build A Synthetic Dataset Generator — Movie Review Collection](Project_078792/README.md) |
+| 078793 | [Build A Synthetic Dataset Generator — Digital Recipe Book](Project_078793/README.md) |
+| 078794 | [Build A Synthetic Dataset Generator — School Newsletter](Project_078794/README.md) |
+| 078795 | [Build A Synthetic Dataset Generator — Science Experiment Log](Project_078795/README.md) |
+| 078796 | [Build A Synthetic Dataset Generator — Fictional Retail Store](Project_078796/README.md) |
+| 078797 | [Build A Synthetic Dataset Generator — Board Game Collection](Project_078797/README.md) |
+| 078798 | [Build A Synthetic Dataset Generator — Conference Schedule](Project_078798/README.md) |
+| 078799 | [Build A Synthetic Dataset Generator — Public Datasets Catalog](Project_078799/README.md) |
+| 078800 | [Build A Synthetic Dataset Generator — Personal Knowledge Base](Project_078800/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
