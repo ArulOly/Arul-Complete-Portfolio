@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000958 | [Windows 11: Recovery Test — Recovery for Small Business](Project_000958/README.md) |
 | 000959 | [Windows 11: Recovery Test — Reporting for Small Business](Project_000959/README.md) |
 | 000960 | [Windows 11: Recovery Test — Usability Improvement for Small Business](Project_000960/README.md) |
+| 000961 | [Windows 11: Recovery Test — Baseline Setup for Home Development](Project_000961/README.md) |
+| 000962 | [Windows 11: Recovery Test — Automation for Home Development](Project_000962/README.md) |
+| 000963 | [Windows 11: Recovery Test — Recovery for Home Development](Project_000963/README.md) |
+| 000964 | [Windows 11: Recovery Test — Reporting for Home Development](Project_000964/README.md) |
+| 000965 | [Windows 11: Recovery Test — Usability Improvement for Home Development](Project_000965/README.md) |
+| 000966 | [Windows 11: Recovery Test — Baseline Setup for Public Dataset](Project_000966/README.md) |
+| 000967 | [Windows 11: Recovery Test — Automation for Public Dataset](Project_000967/README.md) |
+| 000968 | [Windows 11: Recovery Test — Recovery for Public Dataset](Project_000968/README.md) |
+| 000969 | [Windows 11: Recovery Test — Reporting for Public Dataset](Project_000969/README.md) |
+| 000970 | [Windows 11: Recovery Test — Usability Improvement for Public Dataset](Project_000970/README.md) |
+| 000971 | [Windows 11: Recovery Test — Baseline Setup for Branch Office Simulator](Project_000971/README.md) |
+| 000972 | [Windows 11: Recovery Test — Automation for Branch Office Simulator](Project_000972/README.md) |
+| 000973 | [Windows 11: Recovery Test — Recovery for Branch Office Simulator](Project_000973/README.md) |
+| 000974 | [Windows 11: Recovery Test — Reporting for Branch Office Simulator](Project_000974/README.md) |
+| 000975 | [Windows 11: Recovery Test — Usability Improvement for Branch Office Simulator](Project_000975/README.md) |
+| 000976 | [Windows 11: Recovery Test — Baseline Setup for Offline Classroom](Project_000976/README.md) |
+| 000977 | [Windows 11: Recovery Test — Automation for Offline Classroom](Project_000977/README.md) |
+| 000978 | [Windows 11: Recovery Test — Recovery for Offline Classroom](Project_000978/README.md) |
+| 000979 | [Windows 11: Recovery Test — Reporting for Offline Classroom](Project_000979/README.md) |
+| 000980 | [Windows 11: Recovery Test — Usability Improvement for Offline Classroom](Project_000980/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
