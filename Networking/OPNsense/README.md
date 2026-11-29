@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012178 | [OPNsense: Log Analysis — Recovery for Offline Classroom](Project_012178/README.md) |
 | 012179 | [OPNsense: Log Analysis — Reporting for Offline Classroom](Project_012179/README.md) |
 | 012180 | [OPNsense: Log Analysis — Usability Improvement for Offline Classroom](Project_012180/README.md) |
+| 012181 | [OPNsense: Log Analysis — Baseline Setup for Single-Host Lab](Project_012181/README.md) |
+| 012182 | [OPNsense: Log Analysis — Automation for Single-Host Lab](Project_012182/README.md) |
+| 012183 | [OPNsense: Log Analysis — Recovery for Single-Host Lab](Project_012183/README.md) |
+| 012184 | [OPNsense: Log Analysis — Reporting for Single-Host Lab](Project_012184/README.md) |
+| 012185 | [OPNsense: Log Analysis — Usability Improvement for Single-Host Lab](Project_012185/README.md) |
+| 012186 | [OPNsense: Log Analysis — Baseline Setup for Two-Node Lab](Project_012186/README.md) |
+| 012187 | [OPNsense: Log Analysis — Automation for Two-Node Lab](Project_012187/README.md) |
+| 012188 | [OPNsense: Log Analysis — Recovery for Two-Node Lab](Project_012188/README.md) |
+| 012189 | [OPNsense: Log Analysis — Reporting for Two-Node Lab](Project_012189/README.md) |
+| 012190 | [OPNsense: Log Analysis — Usability Improvement for Two-Node Lab](Project_012190/README.md) |
+| 012191 | [OPNsense: Log Analysis — Baseline Setup for Help Desk](Project_012191/README.md) |
+| 012192 | [OPNsense: Log Analysis — Automation for Help Desk](Project_012192/README.md) |
+| 012193 | [OPNsense: Log Analysis — Recovery for Help Desk](Project_012193/README.md) |
+| 012194 | [OPNsense: Log Analysis — Reporting for Help Desk](Project_012194/README.md) |
+| 012195 | [OPNsense: Log Analysis — Usability Improvement for Help Desk](Project_012195/README.md) |
+| 012196 | [OPNsense: Log Analysis — Baseline Setup for Portfolio Demo](Project_012196/README.md) |
+| 012197 | [OPNsense: Log Analysis — Automation for Portfolio Demo](Project_012197/README.md) |
+| 012198 | [OPNsense: Log Analysis — Recovery for Portfolio Demo](Project_012198/README.md) |
+| 012199 | [OPNsense: Log Analysis — Reporting for Portfolio Demo](Project_012199/README.md) |
+| 012200 | [OPNsense: Log Analysis — Usability Improvement for Portfolio Demo](Project_012200/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
