@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006978 | [Cisco Packet Tracer: Recovery Test — Recovery for Offline Classroom](Project_006978/README.md) |
 | 006979 | [Cisco Packet Tracer: Recovery Test — Reporting for Offline Classroom](Project_006979/README.md) |
 | 006980 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Offline Classroom](Project_006980/README.md) |
+| 006981 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Single-Host Lab](Project_006981/README.md) |
+| 006982 | [Cisco Packet Tracer: Recovery Test — Automation for Single-Host Lab](Project_006982/README.md) |
+| 006983 | [Cisco Packet Tracer: Recovery Test — Recovery for Single-Host Lab](Project_006983/README.md) |
+| 006984 | [Cisco Packet Tracer: Recovery Test — Reporting for Single-Host Lab](Project_006984/README.md) |
+| 006985 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Single-Host Lab](Project_006985/README.md) |
+| 006986 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Two-Node Lab](Project_006986/README.md) |
+| 006987 | [Cisco Packet Tracer: Recovery Test — Automation for Two-Node Lab](Project_006987/README.md) |
+| 006988 | [Cisco Packet Tracer: Recovery Test — Recovery for Two-Node Lab](Project_006988/README.md) |
+| 006989 | [Cisco Packet Tracer: Recovery Test — Reporting for Two-Node Lab](Project_006989/README.md) |
+| 006990 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Two-Node Lab](Project_006990/README.md) |
+| 006991 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Help Desk](Project_006991/README.md) |
+| 006992 | [Cisco Packet Tracer: Recovery Test — Automation for Help Desk](Project_006992/README.md) |
+| 006993 | [Cisco Packet Tracer: Recovery Test — Recovery for Help Desk](Project_006993/README.md) |
+| 006994 | [Cisco Packet Tracer: Recovery Test — Reporting for Help Desk](Project_006994/README.md) |
+| 006995 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Help Desk](Project_006995/README.md) |
+| 006996 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Portfolio Demo](Project_006996/README.md) |
+| 006997 | [Cisco Packet Tracer: Recovery Test — Automation for Portfolio Demo](Project_006997/README.md) |
+| 006998 | [Cisco Packet Tracer: Recovery Test — Recovery for Portfolio Demo](Project_006998/README.md) |
+| 006999 | [Cisco Packet Tracer: Recovery Test — Reporting for Portfolio Demo](Project_006999/README.md) |
+| 007000 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Portfolio Demo](Project_007000/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
