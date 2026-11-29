@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011718 | [pfSense: Error Handling — Recovery for Public Dataset](Project_011718/README.md) |
 | 011719 | [pfSense: Error Handling — Reporting for Public Dataset](Project_011719/README.md) |
 | 011720 | [pfSense: Error Handling — Usability Improvement for Public Dataset](Project_011720/README.md) |
+| 011721 | [pfSense: Error Handling — Baseline Setup for Branch Office Simulator](Project_011721/README.md) |
+| 011722 | [pfSense: Error Handling — Automation for Branch Office Simulator](Project_011722/README.md) |
+| 011723 | [pfSense: Error Handling — Recovery for Branch Office Simulator](Project_011723/README.md) |
+| 011724 | [pfSense: Error Handling — Reporting for Branch Office Simulator](Project_011724/README.md) |
+| 011725 | [pfSense: Error Handling — Usability Improvement for Branch Office Simulator](Project_011725/README.md) |
+| 011726 | [pfSense: Error Handling — Baseline Setup for Offline Classroom](Project_011726/README.md) |
+| 011727 | [pfSense: Error Handling — Automation for Offline Classroom](Project_011727/README.md) |
+| 011728 | [pfSense: Error Handling — Recovery for Offline Classroom](Project_011728/README.md) |
+| 011729 | [pfSense: Error Handling — Reporting for Offline Classroom](Project_011729/README.md) |
+| 011730 | [pfSense: Error Handling — Usability Improvement for Offline Classroom](Project_011730/README.md) |
+| 011731 | [pfSense: Error Handling — Baseline Setup for Single-Host Lab](Project_011731/README.md) |
+| 011732 | [pfSense: Error Handling — Automation for Single-Host Lab](Project_011732/README.md) |
+| 011733 | [pfSense: Error Handling — Recovery for Single-Host Lab](Project_011733/README.md) |
+| 011734 | [pfSense: Error Handling — Reporting for Single-Host Lab](Project_011734/README.md) |
+| 011735 | [pfSense: Error Handling — Usability Improvement for Single-Host Lab](Project_011735/README.md) |
+| 011736 | [pfSense: Error Handling — Baseline Setup for Two-Node Lab](Project_011736/README.md) |
+| 011737 | [pfSense: Error Handling — Automation for Two-Node Lab](Project_011737/README.md) |
+| 011738 | [pfSense: Error Handling — Recovery for Two-Node Lab](Project_011738/README.md) |
+| 011739 | [pfSense: Error Handling — Reporting for Two-Node Lab](Project_011739/README.md) |
+| 011740 | [pfSense: Error Handling — Usability Improvement for Two-Node Lab](Project_011740/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
