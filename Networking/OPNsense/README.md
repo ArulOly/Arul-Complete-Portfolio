@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012958 | [OPNsense: Recovery Test — Recovery for Small Business](Project_012958/README.md) |
 | 012959 | [OPNsense: Recovery Test — Reporting for Small Business](Project_012959/README.md) |
 | 012960 | [OPNsense: Recovery Test — Usability Improvement for Small Business](Project_012960/README.md) |
+| 012961 | [OPNsense: Recovery Test — Baseline Setup for Home Development](Project_012961/README.md) |
+| 012962 | [OPNsense: Recovery Test — Automation for Home Development](Project_012962/README.md) |
+| 012963 | [OPNsense: Recovery Test — Recovery for Home Development](Project_012963/README.md) |
+| 012964 | [OPNsense: Recovery Test — Reporting for Home Development](Project_012964/README.md) |
+| 012965 | [OPNsense: Recovery Test — Usability Improvement for Home Development](Project_012965/README.md) |
+| 012966 | [OPNsense: Recovery Test — Baseline Setup for Public Dataset](Project_012966/README.md) |
+| 012967 | [OPNsense: Recovery Test — Automation for Public Dataset](Project_012967/README.md) |
+| 012968 | [OPNsense: Recovery Test — Recovery for Public Dataset](Project_012968/README.md) |
+| 012969 | [OPNsense: Recovery Test — Reporting for Public Dataset](Project_012969/README.md) |
+| 012970 | [OPNsense: Recovery Test — Usability Improvement for Public Dataset](Project_012970/README.md) |
+| 012971 | [OPNsense: Recovery Test — Baseline Setup for Branch Office Simulator](Project_012971/README.md) |
+| 012972 | [OPNsense: Recovery Test — Automation for Branch Office Simulator](Project_012972/README.md) |
+| 012973 | [OPNsense: Recovery Test — Recovery for Branch Office Simulator](Project_012973/README.md) |
+| 012974 | [OPNsense: Recovery Test — Reporting for Branch Office Simulator](Project_012974/README.md) |
+| 012975 | [OPNsense: Recovery Test — Usability Improvement for Branch Office Simulator](Project_012975/README.md) |
+| 012976 | [OPNsense: Recovery Test — Baseline Setup for Offline Classroom](Project_012976/README.md) |
+| 012977 | [OPNsense: Recovery Test — Automation for Offline Classroom](Project_012977/README.md) |
+| 012978 | [OPNsense: Recovery Test — Recovery for Offline Classroom](Project_012978/README.md) |
+| 012979 | [OPNsense: Recovery Test — Reporting for Offline Classroom](Project_012979/README.md) |
+| 012980 | [OPNsense: Recovery Test — Usability Improvement for Offline Classroom](Project_012980/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
