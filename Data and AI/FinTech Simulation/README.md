@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 900 of 2,000
+**Documented** 1,000 of 2,000
 
 ## Projects
 
@@ -908,5 +908,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 076898 | [Create A Performance Benchmark — Conference Schedule](Project_076898/README.md) |
 | 076899 | [Create A Performance Benchmark — Public Datasets Catalog](Project_076899/README.md) |
 | 076900 | [Create A Performance Benchmark — Personal Knowledge Base](Project_076900/README.md) |
+| 076901 | [Develop A User Preferences Manager — School Library](Project_076901/README.md) |
+| 076902 | [Develop A User Preferences Manager — Community Garden](Project_076902/README.md) |
+| 076903 | [Develop A User Preferences Manager — Public Transport Timetable](Project_076903/README.md) |
+| 076904 | [Develop A User Preferences Manager — Museum Exhibit](Project_076904/README.md) |
+| 076905 | [Develop A User Preferences Manager — Local Weather Archive](Project_076905/README.md) |
+| 076906 | [Develop A User Preferences Manager — Student Club](Project_076906/README.md) |
+| 076907 | [Develop A User Preferences Manager — Sports Tournament](Project_076907/README.md) |
+| 076908 | [Develop A User Preferences Manager — Recycling Program](Project_076908/README.md) |
+| 076909 | [Develop A User Preferences Manager — City Tree Inventory](Project_076909/README.md) |
+| 076910 | [Develop A User Preferences Manager — Classroom Attendance](Project_076910/README.md) |
+| 076911 | [Develop A User Preferences Manager — Volunteer Roster](Project_076911/README.md) |
+| 076912 | [Develop A User Preferences Manager — Small Bookstore](Project_076912/README.md) |
+| 076913 | [Develop A User Preferences Manager — Campus Cafeteria](Project_076913/README.md) |
+| 076914 | [Develop A User Preferences Manager — Science Fair](Project_076914/README.md) |
+| 076915 | [Develop A User Preferences Manager — Animal Shelter](Project_076915/README.md) |
+| 076916 | [Develop A User Preferences Manager — Local History Archive](Project_076916/README.md) |
+| 076917 | [Develop A User Preferences Manager — Neighborhood Events](Project_076917/README.md) |
+| 076918 | [Develop A User Preferences Manager — Bike Share Station](Project_076918/README.md) |
+| 076919 | [Develop A User Preferences Manager — School Timetable](Project_076919/README.md) |
+| 076920 | [Develop A User Preferences Manager — Art Gallery](Project_076920/README.md) |
+| 076921 | [Develop A User Preferences Manager — Community Health Education](Project_076921/README.md) |
+| 076922 | [Develop A User Preferences Manager — Food Donation Inventory](Project_076922/README.md) |
+| 076923 | [Develop A User Preferences Manager — Language Learning Group](Project_076923/README.md) |
+| 076924 | [Develop A User Preferences Manager — Public Park Maintenance](Project_076924/README.md) |
+| 076925 | [Develop A User Preferences Manager — Energy Usage Sample](Project_076925/README.md) |
+| 076926 | [Develop A User Preferences Manager — Water Consumption Sample](Project_076926/README.md) |
+| 076927 | [Develop A User Preferences Manager — School Equipment Checkout](Project_076927/README.md) |
+| 076928 | [Develop A User Preferences Manager — Charity Fundraiser](Project_076928/README.md) |
+| 076929 | [Develop A User Preferences Manager — Music Practice Log](Project_076929/README.md) |
+| 076930 | [Develop A User Preferences Manager — Reading Challenge](Project_076930/README.md) |
+| 076931 | [Develop A User Preferences Manager — Online Course Catalog](Project_076931/README.md) |
+| 076932 | [Develop A User Preferences Manager — Farmers Market](Project_076932/README.md) |
+| 076933 | [Develop A User Preferences Manager — Accessible Travel Guide](Project_076933/README.md) |
+| 076934 | [Develop A User Preferences Manager — Wildlife Observation](Project_076934/README.md) |
+| 076935 | [Develop A User Preferences Manager — Campus Room Booking](Project_076935/README.md) |
+| 076936 | [Develop A User Preferences Manager — Photography Collection](Project_076936/README.md) |
+| 076937 | [Develop A User Preferences Manager — Study Planner](Project_076937/README.md) |
+| 076938 | [Develop A User Preferences Manager — Plant Nursery](Project_076938/README.md) |
+| 076939 | [Develop A User Preferences Manager — Makerspace Equipment](Project_076939/README.md) |
+| 076940 | [Develop A User Preferences Manager — Heritage Trail](Project_076940/README.md) |
+| 076941 | [Develop A User Preferences Manager — Community Workshop](Project_076941/README.md) |
+| 076942 | [Develop A User Preferences Manager — Movie Review Collection](Project_076942/README.md) |
+| 076943 | [Develop A User Preferences Manager — Digital Recipe Book](Project_076943/README.md) |
+| 076944 | [Develop A User Preferences Manager — School Newsletter](Project_076944/README.md) |
+| 076945 | [Develop A User Preferences Manager — Science Experiment Log](Project_076945/README.md) |
+| 076946 | [Develop A User Preferences Manager — Fictional Retail Store](Project_076946/README.md) |
+| 076947 | [Develop A User Preferences Manager — Board Game Collection](Project_076947/README.md) |
+| 076948 | [Develop A User Preferences Manager — Conference Schedule](Project_076948/README.md) |
+| 076949 | [Develop A User Preferences Manager — Public Datasets Catalog](Project_076949/README.md) |
+| 076950 | [Develop A User Preferences Manager — Personal Knowledge Base](Project_076950/README.md) |
+| 076951 | [Build A Simple Forecasting Baseline — School Library](Project_076951/README.md) |
+| 076952 | [Build A Simple Forecasting Baseline — Community Garden](Project_076952/README.md) |
+| 076953 | [Build A Simple Forecasting Baseline — Public Transport Timetable](Project_076953/README.md) |
+| 076954 | [Build A Simple Forecasting Baseline — Museum Exhibit](Project_076954/README.md) |
+| 076955 | [Build A Simple Forecasting Baseline — Local Weather Archive](Project_076955/README.md) |
+| 076956 | [Build A Simple Forecasting Baseline — Student Club](Project_076956/README.md) |
+| 076957 | [Build A Simple Forecasting Baseline — Sports Tournament](Project_076957/README.md) |
+| 076958 | [Build A Simple Forecasting Baseline — Recycling Program](Project_076958/README.md) |
+| 076959 | [Build A Simple Forecasting Baseline — City Tree Inventory](Project_076959/README.md) |
+| 076960 | [Build A Simple Forecasting Baseline — Classroom Attendance](Project_076960/README.md) |
+| 076961 | [Build A Simple Forecasting Baseline — Volunteer Roster](Project_076961/README.md) |
+| 076962 | [Build A Simple Forecasting Baseline — Small Bookstore](Project_076962/README.md) |
+| 076963 | [Build A Simple Forecasting Baseline — Campus Cafeteria](Project_076963/README.md) |
+| 076964 | [Build A Simple Forecasting Baseline — Science Fair](Project_076964/README.md) |
+| 076965 | [Build A Simple Forecasting Baseline — Animal Shelter](Project_076965/README.md) |
+| 076966 | [Build A Simple Forecasting Baseline — Local History Archive](Project_076966/README.md) |
+| 076967 | [Build A Simple Forecasting Baseline — Neighborhood Events](Project_076967/README.md) |
+| 076968 | [Build A Simple Forecasting Baseline — Bike Share Station](Project_076968/README.md) |
+| 076969 | [Build A Simple Forecasting Baseline — School Timetable](Project_076969/README.md) |
+| 076970 | [Build A Simple Forecasting Baseline — Art Gallery](Project_076970/README.md) |
+| 076971 | [Build A Simple Forecasting Baseline — Community Health Education](Project_076971/README.md) |
+| 076972 | [Build A Simple Forecasting Baseline — Food Donation Inventory](Project_076972/README.md) |
+| 076973 | [Build A Simple Forecasting Baseline — Language Learning Group](Project_076973/README.md) |
+| 076974 | [Build A Simple Forecasting Baseline — Public Park Maintenance](Project_076974/README.md) |
+| 076975 | [Build A Simple Forecasting Baseline — Energy Usage Sample](Project_076975/README.md) |
+| 076976 | [Build A Simple Forecasting Baseline — Water Consumption Sample](Project_076976/README.md) |
+| 076977 | [Build A Simple Forecasting Baseline — School Equipment Checkout](Project_076977/README.md) |
+| 076978 | [Build A Simple Forecasting Baseline — Charity Fundraiser](Project_076978/README.md) |
+| 076979 | [Build A Simple Forecasting Baseline — Music Practice Log](Project_076979/README.md) |
+| 076980 | [Build A Simple Forecasting Baseline — Reading Challenge](Project_076980/README.md) |
+| 076981 | [Build A Simple Forecasting Baseline — Online Course Catalog](Project_076981/README.md) |
+| 076982 | [Build A Simple Forecasting Baseline — Farmers Market](Project_076982/README.md) |
+| 076983 | [Build A Simple Forecasting Baseline — Accessible Travel Guide](Project_076983/README.md) |
+| 076984 | [Build A Simple Forecasting Baseline — Wildlife Observation](Project_076984/README.md) |
+| 076985 | [Build A Simple Forecasting Baseline — Campus Room Booking](Project_076985/README.md) |
+| 076986 | [Build A Simple Forecasting Baseline — Photography Collection](Project_076986/README.md) |
+| 076987 | [Build A Simple Forecasting Baseline — Study Planner](Project_076987/README.md) |
+| 076988 | [Build A Simple Forecasting Baseline — Plant Nursery](Project_076988/README.md) |
+| 076989 | [Build A Simple Forecasting Baseline — Makerspace Equipment](Project_076989/README.md) |
+| 076990 | [Build A Simple Forecasting Baseline — Heritage Trail](Project_076990/README.md) |
+| 076991 | [Build A Simple Forecasting Baseline — Community Workshop](Project_076991/README.md) |
+| 076992 | [Build A Simple Forecasting Baseline — Movie Review Collection](Project_076992/README.md) |
+| 076993 | [Build A Simple Forecasting Baseline — Digital Recipe Book](Project_076993/README.md) |
+| 076994 | [Build A Simple Forecasting Baseline — School Newsletter](Project_076994/README.md) |
+| 076995 | [Build A Simple Forecasting Baseline — Science Experiment Log](Project_076995/README.md) |
+| 076996 | [Build A Simple Forecasting Baseline — Fictional Retail Store](Project_076996/README.md) |
+| 076997 | [Build A Simple Forecasting Baseline — Board Game Collection](Project_076997/README.md) |
+| 076998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_076998/README.md) |
+| 076999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_076999/README.md) |
+| 077000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_077000/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
