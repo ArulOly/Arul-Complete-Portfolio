@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000118 | [Windows 11: Audit — Recovery for Public Dataset](Project_000118/README.md) |
 | 000119 | [Windows 11: Audit — Reporting for Public Dataset](Project_000119/README.md) |
 | 000120 | [Windows 11: Audit — Usability Improvement for Public Dataset](Project_000120/README.md) |
+| 000121 | [Windows 11: Audit — Baseline Setup for Branch Office Simulator](Project_000121/README.md) |
+| 000122 | [Windows 11: Audit — Automation for Branch Office Simulator](Project_000122/README.md) |
+| 000123 | [Windows 11: Audit — Recovery for Branch Office Simulator](Project_000123/README.md) |
+| 000124 | [Windows 11: Audit — Reporting for Branch Office Simulator](Project_000124/README.md) |
+| 000125 | [Windows 11: Audit — Usability Improvement for Branch Office Simulator](Project_000125/README.md) |
+| 000126 | [Windows 11: Audit — Baseline Setup for Offline Classroom](Project_000126/README.md) |
+| 000127 | [Windows 11: Audit — Automation for Offline Classroom](Project_000127/README.md) |
+| 000128 | [Windows 11: Audit — Recovery for Offline Classroom](Project_000128/README.md) |
+| 000129 | [Windows 11: Audit — Reporting for Offline Classroom](Project_000129/README.md) |
+| 000130 | [Windows 11: Audit — Usability Improvement for Offline Classroom](Project_000130/README.md) |
+| 000131 | [Windows 11: Audit — Baseline Setup for Single-Host Lab](Project_000131/README.md) |
+| 000132 | [Windows 11: Audit — Automation for Single-Host Lab](Project_000132/README.md) |
+| 000133 | [Windows 11: Audit — Recovery for Single-Host Lab](Project_000133/README.md) |
+| 000134 | [Windows 11: Audit — Reporting for Single-Host Lab](Project_000134/README.md) |
+| 000135 | [Windows 11: Audit — Usability Improvement for Single-Host Lab](Project_000135/README.md) |
+| 000136 | [Windows 11: Audit — Baseline Setup for Two-Node Lab](Project_000136/README.md) |
+| 000137 | [Windows 11: Audit — Automation for Two-Node Lab](Project_000137/README.md) |
+| 000138 | [Windows 11: Audit — Recovery for Two-Node Lab](Project_000138/README.md) |
+| 000139 | [Windows 11: Audit — Reporting for Two-Node Lab](Project_000139/README.md) |
+| 000140 | [Windows 11: Audit — Usability Improvement for Two-Node Lab](Project_000140/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
