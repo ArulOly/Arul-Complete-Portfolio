@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001378 | [Windows Server 2025: Dashboard — Recovery for Offline Classroom](Project_001378/README.md) |
 | 001379 | [Windows Server 2025: Dashboard — Reporting for Offline Classroom](Project_001379/README.md) |
 | 001380 | [Windows Server 2025: Dashboard — Usability Improvement for Offline Classroom](Project_001380/README.md) |
+| 001381 | [Windows Server 2025: Dashboard — Baseline Setup for Single-Host Lab](Project_001381/README.md) |
+| 001382 | [Windows Server 2025: Dashboard — Automation for Single-Host Lab](Project_001382/README.md) |
+| 001383 | [Windows Server 2025: Dashboard — Recovery for Single-Host Lab](Project_001383/README.md) |
+| 001384 | [Windows Server 2025: Dashboard — Reporting for Single-Host Lab](Project_001384/README.md) |
+| 001385 | [Windows Server 2025: Dashboard — Usability Improvement for Single-Host Lab](Project_001385/README.md) |
+| 001386 | [Windows Server 2025: Dashboard — Baseline Setup for Two-Node Lab](Project_001386/README.md) |
+| 001387 | [Windows Server 2025: Dashboard — Automation for Two-Node Lab](Project_001387/README.md) |
+| 001388 | [Windows Server 2025: Dashboard — Recovery for Two-Node Lab](Project_001388/README.md) |
+| 001389 | [Windows Server 2025: Dashboard — Reporting for Two-Node Lab](Project_001389/README.md) |
+| 001390 | [Windows Server 2025: Dashboard — Usability Improvement for Two-Node Lab](Project_001390/README.md) |
+| 001391 | [Windows Server 2025: Dashboard — Baseline Setup for Help Desk](Project_001391/README.md) |
+| 001392 | [Windows Server 2025: Dashboard — Automation for Help Desk](Project_001392/README.md) |
+| 001393 | [Windows Server 2025: Dashboard — Recovery for Help Desk](Project_001393/README.md) |
+| 001394 | [Windows Server 2025: Dashboard — Reporting for Help Desk](Project_001394/README.md) |
+| 001395 | [Windows Server 2025: Dashboard — Usability Improvement for Help Desk](Project_001395/README.md) |
+| 001396 | [Windows Server 2025: Dashboard — Baseline Setup for Portfolio Demo](Project_001396/README.md) |
+| 001397 | [Windows Server 2025: Dashboard — Automation for Portfolio Demo](Project_001397/README.md) |
+| 001398 | [Windows Server 2025: Dashboard — Recovery for Portfolio Demo](Project_001398/README.md) |
+| 001399 | [Windows Server 2025: Dashboard — Reporting for Portfolio Demo](Project_001399/README.md) |
+| 001400 | [Windows Server 2025: Dashboard — Usability Improvement for Portfolio Demo](Project_001400/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
