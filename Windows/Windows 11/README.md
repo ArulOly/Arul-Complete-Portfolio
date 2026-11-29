@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000658 | [Windows 11: Configuration Comparison — Recovery for Small Business](Project_000658/README.md) |
 | 000659 | [Windows 11: Configuration Comparison — Reporting for Small Business](Project_000659/README.md) |
 | 000660 | [Windows 11: Configuration Comparison — Usability Improvement for Small Business](Project_000660/README.md) |
+| 000661 | [Windows 11: Configuration Comparison — Baseline Setup for Home Development](Project_000661/README.md) |
+| 000662 | [Windows 11: Configuration Comparison — Automation for Home Development](Project_000662/README.md) |
+| 000663 | [Windows 11: Configuration Comparison — Recovery for Home Development](Project_000663/README.md) |
+| 000664 | [Windows 11: Configuration Comparison — Reporting for Home Development](Project_000664/README.md) |
+| 000665 | [Windows 11: Configuration Comparison — Usability Improvement for Home Development](Project_000665/README.md) |
+| 000666 | [Windows 11: Configuration Comparison — Baseline Setup for Public Dataset](Project_000666/README.md) |
+| 000667 | [Windows 11: Configuration Comparison — Automation for Public Dataset](Project_000667/README.md) |
+| 000668 | [Windows 11: Configuration Comparison — Recovery for Public Dataset](Project_000668/README.md) |
+| 000669 | [Windows 11: Configuration Comparison — Reporting for Public Dataset](Project_000669/README.md) |
+| 000670 | [Windows 11: Configuration Comparison — Usability Improvement for Public Dataset](Project_000670/README.md) |
+| 000671 | [Windows 11: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_000671/README.md) |
+| 000672 | [Windows 11: Configuration Comparison — Automation for Branch Office Simulator](Project_000672/README.md) |
+| 000673 | [Windows 11: Configuration Comparison — Recovery for Branch Office Simulator](Project_000673/README.md) |
+| 000674 | [Windows 11: Configuration Comparison — Reporting for Branch Office Simulator](Project_000674/README.md) |
+| 000675 | [Windows 11: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_000675/README.md) |
+| 000676 | [Windows 11: Configuration Comparison — Baseline Setup for Offline Classroom](Project_000676/README.md) |
+| 000677 | [Windows 11: Configuration Comparison — Automation for Offline Classroom](Project_000677/README.md) |
+| 000678 | [Windows 11: Configuration Comparison — Recovery for Offline Classroom](Project_000678/README.md) |
+| 000679 | [Windows 11: Configuration Comparison — Reporting for Offline Classroom](Project_000679/README.md) |
+| 000680 | [Windows 11: Configuration Comparison — Usability Improvement for Offline Classroom](Project_000680/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
