@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010938 | [Proxmox: Visual Reporting — Recovery for Two-Node Lab](Project_010938/README.md) |
 | 010939 | [Proxmox: Visual Reporting — Reporting for Two-Node Lab](Project_010939/README.md) |
 | 010940 | [Proxmox: Visual Reporting — Usability Improvement for Two-Node Lab](Project_010940/README.md) |
+| 010941 | [Proxmox: Visual Reporting — Baseline Setup for Help Desk](Project_010941/README.md) |
+| 010942 | [Proxmox: Visual Reporting — Automation for Help Desk](Project_010942/README.md) |
+| 010943 | [Proxmox: Visual Reporting — Recovery for Help Desk](Project_010943/README.md) |
+| 010944 | [Proxmox: Visual Reporting — Reporting for Help Desk](Project_010944/README.md) |
+| 010945 | [Proxmox: Visual Reporting — Usability Improvement for Help Desk](Project_010945/README.md) |
+| 010946 | [Proxmox: Visual Reporting — Baseline Setup for Portfolio Demo](Project_010946/README.md) |
+| 010947 | [Proxmox: Visual Reporting — Automation for Portfolio Demo](Project_010947/README.md) |
+| 010948 | [Proxmox: Visual Reporting — Recovery for Portfolio Demo](Project_010948/README.md) |
+| 010949 | [Proxmox: Visual Reporting — Reporting for Portfolio Demo](Project_010949/README.md) |
+| 010950 | [Proxmox: Visual Reporting — Usability Improvement for Portfolio Demo](Project_010950/README.md) |
+| 010951 | [Proxmox: Recovery Test — Baseline Setup for School Lab](Project_010951/README.md) |
+| 010952 | [Proxmox: Recovery Test — Automation for School Lab](Project_010952/README.md) |
+| 010953 | [Proxmox: Recovery Test — Recovery for School Lab](Project_010953/README.md) |
+| 010954 | [Proxmox: Recovery Test — Reporting for School Lab](Project_010954/README.md) |
+| 010955 | [Proxmox: Recovery Test — Usability Improvement for School Lab](Project_010955/README.md) |
+| 010956 | [Proxmox: Recovery Test — Baseline Setup for Small Business](Project_010956/README.md) |
+| 010957 | [Proxmox: Recovery Test — Automation for Small Business](Project_010957/README.md) |
+| 010958 | [Proxmox: Recovery Test — Recovery for Small Business](Project_010958/README.md) |
+| 010959 | [Proxmox: Recovery Test — Reporting for Small Business](Project_010959/README.md) |
+| 010960 | [Proxmox: Recovery Test — Usability Improvement for Small Business](Project_010960/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
