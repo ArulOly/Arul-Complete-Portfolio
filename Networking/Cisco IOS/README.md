@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007658 | [Cisco IOS: Configuration Comparison — Recovery for Small Business](Project_007658/README.md) |
 | 007659 | [Cisco IOS: Configuration Comparison — Reporting for Small Business](Project_007659/README.md) |
 | 007660 | [Cisco IOS: Configuration Comparison — Usability Improvement for Small Business](Project_007660/README.md) |
+| 007661 | [Cisco IOS: Configuration Comparison — Baseline Setup for Home Development](Project_007661/README.md) |
+| 007662 | [Cisco IOS: Configuration Comparison — Automation for Home Development](Project_007662/README.md) |
+| 007663 | [Cisco IOS: Configuration Comparison — Recovery for Home Development](Project_007663/README.md) |
+| 007664 | [Cisco IOS: Configuration Comparison — Reporting for Home Development](Project_007664/README.md) |
+| 007665 | [Cisco IOS: Configuration Comparison — Usability Improvement for Home Development](Project_007665/README.md) |
+| 007666 | [Cisco IOS: Configuration Comparison — Baseline Setup for Public Dataset](Project_007666/README.md) |
+| 007667 | [Cisco IOS: Configuration Comparison — Automation for Public Dataset](Project_007667/README.md) |
+| 007668 | [Cisco IOS: Configuration Comparison — Recovery for Public Dataset](Project_007668/README.md) |
+| 007669 | [Cisco IOS: Configuration Comparison — Reporting for Public Dataset](Project_007669/README.md) |
+| 007670 | [Cisco IOS: Configuration Comparison — Usability Improvement for Public Dataset](Project_007670/README.md) |
+| 007671 | [Cisco IOS: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_007671/README.md) |
+| 007672 | [Cisco IOS: Configuration Comparison — Automation for Branch Office Simulator](Project_007672/README.md) |
+| 007673 | [Cisco IOS: Configuration Comparison — Recovery for Branch Office Simulator](Project_007673/README.md) |
+| 007674 | [Cisco IOS: Configuration Comparison — Reporting for Branch Office Simulator](Project_007674/README.md) |
+| 007675 | [Cisco IOS: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_007675/README.md) |
+| 007676 | [Cisco IOS: Configuration Comparison — Baseline Setup for Offline Classroom](Project_007676/README.md) |
+| 007677 | [Cisco IOS: Configuration Comparison — Automation for Offline Classroom](Project_007677/README.md) |
+| 007678 | [Cisco IOS: Configuration Comparison — Recovery for Offline Classroom](Project_007678/README.md) |
+| 007679 | [Cisco IOS: Configuration Comparison — Reporting for Offline Classroom](Project_007679/README.md) |
+| 007680 | [Cisco IOS: Configuration Comparison — Usability Improvement for Offline Classroom](Project_007680/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
