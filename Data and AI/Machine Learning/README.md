@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,100 of 2,000
+**Documented** 1,200 of 2,000
 
 ## Projects
 
@@ -1108,5 +1108,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 051098 | [Design An Audit Log Viewer — Conference Schedule](Project_051098/README.md) |
 | 051099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_051099/README.md) |
 | 051100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_051100/README.md) |
+| 051101 | [Build A Workflow Status Tracker — School Library](Project_051101/README.md) |
+| 051102 | [Build A Workflow Status Tracker — Community Garden](Project_051102/README.md) |
+| 051103 | [Build A Workflow Status Tracker — Public Transport Timetable](Project_051103/README.md) |
+| 051104 | [Build A Workflow Status Tracker — Museum Exhibit](Project_051104/README.md) |
+| 051105 | [Build A Workflow Status Tracker — Local Weather Archive](Project_051105/README.md) |
+| 051106 | [Build A Workflow Status Tracker — Student Club](Project_051106/README.md) |
+| 051107 | [Build A Workflow Status Tracker — Sports Tournament](Project_051107/README.md) |
+| 051108 | [Build A Workflow Status Tracker — Recycling Program](Project_051108/README.md) |
+| 051109 | [Build A Workflow Status Tracker — City Tree Inventory](Project_051109/README.md) |
+| 051110 | [Build A Workflow Status Tracker — Classroom Attendance](Project_051110/README.md) |
+| 051111 | [Build A Workflow Status Tracker — Volunteer Roster](Project_051111/README.md) |
+| 051112 | [Build A Workflow Status Tracker — Small Bookstore](Project_051112/README.md) |
+| 051113 | [Build A Workflow Status Tracker — Campus Cafeteria](Project_051113/README.md) |
+| 051114 | [Build A Workflow Status Tracker — Science Fair](Project_051114/README.md) |
+| 051115 | [Build A Workflow Status Tracker — Animal Shelter](Project_051115/README.md) |
+| 051116 | [Build A Workflow Status Tracker — Local History Archive](Project_051116/README.md) |
+| 051117 | [Build A Workflow Status Tracker — Neighborhood Events](Project_051117/README.md) |
+| 051118 | [Build A Workflow Status Tracker — Bike Share Station](Project_051118/README.md) |
+| 051119 | [Build A Workflow Status Tracker — School Timetable](Project_051119/README.md) |
+| 051120 | [Build A Workflow Status Tracker — Art Gallery](Project_051120/README.md) |
+| 051121 | [Build A Workflow Status Tracker — Community Health Education](Project_051121/README.md) |
+| 051122 | [Build A Workflow Status Tracker — Food Donation Inventory](Project_051122/README.md) |
+| 051123 | [Build A Workflow Status Tracker — Language Learning Group](Project_051123/README.md) |
+| 051124 | [Build A Workflow Status Tracker — Public Park Maintenance](Project_051124/README.md) |
+| 051125 | [Build A Workflow Status Tracker — Energy Usage Sample](Project_051125/README.md) |
+| 051126 | [Build A Workflow Status Tracker — Water Consumption Sample](Project_051126/README.md) |
+| 051127 | [Build A Workflow Status Tracker — School Equipment Checkout](Project_051127/README.md) |
+| 051128 | [Build A Workflow Status Tracker — Charity Fundraiser](Project_051128/README.md) |
+| 051129 | [Build A Workflow Status Tracker — Music Practice Log](Project_051129/README.md) |
+| 051130 | [Build A Workflow Status Tracker — Reading Challenge](Project_051130/README.md) |
+| 051131 | [Build A Workflow Status Tracker — Online Course Catalog](Project_051131/README.md) |
+| 051132 | [Build A Workflow Status Tracker — Farmers Market](Project_051132/README.md) |
+| 051133 | [Build A Workflow Status Tracker — Accessible Travel Guide](Project_051133/README.md) |
+| 051134 | [Build A Workflow Status Tracker — Wildlife Observation](Project_051134/README.md) |
+| 051135 | [Build A Workflow Status Tracker — Campus Room Booking](Project_051135/README.md) |
+| 051136 | [Build A Workflow Status Tracker — Photography Collection](Project_051136/README.md) |
+| 051137 | [Build A Workflow Status Tracker — Study Planner](Project_051137/README.md) |
+| 051138 | [Build A Workflow Status Tracker — Plant Nursery](Project_051138/README.md) |
+| 051139 | [Build A Workflow Status Tracker — Makerspace Equipment](Project_051139/README.md) |
+| 051140 | [Build A Workflow Status Tracker — Heritage Trail](Project_051140/README.md) |
+| 051141 | [Build A Workflow Status Tracker — Community Workshop](Project_051141/README.md) |
+| 051142 | [Build A Workflow Status Tracker — Movie Review Collection](Project_051142/README.md) |
+| 051143 | [Build A Workflow Status Tracker — Digital Recipe Book](Project_051143/README.md) |
+| 051144 | [Build A Workflow Status Tracker — School Newsletter](Project_051144/README.md) |
+| 051145 | [Build A Workflow Status Tracker — Science Experiment Log](Project_051145/README.md) |
+| 051146 | [Build A Workflow Status Tracker — Fictional Retail Store](Project_051146/README.md) |
+| 051147 | [Build A Workflow Status Tracker — Board Game Collection](Project_051147/README.md) |
+| 051148 | [Build A Workflow Status Tracker — Conference Schedule](Project_051148/README.md) |
+| 051149 | [Build A Workflow Status Tracker — Public Datasets Catalog](Project_051149/README.md) |
+| 051150 | [Build A Workflow Status Tracker — Personal Knowledge Base](Project_051150/README.md) |
+| 051151 | [Create A File Consistency Checker — School Library](Project_051151/README.md) |
+| 051152 | [Create A File Consistency Checker — Community Garden](Project_051152/README.md) |
+| 051153 | [Create A File Consistency Checker — Public Transport Timetable](Project_051153/README.md) |
+| 051154 | [Create A File Consistency Checker — Museum Exhibit](Project_051154/README.md) |
+| 051155 | [Create A File Consistency Checker — Local Weather Archive](Project_051155/README.md) |
+| 051156 | [Create A File Consistency Checker — Student Club](Project_051156/README.md) |
+| 051157 | [Create A File Consistency Checker — Sports Tournament](Project_051157/README.md) |
+| 051158 | [Create A File Consistency Checker — Recycling Program](Project_051158/README.md) |
+| 051159 | [Create A File Consistency Checker — City Tree Inventory](Project_051159/README.md) |
+| 051160 | [Create A File Consistency Checker — Classroom Attendance](Project_051160/README.md) |
+| 051161 | [Create A File Consistency Checker — Volunteer Roster](Project_051161/README.md) |
+| 051162 | [Create A File Consistency Checker — Small Bookstore](Project_051162/README.md) |
+| 051163 | [Create A File Consistency Checker — Campus Cafeteria](Project_051163/README.md) |
+| 051164 | [Create A File Consistency Checker — Science Fair](Project_051164/README.md) |
+| 051165 | [Create A File Consistency Checker — Animal Shelter](Project_051165/README.md) |
+| 051166 | [Create A File Consistency Checker — Local History Archive](Project_051166/README.md) |
+| 051167 | [Create A File Consistency Checker — Neighborhood Events](Project_051167/README.md) |
+| 051168 | [Create A File Consistency Checker — Bike Share Station](Project_051168/README.md) |
+| 051169 | [Create A File Consistency Checker — School Timetable](Project_051169/README.md) |
+| 051170 | [Create A File Consistency Checker — Art Gallery](Project_051170/README.md) |
+| 051171 | [Create A File Consistency Checker — Community Health Education](Project_051171/README.md) |
+| 051172 | [Create A File Consistency Checker — Food Donation Inventory](Project_051172/README.md) |
+| 051173 | [Create A File Consistency Checker — Language Learning Group](Project_051173/README.md) |
+| 051174 | [Create A File Consistency Checker — Public Park Maintenance](Project_051174/README.md) |
+| 051175 | [Create A File Consistency Checker — Energy Usage Sample](Project_051175/README.md) |
+| 051176 | [Create A File Consistency Checker — Water Consumption Sample](Project_051176/README.md) |
+| 051177 | [Create A File Consistency Checker — School Equipment Checkout](Project_051177/README.md) |
+| 051178 | [Create A File Consistency Checker — Charity Fundraiser](Project_051178/README.md) |
+| 051179 | [Create A File Consistency Checker — Music Practice Log](Project_051179/README.md) |
+| 051180 | [Create A File Consistency Checker — Reading Challenge](Project_051180/README.md) |
+| 051181 | [Create A File Consistency Checker — Online Course Catalog](Project_051181/README.md) |
+| 051182 | [Create A File Consistency Checker — Farmers Market](Project_051182/README.md) |
+| 051183 | [Create A File Consistency Checker — Accessible Travel Guide](Project_051183/README.md) |
+| 051184 | [Create A File Consistency Checker — Wildlife Observation](Project_051184/README.md) |
+| 051185 | [Create A File Consistency Checker — Campus Room Booking](Project_051185/README.md) |
+| 051186 | [Create A File Consistency Checker — Photography Collection](Project_051186/README.md) |
+| 051187 | [Create A File Consistency Checker — Study Planner](Project_051187/README.md) |
+| 051188 | [Create A File Consistency Checker — Plant Nursery](Project_051188/README.md) |
+| 051189 | [Create A File Consistency Checker — Makerspace Equipment](Project_051189/README.md) |
+| 051190 | [Create A File Consistency Checker — Heritage Trail](Project_051190/README.md) |
+| 051191 | [Create A File Consistency Checker — Community Workshop](Project_051191/README.md) |
+| 051192 | [Create A File Consistency Checker — Movie Review Collection](Project_051192/README.md) |
+| 051193 | [Create A File Consistency Checker — Digital Recipe Book](Project_051193/README.md) |
+| 051194 | [Create A File Consistency Checker — School Newsletter](Project_051194/README.md) |
+| 051195 | [Create A File Consistency Checker — Science Experiment Log](Project_051195/README.md) |
+| 051196 | [Create A File Consistency Checker — Fictional Retail Store](Project_051196/README.md) |
+| 051197 | [Create A File Consistency Checker — Board Game Collection](Project_051197/README.md) |
+| 051198 | [Create A File Consistency Checker — Conference Schedule](Project_051198/README.md) |
+| 051199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_051199/README.md) |
+| 051200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_051200/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
