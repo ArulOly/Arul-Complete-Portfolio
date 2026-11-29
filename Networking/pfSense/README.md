@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011318 | [pfSense: Data Export — Recovery for Public Dataset](Project_011318/README.md) |
 | 011319 | [pfSense: Data Export — Reporting for Public Dataset](Project_011319/README.md) |
 | 011320 | [pfSense: Data Export — Usability Improvement for Public Dataset](Project_011320/README.md) |
+| 011321 | [pfSense: Data Export — Baseline Setup for Branch Office Simulator](Project_011321/README.md) |
+| 011322 | [pfSense: Data Export — Automation for Branch Office Simulator](Project_011322/README.md) |
+| 011323 | [pfSense: Data Export — Recovery for Branch Office Simulator](Project_011323/README.md) |
+| 011324 | [pfSense: Data Export — Reporting for Branch Office Simulator](Project_011324/README.md) |
+| 011325 | [pfSense: Data Export — Usability Improvement for Branch Office Simulator](Project_011325/README.md) |
+| 011326 | [pfSense: Data Export — Baseline Setup for Offline Classroom](Project_011326/README.md) |
+| 011327 | [pfSense: Data Export — Automation for Offline Classroom](Project_011327/README.md) |
+| 011328 | [pfSense: Data Export — Recovery for Offline Classroom](Project_011328/README.md) |
+| 011329 | [pfSense: Data Export — Reporting for Offline Classroom](Project_011329/README.md) |
+| 011330 | [pfSense: Data Export — Usability Improvement for Offline Classroom](Project_011330/README.md) |
+| 011331 | [pfSense: Data Export — Baseline Setup for Single-Host Lab](Project_011331/README.md) |
+| 011332 | [pfSense: Data Export — Automation for Single-Host Lab](Project_011332/README.md) |
+| 011333 | [pfSense: Data Export — Recovery for Single-Host Lab](Project_011333/README.md) |
+| 011334 | [pfSense: Data Export — Reporting for Single-Host Lab](Project_011334/README.md) |
+| 011335 | [pfSense: Data Export — Usability Improvement for Single-Host Lab](Project_011335/README.md) |
+| 011336 | [pfSense: Data Export — Baseline Setup for Two-Node Lab](Project_011336/README.md) |
+| 011337 | [pfSense: Data Export — Automation for Two-Node Lab](Project_011337/README.md) |
+| 011338 | [pfSense: Data Export — Recovery for Two-Node Lab](Project_011338/README.md) |
+| 011339 | [pfSense: Data Export — Reporting for Two-Node Lab](Project_011339/README.md) |
+| 011340 | [pfSense: Data Export — Usability Improvement for Two-Node Lab](Project_011340/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
