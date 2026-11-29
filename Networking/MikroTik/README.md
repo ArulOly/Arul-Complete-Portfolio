@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013598 | [MikroTik: Performance Baseline — Recovery for Portfolio Demo](Project_013598/README.md) |
 | 013599 | [MikroTik: Performance Baseline — Reporting for Portfolio Demo](Project_013599/README.md) |
 | 013600 | [MikroTik: Performance Baseline — Usability Improvement for Portfolio Demo](Project_013600/README.md) |
+| 013601 | [MikroTik: Service Check — Baseline Setup for School Lab](Project_013601/README.md) |
+| 013602 | [MikroTik: Service Check — Automation for School Lab](Project_013602/README.md) |
+| 013603 | [MikroTik: Service Check — Recovery for School Lab](Project_013603/README.md) |
+| 013604 | [MikroTik: Service Check — Reporting for School Lab](Project_013604/README.md) |
+| 013605 | [MikroTik: Service Check — Usability Improvement for School Lab](Project_013605/README.md) |
+| 013606 | [MikroTik: Service Check — Baseline Setup for Small Business](Project_013606/README.md) |
+| 013607 | [MikroTik: Service Check — Automation for Small Business](Project_013607/README.md) |
+| 013608 | [MikroTik: Service Check — Recovery for Small Business](Project_013608/README.md) |
+| 013609 | [MikroTik: Service Check — Reporting for Small Business](Project_013609/README.md) |
+| 013610 | [MikroTik: Service Check — Usability Improvement for Small Business](Project_013610/README.md) |
+| 013611 | [MikroTik: Service Check — Baseline Setup for Home Development](Project_013611/README.md) |
+| 013612 | [MikroTik: Service Check — Automation for Home Development](Project_013612/README.md) |
+| 013613 | [MikroTik: Service Check — Recovery for Home Development](Project_013613/README.md) |
+| 013614 | [MikroTik: Service Check — Reporting for Home Development](Project_013614/README.md) |
+| 013615 | [MikroTik: Service Check — Usability Improvement for Home Development](Project_013615/README.md) |
+| 013616 | [MikroTik: Service Check — Baseline Setup for Public Dataset](Project_013616/README.md) |
+| 013617 | [MikroTik: Service Check — Automation for Public Dataset](Project_013617/README.md) |
+| 013618 | [MikroTik: Service Check — Recovery for Public Dataset](Project_013618/README.md) |
+| 013619 | [MikroTik: Service Check — Reporting for Public Dataset](Project_013619/README.md) |
+| 013620 | [MikroTik: Service Check — Usability Improvement for Public Dataset](Project_013620/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
