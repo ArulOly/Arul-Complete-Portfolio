@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001698 | [Windows Server 2025: Configuration Comparison — Recovery for Portfolio Demo](Project_001698/README.md) |
 | 001699 | [Windows Server 2025: Configuration Comparison — Reporting for Portfolio Demo](Project_001699/README.md) |
 | 001700 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_001700/README.md) |
+| 001701 | [Windows Server 2025: Error Handling — Baseline Setup for School Lab](Project_001701/README.md) |
+| 001702 | [Windows Server 2025: Error Handling — Automation for School Lab](Project_001702/README.md) |
+| 001703 | [Windows Server 2025: Error Handling — Recovery for School Lab](Project_001703/README.md) |
+| 001704 | [Windows Server 2025: Error Handling — Reporting for School Lab](Project_001704/README.md) |
+| 001705 | [Windows Server 2025: Error Handling — Usability Improvement for School Lab](Project_001705/README.md) |
+| 001706 | [Windows Server 2025: Error Handling — Baseline Setup for Small Business](Project_001706/README.md) |
+| 001707 | [Windows Server 2025: Error Handling — Automation for Small Business](Project_001707/README.md) |
+| 001708 | [Windows Server 2025: Error Handling — Recovery for Small Business](Project_001708/README.md) |
+| 001709 | [Windows Server 2025: Error Handling — Reporting for Small Business](Project_001709/README.md) |
+| 001710 | [Windows Server 2025: Error Handling — Usability Improvement for Small Business](Project_001710/README.md) |
+| 001711 | [Windows Server 2025: Error Handling — Baseline Setup for Home Development](Project_001711/README.md) |
+| 001712 | [Windows Server 2025: Error Handling — Automation for Home Development](Project_001712/README.md) |
+| 001713 | [Windows Server 2025: Error Handling — Recovery for Home Development](Project_001713/README.md) |
+| 001714 | [Windows Server 2025: Error Handling — Reporting for Home Development](Project_001714/README.md) |
+| 001715 | [Windows Server 2025: Error Handling — Usability Improvement for Home Development](Project_001715/README.md) |
+| 001716 | [Windows Server 2025: Error Handling — Baseline Setup for Public Dataset](Project_001716/README.md) |
+| 001717 | [Windows Server 2025: Error Handling — Automation for Public Dataset](Project_001717/README.md) |
+| 001718 | [Windows Server 2025: Error Handling — Recovery for Public Dataset](Project_001718/README.md) |
+| 001719 | [Windows Server 2025: Error Handling — Reporting for Public Dataset](Project_001719/README.md) |
+| 001720 | [Windows Server 2025: Error Handling — Usability Improvement for Public Dataset](Project_001720/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
