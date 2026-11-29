@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009938 | [VMware: Visual Reporting — Recovery for Two-Node Lab](Project_009938/README.md) |
 | 009939 | [VMware: Visual Reporting — Reporting for Two-Node Lab](Project_009939/README.md) |
 | 009940 | [VMware: Visual Reporting — Usability Improvement for Two-Node Lab](Project_009940/README.md) |
+| 009941 | [VMware: Visual Reporting — Baseline Setup for Help Desk](Project_009941/README.md) |
+| 009942 | [VMware: Visual Reporting — Automation for Help Desk](Project_009942/README.md) |
+| 009943 | [VMware: Visual Reporting — Recovery for Help Desk](Project_009943/README.md) |
+| 009944 | [VMware: Visual Reporting — Reporting for Help Desk](Project_009944/README.md) |
+| 009945 | [VMware: Visual Reporting — Usability Improvement for Help Desk](Project_009945/README.md) |
+| 009946 | [VMware: Visual Reporting — Baseline Setup for Portfolio Demo](Project_009946/README.md) |
+| 009947 | [VMware: Visual Reporting — Automation for Portfolio Demo](Project_009947/README.md) |
+| 009948 | [VMware: Visual Reporting — Recovery for Portfolio Demo](Project_009948/README.md) |
+| 009949 | [VMware: Visual Reporting — Reporting for Portfolio Demo](Project_009949/README.md) |
+| 009950 | [VMware: Visual Reporting — Usability Improvement for Portfolio Demo](Project_009950/README.md) |
+| 009951 | [VMware: Recovery Test — Baseline Setup for School Lab](Project_009951/README.md) |
+| 009952 | [VMware: Recovery Test — Automation for School Lab](Project_009952/README.md) |
+| 009953 | [VMware: Recovery Test — Recovery for School Lab](Project_009953/README.md) |
+| 009954 | [VMware: Recovery Test — Reporting for School Lab](Project_009954/README.md) |
+| 009955 | [VMware: Recovery Test — Usability Improvement for School Lab](Project_009955/README.md) |
+| 009956 | [VMware: Recovery Test — Baseline Setup for Small Business](Project_009956/README.md) |
+| 009957 | [VMware: Recovery Test — Automation for Small Business](Project_009957/README.md) |
+| 009958 | [VMware: Recovery Test — Recovery for Small Business](Project_009958/README.md) |
+| 009959 | [VMware: Recovery Test — Reporting for Small Business](Project_009959/README.md) |
+| 009960 | [VMware: Recovery Test — Usability Improvement for Small Business](Project_009960/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
