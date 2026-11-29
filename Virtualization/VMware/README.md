@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009118 | [VMware: Audit — Recovery for Public Dataset](Project_009118/README.md) |
 | 009119 | [VMware: Audit — Reporting for Public Dataset](Project_009119/README.md) |
 | 009120 | [VMware: Audit — Usability Improvement for Public Dataset](Project_009120/README.md) |
+| 009121 | [VMware: Audit — Baseline Setup for Branch Office Simulator](Project_009121/README.md) |
+| 009122 | [VMware: Audit — Automation for Branch Office Simulator](Project_009122/README.md) |
+| 009123 | [VMware: Audit — Recovery for Branch Office Simulator](Project_009123/README.md) |
+| 009124 | [VMware: Audit — Reporting for Branch Office Simulator](Project_009124/README.md) |
+| 009125 | [VMware: Audit — Usability Improvement for Branch Office Simulator](Project_009125/README.md) |
+| 009126 | [VMware: Audit — Baseline Setup for Offline Classroom](Project_009126/README.md) |
+| 009127 | [VMware: Audit — Automation for Offline Classroom](Project_009127/README.md) |
+| 009128 | [VMware: Audit — Recovery for Offline Classroom](Project_009128/README.md) |
+| 009129 | [VMware: Audit — Reporting for Offline Classroom](Project_009129/README.md) |
+| 009130 | [VMware: Audit — Usability Improvement for Offline Classroom](Project_009130/README.md) |
+| 009131 | [VMware: Audit — Baseline Setup for Single-Host Lab](Project_009131/README.md) |
+| 009132 | [VMware: Audit — Automation for Single-Host Lab](Project_009132/README.md) |
+| 009133 | [VMware: Audit — Recovery for Single-Host Lab](Project_009133/README.md) |
+| 009134 | [VMware: Audit — Reporting for Single-Host Lab](Project_009134/README.md) |
+| 009135 | [VMware: Audit — Usability Improvement for Single-Host Lab](Project_009135/README.md) |
+| 009136 | [VMware: Audit — Baseline Setup for Two-Node Lab](Project_009136/README.md) |
+| 009137 | [VMware: Audit — Automation for Two-Node Lab](Project_009137/README.md) |
+| 009138 | [VMware: Audit — Recovery for Two-Node Lab](Project_009138/README.md) |
+| 009139 | [VMware: Audit — Reporting for Two-Node Lab](Project_009139/README.md) |
+| 009140 | [VMware: Audit — Usability Improvement for Two-Node Lab](Project_009140/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
