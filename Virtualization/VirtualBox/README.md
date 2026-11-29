@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008018 | [VirtualBox: Inventory — Recovery for Public Dataset](Project_008018/README.md) |
 | 008019 | [VirtualBox: Inventory — Reporting for Public Dataset](Project_008019/README.md) |
 | 008020 | [VirtualBox: Inventory — Usability Improvement for Public Dataset](Project_008020/README.md) |
+| 008021 | [VirtualBox: Inventory — Baseline Setup for Branch Office Simulator](Project_008021/README.md) |
+| 008022 | [VirtualBox: Inventory — Automation for Branch Office Simulator](Project_008022/README.md) |
+| 008023 | [VirtualBox: Inventory — Recovery for Branch Office Simulator](Project_008023/README.md) |
+| 008024 | [VirtualBox: Inventory — Reporting for Branch Office Simulator](Project_008024/README.md) |
+| 008025 | [VirtualBox: Inventory — Usability Improvement for Branch Office Simulator](Project_008025/README.md) |
+| 008026 | [VirtualBox: Inventory — Baseline Setup for Offline Classroom](Project_008026/README.md) |
+| 008027 | [VirtualBox: Inventory — Automation for Offline Classroom](Project_008027/README.md) |
+| 008028 | [VirtualBox: Inventory — Recovery for Offline Classroom](Project_008028/README.md) |
+| 008029 | [VirtualBox: Inventory — Reporting for Offline Classroom](Project_008029/README.md) |
+| 008030 | [VirtualBox: Inventory — Usability Improvement for Offline Classroom](Project_008030/README.md) |
+| 008031 | [VirtualBox: Inventory — Baseline Setup for Single-Host Lab](Project_008031/README.md) |
+| 008032 | [VirtualBox: Inventory — Automation for Single-Host Lab](Project_008032/README.md) |
+| 008033 | [VirtualBox: Inventory — Recovery for Single-Host Lab](Project_008033/README.md) |
+| 008034 | [VirtualBox: Inventory — Reporting for Single-Host Lab](Project_008034/README.md) |
+| 008035 | [VirtualBox: Inventory — Usability Improvement for Single-Host Lab](Project_008035/README.md) |
+| 008036 | [VirtualBox: Inventory — Baseline Setup for Two-Node Lab](Project_008036/README.md) |
+| 008037 | [VirtualBox: Inventory — Automation for Two-Node Lab](Project_008037/README.md) |
+| 008038 | [VirtualBox: Inventory — Recovery for Two-Node Lab](Project_008038/README.md) |
+| 008039 | [VirtualBox: Inventory — Reporting for Two-Node Lab](Project_008039/README.md) |
+| 008040 | [VirtualBox: Inventory — Usability Improvement for Two-Node Lab](Project_008040/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
