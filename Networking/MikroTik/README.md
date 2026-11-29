@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013758 | [MikroTik: Data Validation — Recovery for Small Business](Project_013758/README.md) |
 | 013759 | [MikroTik: Data Validation — Reporting for Small Business](Project_013759/README.md) |
 | 013760 | [MikroTik: Data Validation — Usability Improvement for Small Business](Project_013760/README.md) |
+| 013761 | [MikroTik: Data Validation — Baseline Setup for Home Development](Project_013761/README.md) |
+| 013762 | [MikroTik: Data Validation — Automation for Home Development](Project_013762/README.md) |
+| 013763 | [MikroTik: Data Validation — Recovery for Home Development](Project_013763/README.md) |
+| 013764 | [MikroTik: Data Validation — Reporting for Home Development](Project_013764/README.md) |
+| 013765 | [MikroTik: Data Validation — Usability Improvement for Home Development](Project_013765/README.md) |
+| 013766 | [MikroTik: Data Validation — Baseline Setup for Public Dataset](Project_013766/README.md) |
+| 013767 | [MikroTik: Data Validation — Automation for Public Dataset](Project_013767/README.md) |
+| 013768 | [MikroTik: Data Validation — Recovery for Public Dataset](Project_013768/README.md) |
+| 013769 | [MikroTik: Data Validation — Reporting for Public Dataset](Project_013769/README.md) |
+| 013770 | [MikroTik: Data Validation — Usability Improvement for Public Dataset](Project_013770/README.md) |
+| 013771 | [MikroTik: Data Validation — Baseline Setup for Branch Office Simulator](Project_013771/README.md) |
+| 013772 | [MikroTik: Data Validation — Automation for Branch Office Simulator](Project_013772/README.md) |
+| 013773 | [MikroTik: Data Validation — Recovery for Branch Office Simulator](Project_013773/README.md) |
+| 013774 | [MikroTik: Data Validation — Reporting for Branch Office Simulator](Project_013774/README.md) |
+| 013775 | [MikroTik: Data Validation — Usability Improvement for Branch Office Simulator](Project_013775/README.md) |
+| 013776 | [MikroTik: Data Validation — Baseline Setup for Offline Classroom](Project_013776/README.md) |
+| 013777 | [MikroTik: Data Validation — Automation for Offline Classroom](Project_013777/README.md) |
+| 013778 | [MikroTik: Data Validation — Recovery for Offline Classroom](Project_013778/README.md) |
+| 013779 | [MikroTik: Data Validation — Reporting for Offline Classroom](Project_013779/README.md) |
+| 013780 | [MikroTik: Data Validation — Usability Improvement for Offline Classroom](Project_013780/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
