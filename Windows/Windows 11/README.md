@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000718 | [Windows 11: Error Handling — Recovery for Public Dataset](Project_000718/README.md) |
 | 000719 | [Windows 11: Error Handling — Reporting for Public Dataset](Project_000719/README.md) |
 | 000720 | [Windows 11: Error Handling — Usability Improvement for Public Dataset](Project_000720/README.md) |
+| 000721 | [Windows 11: Error Handling — Baseline Setup for Branch Office Simulator](Project_000721/README.md) |
+| 000722 | [Windows 11: Error Handling — Automation for Branch Office Simulator](Project_000722/README.md) |
+| 000723 | [Windows 11: Error Handling — Recovery for Branch Office Simulator](Project_000723/README.md) |
+| 000724 | [Windows 11: Error Handling — Reporting for Branch Office Simulator](Project_000724/README.md) |
+| 000725 | [Windows 11: Error Handling — Usability Improvement for Branch Office Simulator](Project_000725/README.md) |
+| 000726 | [Windows 11: Error Handling — Baseline Setup for Offline Classroom](Project_000726/README.md) |
+| 000727 | [Windows 11: Error Handling — Automation for Offline Classroom](Project_000727/README.md) |
+| 000728 | [Windows 11: Error Handling — Recovery for Offline Classroom](Project_000728/README.md) |
+| 000729 | [Windows 11: Error Handling — Reporting for Offline Classroom](Project_000729/README.md) |
+| 000730 | [Windows 11: Error Handling — Usability Improvement for Offline Classroom](Project_000730/README.md) |
+| 000731 | [Windows 11: Error Handling — Baseline Setup for Single-Host Lab](Project_000731/README.md) |
+| 000732 | [Windows 11: Error Handling — Automation for Single-Host Lab](Project_000732/README.md) |
+| 000733 | [Windows 11: Error Handling — Recovery for Single-Host Lab](Project_000733/README.md) |
+| 000734 | [Windows 11: Error Handling — Reporting for Single-Host Lab](Project_000734/README.md) |
+| 000735 | [Windows 11: Error Handling — Usability Improvement for Single-Host Lab](Project_000735/README.md) |
+| 000736 | [Windows 11: Error Handling — Baseline Setup for Two-Node Lab](Project_000736/README.md) |
+| 000737 | [Windows 11: Error Handling — Automation for Two-Node Lab](Project_000737/README.md) |
+| 000738 | [Windows 11: Error Handling — Recovery for Two-Node Lab](Project_000738/README.md) |
+| 000739 | [Windows 11: Error Handling — Reporting for Two-Node Lab](Project_000739/README.md) |
+| 000740 | [Windows 11: Error Handling — Usability Improvement for Two-Node Lab](Project_000740/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
