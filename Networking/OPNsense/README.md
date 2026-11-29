@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012838 | [OPNsense: Documentation Generation — Recovery for Two-Node Lab](Project_012838/README.md) |
 | 012839 | [OPNsense: Documentation Generation — Reporting for Two-Node Lab](Project_012839/README.md) |
 | 012840 | [OPNsense: Documentation Generation — Usability Improvement for Two-Node Lab](Project_012840/README.md) |
+| 012841 | [OPNsense: Documentation Generation — Baseline Setup for Help Desk](Project_012841/README.md) |
+| 012842 | [OPNsense: Documentation Generation — Automation for Help Desk](Project_012842/README.md) |
+| 012843 | [OPNsense: Documentation Generation — Recovery for Help Desk](Project_012843/README.md) |
+| 012844 | [OPNsense: Documentation Generation — Reporting for Help Desk](Project_012844/README.md) |
+| 012845 | [OPNsense: Documentation Generation — Usability Improvement for Help Desk](Project_012845/README.md) |
+| 012846 | [OPNsense: Documentation Generation — Baseline Setup for Portfolio Demo](Project_012846/README.md) |
+| 012847 | [OPNsense: Documentation Generation — Automation for Portfolio Demo](Project_012847/README.md) |
+| 012848 | [OPNsense: Documentation Generation — Recovery for Portfolio Demo](Project_012848/README.md) |
+| 012849 | [OPNsense: Documentation Generation — Reporting for Portfolio Demo](Project_012849/README.md) |
+| 012850 | [OPNsense: Documentation Generation — Usability Improvement for Portfolio Demo](Project_012850/README.md) |
+| 012851 | [OPNsense: Automation — Baseline Setup for School Lab](Project_012851/README.md) |
+| 012852 | [OPNsense: Automation — Automation for School Lab](Project_012852/README.md) |
+| 012853 | [OPNsense: Automation — Recovery for School Lab](Project_012853/README.md) |
+| 012854 | [OPNsense: Automation — Reporting for School Lab](Project_012854/README.md) |
+| 012855 | [OPNsense: Automation — Usability Improvement for School Lab](Project_012855/README.md) |
+| 012856 | [OPNsense: Automation — Baseline Setup for Small Business](Project_012856/README.md) |
+| 012857 | [OPNsense: Automation — Automation for Small Business](Project_012857/README.md) |
+| 012858 | [OPNsense: Automation — Recovery for Small Business](Project_012858/README.md) |
+| 012859 | [OPNsense: Automation — Reporting for Small Business](Project_012859/README.md) |
+| 012860 | [OPNsense: Automation — Usability Improvement for Small Business](Project_012860/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
