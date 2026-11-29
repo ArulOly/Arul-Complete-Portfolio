@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011178 | [pfSense: Log Analysis — Recovery for Offline Classroom](Project_011178/README.md) |
 | 011179 | [pfSense: Log Analysis — Reporting for Offline Classroom](Project_011179/README.md) |
 | 011180 | [pfSense: Log Analysis — Usability Improvement for Offline Classroom](Project_011180/README.md) |
+| 011181 | [pfSense: Log Analysis — Baseline Setup for Single-Host Lab](Project_011181/README.md) |
+| 011182 | [pfSense: Log Analysis — Automation for Single-Host Lab](Project_011182/README.md) |
+| 011183 | [pfSense: Log Analysis — Recovery for Single-Host Lab](Project_011183/README.md) |
+| 011184 | [pfSense: Log Analysis — Reporting for Single-Host Lab](Project_011184/README.md) |
+| 011185 | [pfSense: Log Analysis — Usability Improvement for Single-Host Lab](Project_011185/README.md) |
+| 011186 | [pfSense: Log Analysis — Baseline Setup for Two-Node Lab](Project_011186/README.md) |
+| 011187 | [pfSense: Log Analysis — Automation for Two-Node Lab](Project_011187/README.md) |
+| 011188 | [pfSense: Log Analysis — Recovery for Two-Node Lab](Project_011188/README.md) |
+| 011189 | [pfSense: Log Analysis — Reporting for Two-Node Lab](Project_011189/README.md) |
+| 011190 | [pfSense: Log Analysis — Usability Improvement for Two-Node Lab](Project_011190/README.md) |
+| 011191 | [pfSense: Log Analysis — Baseline Setup for Help Desk](Project_011191/README.md) |
+| 011192 | [pfSense: Log Analysis — Automation for Help Desk](Project_011192/README.md) |
+| 011193 | [pfSense: Log Analysis — Recovery for Help Desk](Project_011193/README.md) |
+| 011194 | [pfSense: Log Analysis — Reporting for Help Desk](Project_011194/README.md) |
+| 011195 | [pfSense: Log Analysis — Usability Improvement for Help Desk](Project_011195/README.md) |
+| 011196 | [pfSense: Log Analysis — Baseline Setup for Portfolio Demo](Project_011196/README.md) |
+| 011197 | [pfSense: Log Analysis — Automation for Portfolio Demo](Project_011197/README.md) |
+| 011198 | [pfSense: Log Analysis — Recovery for Portfolio Demo](Project_011198/README.md) |
+| 011199 | [pfSense: Log Analysis — Reporting for Portfolio Demo](Project_011199/README.md) |
+| 011200 | [pfSense: Log Analysis — Usability Improvement for Portfolio Demo](Project_011200/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
