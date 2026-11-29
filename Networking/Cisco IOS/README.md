@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007838 | [Cisco IOS: Documentation Generation — Recovery for Two-Node Lab](Project_007838/README.md) |
 | 007839 | [Cisco IOS: Documentation Generation — Reporting for Two-Node Lab](Project_007839/README.md) |
 | 007840 | [Cisco IOS: Documentation Generation — Usability Improvement for Two-Node Lab](Project_007840/README.md) |
+| 007841 | [Cisco IOS: Documentation Generation — Baseline Setup for Help Desk](Project_007841/README.md) |
+| 007842 | [Cisco IOS: Documentation Generation — Automation for Help Desk](Project_007842/README.md) |
+| 007843 | [Cisco IOS: Documentation Generation — Recovery for Help Desk](Project_007843/README.md) |
+| 007844 | [Cisco IOS: Documentation Generation — Reporting for Help Desk](Project_007844/README.md) |
+| 007845 | [Cisco IOS: Documentation Generation — Usability Improvement for Help Desk](Project_007845/README.md) |
+| 007846 | [Cisco IOS: Documentation Generation — Baseline Setup for Portfolio Demo](Project_007846/README.md) |
+| 007847 | [Cisco IOS: Documentation Generation — Automation for Portfolio Demo](Project_007847/README.md) |
+| 007848 | [Cisco IOS: Documentation Generation — Recovery for Portfolio Demo](Project_007848/README.md) |
+| 007849 | [Cisco IOS: Documentation Generation — Reporting for Portfolio Demo](Project_007849/README.md) |
+| 007850 | [Cisco IOS: Documentation Generation — Usability Improvement for Portfolio Demo](Project_007850/README.md) |
+| 007851 | [Cisco IOS: Automation — Baseline Setup for School Lab](Project_007851/README.md) |
+| 007852 | [Cisco IOS: Automation — Automation for School Lab](Project_007852/README.md) |
+| 007853 | [Cisco IOS: Automation — Recovery for School Lab](Project_007853/README.md) |
+| 007854 | [Cisco IOS: Automation — Reporting for School Lab](Project_007854/README.md) |
+| 007855 | [Cisco IOS: Automation — Usability Improvement for School Lab](Project_007855/README.md) |
+| 007856 | [Cisco IOS: Automation — Baseline Setup for Small Business](Project_007856/README.md) |
+| 007857 | [Cisco IOS: Automation — Automation for Small Business](Project_007857/README.md) |
+| 007858 | [Cisco IOS: Automation — Recovery for Small Business](Project_007858/README.md) |
+| 007859 | [Cisco IOS: Automation — Reporting for Small Business](Project_007859/README.md) |
+| 007860 | [Cisco IOS: Automation — Usability Improvement for Small Business](Project_007860/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
