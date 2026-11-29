@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008378 | [VirtualBox: Dashboard — Recovery for Offline Classroom](Project_008378/README.md) |
 | 008379 | [VirtualBox: Dashboard — Reporting for Offline Classroom](Project_008379/README.md) |
 | 008380 | [VirtualBox: Dashboard — Usability Improvement for Offline Classroom](Project_008380/README.md) |
+| 008381 | [VirtualBox: Dashboard — Baseline Setup for Single-Host Lab](Project_008381/README.md) |
+| 008382 | [VirtualBox: Dashboard — Automation for Single-Host Lab](Project_008382/README.md) |
+| 008383 | [VirtualBox: Dashboard — Recovery for Single-Host Lab](Project_008383/README.md) |
+| 008384 | [VirtualBox: Dashboard — Reporting for Single-Host Lab](Project_008384/README.md) |
+| 008385 | [VirtualBox: Dashboard — Usability Improvement for Single-Host Lab](Project_008385/README.md) |
+| 008386 | [VirtualBox: Dashboard — Baseline Setup for Two-Node Lab](Project_008386/README.md) |
+| 008387 | [VirtualBox: Dashboard — Automation for Two-Node Lab](Project_008387/README.md) |
+| 008388 | [VirtualBox: Dashboard — Recovery for Two-Node Lab](Project_008388/README.md) |
+| 008389 | [VirtualBox: Dashboard — Reporting for Two-Node Lab](Project_008389/README.md) |
+| 008390 | [VirtualBox: Dashboard — Usability Improvement for Two-Node Lab](Project_008390/README.md) |
+| 008391 | [VirtualBox: Dashboard — Baseline Setup for Help Desk](Project_008391/README.md) |
+| 008392 | [VirtualBox: Dashboard — Automation for Help Desk](Project_008392/README.md) |
+| 008393 | [VirtualBox: Dashboard — Recovery for Help Desk](Project_008393/README.md) |
+| 008394 | [VirtualBox: Dashboard — Reporting for Help Desk](Project_008394/README.md) |
+| 008395 | [VirtualBox: Dashboard — Usability Improvement for Help Desk](Project_008395/README.md) |
+| 008396 | [VirtualBox: Dashboard — Baseline Setup for Portfolio Demo](Project_008396/README.md) |
+| 008397 | [VirtualBox: Dashboard — Automation for Portfolio Demo](Project_008397/README.md) |
+| 008398 | [VirtualBox: Dashboard — Recovery for Portfolio Demo](Project_008398/README.md) |
+| 008399 | [VirtualBox: Dashboard — Reporting for Portfolio Demo](Project_008399/README.md) |
+| 008400 | [VirtualBox: Dashboard — Usability Improvement for Portfolio Demo](Project_008400/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
