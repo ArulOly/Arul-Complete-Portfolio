@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000478 | [Windows 11: Scheduled Reporting — Recovery for Offline Classroom](Project_000478/README.md) |
 | 000479 | [Windows 11: Scheduled Reporting — Reporting for Offline Classroom](Project_000479/README.md) |
 | 000480 | [Windows 11: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_000480/README.md) |
+| 000481 | [Windows 11: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_000481/README.md) |
+| 000482 | [Windows 11: Scheduled Reporting — Automation for Single-Host Lab](Project_000482/README.md) |
+| 000483 | [Windows 11: Scheduled Reporting — Recovery for Single-Host Lab](Project_000483/README.md) |
+| 000484 | [Windows 11: Scheduled Reporting — Reporting for Single-Host Lab](Project_000484/README.md) |
+| 000485 | [Windows 11: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_000485/README.md) |
+| 000486 | [Windows 11: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_000486/README.md) |
+| 000487 | [Windows 11: Scheduled Reporting — Automation for Two-Node Lab](Project_000487/README.md) |
+| 000488 | [Windows 11: Scheduled Reporting — Recovery for Two-Node Lab](Project_000488/README.md) |
+| 000489 | [Windows 11: Scheduled Reporting — Reporting for Two-Node Lab](Project_000489/README.md) |
+| 000490 | [Windows 11: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_000490/README.md) |
+| 000491 | [Windows 11: Scheduled Reporting — Baseline Setup for Help Desk](Project_000491/README.md) |
+| 000492 | [Windows 11: Scheduled Reporting — Automation for Help Desk](Project_000492/README.md) |
+| 000493 | [Windows 11: Scheduled Reporting — Recovery for Help Desk](Project_000493/README.md) |
+| 000494 | [Windows 11: Scheduled Reporting — Reporting for Help Desk](Project_000494/README.md) |
+| 000495 | [Windows 11: Scheduled Reporting — Usability Improvement for Help Desk](Project_000495/README.md) |
+| 000496 | [Windows 11: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_000496/README.md) |
+| 000497 | [Windows 11: Scheduled Reporting — Automation for Portfolio Demo](Project_000497/README.md) |
+| 000498 | [Windows 11: Scheduled Reporting — Recovery for Portfolio Demo](Project_000498/README.md) |
+| 000499 | [Windows 11: Scheduled Reporting — Reporting for Portfolio Demo](Project_000499/README.md) |
+| 000500 | [Windows 11: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_000500/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
