@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,400 of 2,000
+**Documented** 1,600 of 2,000
 
 ## Projects
 
@@ -1408,5 +1408,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 097398 | [Build A Summarization Baseline — Conference Schedule](Project_097398/README.md) |
 | 097399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_097399/README.md) |
 | 097400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_097400/README.md) |
+| 097401 | [Design A Classification Baseline — School Library](Project_097401/README.md) |
+| 097402 | [Design A Classification Baseline — Community Garden](Project_097402/README.md) |
+| 097403 | [Design A Classification Baseline — Public Transport Timetable](Project_097403/README.md) |
+| 097404 | [Design A Classification Baseline — Museum Exhibit](Project_097404/README.md) |
+| 097405 | [Design A Classification Baseline — Local Weather Archive](Project_097405/README.md) |
+| 097406 | [Design A Classification Baseline — Student Club](Project_097406/README.md) |
+| 097407 | [Design A Classification Baseline — Sports Tournament](Project_097407/README.md) |
+| 097408 | [Design A Classification Baseline — Recycling Program](Project_097408/README.md) |
+| 097409 | [Design A Classification Baseline — City Tree Inventory](Project_097409/README.md) |
+| 097410 | [Design A Classification Baseline — Classroom Attendance](Project_097410/README.md) |
+| 097411 | [Design A Classification Baseline — Volunteer Roster](Project_097411/README.md) |
+| 097412 | [Design A Classification Baseline — Small Bookstore](Project_097412/README.md) |
+| 097413 | [Design A Classification Baseline — Campus Cafeteria](Project_097413/README.md) |
+| 097414 | [Design A Classification Baseline — Science Fair](Project_097414/README.md) |
+| 097415 | [Design A Classification Baseline — Animal Shelter](Project_097415/README.md) |
+| 097416 | [Design A Classification Baseline — Local History Archive](Project_097416/README.md) |
+| 097417 | [Design A Classification Baseline — Neighborhood Events](Project_097417/README.md) |
+| 097418 | [Design A Classification Baseline — Bike Share Station](Project_097418/README.md) |
+| 097419 | [Design A Classification Baseline — School Timetable](Project_097419/README.md) |
+| 097420 | [Design A Classification Baseline — Art Gallery](Project_097420/README.md) |
+| 097421 | [Design A Classification Baseline — Community Health Education](Project_097421/README.md) |
+| 097422 | [Design A Classification Baseline — Food Donation Inventory](Project_097422/README.md) |
+| 097423 | [Design A Classification Baseline — Language Learning Group](Project_097423/README.md) |
+| 097424 | [Design A Classification Baseline — Public Park Maintenance](Project_097424/README.md) |
+| 097425 | [Design A Classification Baseline — Energy Usage Sample](Project_097425/README.md) |
+| 097426 | [Design A Classification Baseline — Water Consumption Sample](Project_097426/README.md) |
+| 097427 | [Design A Classification Baseline — School Equipment Checkout](Project_097427/README.md) |
+| 097428 | [Design A Classification Baseline — Charity Fundraiser](Project_097428/README.md) |
+| 097429 | [Design A Classification Baseline — Music Practice Log](Project_097429/README.md) |
+| 097430 | [Design A Classification Baseline — Reading Challenge](Project_097430/README.md) |
+| 097431 | [Design A Classification Baseline — Online Course Catalog](Project_097431/README.md) |
+| 097432 | [Design A Classification Baseline — Farmers Market](Project_097432/README.md) |
+| 097433 | [Design A Classification Baseline — Accessible Travel Guide](Project_097433/README.md) |
+| 097434 | [Design A Classification Baseline — Wildlife Observation](Project_097434/README.md) |
+| 097435 | [Design A Classification Baseline — Campus Room Booking](Project_097435/README.md) |
+| 097436 | [Design A Classification Baseline — Photography Collection](Project_097436/README.md) |
+| 097437 | [Design A Classification Baseline — Study Planner](Project_097437/README.md) |
+| 097438 | [Design A Classification Baseline — Plant Nursery](Project_097438/README.md) |
+| 097439 | [Design A Classification Baseline — Makerspace Equipment](Project_097439/README.md) |
+| 097440 | [Design A Classification Baseline — Heritage Trail](Project_097440/README.md) |
+| 097441 | [Design A Classification Baseline — Community Workshop](Project_097441/README.md) |
+| 097442 | [Design A Classification Baseline — Movie Review Collection](Project_097442/README.md) |
+| 097443 | [Design A Classification Baseline — Digital Recipe Book](Project_097443/README.md) |
+| 097444 | [Design A Classification Baseline — School Newsletter](Project_097444/README.md) |
+| 097445 | [Design A Classification Baseline — Science Experiment Log](Project_097445/README.md) |
+| 097446 | [Design A Classification Baseline — Fictional Retail Store](Project_097446/README.md) |
+| 097447 | [Design A Classification Baseline — Board Game Collection](Project_097447/README.md) |
+| 097448 | [Design A Classification Baseline — Conference Schedule](Project_097448/README.md) |
+| 097449 | [Design A Classification Baseline — Public Datasets Catalog](Project_097449/README.md) |
+| 097450 | [Design A Classification Baseline — Personal Knowledge Base](Project_097450/README.md) |
+| 097451 | [Create A Data Lineage Map — School Library](Project_097451/README.md) |
+| 097452 | [Create A Data Lineage Map — Community Garden](Project_097452/README.md) |
+| 097453 | [Create A Data Lineage Map — Public Transport Timetable](Project_097453/README.md) |
+| 097454 | [Create A Data Lineage Map — Museum Exhibit](Project_097454/README.md) |
+| 097455 | [Create A Data Lineage Map — Local Weather Archive](Project_097455/README.md) |
+| 097456 | [Create A Data Lineage Map — Student Club](Project_097456/README.md) |
+| 097457 | [Create A Data Lineage Map — Sports Tournament](Project_097457/README.md) |
+| 097458 | [Create A Data Lineage Map — Recycling Program](Project_097458/README.md) |
+| 097459 | [Create A Data Lineage Map — City Tree Inventory](Project_097459/README.md) |
+| 097460 | [Create A Data Lineage Map — Classroom Attendance](Project_097460/README.md) |
+| 097461 | [Create A Data Lineage Map — Volunteer Roster](Project_097461/README.md) |
+| 097462 | [Create A Data Lineage Map — Small Bookstore](Project_097462/README.md) |
+| 097463 | [Create A Data Lineage Map — Campus Cafeteria](Project_097463/README.md) |
+| 097464 | [Create A Data Lineage Map — Science Fair](Project_097464/README.md) |
+| 097465 | [Create A Data Lineage Map — Animal Shelter](Project_097465/README.md) |
+| 097466 | [Create A Data Lineage Map — Local History Archive](Project_097466/README.md) |
+| 097467 | [Create A Data Lineage Map — Neighborhood Events](Project_097467/README.md) |
+| 097468 | [Create A Data Lineage Map — Bike Share Station](Project_097468/README.md) |
+| 097469 | [Create A Data Lineage Map — School Timetable](Project_097469/README.md) |
+| 097470 | [Create A Data Lineage Map — Art Gallery](Project_097470/README.md) |
+| 097471 | [Create A Data Lineage Map — Community Health Education](Project_097471/README.md) |
+| 097472 | [Create A Data Lineage Map — Food Donation Inventory](Project_097472/README.md) |
+| 097473 | [Create A Data Lineage Map — Language Learning Group](Project_097473/README.md) |
+| 097474 | [Create A Data Lineage Map — Public Park Maintenance](Project_097474/README.md) |
+| 097475 | [Create A Data Lineage Map — Energy Usage Sample](Project_097475/README.md) |
+| 097476 | [Create A Data Lineage Map — Water Consumption Sample](Project_097476/README.md) |
+| 097477 | [Create A Data Lineage Map — School Equipment Checkout](Project_097477/README.md) |
+| 097478 | [Create A Data Lineage Map — Charity Fundraiser](Project_097478/README.md) |
+| 097479 | [Create A Data Lineage Map — Music Practice Log](Project_097479/README.md) |
+| 097480 | [Create A Data Lineage Map — Reading Challenge](Project_097480/README.md) |
+| 097481 | [Create A Data Lineage Map — Online Course Catalog](Project_097481/README.md) |
+| 097482 | [Create A Data Lineage Map — Farmers Market](Project_097482/README.md) |
+| 097483 | [Create A Data Lineage Map — Accessible Travel Guide](Project_097483/README.md) |
+| 097484 | [Create A Data Lineage Map — Wildlife Observation](Project_097484/README.md) |
+| 097485 | [Create A Data Lineage Map — Campus Room Booking](Project_097485/README.md) |
+| 097486 | [Create A Data Lineage Map — Photography Collection](Project_097486/README.md) |
+| 097487 | [Create A Data Lineage Map — Study Planner](Project_097487/README.md) |
+| 097488 | [Create A Data Lineage Map — Plant Nursery](Project_097488/README.md) |
+| 097489 | [Create A Data Lineage Map — Makerspace Equipment](Project_097489/README.md) |
+| 097490 | [Create A Data Lineage Map — Heritage Trail](Project_097490/README.md) |
+| 097491 | [Create A Data Lineage Map — Community Workshop](Project_097491/README.md) |
+| 097492 | [Create A Data Lineage Map — Movie Review Collection](Project_097492/README.md) |
+| 097493 | [Create A Data Lineage Map — Digital Recipe Book](Project_097493/README.md) |
+| 097494 | [Create A Data Lineage Map — School Newsletter](Project_097494/README.md) |
+| 097495 | [Create A Data Lineage Map — Science Experiment Log](Project_097495/README.md) |
+| 097496 | [Create A Data Lineage Map — Fictional Retail Store](Project_097496/README.md) |
+| 097497 | [Create A Data Lineage Map — Board Game Collection](Project_097497/README.md) |
+| 097498 | [Create A Data Lineage Map — Conference Schedule](Project_097498/README.md) |
+| 097499 | [Create A Data Lineage Map — Public Datasets Catalog](Project_097499/README.md) |
+| 097500 | [Create A Data Lineage Map — Personal Knowledge Base](Project_097500/README.md) |
+| 097501 | [Build A Resource Usage Estimator — School Library](Project_097501/README.md) |
+| 097502 | [Build A Resource Usage Estimator — Community Garden](Project_097502/README.md) |
+| 097503 | [Build A Resource Usage Estimator — Public Transport Timetable](Project_097503/README.md) |
+| 097504 | [Build A Resource Usage Estimator — Museum Exhibit](Project_097504/README.md) |
+| 097505 | [Build A Resource Usage Estimator — Local Weather Archive](Project_097505/README.md) |
+| 097506 | [Build A Resource Usage Estimator — Student Club](Project_097506/README.md) |
+| 097507 | [Build A Resource Usage Estimator — Sports Tournament](Project_097507/README.md) |
+| 097508 | [Build A Resource Usage Estimator — Recycling Program](Project_097508/README.md) |
+| 097509 | [Build A Resource Usage Estimator — City Tree Inventory](Project_097509/README.md) |
+| 097510 | [Build A Resource Usage Estimator — Classroom Attendance](Project_097510/README.md) |
+| 097511 | [Build A Resource Usage Estimator — Volunteer Roster](Project_097511/README.md) |
+| 097512 | [Build A Resource Usage Estimator — Small Bookstore](Project_097512/README.md) |
+| 097513 | [Build A Resource Usage Estimator — Campus Cafeteria](Project_097513/README.md) |
+| 097514 | [Build A Resource Usage Estimator — Science Fair](Project_097514/README.md) |
+| 097515 | [Build A Resource Usage Estimator — Animal Shelter](Project_097515/README.md) |
+| 097516 | [Build A Resource Usage Estimator — Local History Archive](Project_097516/README.md) |
+| 097517 | [Build A Resource Usage Estimator — Neighborhood Events](Project_097517/README.md) |
+| 097518 | [Build A Resource Usage Estimator — Bike Share Station](Project_097518/README.md) |
+| 097519 | [Build A Resource Usage Estimator — School Timetable](Project_097519/README.md) |
+| 097520 | [Build A Resource Usage Estimator — Art Gallery](Project_097520/README.md) |
+| 097521 | [Build A Resource Usage Estimator — Community Health Education](Project_097521/README.md) |
+| 097522 | [Build A Resource Usage Estimator — Food Donation Inventory](Project_097522/README.md) |
+| 097523 | [Build A Resource Usage Estimator — Language Learning Group](Project_097523/README.md) |
+| 097524 | [Build A Resource Usage Estimator — Public Park Maintenance](Project_097524/README.md) |
+| 097525 | [Build A Resource Usage Estimator — Energy Usage Sample](Project_097525/README.md) |
+| 097526 | [Build A Resource Usage Estimator — Water Consumption Sample](Project_097526/README.md) |
+| 097527 | [Build A Resource Usage Estimator — School Equipment Checkout](Project_097527/README.md) |
+| 097528 | [Build A Resource Usage Estimator — Charity Fundraiser](Project_097528/README.md) |
+| 097529 | [Build A Resource Usage Estimator — Music Practice Log](Project_097529/README.md) |
+| 097530 | [Build A Resource Usage Estimator — Reading Challenge](Project_097530/README.md) |
+| 097531 | [Build A Resource Usage Estimator — Online Course Catalog](Project_097531/README.md) |
+| 097532 | [Build A Resource Usage Estimator — Farmers Market](Project_097532/README.md) |
+| 097533 | [Build A Resource Usage Estimator — Accessible Travel Guide](Project_097533/README.md) |
+| 097534 | [Build A Resource Usage Estimator — Wildlife Observation](Project_097534/README.md) |
+| 097535 | [Build A Resource Usage Estimator — Campus Room Booking](Project_097535/README.md) |
+| 097536 | [Build A Resource Usage Estimator — Photography Collection](Project_097536/README.md) |
+| 097537 | [Build A Resource Usage Estimator — Study Planner](Project_097537/README.md) |
+| 097538 | [Build A Resource Usage Estimator — Plant Nursery](Project_097538/README.md) |
+| 097539 | [Build A Resource Usage Estimator — Makerspace Equipment](Project_097539/README.md) |
+| 097540 | [Build A Resource Usage Estimator — Heritage Trail](Project_097540/README.md) |
+| 097541 | [Build A Resource Usage Estimator — Community Workshop](Project_097541/README.md) |
+| 097542 | [Build A Resource Usage Estimator — Movie Review Collection](Project_097542/README.md) |
+| 097543 | [Build A Resource Usage Estimator — Digital Recipe Book](Project_097543/README.md) |
+| 097544 | [Build A Resource Usage Estimator — School Newsletter](Project_097544/README.md) |
+| 097545 | [Build A Resource Usage Estimator — Science Experiment Log](Project_097545/README.md) |
+| 097546 | [Build A Resource Usage Estimator — Fictional Retail Store](Project_097546/README.md) |
+| 097547 | [Build A Resource Usage Estimator — Board Game Collection](Project_097547/README.md) |
+| 097548 | [Build A Resource Usage Estimator — Conference Schedule](Project_097548/README.md) |
+| 097549 | [Build A Resource Usage Estimator — Public Datasets Catalog](Project_097549/README.md) |
+| 097550 | [Build A Resource Usage Estimator — Personal Knowledge Base](Project_097550/README.md) |
+| 097551 | [Implement A Local Api Client — School Library](Project_097551/README.md) |
+| 097552 | [Implement A Local Api Client — Community Garden](Project_097552/README.md) |
+| 097553 | [Implement A Local Api Client — Public Transport Timetable](Project_097553/README.md) |
+| 097554 | [Implement A Local Api Client — Museum Exhibit](Project_097554/README.md) |
+| 097555 | [Implement A Local Api Client — Local Weather Archive](Project_097555/README.md) |
+| 097556 | [Implement A Local Api Client — Student Club](Project_097556/README.md) |
+| 097557 | [Implement A Local Api Client — Sports Tournament](Project_097557/README.md) |
+| 097558 | [Implement A Local Api Client — Recycling Program](Project_097558/README.md) |
+| 097559 | [Implement A Local Api Client — City Tree Inventory](Project_097559/README.md) |
+| 097560 | [Implement A Local Api Client — Classroom Attendance](Project_097560/README.md) |
+| 097561 | [Implement A Local Api Client — Volunteer Roster](Project_097561/README.md) |
+| 097562 | [Implement A Local Api Client — Small Bookstore](Project_097562/README.md) |
+| 097563 | [Implement A Local Api Client — Campus Cafeteria](Project_097563/README.md) |
+| 097564 | [Implement A Local Api Client — Science Fair](Project_097564/README.md) |
+| 097565 | [Implement A Local Api Client — Animal Shelter](Project_097565/README.md) |
+| 097566 | [Implement A Local Api Client — Local History Archive](Project_097566/README.md) |
+| 097567 | [Implement A Local Api Client — Neighborhood Events](Project_097567/README.md) |
+| 097568 | [Implement A Local Api Client — Bike Share Station](Project_097568/README.md) |
+| 097569 | [Implement A Local Api Client — School Timetable](Project_097569/README.md) |
+| 097570 | [Implement A Local Api Client — Art Gallery](Project_097570/README.md) |
+| 097571 | [Implement A Local Api Client — Community Health Education](Project_097571/README.md) |
+| 097572 | [Implement A Local Api Client — Food Donation Inventory](Project_097572/README.md) |
+| 097573 | [Implement A Local Api Client — Language Learning Group](Project_097573/README.md) |
+| 097574 | [Implement A Local Api Client — Public Park Maintenance](Project_097574/README.md) |
+| 097575 | [Implement A Local Api Client — Energy Usage Sample](Project_097575/README.md) |
+| 097576 | [Implement A Local Api Client — Water Consumption Sample](Project_097576/README.md) |
+| 097577 | [Implement A Local Api Client — School Equipment Checkout](Project_097577/README.md) |
+| 097578 | [Implement A Local Api Client — Charity Fundraiser](Project_097578/README.md) |
+| 097579 | [Implement A Local Api Client — Music Practice Log](Project_097579/README.md) |
+| 097580 | [Implement A Local Api Client — Reading Challenge](Project_097580/README.md) |
+| 097581 | [Implement A Local Api Client — Online Course Catalog](Project_097581/README.md) |
+| 097582 | [Implement A Local Api Client — Farmers Market](Project_097582/README.md) |
+| 097583 | [Implement A Local Api Client — Accessible Travel Guide](Project_097583/README.md) |
+| 097584 | [Implement A Local Api Client — Wildlife Observation](Project_097584/README.md) |
+| 097585 | [Implement A Local Api Client — Campus Room Booking](Project_097585/README.md) |
+| 097586 | [Implement A Local Api Client — Photography Collection](Project_097586/README.md) |
+| 097587 | [Implement A Local Api Client — Study Planner](Project_097587/README.md) |
+| 097588 | [Implement A Local Api Client — Plant Nursery](Project_097588/README.md) |
+| 097589 | [Implement A Local Api Client — Makerspace Equipment](Project_097589/README.md) |
+| 097590 | [Implement A Local Api Client — Heritage Trail](Project_097590/README.md) |
+| 097591 | [Implement A Local Api Client — Community Workshop](Project_097591/README.md) |
+| 097592 | [Implement A Local Api Client — Movie Review Collection](Project_097592/README.md) |
+| 097593 | [Implement A Local Api Client — Digital Recipe Book](Project_097593/README.md) |
+| 097594 | [Implement A Local Api Client — School Newsletter](Project_097594/README.md) |
+| 097595 | [Implement A Local Api Client — Science Experiment Log](Project_097595/README.md) |
+| 097596 | [Implement A Local Api Client — Fictional Retail Store](Project_097596/README.md) |
+| 097597 | [Implement A Local Api Client — Board Game Collection](Project_097597/README.md) |
+| 097598 | [Implement A Local Api Client — Conference Schedule](Project_097598/README.md) |
+| 097599 | [Implement A Local Api Client — Public Datasets Catalog](Project_097599/README.md) |
+| 097600 | [Implement A Local Api Client — Personal Knowledge Base](Project_097600/README.md) |
 
 [Browse IT Operations](../README.md) · [Portfolio home](../../README.md)
