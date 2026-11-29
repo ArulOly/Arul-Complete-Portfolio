@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001758 | [Windows Server 2025: Data Validation — Recovery for Small Business](Project_001758/README.md) |
 | 001759 | [Windows Server 2025: Data Validation — Reporting for Small Business](Project_001759/README.md) |
 | 001760 | [Windows Server 2025: Data Validation — Usability Improvement for Small Business](Project_001760/README.md) |
+| 001761 | [Windows Server 2025: Data Validation — Baseline Setup for Home Development](Project_001761/README.md) |
+| 001762 | [Windows Server 2025: Data Validation — Automation for Home Development](Project_001762/README.md) |
+| 001763 | [Windows Server 2025: Data Validation — Recovery for Home Development](Project_001763/README.md) |
+| 001764 | [Windows Server 2025: Data Validation — Reporting for Home Development](Project_001764/README.md) |
+| 001765 | [Windows Server 2025: Data Validation — Usability Improvement for Home Development](Project_001765/README.md) |
+| 001766 | [Windows Server 2025: Data Validation — Baseline Setup for Public Dataset](Project_001766/README.md) |
+| 001767 | [Windows Server 2025: Data Validation — Automation for Public Dataset](Project_001767/README.md) |
+| 001768 | [Windows Server 2025: Data Validation — Recovery for Public Dataset](Project_001768/README.md) |
+| 001769 | [Windows Server 2025: Data Validation — Reporting for Public Dataset](Project_001769/README.md) |
+| 001770 | [Windows Server 2025: Data Validation — Usability Improvement for Public Dataset](Project_001770/README.md) |
+| 001771 | [Windows Server 2025: Data Validation — Baseline Setup for Branch Office Simulator](Project_001771/README.md) |
+| 001772 | [Windows Server 2025: Data Validation — Automation for Branch Office Simulator](Project_001772/README.md) |
+| 001773 | [Windows Server 2025: Data Validation — Recovery for Branch Office Simulator](Project_001773/README.md) |
+| 001774 | [Windows Server 2025: Data Validation — Reporting for Branch Office Simulator](Project_001774/README.md) |
+| 001775 | [Windows Server 2025: Data Validation — Usability Improvement for Branch Office Simulator](Project_001775/README.md) |
+| 001776 | [Windows Server 2025: Data Validation — Baseline Setup for Offline Classroom](Project_001776/README.md) |
+| 001777 | [Windows Server 2025: Data Validation — Automation for Offline Classroom](Project_001777/README.md) |
+| 001778 | [Windows Server 2025: Data Validation — Recovery for Offline Classroom](Project_001778/README.md) |
+| 001779 | [Windows Server 2025: Data Validation — Reporting for Offline Classroom](Project_001779/README.md) |
+| 001780 | [Windows Server 2025: Data Validation — Usability Improvement for Offline Classroom](Project_001780/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
