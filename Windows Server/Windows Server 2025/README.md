@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001958 | [Windows Server 2025: Recovery Test — Recovery for Small Business](Project_001958/README.md) |
 | 001959 | [Windows Server 2025: Recovery Test — Reporting for Small Business](Project_001959/README.md) |
 | 001960 | [Windows Server 2025: Recovery Test — Usability Improvement for Small Business](Project_001960/README.md) |
+| 001961 | [Windows Server 2025: Recovery Test — Baseline Setup for Home Development](Project_001961/README.md) |
+| 001962 | [Windows Server 2025: Recovery Test — Automation for Home Development](Project_001962/README.md) |
+| 001963 | [Windows Server 2025: Recovery Test — Recovery for Home Development](Project_001963/README.md) |
+| 001964 | [Windows Server 2025: Recovery Test — Reporting for Home Development](Project_001964/README.md) |
+| 001965 | [Windows Server 2025: Recovery Test — Usability Improvement for Home Development](Project_001965/README.md) |
+| 001966 | [Windows Server 2025: Recovery Test — Baseline Setup for Public Dataset](Project_001966/README.md) |
+| 001967 | [Windows Server 2025: Recovery Test — Automation for Public Dataset](Project_001967/README.md) |
+| 001968 | [Windows Server 2025: Recovery Test — Recovery for Public Dataset](Project_001968/README.md) |
+| 001969 | [Windows Server 2025: Recovery Test — Reporting for Public Dataset](Project_001969/README.md) |
+| 001970 | [Windows Server 2025: Recovery Test — Usability Improvement for Public Dataset](Project_001970/README.md) |
+| 001971 | [Windows Server 2025: Recovery Test — Baseline Setup for Branch Office Simulator](Project_001971/README.md) |
+| 001972 | [Windows Server 2025: Recovery Test — Automation for Branch Office Simulator](Project_001972/README.md) |
+| 001973 | [Windows Server 2025: Recovery Test — Recovery for Branch Office Simulator](Project_001973/README.md) |
+| 001974 | [Windows Server 2025: Recovery Test — Reporting for Branch Office Simulator](Project_001974/README.md) |
+| 001975 | [Windows Server 2025: Recovery Test — Usability Improvement for Branch Office Simulator](Project_001975/README.md) |
+| 001976 | [Windows Server 2025: Recovery Test — Baseline Setup for Offline Classroom](Project_001976/README.md) |
+| 001977 | [Windows Server 2025: Recovery Test — Automation for Offline Classroom](Project_001977/README.md) |
+| 001978 | [Windows Server 2025: Recovery Test — Recovery for Offline Classroom](Project_001978/README.md) |
+| 001979 | [Windows Server 2025: Recovery Test — Reporting for Offline Classroom](Project_001979/README.md) |
+| 001980 | [Windows Server 2025: Recovery Test — Usability Improvement for Offline Classroom](Project_001980/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
