@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011198 | [pfSense: Log Analysis — Recovery for Portfolio Demo](Project_011198/README.md) |
 | 011199 | [pfSense: Log Analysis — Reporting for Portfolio Demo](Project_011199/README.md) |
 | 011200 | [pfSense: Log Analysis — Usability Improvement for Portfolio Demo](Project_011200/README.md) |
+| 011201 | [pfSense: Backup Verification — Baseline Setup for School Lab](Project_011201/README.md) |
+| 011202 | [pfSense: Backup Verification — Automation for School Lab](Project_011202/README.md) |
+| 011203 | [pfSense: Backup Verification — Recovery for School Lab](Project_011203/README.md) |
+| 011204 | [pfSense: Backup Verification — Reporting for School Lab](Project_011204/README.md) |
+| 011205 | [pfSense: Backup Verification — Usability Improvement for School Lab](Project_011205/README.md) |
+| 011206 | [pfSense: Backup Verification — Baseline Setup for Small Business](Project_011206/README.md) |
+| 011207 | [pfSense: Backup Verification — Automation for Small Business](Project_011207/README.md) |
+| 011208 | [pfSense: Backup Verification — Recovery for Small Business](Project_011208/README.md) |
+| 011209 | [pfSense: Backup Verification — Reporting for Small Business](Project_011209/README.md) |
+| 011210 | [pfSense: Backup Verification — Usability Improvement for Small Business](Project_011210/README.md) |
+| 011211 | [pfSense: Backup Verification — Baseline Setup for Home Development](Project_011211/README.md) |
+| 011212 | [pfSense: Backup Verification — Automation for Home Development](Project_011212/README.md) |
+| 011213 | [pfSense: Backup Verification — Recovery for Home Development](Project_011213/README.md) |
+| 011214 | [pfSense: Backup Verification — Reporting for Home Development](Project_011214/README.md) |
+| 011215 | [pfSense: Backup Verification — Usability Improvement for Home Development](Project_011215/README.md) |
+| 011216 | [pfSense: Backup Verification — Baseline Setup for Public Dataset](Project_011216/README.md) |
+| 011217 | [pfSense: Backup Verification — Automation for Public Dataset](Project_011217/README.md) |
+| 011218 | [pfSense: Backup Verification — Recovery for Public Dataset](Project_011218/README.md) |
+| 011219 | [pfSense: Backup Verification — Reporting for Public Dataset](Project_011219/README.md) |
+| 011220 | [pfSense: Backup Verification — Usability Improvement for Public Dataset](Project_011220/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
