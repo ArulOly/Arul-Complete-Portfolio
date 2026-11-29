@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006858 | [Cisco Packet Tracer: Automation — Recovery for Small Business](Project_006858/README.md) |
 | 006859 | [Cisco Packet Tracer: Automation — Reporting for Small Business](Project_006859/README.md) |
 | 006860 | [Cisco Packet Tracer: Automation — Usability Improvement for Small Business](Project_006860/README.md) |
+| 006861 | [Cisco Packet Tracer: Automation — Baseline Setup for Home Development](Project_006861/README.md) |
+| 006862 | [Cisco Packet Tracer: Automation — Automation for Home Development](Project_006862/README.md) |
+| 006863 | [Cisco Packet Tracer: Automation — Recovery for Home Development](Project_006863/README.md) |
+| 006864 | [Cisco Packet Tracer: Automation — Reporting for Home Development](Project_006864/README.md) |
+| 006865 | [Cisco Packet Tracer: Automation — Usability Improvement for Home Development](Project_006865/README.md) |
+| 006866 | [Cisco Packet Tracer: Automation — Baseline Setup for Public Dataset](Project_006866/README.md) |
+| 006867 | [Cisco Packet Tracer: Automation — Automation for Public Dataset](Project_006867/README.md) |
+| 006868 | [Cisco Packet Tracer: Automation — Recovery for Public Dataset](Project_006868/README.md) |
+| 006869 | [Cisco Packet Tracer: Automation — Reporting for Public Dataset](Project_006869/README.md) |
+| 006870 | [Cisco Packet Tracer: Automation — Usability Improvement for Public Dataset](Project_006870/README.md) |
+| 006871 | [Cisco Packet Tracer: Automation — Baseline Setup for Branch Office Simulator](Project_006871/README.md) |
+| 006872 | [Cisco Packet Tracer: Automation — Automation for Branch Office Simulator](Project_006872/README.md) |
+| 006873 | [Cisco Packet Tracer: Automation — Recovery for Branch Office Simulator](Project_006873/README.md) |
+| 006874 | [Cisco Packet Tracer: Automation — Reporting for Branch Office Simulator](Project_006874/README.md) |
+| 006875 | [Cisco Packet Tracer: Automation — Usability Improvement for Branch Office Simulator](Project_006875/README.md) |
+| 006876 | [Cisco Packet Tracer: Automation — Baseline Setup for Offline Classroom](Project_006876/README.md) |
+| 006877 | [Cisco Packet Tracer: Automation — Automation for Offline Classroom](Project_006877/README.md) |
+| 006878 | [Cisco Packet Tracer: Automation — Recovery for Offline Classroom](Project_006878/README.md) |
+| 006879 | [Cisco Packet Tracer: Automation — Reporting for Offline Classroom](Project_006879/README.md) |
+| 006880 | [Cisco Packet Tracer: Automation — Usability Improvement for Offline Classroom](Project_006880/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
