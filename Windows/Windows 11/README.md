@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000678 | [Windows 11: Configuration Comparison — Recovery for Offline Classroom](Project_000678/README.md) |
 | 000679 | [Windows 11: Configuration Comparison — Reporting for Offline Classroom](Project_000679/README.md) |
 | 000680 | [Windows 11: Configuration Comparison — Usability Improvement for Offline Classroom](Project_000680/README.md) |
+| 000681 | [Windows 11: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_000681/README.md) |
+| 000682 | [Windows 11: Configuration Comparison — Automation for Single-Host Lab](Project_000682/README.md) |
+| 000683 | [Windows 11: Configuration Comparison — Recovery for Single-Host Lab](Project_000683/README.md) |
+| 000684 | [Windows 11: Configuration Comparison — Reporting for Single-Host Lab](Project_000684/README.md) |
+| 000685 | [Windows 11: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_000685/README.md) |
+| 000686 | [Windows 11: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_000686/README.md) |
+| 000687 | [Windows 11: Configuration Comparison — Automation for Two-Node Lab](Project_000687/README.md) |
+| 000688 | [Windows 11: Configuration Comparison — Recovery for Two-Node Lab](Project_000688/README.md) |
+| 000689 | [Windows 11: Configuration Comparison — Reporting for Two-Node Lab](Project_000689/README.md) |
+| 000690 | [Windows 11: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_000690/README.md) |
+| 000691 | [Windows 11: Configuration Comparison — Baseline Setup for Help Desk](Project_000691/README.md) |
+| 000692 | [Windows 11: Configuration Comparison — Automation for Help Desk](Project_000692/README.md) |
+| 000693 | [Windows 11: Configuration Comparison — Recovery for Help Desk](Project_000693/README.md) |
+| 000694 | [Windows 11: Configuration Comparison — Reporting for Help Desk](Project_000694/README.md) |
+| 000695 | [Windows 11: Configuration Comparison — Usability Improvement for Help Desk](Project_000695/README.md) |
+| 000696 | [Windows 11: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_000696/README.md) |
+| 000697 | [Windows 11: Configuration Comparison — Automation for Portfolio Demo](Project_000697/README.md) |
+| 000698 | [Windows 11: Configuration Comparison — Recovery for Portfolio Demo](Project_000698/README.md) |
+| 000699 | [Windows 11: Configuration Comparison — Reporting for Portfolio Demo](Project_000699/README.md) |
+| 000700 | [Windows 11: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_000700/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
