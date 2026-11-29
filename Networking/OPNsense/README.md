@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012138 | [OPNsense: Audit — Recovery for Two-Node Lab](Project_012138/README.md) |
 | 012139 | [OPNsense: Audit — Reporting for Two-Node Lab](Project_012139/README.md) |
 | 012140 | [OPNsense: Audit — Usability Improvement for Two-Node Lab](Project_012140/README.md) |
+| 012141 | [OPNsense: Audit — Baseline Setup for Help Desk](Project_012141/README.md) |
+| 012142 | [OPNsense: Audit — Automation for Help Desk](Project_012142/README.md) |
+| 012143 | [OPNsense: Audit — Recovery for Help Desk](Project_012143/README.md) |
+| 012144 | [OPNsense: Audit — Reporting for Help Desk](Project_012144/README.md) |
+| 012145 | [OPNsense: Audit — Usability Improvement for Help Desk](Project_012145/README.md) |
+| 012146 | [OPNsense: Audit — Baseline Setup for Portfolio Demo](Project_012146/README.md) |
+| 012147 | [OPNsense: Audit — Automation for Portfolio Demo](Project_012147/README.md) |
+| 012148 | [OPNsense: Audit — Recovery for Portfolio Demo](Project_012148/README.md) |
+| 012149 | [OPNsense: Audit — Reporting for Portfolio Demo](Project_012149/README.md) |
+| 012150 | [OPNsense: Audit — Usability Improvement for Portfolio Demo](Project_012150/README.md) |
+| 012151 | [OPNsense: Log Analysis — Baseline Setup for School Lab](Project_012151/README.md) |
+| 012152 | [OPNsense: Log Analysis — Automation for School Lab](Project_012152/README.md) |
+| 012153 | [OPNsense: Log Analysis — Recovery for School Lab](Project_012153/README.md) |
+| 012154 | [OPNsense: Log Analysis — Reporting for School Lab](Project_012154/README.md) |
+| 012155 | [OPNsense: Log Analysis — Usability Improvement for School Lab](Project_012155/README.md) |
+| 012156 | [OPNsense: Log Analysis — Baseline Setup for Small Business](Project_012156/README.md) |
+| 012157 | [OPNsense: Log Analysis — Automation for Small Business](Project_012157/README.md) |
+| 012158 | [OPNsense: Log Analysis — Recovery for Small Business](Project_012158/README.md) |
+| 012159 | [OPNsense: Log Analysis — Reporting for Small Business](Project_012159/README.md) |
+| 012160 | [OPNsense: Log Analysis — Usability Improvement for Small Business](Project_012160/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
