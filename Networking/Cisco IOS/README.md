@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007418 | [Cisco IOS: Alerting — Recovery for Public Dataset](Project_007418/README.md) |
 | 007419 | [Cisco IOS: Alerting — Reporting for Public Dataset](Project_007419/README.md) |
 | 007420 | [Cisco IOS: Alerting — Usability Improvement for Public Dataset](Project_007420/README.md) |
+| 007421 | [Cisco IOS: Alerting — Baseline Setup for Branch Office Simulator](Project_007421/README.md) |
+| 007422 | [Cisco IOS: Alerting — Automation for Branch Office Simulator](Project_007422/README.md) |
+| 007423 | [Cisco IOS: Alerting — Recovery for Branch Office Simulator](Project_007423/README.md) |
+| 007424 | [Cisco IOS: Alerting — Reporting for Branch Office Simulator](Project_007424/README.md) |
+| 007425 | [Cisco IOS: Alerting — Usability Improvement for Branch Office Simulator](Project_007425/README.md) |
+| 007426 | [Cisco IOS: Alerting — Baseline Setup for Offline Classroom](Project_007426/README.md) |
+| 007427 | [Cisco IOS: Alerting — Automation for Offline Classroom](Project_007427/README.md) |
+| 007428 | [Cisco IOS: Alerting — Recovery for Offline Classroom](Project_007428/README.md) |
+| 007429 | [Cisco IOS: Alerting — Reporting for Offline Classroom](Project_007429/README.md) |
+| 007430 | [Cisco IOS: Alerting — Usability Improvement for Offline Classroom](Project_007430/README.md) |
+| 007431 | [Cisco IOS: Alerting — Baseline Setup for Single-Host Lab](Project_007431/README.md) |
+| 007432 | [Cisco IOS: Alerting — Automation for Single-Host Lab](Project_007432/README.md) |
+| 007433 | [Cisco IOS: Alerting — Recovery for Single-Host Lab](Project_007433/README.md) |
+| 007434 | [Cisco IOS: Alerting — Reporting for Single-Host Lab](Project_007434/README.md) |
+| 007435 | [Cisco IOS: Alerting — Usability Improvement for Single-Host Lab](Project_007435/README.md) |
+| 007436 | [Cisco IOS: Alerting — Baseline Setup for Two-Node Lab](Project_007436/README.md) |
+| 007437 | [Cisco IOS: Alerting — Automation for Two-Node Lab](Project_007437/README.md) |
+| 007438 | [Cisco IOS: Alerting — Recovery for Two-Node Lab](Project_007438/README.md) |
+| 007439 | [Cisco IOS: Alerting — Reporting for Two-Node Lab](Project_007439/README.md) |
+| 007440 | [Cisco IOS: Alerting — Usability Improvement for Two-Node Lab](Project_007440/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
