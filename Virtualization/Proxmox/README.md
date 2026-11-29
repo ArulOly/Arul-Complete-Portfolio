@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010618 | [Proxmox: Service Check — Recovery for Public Dataset](Project_010618/README.md) |
 | 010619 | [Proxmox: Service Check — Reporting for Public Dataset](Project_010619/README.md) |
 | 010620 | [Proxmox: Service Check — Usability Improvement for Public Dataset](Project_010620/README.md) |
+| 010621 | [Proxmox: Service Check — Baseline Setup for Branch Office Simulator](Project_010621/README.md) |
+| 010622 | [Proxmox: Service Check — Automation for Branch Office Simulator](Project_010622/README.md) |
+| 010623 | [Proxmox: Service Check — Recovery for Branch Office Simulator](Project_010623/README.md) |
+| 010624 | [Proxmox: Service Check — Reporting for Branch Office Simulator](Project_010624/README.md) |
+| 010625 | [Proxmox: Service Check — Usability Improvement for Branch Office Simulator](Project_010625/README.md) |
+| 010626 | [Proxmox: Service Check — Baseline Setup for Offline Classroom](Project_010626/README.md) |
+| 010627 | [Proxmox: Service Check — Automation for Offline Classroom](Project_010627/README.md) |
+| 010628 | [Proxmox: Service Check — Recovery for Offline Classroom](Project_010628/README.md) |
+| 010629 | [Proxmox: Service Check — Reporting for Offline Classroom](Project_010629/README.md) |
+| 010630 | [Proxmox: Service Check — Usability Improvement for Offline Classroom](Project_010630/README.md) |
+| 010631 | [Proxmox: Service Check — Baseline Setup for Single-Host Lab](Project_010631/README.md) |
+| 010632 | [Proxmox: Service Check — Automation for Single-Host Lab](Project_010632/README.md) |
+| 010633 | [Proxmox: Service Check — Recovery for Single-Host Lab](Project_010633/README.md) |
+| 010634 | [Proxmox: Service Check — Reporting for Single-Host Lab](Project_010634/README.md) |
+| 010635 | [Proxmox: Service Check — Usability Improvement for Single-Host Lab](Project_010635/README.md) |
+| 010636 | [Proxmox: Service Check — Baseline Setup for Two-Node Lab](Project_010636/README.md) |
+| 010637 | [Proxmox: Service Check — Automation for Two-Node Lab](Project_010637/README.md) |
+| 010638 | [Proxmox: Service Check — Recovery for Two-Node Lab](Project_010638/README.md) |
+| 010639 | [Proxmox: Service Check — Reporting for Two-Node Lab](Project_010639/README.md) |
+| 010640 | [Proxmox: Service Check — Usability Improvement for Two-Node Lab](Project_010640/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
