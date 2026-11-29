@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008538 | [VirtualBox: Access Review — Recovery for Two-Node Lab](Project_008538/README.md) |
 | 008539 | [VirtualBox: Access Review — Reporting for Two-Node Lab](Project_008539/README.md) |
 | 008540 | [VirtualBox: Access Review — Usability Improvement for Two-Node Lab](Project_008540/README.md) |
+| 008541 | [VirtualBox: Access Review — Baseline Setup for Help Desk](Project_008541/README.md) |
+| 008542 | [VirtualBox: Access Review — Automation for Help Desk](Project_008542/README.md) |
+| 008543 | [VirtualBox: Access Review — Recovery for Help Desk](Project_008543/README.md) |
+| 008544 | [VirtualBox: Access Review — Reporting for Help Desk](Project_008544/README.md) |
+| 008545 | [VirtualBox: Access Review — Usability Improvement for Help Desk](Project_008545/README.md) |
+| 008546 | [VirtualBox: Access Review — Baseline Setup for Portfolio Demo](Project_008546/README.md) |
+| 008547 | [VirtualBox: Access Review — Automation for Portfolio Demo](Project_008547/README.md) |
+| 008548 | [VirtualBox: Access Review — Recovery for Portfolio Demo](Project_008548/README.md) |
+| 008549 | [VirtualBox: Access Review — Reporting for Portfolio Demo](Project_008549/README.md) |
+| 008550 | [VirtualBox: Access Review — Usability Improvement for Portfolio Demo](Project_008550/README.md) |
+| 008551 | [VirtualBox: Performance Baseline — Baseline Setup for School Lab](Project_008551/README.md) |
+| 008552 | [VirtualBox: Performance Baseline — Automation for School Lab](Project_008552/README.md) |
+| 008553 | [VirtualBox: Performance Baseline — Recovery for School Lab](Project_008553/README.md) |
+| 008554 | [VirtualBox: Performance Baseline — Reporting for School Lab](Project_008554/README.md) |
+| 008555 | [VirtualBox: Performance Baseline — Usability Improvement for School Lab](Project_008555/README.md) |
+| 008556 | [VirtualBox: Performance Baseline — Baseline Setup for Small Business](Project_008556/README.md) |
+| 008557 | [VirtualBox: Performance Baseline — Automation for Small Business](Project_008557/README.md) |
+| 008558 | [VirtualBox: Performance Baseline — Recovery for Small Business](Project_008558/README.md) |
+| 008559 | [VirtualBox: Performance Baseline — Reporting for Small Business](Project_008559/README.md) |
+| 008560 | [VirtualBox: Performance Baseline — Usability Improvement for Small Business](Project_008560/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
