@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008038 | [VirtualBox: Inventory — Recovery for Two-Node Lab](Project_008038/README.md) |
 | 008039 | [VirtualBox: Inventory — Reporting for Two-Node Lab](Project_008039/README.md) |
 | 008040 | [VirtualBox: Inventory — Usability Improvement for Two-Node Lab](Project_008040/README.md) |
+| 008041 | [VirtualBox: Inventory — Baseline Setup for Help Desk](Project_008041/README.md) |
+| 008042 | [VirtualBox: Inventory — Automation for Help Desk](Project_008042/README.md) |
+| 008043 | [VirtualBox: Inventory — Recovery for Help Desk](Project_008043/README.md) |
+| 008044 | [VirtualBox: Inventory — Reporting for Help Desk](Project_008044/README.md) |
+| 008045 | [VirtualBox: Inventory — Usability Improvement for Help Desk](Project_008045/README.md) |
+| 008046 | [VirtualBox: Inventory — Baseline Setup for Portfolio Demo](Project_008046/README.md) |
+| 008047 | [VirtualBox: Inventory — Automation for Portfolio Demo](Project_008047/README.md) |
+| 008048 | [VirtualBox: Inventory — Recovery for Portfolio Demo](Project_008048/README.md) |
+| 008049 | [VirtualBox: Inventory — Reporting for Portfolio Demo](Project_008049/README.md) |
+| 008050 | [VirtualBox: Inventory — Usability Improvement for Portfolio Demo](Project_008050/README.md) |
+| 008051 | [VirtualBox: Monitoring — Baseline Setup for School Lab](Project_008051/README.md) |
+| 008052 | [VirtualBox: Monitoring — Automation for School Lab](Project_008052/README.md) |
+| 008053 | [VirtualBox: Monitoring — Recovery for School Lab](Project_008053/README.md) |
+| 008054 | [VirtualBox: Monitoring — Reporting for School Lab](Project_008054/README.md) |
+| 008055 | [VirtualBox: Monitoring — Usability Improvement for School Lab](Project_008055/README.md) |
+| 008056 | [VirtualBox: Monitoring — Baseline Setup for Small Business](Project_008056/README.md) |
+| 008057 | [VirtualBox: Monitoring — Automation for Small Business](Project_008057/README.md) |
+| 008058 | [VirtualBox: Monitoring — Recovery for Small Business](Project_008058/README.md) |
+| 008059 | [VirtualBox: Monitoring — Reporting for Small Business](Project_008059/README.md) |
+| 008060 | [VirtualBox: Monitoring — Usability Improvement for Small Business](Project_008060/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
