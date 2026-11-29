@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008558 | [VirtualBox: Performance Baseline — Recovery for Small Business](Project_008558/README.md) |
 | 008559 | [VirtualBox: Performance Baseline — Reporting for Small Business](Project_008559/README.md) |
 | 008560 | [VirtualBox: Performance Baseline — Usability Improvement for Small Business](Project_008560/README.md) |
+| 008561 | [VirtualBox: Performance Baseline — Baseline Setup for Home Development](Project_008561/README.md) |
+| 008562 | [VirtualBox: Performance Baseline — Automation for Home Development](Project_008562/README.md) |
+| 008563 | [VirtualBox: Performance Baseline — Recovery for Home Development](Project_008563/README.md) |
+| 008564 | [VirtualBox: Performance Baseline — Reporting for Home Development](Project_008564/README.md) |
+| 008565 | [VirtualBox: Performance Baseline — Usability Improvement for Home Development](Project_008565/README.md) |
+| 008566 | [VirtualBox: Performance Baseline — Baseline Setup for Public Dataset](Project_008566/README.md) |
+| 008567 | [VirtualBox: Performance Baseline — Automation for Public Dataset](Project_008567/README.md) |
+| 008568 | [VirtualBox: Performance Baseline — Recovery for Public Dataset](Project_008568/README.md) |
+| 008569 | [VirtualBox: Performance Baseline — Reporting for Public Dataset](Project_008569/README.md) |
+| 008570 | [VirtualBox: Performance Baseline — Usability Improvement for Public Dataset](Project_008570/README.md) |
+| 008571 | [VirtualBox: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_008571/README.md) |
+| 008572 | [VirtualBox: Performance Baseline — Automation for Branch Office Simulator](Project_008572/README.md) |
+| 008573 | [VirtualBox: Performance Baseline — Recovery for Branch Office Simulator](Project_008573/README.md) |
+| 008574 | [VirtualBox: Performance Baseline — Reporting for Branch Office Simulator](Project_008574/README.md) |
+| 008575 | [VirtualBox: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_008575/README.md) |
+| 008576 | [VirtualBox: Performance Baseline — Baseline Setup for Offline Classroom](Project_008576/README.md) |
+| 008577 | [VirtualBox: Performance Baseline — Automation for Offline Classroom](Project_008577/README.md) |
+| 008578 | [VirtualBox: Performance Baseline — Recovery for Offline Classroom](Project_008578/README.md) |
+| 008579 | [VirtualBox: Performance Baseline — Reporting for Offline Classroom](Project_008579/README.md) |
+| 008580 | [VirtualBox: Performance Baseline — Usability Improvement for Offline Classroom](Project_008580/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
