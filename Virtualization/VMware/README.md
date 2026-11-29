@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009278 | [VMware: Data Import — Recovery for Offline Classroom](Project_009278/README.md) |
 | 009279 | [VMware: Data Import — Reporting for Offline Classroom](Project_009279/README.md) |
 | 009280 | [VMware: Data Import — Usability Improvement for Offline Classroom](Project_009280/README.md) |
+| 009281 | [VMware: Data Import — Baseline Setup for Single-Host Lab](Project_009281/README.md) |
+| 009282 | [VMware: Data Import — Automation for Single-Host Lab](Project_009282/README.md) |
+| 009283 | [VMware: Data Import — Recovery for Single-Host Lab](Project_009283/README.md) |
+| 009284 | [VMware: Data Import — Reporting for Single-Host Lab](Project_009284/README.md) |
+| 009285 | [VMware: Data Import — Usability Improvement for Single-Host Lab](Project_009285/README.md) |
+| 009286 | [VMware: Data Import — Baseline Setup for Two-Node Lab](Project_009286/README.md) |
+| 009287 | [VMware: Data Import — Automation for Two-Node Lab](Project_009287/README.md) |
+| 009288 | [VMware: Data Import — Recovery for Two-Node Lab](Project_009288/README.md) |
+| 009289 | [VMware: Data Import — Reporting for Two-Node Lab](Project_009289/README.md) |
+| 009290 | [VMware: Data Import — Usability Improvement for Two-Node Lab](Project_009290/README.md) |
+| 009291 | [VMware: Data Import — Baseline Setup for Help Desk](Project_009291/README.md) |
+| 009292 | [VMware: Data Import — Automation for Help Desk](Project_009292/README.md) |
+| 009293 | [VMware: Data Import — Recovery for Help Desk](Project_009293/README.md) |
+| 009294 | [VMware: Data Import — Reporting for Help Desk](Project_009294/README.md) |
+| 009295 | [VMware: Data Import — Usability Improvement for Help Desk](Project_009295/README.md) |
+| 009296 | [VMware: Data Import — Baseline Setup for Portfolio Demo](Project_009296/README.md) |
+| 009297 | [VMware: Data Import — Automation for Portfolio Demo](Project_009297/README.md) |
+| 009298 | [VMware: Data Import — Recovery for Portfolio Demo](Project_009298/README.md) |
+| 009299 | [VMware: Data Import — Reporting for Portfolio Demo](Project_009299/README.md) |
+| 009300 | [VMware: Data Import — Usability Improvement for Portfolio Demo](Project_009300/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
