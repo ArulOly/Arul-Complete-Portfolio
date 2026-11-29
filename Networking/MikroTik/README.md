@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013498 | [MikroTik: Scheduled Reporting — Recovery for Portfolio Demo](Project_013498/README.md) |
 | 013499 | [MikroTik: Scheduled Reporting — Reporting for Portfolio Demo](Project_013499/README.md) |
 | 013500 | [MikroTik: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_013500/README.md) |
+| 013501 | [MikroTik: Access Review — Baseline Setup for School Lab](Project_013501/README.md) |
+| 013502 | [MikroTik: Access Review — Automation for School Lab](Project_013502/README.md) |
+| 013503 | [MikroTik: Access Review — Recovery for School Lab](Project_013503/README.md) |
+| 013504 | [MikroTik: Access Review — Reporting for School Lab](Project_013504/README.md) |
+| 013505 | [MikroTik: Access Review — Usability Improvement for School Lab](Project_013505/README.md) |
+| 013506 | [MikroTik: Access Review — Baseline Setup for Small Business](Project_013506/README.md) |
+| 013507 | [MikroTik: Access Review — Automation for Small Business](Project_013507/README.md) |
+| 013508 | [MikroTik: Access Review — Recovery for Small Business](Project_013508/README.md) |
+| 013509 | [MikroTik: Access Review — Reporting for Small Business](Project_013509/README.md) |
+| 013510 | [MikroTik: Access Review — Usability Improvement for Small Business](Project_013510/README.md) |
+| 013511 | [MikroTik: Access Review — Baseline Setup for Home Development](Project_013511/README.md) |
+| 013512 | [MikroTik: Access Review — Automation for Home Development](Project_013512/README.md) |
+| 013513 | [MikroTik: Access Review — Recovery for Home Development](Project_013513/README.md) |
+| 013514 | [MikroTik: Access Review — Reporting for Home Development](Project_013514/README.md) |
+| 013515 | [MikroTik: Access Review — Usability Improvement for Home Development](Project_013515/README.md) |
+| 013516 | [MikroTik: Access Review — Baseline Setup for Public Dataset](Project_013516/README.md) |
+| 013517 | [MikroTik: Access Review — Automation for Public Dataset](Project_013517/README.md) |
+| 013518 | [MikroTik: Access Review — Recovery for Public Dataset](Project_013518/README.md) |
+| 013519 | [MikroTik: Access Review — Reporting for Public Dataset](Project_013519/README.md) |
+| 013520 | [MikroTik: Access Review — Usability Improvement for Public Dataset](Project_013520/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
