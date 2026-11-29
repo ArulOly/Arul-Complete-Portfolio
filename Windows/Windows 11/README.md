@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000578 | [Windows 11: Performance Baseline — Recovery for Offline Classroom](Project_000578/README.md) |
 | 000579 | [Windows 11: Performance Baseline — Reporting for Offline Classroom](Project_000579/README.md) |
 | 000580 | [Windows 11: Performance Baseline — Usability Improvement for Offline Classroom](Project_000580/README.md) |
+| 000581 | [Windows 11: Performance Baseline — Baseline Setup for Single-Host Lab](Project_000581/README.md) |
+| 000582 | [Windows 11: Performance Baseline — Automation for Single-Host Lab](Project_000582/README.md) |
+| 000583 | [Windows 11: Performance Baseline — Recovery for Single-Host Lab](Project_000583/README.md) |
+| 000584 | [Windows 11: Performance Baseline — Reporting for Single-Host Lab](Project_000584/README.md) |
+| 000585 | [Windows 11: Performance Baseline — Usability Improvement for Single-Host Lab](Project_000585/README.md) |
+| 000586 | [Windows 11: Performance Baseline — Baseline Setup for Two-Node Lab](Project_000586/README.md) |
+| 000587 | [Windows 11: Performance Baseline — Automation for Two-Node Lab](Project_000587/README.md) |
+| 000588 | [Windows 11: Performance Baseline — Recovery for Two-Node Lab](Project_000588/README.md) |
+| 000589 | [Windows 11: Performance Baseline — Reporting for Two-Node Lab](Project_000589/README.md) |
+| 000590 | [Windows 11: Performance Baseline — Usability Improvement for Two-Node Lab](Project_000590/README.md) |
+| 000591 | [Windows 11: Performance Baseline — Baseline Setup for Help Desk](Project_000591/README.md) |
+| 000592 | [Windows 11: Performance Baseline — Automation for Help Desk](Project_000592/README.md) |
+| 000593 | [Windows 11: Performance Baseline — Recovery for Help Desk](Project_000593/README.md) |
+| 000594 | [Windows 11: Performance Baseline — Reporting for Help Desk](Project_000594/README.md) |
+| 000595 | [Windows 11: Performance Baseline — Usability Improvement for Help Desk](Project_000595/README.md) |
+| 000596 | [Windows 11: Performance Baseline — Baseline Setup for Portfolio Demo](Project_000596/README.md) |
+| 000597 | [Windows 11: Performance Baseline — Automation for Portfolio Demo](Project_000597/README.md) |
+| 000598 | [Windows 11: Performance Baseline — Recovery for Portfolio Demo](Project_000598/README.md) |
+| 000599 | [Windows 11: Performance Baseline — Reporting for Portfolio Demo](Project_000599/README.md) |
+| 000600 | [Windows 11: Performance Baseline — Usability Improvement for Portfolio Demo](Project_000600/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
