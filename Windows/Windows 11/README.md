@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000898 | [Windows 11: Automation — Recovery for Portfolio Demo](Project_000898/README.md) |
 | 000899 | [Windows 11: Automation — Reporting for Portfolio Demo](Project_000899/README.md) |
 | 000900 | [Windows 11: Automation — Usability Improvement for Portfolio Demo](Project_000900/README.md) |
+| 000901 | [Windows 11: Visual Reporting — Baseline Setup for School Lab](Project_000901/README.md) |
+| 000902 | [Windows 11: Visual Reporting — Automation for School Lab](Project_000902/README.md) |
+| 000903 | [Windows 11: Visual Reporting — Recovery for School Lab](Project_000903/README.md) |
+| 000904 | [Windows 11: Visual Reporting — Reporting for School Lab](Project_000904/README.md) |
+| 000905 | [Windows 11: Visual Reporting — Usability Improvement for School Lab](Project_000905/README.md) |
+| 000906 | [Windows 11: Visual Reporting — Baseline Setup for Small Business](Project_000906/README.md) |
+| 000907 | [Windows 11: Visual Reporting — Automation for Small Business](Project_000907/README.md) |
+| 000908 | [Windows 11: Visual Reporting — Recovery for Small Business](Project_000908/README.md) |
+| 000909 | [Windows 11: Visual Reporting — Reporting for Small Business](Project_000909/README.md) |
+| 000910 | [Windows 11: Visual Reporting — Usability Improvement for Small Business](Project_000910/README.md) |
+| 000911 | [Windows 11: Visual Reporting — Baseline Setup for Home Development](Project_000911/README.md) |
+| 000912 | [Windows 11: Visual Reporting — Automation for Home Development](Project_000912/README.md) |
+| 000913 | [Windows 11: Visual Reporting — Recovery for Home Development](Project_000913/README.md) |
+| 000914 | [Windows 11: Visual Reporting — Reporting for Home Development](Project_000914/README.md) |
+| 000915 | [Windows 11: Visual Reporting — Usability Improvement for Home Development](Project_000915/README.md) |
+| 000916 | [Windows 11: Visual Reporting — Baseline Setup for Public Dataset](Project_000916/README.md) |
+| 000917 | [Windows 11: Visual Reporting — Automation for Public Dataset](Project_000917/README.md) |
+| 000918 | [Windows 11: Visual Reporting — Recovery for Public Dataset](Project_000918/README.md) |
+| 000919 | [Windows 11: Visual Reporting — Reporting for Public Dataset](Project_000919/README.md) |
+| 000920 | [Windows 11: Visual Reporting — Usability Improvement for Public Dataset](Project_000920/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
