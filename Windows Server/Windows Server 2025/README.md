@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001638 | [Windows Server 2025: Service Check — Recovery for Two-Node Lab](Project_001638/README.md) |
 | 001639 | [Windows Server 2025: Service Check — Reporting for Two-Node Lab](Project_001639/README.md) |
 | 001640 | [Windows Server 2025: Service Check — Usability Improvement for Two-Node Lab](Project_001640/README.md) |
+| 001641 | [Windows Server 2025: Service Check — Baseline Setup for Help Desk](Project_001641/README.md) |
+| 001642 | [Windows Server 2025: Service Check — Automation for Help Desk](Project_001642/README.md) |
+| 001643 | [Windows Server 2025: Service Check — Recovery for Help Desk](Project_001643/README.md) |
+| 001644 | [Windows Server 2025: Service Check — Reporting for Help Desk](Project_001644/README.md) |
+| 001645 | [Windows Server 2025: Service Check — Usability Improvement for Help Desk](Project_001645/README.md) |
+| 001646 | [Windows Server 2025: Service Check — Baseline Setup for Portfolio Demo](Project_001646/README.md) |
+| 001647 | [Windows Server 2025: Service Check — Automation for Portfolio Demo](Project_001647/README.md) |
+| 001648 | [Windows Server 2025: Service Check — Recovery for Portfolio Demo](Project_001648/README.md) |
+| 001649 | [Windows Server 2025: Service Check — Reporting for Portfolio Demo](Project_001649/README.md) |
+| 001650 | [Windows Server 2025: Service Check — Usability Improvement for Portfolio Demo](Project_001650/README.md) |
+| 001651 | [Windows Server 2025: Configuration Comparison — Baseline Setup for School Lab](Project_001651/README.md) |
+| 001652 | [Windows Server 2025: Configuration Comparison — Automation for School Lab](Project_001652/README.md) |
+| 001653 | [Windows Server 2025: Configuration Comparison — Recovery for School Lab](Project_001653/README.md) |
+| 001654 | [Windows Server 2025: Configuration Comparison — Reporting for School Lab](Project_001654/README.md) |
+| 001655 | [Windows Server 2025: Configuration Comparison — Usability Improvement for School Lab](Project_001655/README.md) |
+| 001656 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Small Business](Project_001656/README.md) |
+| 001657 | [Windows Server 2025: Configuration Comparison — Automation for Small Business](Project_001657/README.md) |
+| 001658 | [Windows Server 2025: Configuration Comparison — Recovery for Small Business](Project_001658/README.md) |
+| 001659 | [Windows Server 2025: Configuration Comparison — Reporting for Small Business](Project_001659/README.md) |
+| 001660 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Small Business](Project_001660/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
