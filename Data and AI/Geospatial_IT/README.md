@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 200 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -208,5 +208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 066198 | [Design A Rules-Based Recommender — Conference Schedule](Project_066198/README.md) |
 | 066199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_066199/README.md) |
 | 066200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_066200/README.md) |
+| 066201 | [Implement A Comparison Tool — School Library](Project_066201/README.md) |
+| 066202 | [Implement A Comparison Tool — Community Garden](Project_066202/README.md) |
+| 066203 | [Implement A Comparison Tool — Public Transport Timetable](Project_066203/README.md) |
+| 066204 | [Implement A Comparison Tool — Museum Exhibit](Project_066204/README.md) |
+| 066205 | [Implement A Comparison Tool — Local Weather Archive](Project_066205/README.md) |
+| 066206 | [Implement A Comparison Tool — Student Club](Project_066206/README.md) |
+| 066207 | [Implement A Comparison Tool — Sports Tournament](Project_066207/README.md) |
+| 066208 | [Implement A Comparison Tool — Recycling Program](Project_066208/README.md) |
+| 066209 | [Implement A Comparison Tool — City Tree Inventory](Project_066209/README.md) |
+| 066210 | [Implement A Comparison Tool — Classroom Attendance](Project_066210/README.md) |
+| 066211 | [Implement A Comparison Tool — Volunteer Roster](Project_066211/README.md) |
+| 066212 | [Implement A Comparison Tool — Small Bookstore](Project_066212/README.md) |
+| 066213 | [Implement A Comparison Tool — Campus Cafeteria](Project_066213/README.md) |
+| 066214 | [Implement A Comparison Tool — Science Fair](Project_066214/README.md) |
+| 066215 | [Implement A Comparison Tool — Animal Shelter](Project_066215/README.md) |
+| 066216 | [Implement A Comparison Tool — Local History Archive](Project_066216/README.md) |
+| 066217 | [Implement A Comparison Tool — Neighborhood Events](Project_066217/README.md) |
+| 066218 | [Implement A Comparison Tool — Bike Share Station](Project_066218/README.md) |
+| 066219 | [Implement A Comparison Tool — School Timetable](Project_066219/README.md) |
+| 066220 | [Implement A Comparison Tool — Art Gallery](Project_066220/README.md) |
+| 066221 | [Implement A Comparison Tool — Community Health Education](Project_066221/README.md) |
+| 066222 | [Implement A Comparison Tool — Food Donation Inventory](Project_066222/README.md) |
+| 066223 | [Implement A Comparison Tool — Language Learning Group](Project_066223/README.md) |
+| 066224 | [Implement A Comparison Tool — Public Park Maintenance](Project_066224/README.md) |
+| 066225 | [Implement A Comparison Tool — Energy Usage Sample](Project_066225/README.md) |
+| 066226 | [Implement A Comparison Tool — Water Consumption Sample](Project_066226/README.md) |
+| 066227 | [Implement A Comparison Tool — School Equipment Checkout](Project_066227/README.md) |
+| 066228 | [Implement A Comparison Tool — Charity Fundraiser](Project_066228/README.md) |
+| 066229 | [Implement A Comparison Tool — Music Practice Log](Project_066229/README.md) |
+| 066230 | [Implement A Comparison Tool — Reading Challenge](Project_066230/README.md) |
+| 066231 | [Implement A Comparison Tool — Online Course Catalog](Project_066231/README.md) |
+| 066232 | [Implement A Comparison Tool — Farmers Market](Project_066232/README.md) |
+| 066233 | [Implement A Comparison Tool — Accessible Travel Guide](Project_066233/README.md) |
+| 066234 | [Implement A Comparison Tool — Wildlife Observation](Project_066234/README.md) |
+| 066235 | [Implement A Comparison Tool — Campus Room Booking](Project_066235/README.md) |
+| 066236 | [Implement A Comparison Tool — Photography Collection](Project_066236/README.md) |
+| 066237 | [Implement A Comparison Tool — Study Planner](Project_066237/README.md) |
+| 066238 | [Implement A Comparison Tool — Plant Nursery](Project_066238/README.md) |
+| 066239 | [Implement A Comparison Tool — Makerspace Equipment](Project_066239/README.md) |
+| 066240 | [Implement A Comparison Tool — Heritage Trail](Project_066240/README.md) |
+| 066241 | [Implement A Comparison Tool — Community Workshop](Project_066241/README.md) |
+| 066242 | [Implement A Comparison Tool — Movie Review Collection](Project_066242/README.md) |
+| 066243 | [Implement A Comparison Tool — Digital Recipe Book](Project_066243/README.md) |
+| 066244 | [Implement A Comparison Tool — School Newsletter](Project_066244/README.md) |
+| 066245 | [Implement A Comparison Tool — Science Experiment Log](Project_066245/README.md) |
+| 066246 | [Implement A Comparison Tool — Fictional Retail Store](Project_066246/README.md) |
+| 066247 | [Implement A Comparison Tool — Board Game Collection](Project_066247/README.md) |
+| 066248 | [Implement A Comparison Tool — Conference Schedule](Project_066248/README.md) |
+| 066249 | [Implement A Comparison Tool — Public Datasets Catalog](Project_066249/README.md) |
+| 066250 | [Implement A Comparison Tool — Personal Knowledge Base](Project_066250/README.md) |
+| 066251 | [Build A Data-Cleaning Utility — School Library](Project_066251/README.md) |
+| 066252 | [Build A Data-Cleaning Utility — Community Garden](Project_066252/README.md) |
+| 066253 | [Build A Data-Cleaning Utility — Public Transport Timetable](Project_066253/README.md) |
+| 066254 | [Build A Data-Cleaning Utility — Museum Exhibit](Project_066254/README.md) |
+| 066255 | [Build A Data-Cleaning Utility — Local Weather Archive](Project_066255/README.md) |
+| 066256 | [Build A Data-Cleaning Utility — Student Club](Project_066256/README.md) |
+| 066257 | [Build A Data-Cleaning Utility — Sports Tournament](Project_066257/README.md) |
+| 066258 | [Build A Data-Cleaning Utility — Recycling Program](Project_066258/README.md) |
+| 066259 | [Build A Data-Cleaning Utility — City Tree Inventory](Project_066259/README.md) |
+| 066260 | [Build A Data-Cleaning Utility — Classroom Attendance](Project_066260/README.md) |
+| 066261 | [Build A Data-Cleaning Utility — Volunteer Roster](Project_066261/README.md) |
+| 066262 | [Build A Data-Cleaning Utility — Small Bookstore](Project_066262/README.md) |
+| 066263 | [Build A Data-Cleaning Utility — Campus Cafeteria](Project_066263/README.md) |
+| 066264 | [Build A Data-Cleaning Utility — Science Fair](Project_066264/README.md) |
+| 066265 | [Build A Data-Cleaning Utility — Animal Shelter](Project_066265/README.md) |
+| 066266 | [Build A Data-Cleaning Utility — Local History Archive](Project_066266/README.md) |
+| 066267 | [Build A Data-Cleaning Utility — Neighborhood Events](Project_066267/README.md) |
+| 066268 | [Build A Data-Cleaning Utility — Bike Share Station](Project_066268/README.md) |
+| 066269 | [Build A Data-Cleaning Utility — School Timetable](Project_066269/README.md) |
+| 066270 | [Build A Data-Cleaning Utility — Art Gallery](Project_066270/README.md) |
+| 066271 | [Build A Data-Cleaning Utility — Community Health Education](Project_066271/README.md) |
+| 066272 | [Build A Data-Cleaning Utility — Food Donation Inventory](Project_066272/README.md) |
+| 066273 | [Build A Data-Cleaning Utility — Language Learning Group](Project_066273/README.md) |
+| 066274 | [Build A Data-Cleaning Utility — Public Park Maintenance](Project_066274/README.md) |
+| 066275 | [Build A Data-Cleaning Utility — Energy Usage Sample](Project_066275/README.md) |
+| 066276 | [Build A Data-Cleaning Utility — Water Consumption Sample](Project_066276/README.md) |
+| 066277 | [Build A Data-Cleaning Utility — School Equipment Checkout](Project_066277/README.md) |
+| 066278 | [Build A Data-Cleaning Utility — Charity Fundraiser](Project_066278/README.md) |
+| 066279 | [Build A Data-Cleaning Utility — Music Practice Log](Project_066279/README.md) |
+| 066280 | [Build A Data-Cleaning Utility — Reading Challenge](Project_066280/README.md) |
+| 066281 | [Build A Data-Cleaning Utility — Online Course Catalog](Project_066281/README.md) |
+| 066282 | [Build A Data-Cleaning Utility — Farmers Market](Project_066282/README.md) |
+| 066283 | [Build A Data-Cleaning Utility — Accessible Travel Guide](Project_066283/README.md) |
+| 066284 | [Build A Data-Cleaning Utility — Wildlife Observation](Project_066284/README.md) |
+| 066285 | [Build A Data-Cleaning Utility — Campus Room Booking](Project_066285/README.md) |
+| 066286 | [Build A Data-Cleaning Utility — Photography Collection](Project_066286/README.md) |
+| 066287 | [Build A Data-Cleaning Utility — Study Planner](Project_066287/README.md) |
+| 066288 | [Build A Data-Cleaning Utility — Plant Nursery](Project_066288/README.md) |
+| 066289 | [Build A Data-Cleaning Utility — Makerspace Equipment](Project_066289/README.md) |
+| 066290 | [Build A Data-Cleaning Utility — Heritage Trail](Project_066290/README.md) |
+| 066291 | [Build A Data-Cleaning Utility — Community Workshop](Project_066291/README.md) |
+| 066292 | [Build A Data-Cleaning Utility — Movie Review Collection](Project_066292/README.md) |
+| 066293 | [Build A Data-Cleaning Utility — Digital Recipe Book](Project_066293/README.md) |
+| 066294 | [Build A Data-Cleaning Utility — School Newsletter](Project_066294/README.md) |
+| 066295 | [Build A Data-Cleaning Utility — Science Experiment Log](Project_066295/README.md) |
+| 066296 | [Build A Data-Cleaning Utility — Fictional Retail Store](Project_066296/README.md) |
+| 066297 | [Build A Data-Cleaning Utility — Board Game Collection](Project_066297/README.md) |
+| 066298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_066298/README.md) |
+| 066299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_066299/README.md) |
+| 066300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_066300/README.md) |
+| 066301 | [Create An Anomaly Report — School Library](Project_066301/README.md) |
+| 066302 | [Create An Anomaly Report — Community Garden](Project_066302/README.md) |
+| 066303 | [Create An Anomaly Report — Public Transport Timetable](Project_066303/README.md) |
+| 066304 | [Create An Anomaly Report — Museum Exhibit](Project_066304/README.md) |
+| 066305 | [Create An Anomaly Report — Local Weather Archive](Project_066305/README.md) |
+| 066306 | [Create An Anomaly Report — Student Club](Project_066306/README.md) |
+| 066307 | [Create An Anomaly Report — Sports Tournament](Project_066307/README.md) |
+| 066308 | [Create An Anomaly Report — Recycling Program](Project_066308/README.md) |
+| 066309 | [Create An Anomaly Report — City Tree Inventory](Project_066309/README.md) |
+| 066310 | [Create An Anomaly Report — Classroom Attendance](Project_066310/README.md) |
+| 066311 | [Create An Anomaly Report — Volunteer Roster](Project_066311/README.md) |
+| 066312 | [Create An Anomaly Report — Small Bookstore](Project_066312/README.md) |
+| 066313 | [Create An Anomaly Report — Campus Cafeteria](Project_066313/README.md) |
+| 066314 | [Create An Anomaly Report — Science Fair](Project_066314/README.md) |
+| 066315 | [Create An Anomaly Report — Animal Shelter](Project_066315/README.md) |
+| 066316 | [Create An Anomaly Report — Local History Archive](Project_066316/README.md) |
+| 066317 | [Create An Anomaly Report — Neighborhood Events](Project_066317/README.md) |
+| 066318 | [Create An Anomaly Report — Bike Share Station](Project_066318/README.md) |
+| 066319 | [Create An Anomaly Report — School Timetable](Project_066319/README.md) |
+| 066320 | [Create An Anomaly Report — Art Gallery](Project_066320/README.md) |
+| 066321 | [Create An Anomaly Report — Community Health Education](Project_066321/README.md) |
+| 066322 | [Create An Anomaly Report — Food Donation Inventory](Project_066322/README.md) |
+| 066323 | [Create An Anomaly Report — Language Learning Group](Project_066323/README.md) |
+| 066324 | [Create An Anomaly Report — Public Park Maintenance](Project_066324/README.md) |
+| 066325 | [Create An Anomaly Report — Energy Usage Sample](Project_066325/README.md) |
+| 066326 | [Create An Anomaly Report — Water Consumption Sample](Project_066326/README.md) |
+| 066327 | [Create An Anomaly Report — School Equipment Checkout](Project_066327/README.md) |
+| 066328 | [Create An Anomaly Report — Charity Fundraiser](Project_066328/README.md) |
+| 066329 | [Create An Anomaly Report — Music Practice Log](Project_066329/README.md) |
+| 066330 | [Create An Anomaly Report — Reading Challenge](Project_066330/README.md) |
+| 066331 | [Create An Anomaly Report — Online Course Catalog](Project_066331/README.md) |
+| 066332 | [Create An Anomaly Report — Farmers Market](Project_066332/README.md) |
+| 066333 | [Create An Anomaly Report — Accessible Travel Guide](Project_066333/README.md) |
+| 066334 | [Create An Anomaly Report — Wildlife Observation](Project_066334/README.md) |
+| 066335 | [Create An Anomaly Report — Campus Room Booking](Project_066335/README.md) |
+| 066336 | [Create An Anomaly Report — Photography Collection](Project_066336/README.md) |
+| 066337 | [Create An Anomaly Report — Study Planner](Project_066337/README.md) |
+| 066338 | [Create An Anomaly Report — Plant Nursery](Project_066338/README.md) |
+| 066339 | [Create An Anomaly Report — Makerspace Equipment](Project_066339/README.md) |
+| 066340 | [Create An Anomaly Report — Heritage Trail](Project_066340/README.md) |
+| 066341 | [Create An Anomaly Report — Community Workshop](Project_066341/README.md) |
+| 066342 | [Create An Anomaly Report — Movie Review Collection](Project_066342/README.md) |
+| 066343 | [Create An Anomaly Report — Digital Recipe Book](Project_066343/README.md) |
+| 066344 | [Create An Anomaly Report — School Newsletter](Project_066344/README.md) |
+| 066345 | [Create An Anomaly Report — Science Experiment Log](Project_066345/README.md) |
+| 066346 | [Create An Anomaly Report — Fictional Retail Store](Project_066346/README.md) |
+| 066347 | [Create An Anomaly Report — Board Game Collection](Project_066347/README.md) |
+| 066348 | [Create An Anomaly Report — Conference Schedule](Project_066348/README.md) |
+| 066349 | [Create An Anomaly Report — Public Datasets Catalog](Project_066349/README.md) |
+| 066350 | [Create An Anomaly Report — Personal Knowledge Base](Project_066350/README.md) |
+| 066351 | [Design A Configurable Alert System — School Library](Project_066351/README.md) |
+| 066352 | [Design A Configurable Alert System — Community Garden](Project_066352/README.md) |
+| 066353 | [Design A Configurable Alert System — Public Transport Timetable](Project_066353/README.md) |
+| 066354 | [Design A Configurable Alert System — Museum Exhibit](Project_066354/README.md) |
+| 066355 | [Design A Configurable Alert System — Local Weather Archive](Project_066355/README.md) |
+| 066356 | [Design A Configurable Alert System — Student Club](Project_066356/README.md) |
+| 066357 | [Design A Configurable Alert System — Sports Tournament](Project_066357/README.md) |
+| 066358 | [Design A Configurable Alert System — Recycling Program](Project_066358/README.md) |
+| 066359 | [Design A Configurable Alert System — City Tree Inventory](Project_066359/README.md) |
+| 066360 | [Design A Configurable Alert System — Classroom Attendance](Project_066360/README.md) |
+| 066361 | [Design A Configurable Alert System — Volunteer Roster](Project_066361/README.md) |
+| 066362 | [Design A Configurable Alert System — Small Bookstore](Project_066362/README.md) |
+| 066363 | [Design A Configurable Alert System — Campus Cafeteria](Project_066363/README.md) |
+| 066364 | [Design A Configurable Alert System — Science Fair](Project_066364/README.md) |
+| 066365 | [Design A Configurable Alert System — Animal Shelter](Project_066365/README.md) |
+| 066366 | [Design A Configurable Alert System — Local History Archive](Project_066366/README.md) |
+| 066367 | [Design A Configurable Alert System — Neighborhood Events](Project_066367/README.md) |
+| 066368 | [Design A Configurable Alert System — Bike Share Station](Project_066368/README.md) |
+| 066369 | [Design A Configurable Alert System — School Timetable](Project_066369/README.md) |
+| 066370 | [Design A Configurable Alert System — Art Gallery](Project_066370/README.md) |
+| 066371 | [Design A Configurable Alert System — Community Health Education](Project_066371/README.md) |
+| 066372 | [Design A Configurable Alert System — Food Donation Inventory](Project_066372/README.md) |
+| 066373 | [Design A Configurable Alert System — Language Learning Group](Project_066373/README.md) |
+| 066374 | [Design A Configurable Alert System — Public Park Maintenance](Project_066374/README.md) |
+| 066375 | [Design A Configurable Alert System — Energy Usage Sample](Project_066375/README.md) |
+| 066376 | [Design A Configurable Alert System — Water Consumption Sample](Project_066376/README.md) |
+| 066377 | [Design A Configurable Alert System — School Equipment Checkout](Project_066377/README.md) |
+| 066378 | [Design A Configurable Alert System — Charity Fundraiser](Project_066378/README.md) |
+| 066379 | [Design A Configurable Alert System — Music Practice Log](Project_066379/README.md) |
+| 066380 | [Design A Configurable Alert System — Reading Challenge](Project_066380/README.md) |
+| 066381 | [Design A Configurable Alert System — Online Course Catalog](Project_066381/README.md) |
+| 066382 | [Design A Configurable Alert System — Farmers Market](Project_066382/README.md) |
+| 066383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_066383/README.md) |
+| 066384 | [Design A Configurable Alert System — Wildlife Observation](Project_066384/README.md) |
+| 066385 | [Design A Configurable Alert System — Campus Room Booking](Project_066385/README.md) |
+| 066386 | [Design A Configurable Alert System — Photography Collection](Project_066386/README.md) |
+| 066387 | [Design A Configurable Alert System — Study Planner](Project_066387/README.md) |
+| 066388 | [Design A Configurable Alert System — Plant Nursery](Project_066388/README.md) |
+| 066389 | [Design A Configurable Alert System — Makerspace Equipment](Project_066389/README.md) |
+| 066390 | [Design A Configurable Alert System — Heritage Trail](Project_066390/README.md) |
+| 066391 | [Design A Configurable Alert System — Community Workshop](Project_066391/README.md) |
+| 066392 | [Design A Configurable Alert System — Movie Review Collection](Project_066392/README.md) |
+| 066393 | [Design A Configurable Alert System — Digital Recipe Book](Project_066393/README.md) |
+| 066394 | [Design A Configurable Alert System — School Newsletter](Project_066394/README.md) |
+| 066395 | [Design A Configurable Alert System — Science Experiment Log](Project_066395/README.md) |
+| 066396 | [Design A Configurable Alert System — Fictional Retail Store](Project_066396/README.md) |
+| 066397 | [Design A Configurable Alert System — Board Game Collection](Project_066397/README.md) |
+| 066398 | [Design A Configurable Alert System — Conference Schedule](Project_066398/README.md) |
+| 066399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_066399/README.md) |
+| 066400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_066400/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
