@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006738 | [Cisco Packet Tracer: Error Handling — Recovery for Two-Node Lab](Project_006738/README.md) |
 | 006739 | [Cisco Packet Tracer: Error Handling — Reporting for Two-Node Lab](Project_006739/README.md) |
 | 006740 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Two-Node Lab](Project_006740/README.md) |
+| 006741 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Help Desk](Project_006741/README.md) |
+| 006742 | [Cisco Packet Tracer: Error Handling — Automation for Help Desk](Project_006742/README.md) |
+| 006743 | [Cisco Packet Tracer: Error Handling — Recovery for Help Desk](Project_006743/README.md) |
+| 006744 | [Cisco Packet Tracer: Error Handling — Reporting for Help Desk](Project_006744/README.md) |
+| 006745 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Help Desk](Project_006745/README.md) |
+| 006746 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Portfolio Demo](Project_006746/README.md) |
+| 006747 | [Cisco Packet Tracer: Error Handling — Automation for Portfolio Demo](Project_006747/README.md) |
+| 006748 | [Cisco Packet Tracer: Error Handling — Recovery for Portfolio Demo](Project_006748/README.md) |
+| 006749 | [Cisco Packet Tracer: Error Handling — Reporting for Portfolio Demo](Project_006749/README.md) |
+| 006750 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Portfolio Demo](Project_006750/README.md) |
+| 006751 | [Cisco Packet Tracer: Data Validation — Baseline Setup for School Lab](Project_006751/README.md) |
+| 006752 | [Cisco Packet Tracer: Data Validation — Automation for School Lab](Project_006752/README.md) |
+| 006753 | [Cisco Packet Tracer: Data Validation — Recovery for School Lab](Project_006753/README.md) |
+| 006754 | [Cisco Packet Tracer: Data Validation — Reporting for School Lab](Project_006754/README.md) |
+| 006755 | [Cisco Packet Tracer: Data Validation — Usability Improvement for School Lab](Project_006755/README.md) |
+| 006756 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Small Business](Project_006756/README.md) |
+| 006757 | [Cisco Packet Tracer: Data Validation — Automation for Small Business](Project_006757/README.md) |
+| 006758 | [Cisco Packet Tracer: Data Validation — Recovery for Small Business](Project_006758/README.md) |
+| 006759 | [Cisco Packet Tracer: Data Validation — Reporting for Small Business](Project_006759/README.md) |
+| 006760 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Small Business](Project_006760/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
