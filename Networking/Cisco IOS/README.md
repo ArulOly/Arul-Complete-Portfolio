@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007158 | [Cisco IOS: Log Analysis — Recovery for Small Business](Project_007158/README.md) |
 | 007159 | [Cisco IOS: Log Analysis — Reporting for Small Business](Project_007159/README.md) |
 | 007160 | [Cisco IOS: Log Analysis — Usability Improvement for Small Business](Project_007160/README.md) |
+| 007161 | [Cisco IOS: Log Analysis — Baseline Setup for Home Development](Project_007161/README.md) |
+| 007162 | [Cisco IOS: Log Analysis — Automation for Home Development](Project_007162/README.md) |
+| 007163 | [Cisco IOS: Log Analysis — Recovery for Home Development](Project_007163/README.md) |
+| 007164 | [Cisco IOS: Log Analysis — Reporting for Home Development](Project_007164/README.md) |
+| 007165 | [Cisco IOS: Log Analysis — Usability Improvement for Home Development](Project_007165/README.md) |
+| 007166 | [Cisco IOS: Log Analysis — Baseline Setup for Public Dataset](Project_007166/README.md) |
+| 007167 | [Cisco IOS: Log Analysis — Automation for Public Dataset](Project_007167/README.md) |
+| 007168 | [Cisco IOS: Log Analysis — Recovery for Public Dataset](Project_007168/README.md) |
+| 007169 | [Cisco IOS: Log Analysis — Reporting for Public Dataset](Project_007169/README.md) |
+| 007170 | [Cisco IOS: Log Analysis — Usability Improvement for Public Dataset](Project_007170/README.md) |
+| 007171 | [Cisco IOS: Log Analysis — Baseline Setup for Branch Office Simulator](Project_007171/README.md) |
+| 007172 | [Cisco IOS: Log Analysis — Automation for Branch Office Simulator](Project_007172/README.md) |
+| 007173 | [Cisco IOS: Log Analysis — Recovery for Branch Office Simulator](Project_007173/README.md) |
+| 007174 | [Cisco IOS: Log Analysis — Reporting for Branch Office Simulator](Project_007174/README.md) |
+| 007175 | [Cisco IOS: Log Analysis — Usability Improvement for Branch Office Simulator](Project_007175/README.md) |
+| 007176 | [Cisco IOS: Log Analysis — Baseline Setup for Offline Classroom](Project_007176/README.md) |
+| 007177 | [Cisco IOS: Log Analysis — Automation for Offline Classroom](Project_007177/README.md) |
+| 007178 | [Cisco IOS: Log Analysis — Recovery for Offline Classroom](Project_007178/README.md) |
+| 007179 | [Cisco IOS: Log Analysis — Reporting for Offline Classroom](Project_007179/README.md) |
+| 007180 | [Cisco IOS: Log Analysis — Usability Improvement for Offline Classroom](Project_007180/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
