@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001898 | [Windows Server 2025: Automation — Recovery for Portfolio Demo](Project_001898/README.md) |
 | 001899 | [Windows Server 2025: Automation — Reporting for Portfolio Demo](Project_001899/README.md) |
 | 001900 | [Windows Server 2025: Automation — Usability Improvement for Portfolio Demo](Project_001900/README.md) |
+| 001901 | [Windows Server 2025: Visual Reporting — Baseline Setup for School Lab](Project_001901/README.md) |
+| 001902 | [Windows Server 2025: Visual Reporting — Automation for School Lab](Project_001902/README.md) |
+| 001903 | [Windows Server 2025: Visual Reporting — Recovery for School Lab](Project_001903/README.md) |
+| 001904 | [Windows Server 2025: Visual Reporting — Reporting for School Lab](Project_001904/README.md) |
+| 001905 | [Windows Server 2025: Visual Reporting — Usability Improvement for School Lab](Project_001905/README.md) |
+| 001906 | [Windows Server 2025: Visual Reporting — Baseline Setup for Small Business](Project_001906/README.md) |
+| 001907 | [Windows Server 2025: Visual Reporting — Automation for Small Business](Project_001907/README.md) |
+| 001908 | [Windows Server 2025: Visual Reporting — Recovery for Small Business](Project_001908/README.md) |
+| 001909 | [Windows Server 2025: Visual Reporting — Reporting for Small Business](Project_001909/README.md) |
+| 001910 | [Windows Server 2025: Visual Reporting — Usability Improvement for Small Business](Project_001910/README.md) |
+| 001911 | [Windows Server 2025: Visual Reporting — Baseline Setup for Home Development](Project_001911/README.md) |
+| 001912 | [Windows Server 2025: Visual Reporting — Automation for Home Development](Project_001912/README.md) |
+| 001913 | [Windows Server 2025: Visual Reporting — Recovery for Home Development](Project_001913/README.md) |
+| 001914 | [Windows Server 2025: Visual Reporting — Reporting for Home Development](Project_001914/README.md) |
+| 001915 | [Windows Server 2025: Visual Reporting — Usability Improvement for Home Development](Project_001915/README.md) |
+| 001916 | [Windows Server 2025: Visual Reporting — Baseline Setup for Public Dataset](Project_001916/README.md) |
+| 001917 | [Windows Server 2025: Visual Reporting — Automation for Public Dataset](Project_001917/README.md) |
+| 001918 | [Windows Server 2025: Visual Reporting — Recovery for Public Dataset](Project_001918/README.md) |
+| 001919 | [Windows Server 2025: Visual Reporting — Reporting for Public Dataset](Project_001919/README.md) |
+| 001920 | [Windows Server 2025: Visual Reporting — Usability Improvement for Public Dataset](Project_001920/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
