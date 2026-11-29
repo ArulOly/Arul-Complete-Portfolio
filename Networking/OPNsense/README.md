@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012718 | [OPNsense: Error Handling — Recovery for Public Dataset](Project_012718/README.md) |
 | 012719 | [OPNsense: Error Handling — Reporting for Public Dataset](Project_012719/README.md) |
 | 012720 | [OPNsense: Error Handling — Usability Improvement for Public Dataset](Project_012720/README.md) |
+| 012721 | [OPNsense: Error Handling — Baseline Setup for Branch Office Simulator](Project_012721/README.md) |
+| 012722 | [OPNsense: Error Handling — Automation for Branch Office Simulator](Project_012722/README.md) |
+| 012723 | [OPNsense: Error Handling — Recovery for Branch Office Simulator](Project_012723/README.md) |
+| 012724 | [OPNsense: Error Handling — Reporting for Branch Office Simulator](Project_012724/README.md) |
+| 012725 | [OPNsense: Error Handling — Usability Improvement for Branch Office Simulator](Project_012725/README.md) |
+| 012726 | [OPNsense: Error Handling — Baseline Setup for Offline Classroom](Project_012726/README.md) |
+| 012727 | [OPNsense: Error Handling — Automation for Offline Classroom](Project_012727/README.md) |
+| 012728 | [OPNsense: Error Handling — Recovery for Offline Classroom](Project_012728/README.md) |
+| 012729 | [OPNsense: Error Handling — Reporting for Offline Classroom](Project_012729/README.md) |
+| 012730 | [OPNsense: Error Handling — Usability Improvement for Offline Classroom](Project_012730/README.md) |
+| 012731 | [OPNsense: Error Handling — Baseline Setup for Single-Host Lab](Project_012731/README.md) |
+| 012732 | [OPNsense: Error Handling — Automation for Single-Host Lab](Project_012732/README.md) |
+| 012733 | [OPNsense: Error Handling — Recovery for Single-Host Lab](Project_012733/README.md) |
+| 012734 | [OPNsense: Error Handling — Reporting for Single-Host Lab](Project_012734/README.md) |
+| 012735 | [OPNsense: Error Handling — Usability Improvement for Single-Host Lab](Project_012735/README.md) |
+| 012736 | [OPNsense: Error Handling — Baseline Setup for Two-Node Lab](Project_012736/README.md) |
+| 012737 | [OPNsense: Error Handling — Automation for Two-Node Lab](Project_012737/README.md) |
+| 012738 | [OPNsense: Error Handling — Recovery for Two-Node Lab](Project_012738/README.md) |
+| 012739 | [OPNsense: Error Handling — Reporting for Two-Node Lab](Project_012739/README.md) |
+| 012740 | [OPNsense: Error Handling — Usability Improvement for Two-Node Lab](Project_012740/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
