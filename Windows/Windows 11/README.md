@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000858 | [Windows 11: Automation — Recovery for Small Business](Project_000858/README.md) |
 | 000859 | [Windows 11: Automation — Reporting for Small Business](Project_000859/README.md) |
 | 000860 | [Windows 11: Automation — Usability Improvement for Small Business](Project_000860/README.md) |
+| 000861 | [Windows 11: Automation — Baseline Setup for Home Development](Project_000861/README.md) |
+| 000862 | [Windows 11: Automation — Automation for Home Development](Project_000862/README.md) |
+| 000863 | [Windows 11: Automation — Recovery for Home Development](Project_000863/README.md) |
+| 000864 | [Windows 11: Automation — Reporting for Home Development](Project_000864/README.md) |
+| 000865 | [Windows 11: Automation — Usability Improvement for Home Development](Project_000865/README.md) |
+| 000866 | [Windows 11: Automation — Baseline Setup for Public Dataset](Project_000866/README.md) |
+| 000867 | [Windows 11: Automation — Automation for Public Dataset](Project_000867/README.md) |
+| 000868 | [Windows 11: Automation — Recovery for Public Dataset](Project_000868/README.md) |
+| 000869 | [Windows 11: Automation — Reporting for Public Dataset](Project_000869/README.md) |
+| 000870 | [Windows 11: Automation — Usability Improvement for Public Dataset](Project_000870/README.md) |
+| 000871 | [Windows 11: Automation — Baseline Setup for Branch Office Simulator](Project_000871/README.md) |
+| 000872 | [Windows 11: Automation — Automation for Branch Office Simulator](Project_000872/README.md) |
+| 000873 | [Windows 11: Automation — Recovery for Branch Office Simulator](Project_000873/README.md) |
+| 000874 | [Windows 11: Automation — Reporting for Branch Office Simulator](Project_000874/README.md) |
+| 000875 | [Windows 11: Automation — Usability Improvement for Branch Office Simulator](Project_000875/README.md) |
+| 000876 | [Windows 11: Automation — Baseline Setup for Offline Classroom](Project_000876/README.md) |
+| 000877 | [Windows 11: Automation — Automation for Offline Classroom](Project_000877/README.md) |
+| 000878 | [Windows 11: Automation — Recovery for Offline Classroom](Project_000878/README.md) |
+| 000879 | [Windows 11: Automation — Reporting for Offline Classroom](Project_000879/README.md) |
+| 000880 | [Windows 11: Automation — Usability Improvement for Offline Classroom](Project_000880/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
