@@ -15,5 +15,10 @@ Languages, web frameworks, and development exercises.
 | Accessibility_Technology | [Browse projects](./Accessibility_Technology/README.md) |
 | API_Design | [Browse projects](./API_Design/README.md) |
 | Education_Technology | [Browse projects](./Education_Technology/README.md) |
+| Game_Development | [Browse projects](./Game_Development/README.md) |
+| Human_Computer_Interaction | [Browse projects](./Human_Computer_Interaction/README.md) |
+| Media_Technology | [Browse projects](./Media_Technology/README.md) |
+| Mobile_App_Prototyping | [Browse projects](./Mobile_App_Prototyping/README.md) |
+| Software_Quality_Engineering | [Browse projects](./Software_Quality_Engineering/README.md) |
 
 [Back to the portfolio](../README.md)
