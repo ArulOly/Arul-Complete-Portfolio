@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000618 | [Windows 11: Service Check — Recovery for Public Dataset](Project_000618/README.md) |
 | 000619 | [Windows 11: Service Check — Reporting for Public Dataset](Project_000619/README.md) |
 | 000620 | [Windows 11: Service Check — Usability Improvement for Public Dataset](Project_000620/README.md) |
+| 000621 | [Windows 11: Service Check — Baseline Setup for Branch Office Simulator](Project_000621/README.md) |
+| 000622 | [Windows 11: Service Check — Automation for Branch Office Simulator](Project_000622/README.md) |
+| 000623 | [Windows 11: Service Check — Recovery for Branch Office Simulator](Project_000623/README.md) |
+| 000624 | [Windows 11: Service Check — Reporting for Branch Office Simulator](Project_000624/README.md) |
+| 000625 | [Windows 11: Service Check — Usability Improvement for Branch Office Simulator](Project_000625/README.md) |
+| 000626 | [Windows 11: Service Check — Baseline Setup for Offline Classroom](Project_000626/README.md) |
+| 000627 | [Windows 11: Service Check — Automation for Offline Classroom](Project_000627/README.md) |
+| 000628 | [Windows 11: Service Check — Recovery for Offline Classroom](Project_000628/README.md) |
+| 000629 | [Windows 11: Service Check — Reporting for Offline Classroom](Project_000629/README.md) |
+| 000630 | [Windows 11: Service Check — Usability Improvement for Offline Classroom](Project_000630/README.md) |
+| 000631 | [Windows 11: Service Check — Baseline Setup for Single-Host Lab](Project_000631/README.md) |
+| 000632 | [Windows 11: Service Check — Automation for Single-Host Lab](Project_000632/README.md) |
+| 000633 | [Windows 11: Service Check — Recovery for Single-Host Lab](Project_000633/README.md) |
+| 000634 | [Windows 11: Service Check — Reporting for Single-Host Lab](Project_000634/README.md) |
+| 000635 | [Windows 11: Service Check — Usability Improvement for Single-Host Lab](Project_000635/README.md) |
+| 000636 | [Windows 11: Service Check — Baseline Setup for Two-Node Lab](Project_000636/README.md) |
+| 000637 | [Windows 11: Service Check — Automation for Two-Node Lab](Project_000637/README.md) |
+| 000638 | [Windows 11: Service Check — Recovery for Two-Node Lab](Project_000638/README.md) |
+| 000639 | [Windows 11: Service Check — Reporting for Two-Node Lab](Project_000639/README.md) |
+| 000640 | [Windows 11: Service Check — Usability Improvement for Two-Node Lab](Project_000640/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
