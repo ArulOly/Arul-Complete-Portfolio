@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012338 | [OPNsense: Data Export — Recovery for Two-Node Lab](Project_012338/README.md) |
 | 012339 | [OPNsense: Data Export — Reporting for Two-Node Lab](Project_012339/README.md) |
 | 012340 | [OPNsense: Data Export — Usability Improvement for Two-Node Lab](Project_012340/README.md) |
+| 012341 | [OPNsense: Data Export — Baseline Setup for Help Desk](Project_012341/README.md) |
+| 012342 | [OPNsense: Data Export — Automation for Help Desk](Project_012342/README.md) |
+| 012343 | [OPNsense: Data Export — Recovery for Help Desk](Project_012343/README.md) |
+| 012344 | [OPNsense: Data Export — Reporting for Help Desk](Project_012344/README.md) |
+| 012345 | [OPNsense: Data Export — Usability Improvement for Help Desk](Project_012345/README.md) |
+| 012346 | [OPNsense: Data Export — Baseline Setup for Portfolio Demo](Project_012346/README.md) |
+| 012347 | [OPNsense: Data Export — Automation for Portfolio Demo](Project_012347/README.md) |
+| 012348 | [OPNsense: Data Export — Recovery for Portfolio Demo](Project_012348/README.md) |
+| 012349 | [OPNsense: Data Export — Reporting for Portfolio Demo](Project_012349/README.md) |
+| 012350 | [OPNsense: Data Export — Usability Improvement for Portfolio Demo](Project_012350/README.md) |
+| 012351 | [OPNsense: Dashboard — Baseline Setup for School Lab](Project_012351/README.md) |
+| 012352 | [OPNsense: Dashboard — Automation for School Lab](Project_012352/README.md) |
+| 012353 | [OPNsense: Dashboard — Recovery for School Lab](Project_012353/README.md) |
+| 012354 | [OPNsense: Dashboard — Reporting for School Lab](Project_012354/README.md) |
+| 012355 | [OPNsense: Dashboard — Usability Improvement for School Lab](Project_012355/README.md) |
+| 012356 | [OPNsense: Dashboard — Baseline Setup for Small Business](Project_012356/README.md) |
+| 012357 | [OPNsense: Dashboard — Automation for Small Business](Project_012357/README.md) |
+| 012358 | [OPNsense: Dashboard — Recovery for Small Business](Project_012358/README.md) |
+| 012359 | [OPNsense: Dashboard — Reporting for Small Business](Project_012359/README.md) |
+| 012360 | [OPNsense: Dashboard — Usability Improvement for Small Business](Project_012360/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
