@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007498 | [Cisco IOS: Scheduled Reporting — Recovery for Portfolio Demo](Project_007498/README.md) |
 | 007499 | [Cisco IOS: Scheduled Reporting — Reporting for Portfolio Demo](Project_007499/README.md) |
 | 007500 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_007500/README.md) |
+| 007501 | [Cisco IOS: Access Review — Baseline Setup for School Lab](Project_007501/README.md) |
+| 007502 | [Cisco IOS: Access Review — Automation for School Lab](Project_007502/README.md) |
+| 007503 | [Cisco IOS: Access Review — Recovery for School Lab](Project_007503/README.md) |
+| 007504 | [Cisco IOS: Access Review — Reporting for School Lab](Project_007504/README.md) |
+| 007505 | [Cisco IOS: Access Review — Usability Improvement for School Lab](Project_007505/README.md) |
+| 007506 | [Cisco IOS: Access Review — Baseline Setup for Small Business](Project_007506/README.md) |
+| 007507 | [Cisco IOS: Access Review — Automation for Small Business](Project_007507/README.md) |
+| 007508 | [Cisco IOS: Access Review — Recovery for Small Business](Project_007508/README.md) |
+| 007509 | [Cisco IOS: Access Review — Reporting for Small Business](Project_007509/README.md) |
+| 007510 | [Cisco IOS: Access Review — Usability Improvement for Small Business](Project_007510/README.md) |
+| 007511 | [Cisco IOS: Access Review — Baseline Setup for Home Development](Project_007511/README.md) |
+| 007512 | [Cisco IOS: Access Review — Automation for Home Development](Project_007512/README.md) |
+| 007513 | [Cisco IOS: Access Review — Recovery for Home Development](Project_007513/README.md) |
+| 007514 | [Cisco IOS: Access Review — Reporting for Home Development](Project_007514/README.md) |
+| 007515 | [Cisco IOS: Access Review — Usability Improvement for Home Development](Project_007515/README.md) |
+| 007516 | [Cisco IOS: Access Review — Baseline Setup for Public Dataset](Project_007516/README.md) |
+| 007517 | [Cisco IOS: Access Review — Automation for Public Dataset](Project_007517/README.md) |
+| 007518 | [Cisco IOS: Access Review — Recovery for Public Dataset](Project_007518/README.md) |
+| 007519 | [Cisco IOS: Access Review — Reporting for Public Dataset](Project_007519/README.md) |
+| 007520 | [Cisco IOS: Access Review — Usability Improvement for Public Dataset](Project_007520/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
