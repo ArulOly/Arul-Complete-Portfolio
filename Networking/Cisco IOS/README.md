@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007978 | [Cisco IOS: Recovery Test — Recovery for Offline Classroom](Project_007978/README.md) |
 | 007979 | [Cisco IOS: Recovery Test — Reporting for Offline Classroom](Project_007979/README.md) |
 | 007980 | [Cisco IOS: Recovery Test — Usability Improvement for Offline Classroom](Project_007980/README.md) |
+| 007981 | [Cisco IOS: Recovery Test — Baseline Setup for Single-Host Lab](Project_007981/README.md) |
+| 007982 | [Cisco IOS: Recovery Test — Automation for Single-Host Lab](Project_007982/README.md) |
+| 007983 | [Cisco IOS: Recovery Test — Recovery for Single-Host Lab](Project_007983/README.md) |
+| 007984 | [Cisco IOS: Recovery Test — Reporting for Single-Host Lab](Project_007984/README.md) |
+| 007985 | [Cisco IOS: Recovery Test — Usability Improvement for Single-Host Lab](Project_007985/README.md) |
+| 007986 | [Cisco IOS: Recovery Test — Baseline Setup for Two-Node Lab](Project_007986/README.md) |
+| 007987 | [Cisco IOS: Recovery Test — Automation for Two-Node Lab](Project_007987/README.md) |
+| 007988 | [Cisco IOS: Recovery Test — Recovery for Two-Node Lab](Project_007988/README.md) |
+| 007989 | [Cisco IOS: Recovery Test — Reporting for Two-Node Lab](Project_007989/README.md) |
+| 007990 | [Cisco IOS: Recovery Test — Usability Improvement for Two-Node Lab](Project_007990/README.md) |
+| 007991 | [Cisco IOS: Recovery Test — Baseline Setup for Help Desk](Project_007991/README.md) |
+| 007992 | [Cisco IOS: Recovery Test — Automation for Help Desk](Project_007992/README.md) |
+| 007993 | [Cisco IOS: Recovery Test — Recovery for Help Desk](Project_007993/README.md) |
+| 007994 | [Cisco IOS: Recovery Test — Reporting for Help Desk](Project_007994/README.md) |
+| 007995 | [Cisco IOS: Recovery Test — Usability Improvement for Help Desk](Project_007995/README.md) |
+| 007996 | [Cisco IOS: Recovery Test — Baseline Setup for Portfolio Demo](Project_007996/README.md) |
+| 007997 | [Cisco IOS: Recovery Test — Automation for Portfolio Demo](Project_007997/README.md) |
+| 007998 | [Cisco IOS: Recovery Test — Recovery for Portfolio Demo](Project_007998/README.md) |
+| 007999 | [Cisco IOS: Recovery Test — Reporting for Portfolio Demo](Project_007999/README.md) |
+| 008000 | [Cisco IOS: Recovery Test — Usability Improvement for Portfolio Demo](Project_008000/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
