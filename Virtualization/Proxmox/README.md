@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010818 | [Proxmox: Documentation Generation — Recovery for Public Dataset](Project_010818/README.md) |
 | 010819 | [Proxmox: Documentation Generation — Reporting for Public Dataset](Project_010819/README.md) |
 | 010820 | [Proxmox: Documentation Generation — Usability Improvement for Public Dataset](Project_010820/README.md) |
+| 010821 | [Proxmox: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_010821/README.md) |
+| 010822 | [Proxmox: Documentation Generation — Automation for Branch Office Simulator](Project_010822/README.md) |
+| 010823 | [Proxmox: Documentation Generation — Recovery for Branch Office Simulator](Project_010823/README.md) |
+| 010824 | [Proxmox: Documentation Generation — Reporting for Branch Office Simulator](Project_010824/README.md) |
+| 010825 | [Proxmox: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_010825/README.md) |
+| 010826 | [Proxmox: Documentation Generation — Baseline Setup for Offline Classroom](Project_010826/README.md) |
+| 010827 | [Proxmox: Documentation Generation — Automation for Offline Classroom](Project_010827/README.md) |
+| 010828 | [Proxmox: Documentation Generation — Recovery for Offline Classroom](Project_010828/README.md) |
+| 010829 | [Proxmox: Documentation Generation — Reporting for Offline Classroom](Project_010829/README.md) |
+| 010830 | [Proxmox: Documentation Generation — Usability Improvement for Offline Classroom](Project_010830/README.md) |
+| 010831 | [Proxmox: Documentation Generation — Baseline Setup for Single-Host Lab](Project_010831/README.md) |
+| 010832 | [Proxmox: Documentation Generation — Automation for Single-Host Lab](Project_010832/README.md) |
+| 010833 | [Proxmox: Documentation Generation — Recovery for Single-Host Lab](Project_010833/README.md) |
+| 010834 | [Proxmox: Documentation Generation — Reporting for Single-Host Lab](Project_010834/README.md) |
+| 010835 | [Proxmox: Documentation Generation — Usability Improvement for Single-Host Lab](Project_010835/README.md) |
+| 010836 | [Proxmox: Documentation Generation — Baseline Setup for Two-Node Lab](Project_010836/README.md) |
+| 010837 | [Proxmox: Documentation Generation — Automation for Two-Node Lab](Project_010837/README.md) |
+| 010838 | [Proxmox: Documentation Generation — Recovery for Two-Node Lab](Project_010838/README.md) |
+| 010839 | [Proxmox: Documentation Generation — Reporting for Two-Node Lab](Project_010839/README.md) |
+| 010840 | [Proxmox: Documentation Generation — Usability Improvement for Two-Node Lab](Project_010840/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
