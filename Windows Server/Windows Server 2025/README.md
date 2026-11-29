@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001218 | [Windows Server 2025: Backup Verification — Recovery for Public Dataset](Project_001218/README.md) |
 | 001219 | [Windows Server 2025: Backup Verification — Reporting for Public Dataset](Project_001219/README.md) |
 | 001220 | [Windows Server 2025: Backup Verification — Usability Improvement for Public Dataset](Project_001220/README.md) |
+| 001221 | [Windows Server 2025: Backup Verification — Baseline Setup for Branch Office Simulator](Project_001221/README.md) |
+| 001222 | [Windows Server 2025: Backup Verification — Automation for Branch Office Simulator](Project_001222/README.md) |
+| 001223 | [Windows Server 2025: Backup Verification — Recovery for Branch Office Simulator](Project_001223/README.md) |
+| 001224 | [Windows Server 2025: Backup Verification — Reporting for Branch Office Simulator](Project_001224/README.md) |
+| 001225 | [Windows Server 2025: Backup Verification — Usability Improvement for Branch Office Simulator](Project_001225/README.md) |
+| 001226 | [Windows Server 2025: Backup Verification — Baseline Setup for Offline Classroom](Project_001226/README.md) |
+| 001227 | [Windows Server 2025: Backup Verification — Automation for Offline Classroom](Project_001227/README.md) |
+| 001228 | [Windows Server 2025: Backup Verification — Recovery for Offline Classroom](Project_001228/README.md) |
+| 001229 | [Windows Server 2025: Backup Verification — Reporting for Offline Classroom](Project_001229/README.md) |
+| 001230 | [Windows Server 2025: Backup Verification — Usability Improvement for Offline Classroom](Project_001230/README.md) |
+| 001231 | [Windows Server 2025: Backup Verification — Baseline Setup for Single-Host Lab](Project_001231/README.md) |
+| 001232 | [Windows Server 2025: Backup Verification — Automation for Single-Host Lab](Project_001232/README.md) |
+| 001233 | [Windows Server 2025: Backup Verification — Recovery for Single-Host Lab](Project_001233/README.md) |
+| 001234 | [Windows Server 2025: Backup Verification — Reporting for Single-Host Lab](Project_001234/README.md) |
+| 001235 | [Windows Server 2025: Backup Verification — Usability Improvement for Single-Host Lab](Project_001235/README.md) |
+| 001236 | [Windows Server 2025: Backup Verification — Baseline Setup for Two-Node Lab](Project_001236/README.md) |
+| 001237 | [Windows Server 2025: Backup Verification — Automation for Two-Node Lab](Project_001237/README.md) |
+| 001238 | [Windows Server 2025: Backup Verification — Recovery for Two-Node Lab](Project_001238/README.md) |
+| 001239 | [Windows Server 2025: Backup Verification — Reporting for Two-Node Lab](Project_001239/README.md) |
+| 001240 | [Windows Server 2025: Backup Verification — Usability Improvement for Two-Node Lab](Project_001240/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
