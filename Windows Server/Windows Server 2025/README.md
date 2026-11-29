@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001658 | [Windows Server 2025: Configuration Comparison — Recovery for Small Business](Project_001658/README.md) |
 | 001659 | [Windows Server 2025: Configuration Comparison — Reporting for Small Business](Project_001659/README.md) |
 | 001660 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Small Business](Project_001660/README.md) |
+| 001661 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Home Development](Project_001661/README.md) |
+| 001662 | [Windows Server 2025: Configuration Comparison — Automation for Home Development](Project_001662/README.md) |
+| 001663 | [Windows Server 2025: Configuration Comparison — Recovery for Home Development](Project_001663/README.md) |
+| 001664 | [Windows Server 2025: Configuration Comparison — Reporting for Home Development](Project_001664/README.md) |
+| 001665 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Home Development](Project_001665/README.md) |
+| 001666 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Public Dataset](Project_001666/README.md) |
+| 001667 | [Windows Server 2025: Configuration Comparison — Automation for Public Dataset](Project_001667/README.md) |
+| 001668 | [Windows Server 2025: Configuration Comparison — Recovery for Public Dataset](Project_001668/README.md) |
+| 001669 | [Windows Server 2025: Configuration Comparison — Reporting for Public Dataset](Project_001669/README.md) |
+| 001670 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Public Dataset](Project_001670/README.md) |
+| 001671 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_001671/README.md) |
+| 001672 | [Windows Server 2025: Configuration Comparison — Automation for Branch Office Simulator](Project_001672/README.md) |
+| 001673 | [Windows Server 2025: Configuration Comparison — Recovery for Branch Office Simulator](Project_001673/README.md) |
+| 001674 | [Windows Server 2025: Configuration Comparison — Reporting for Branch Office Simulator](Project_001674/README.md) |
+| 001675 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_001675/README.md) |
+| 001676 | [Windows Server 2025: Configuration Comparison — Baseline Setup for Offline Classroom](Project_001676/README.md) |
+| 001677 | [Windows Server 2025: Configuration Comparison — Automation for Offline Classroom](Project_001677/README.md) |
+| 001678 | [Windows Server 2025: Configuration Comparison — Recovery for Offline Classroom](Project_001678/README.md) |
+| 001679 | [Windows Server 2025: Configuration Comparison — Reporting for Offline Classroom](Project_001679/README.md) |
+| 001680 | [Windows Server 2025: Configuration Comparison — Usability Improvement for Offline Classroom](Project_001680/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
