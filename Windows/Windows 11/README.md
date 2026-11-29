@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000418 | [Windows 11: Alerting — Recovery for Public Dataset](Project_000418/README.md) |
 | 000419 | [Windows 11: Alerting — Reporting for Public Dataset](Project_000419/README.md) |
 | 000420 | [Windows 11: Alerting — Usability Improvement for Public Dataset](Project_000420/README.md) |
+| 000421 | [Windows 11: Alerting — Baseline Setup for Branch Office Simulator](Project_000421/README.md) |
+| 000422 | [Windows 11: Alerting — Automation for Branch Office Simulator](Project_000422/README.md) |
+| 000423 | [Windows 11: Alerting — Recovery for Branch Office Simulator](Project_000423/README.md) |
+| 000424 | [Windows 11: Alerting — Reporting for Branch Office Simulator](Project_000424/README.md) |
+| 000425 | [Windows 11: Alerting — Usability Improvement for Branch Office Simulator](Project_000425/README.md) |
+| 000426 | [Windows 11: Alerting — Baseline Setup for Offline Classroom](Project_000426/README.md) |
+| 000427 | [Windows 11: Alerting — Automation for Offline Classroom](Project_000427/README.md) |
+| 000428 | [Windows 11: Alerting — Recovery for Offline Classroom](Project_000428/README.md) |
+| 000429 | [Windows 11: Alerting — Reporting for Offline Classroom](Project_000429/README.md) |
+| 000430 | [Windows 11: Alerting — Usability Improvement for Offline Classroom](Project_000430/README.md) |
+| 000431 | [Windows 11: Alerting — Baseline Setup for Single-Host Lab](Project_000431/README.md) |
+| 000432 | [Windows 11: Alerting — Automation for Single-Host Lab](Project_000432/README.md) |
+| 000433 | [Windows 11: Alerting — Recovery for Single-Host Lab](Project_000433/README.md) |
+| 000434 | [Windows 11: Alerting — Reporting for Single-Host Lab](Project_000434/README.md) |
+| 000435 | [Windows 11: Alerting — Usability Improvement for Single-Host Lab](Project_000435/README.md) |
+| 000436 | [Windows 11: Alerting — Baseline Setup for Two-Node Lab](Project_000436/README.md) |
+| 000437 | [Windows 11: Alerting — Automation for Two-Node Lab](Project_000437/README.md) |
+| 000438 | [Windows 11: Alerting — Recovery for Two-Node Lab](Project_000438/README.md) |
+| 000439 | [Windows 11: Alerting — Reporting for Two-Node Lab](Project_000439/README.md) |
+| 000440 | [Windows 11: Alerting — Usability Improvement for Two-Node Lab](Project_000440/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
