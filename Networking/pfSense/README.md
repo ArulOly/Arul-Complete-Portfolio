@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011358 | [pfSense: Dashboard — Recovery for Small Business](Project_011358/README.md) |
 | 011359 | [pfSense: Dashboard — Reporting for Small Business](Project_011359/README.md) |
 | 011360 | [pfSense: Dashboard — Usability Improvement for Small Business](Project_011360/README.md) |
+| 011361 | [pfSense: Dashboard — Baseline Setup for Home Development](Project_011361/README.md) |
+| 011362 | [pfSense: Dashboard — Automation for Home Development](Project_011362/README.md) |
+| 011363 | [pfSense: Dashboard — Recovery for Home Development](Project_011363/README.md) |
+| 011364 | [pfSense: Dashboard — Reporting for Home Development](Project_011364/README.md) |
+| 011365 | [pfSense: Dashboard — Usability Improvement for Home Development](Project_011365/README.md) |
+| 011366 | [pfSense: Dashboard — Baseline Setup for Public Dataset](Project_011366/README.md) |
+| 011367 | [pfSense: Dashboard — Automation for Public Dataset](Project_011367/README.md) |
+| 011368 | [pfSense: Dashboard — Recovery for Public Dataset](Project_011368/README.md) |
+| 011369 | [pfSense: Dashboard — Reporting for Public Dataset](Project_011369/README.md) |
+| 011370 | [pfSense: Dashboard — Usability Improvement for Public Dataset](Project_011370/README.md) |
+| 011371 | [pfSense: Dashboard — Baseline Setup for Branch Office Simulator](Project_011371/README.md) |
+| 011372 | [pfSense: Dashboard — Automation for Branch Office Simulator](Project_011372/README.md) |
+| 011373 | [pfSense: Dashboard — Recovery for Branch Office Simulator](Project_011373/README.md) |
+| 011374 | [pfSense: Dashboard — Reporting for Branch Office Simulator](Project_011374/README.md) |
+| 011375 | [pfSense: Dashboard — Usability Improvement for Branch Office Simulator](Project_011375/README.md) |
+| 011376 | [pfSense: Dashboard — Baseline Setup for Offline Classroom](Project_011376/README.md) |
+| 011377 | [pfSense: Dashboard — Automation for Offline Classroom](Project_011377/README.md) |
+| 011378 | [pfSense: Dashboard — Recovery for Offline Classroom](Project_011378/README.md) |
+| 011379 | [pfSense: Dashboard — Reporting for Offline Classroom](Project_011379/README.md) |
+| 011380 | [pfSense: Dashboard — Usability Improvement for Offline Classroom](Project_011380/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
