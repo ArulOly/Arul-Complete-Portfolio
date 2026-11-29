@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008938 | [VirtualBox: Visual Reporting — Recovery for Two-Node Lab](Project_008938/README.md) |
 | 008939 | [VirtualBox: Visual Reporting — Reporting for Two-Node Lab](Project_008939/README.md) |
 | 008940 | [VirtualBox: Visual Reporting — Usability Improvement for Two-Node Lab](Project_008940/README.md) |
+| 008941 | [VirtualBox: Visual Reporting — Baseline Setup for Help Desk](Project_008941/README.md) |
+| 008942 | [VirtualBox: Visual Reporting — Automation for Help Desk](Project_008942/README.md) |
+| 008943 | [VirtualBox: Visual Reporting — Recovery for Help Desk](Project_008943/README.md) |
+| 008944 | [VirtualBox: Visual Reporting — Reporting for Help Desk](Project_008944/README.md) |
+| 008945 | [VirtualBox: Visual Reporting — Usability Improvement for Help Desk](Project_008945/README.md) |
+| 008946 | [VirtualBox: Visual Reporting — Baseline Setup for Portfolio Demo](Project_008946/README.md) |
+| 008947 | [VirtualBox: Visual Reporting — Automation for Portfolio Demo](Project_008947/README.md) |
+| 008948 | [VirtualBox: Visual Reporting — Recovery for Portfolio Demo](Project_008948/README.md) |
+| 008949 | [VirtualBox: Visual Reporting — Reporting for Portfolio Demo](Project_008949/README.md) |
+| 008950 | [VirtualBox: Visual Reporting — Usability Improvement for Portfolio Demo](Project_008950/README.md) |
+| 008951 | [VirtualBox: Recovery Test — Baseline Setup for School Lab](Project_008951/README.md) |
+| 008952 | [VirtualBox: Recovery Test — Automation for School Lab](Project_008952/README.md) |
+| 008953 | [VirtualBox: Recovery Test — Recovery for School Lab](Project_008953/README.md) |
+| 008954 | [VirtualBox: Recovery Test — Reporting for School Lab](Project_008954/README.md) |
+| 008955 | [VirtualBox: Recovery Test — Usability Improvement for School Lab](Project_008955/README.md) |
+| 008956 | [VirtualBox: Recovery Test — Baseline Setup for Small Business](Project_008956/README.md) |
+| 008957 | [VirtualBox: Recovery Test — Automation for Small Business](Project_008957/README.md) |
+| 008958 | [VirtualBox: Recovery Test — Recovery for Small Business](Project_008958/README.md) |
+| 008959 | [VirtualBox: Recovery Test — Reporting for Small Business](Project_008959/README.md) |
+| 008960 | [VirtualBox: Recovery Test — Usability Improvement for Small Business](Project_008960/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
