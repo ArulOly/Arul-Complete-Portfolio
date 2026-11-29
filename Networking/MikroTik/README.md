@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013618 | [MikroTik: Service Check — Recovery for Public Dataset](Project_013618/README.md) |
 | 013619 | [MikroTik: Service Check — Reporting for Public Dataset](Project_013619/README.md) |
 | 013620 | [MikroTik: Service Check — Usability Improvement for Public Dataset](Project_013620/README.md) |
+| 013621 | [MikroTik: Service Check — Baseline Setup for Branch Office Simulator](Project_013621/README.md) |
+| 013622 | [MikroTik: Service Check — Automation for Branch Office Simulator](Project_013622/README.md) |
+| 013623 | [MikroTik: Service Check — Recovery for Branch Office Simulator](Project_013623/README.md) |
+| 013624 | [MikroTik: Service Check — Reporting for Branch Office Simulator](Project_013624/README.md) |
+| 013625 | [MikroTik: Service Check — Usability Improvement for Branch Office Simulator](Project_013625/README.md) |
+| 013626 | [MikroTik: Service Check — Baseline Setup for Offline Classroom](Project_013626/README.md) |
+| 013627 | [MikroTik: Service Check — Automation for Offline Classroom](Project_013627/README.md) |
+| 013628 | [MikroTik: Service Check — Recovery for Offline Classroom](Project_013628/README.md) |
+| 013629 | [MikroTik: Service Check — Reporting for Offline Classroom](Project_013629/README.md) |
+| 013630 | [MikroTik: Service Check — Usability Improvement for Offline Classroom](Project_013630/README.md) |
+| 013631 | [MikroTik: Service Check — Baseline Setup for Single-Host Lab](Project_013631/README.md) |
+| 013632 | [MikroTik: Service Check — Automation for Single-Host Lab](Project_013632/README.md) |
+| 013633 | [MikroTik: Service Check — Recovery for Single-Host Lab](Project_013633/README.md) |
+| 013634 | [MikroTik: Service Check — Reporting for Single-Host Lab](Project_013634/README.md) |
+| 013635 | [MikroTik: Service Check — Usability Improvement for Single-Host Lab](Project_013635/README.md) |
+| 013636 | [MikroTik: Service Check — Baseline Setup for Two-Node Lab](Project_013636/README.md) |
+| 013637 | [MikroTik: Service Check — Automation for Two-Node Lab](Project_013637/README.md) |
+| 013638 | [MikroTik: Service Check — Recovery for Two-Node Lab](Project_013638/README.md) |
+| 013639 | [MikroTik: Service Check — Reporting for Two-Node Lab](Project_013639/README.md) |
+| 013640 | [MikroTik: Service Check — Usability Improvement for Two-Node Lab](Project_013640/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
