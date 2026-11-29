@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001778 | [Windows Server 2025: Data Validation — Recovery for Offline Classroom](Project_001778/README.md) |
 | 001779 | [Windows Server 2025: Data Validation — Reporting for Offline Classroom](Project_001779/README.md) |
 | 001780 | [Windows Server 2025: Data Validation — Usability Improvement for Offline Classroom](Project_001780/README.md) |
+| 001781 | [Windows Server 2025: Data Validation — Baseline Setup for Single-Host Lab](Project_001781/README.md) |
+| 001782 | [Windows Server 2025: Data Validation — Automation for Single-Host Lab](Project_001782/README.md) |
+| 001783 | [Windows Server 2025: Data Validation — Recovery for Single-Host Lab](Project_001783/README.md) |
+| 001784 | [Windows Server 2025: Data Validation — Reporting for Single-Host Lab](Project_001784/README.md) |
+| 001785 | [Windows Server 2025: Data Validation — Usability Improvement for Single-Host Lab](Project_001785/README.md) |
+| 001786 | [Windows Server 2025: Data Validation — Baseline Setup for Two-Node Lab](Project_001786/README.md) |
+| 001787 | [Windows Server 2025: Data Validation — Automation for Two-Node Lab](Project_001787/README.md) |
+| 001788 | [Windows Server 2025: Data Validation — Recovery for Two-Node Lab](Project_001788/README.md) |
+| 001789 | [Windows Server 2025: Data Validation — Reporting for Two-Node Lab](Project_001789/README.md) |
+| 001790 | [Windows Server 2025: Data Validation — Usability Improvement for Two-Node Lab](Project_001790/README.md) |
+| 001791 | [Windows Server 2025: Data Validation — Baseline Setup for Help Desk](Project_001791/README.md) |
+| 001792 | [Windows Server 2025: Data Validation — Automation for Help Desk](Project_001792/README.md) |
+| 001793 | [Windows Server 2025: Data Validation — Recovery for Help Desk](Project_001793/README.md) |
+| 001794 | [Windows Server 2025: Data Validation — Reporting for Help Desk](Project_001794/README.md) |
+| 001795 | [Windows Server 2025: Data Validation — Usability Improvement for Help Desk](Project_001795/README.md) |
+| 001796 | [Windows Server 2025: Data Validation — Baseline Setup for Portfolio Demo](Project_001796/README.md) |
+| 001797 | [Windows Server 2025: Data Validation — Automation for Portfolio Demo](Project_001797/README.md) |
+| 001798 | [Windows Server 2025: Data Validation — Recovery for Portfolio Demo](Project_001798/README.md) |
+| 001799 | [Windows Server 2025: Data Validation — Reporting for Portfolio Demo](Project_001799/README.md) |
+| 001800 | [Windows Server 2025: Data Validation — Usability Improvement for Portfolio Demo](Project_001800/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
