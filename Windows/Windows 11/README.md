@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000518 | [Windows 11: Access Review — Recovery for Public Dataset](Project_000518/README.md) |
 | 000519 | [Windows 11: Access Review — Reporting for Public Dataset](Project_000519/README.md) |
 | 000520 | [Windows 11: Access Review — Usability Improvement for Public Dataset](Project_000520/README.md) |
+| 000521 | [Windows 11: Access Review — Baseline Setup for Branch Office Simulator](Project_000521/README.md) |
+| 000522 | [Windows 11: Access Review — Automation for Branch Office Simulator](Project_000522/README.md) |
+| 000523 | [Windows 11: Access Review — Recovery for Branch Office Simulator](Project_000523/README.md) |
+| 000524 | [Windows 11: Access Review — Reporting for Branch Office Simulator](Project_000524/README.md) |
+| 000525 | [Windows 11: Access Review — Usability Improvement for Branch Office Simulator](Project_000525/README.md) |
+| 000526 | [Windows 11: Access Review — Baseline Setup for Offline Classroom](Project_000526/README.md) |
+| 000527 | [Windows 11: Access Review — Automation for Offline Classroom](Project_000527/README.md) |
+| 000528 | [Windows 11: Access Review — Recovery for Offline Classroom](Project_000528/README.md) |
+| 000529 | [Windows 11: Access Review — Reporting for Offline Classroom](Project_000529/README.md) |
+| 000530 | [Windows 11: Access Review — Usability Improvement for Offline Classroom](Project_000530/README.md) |
+| 000531 | [Windows 11: Access Review — Baseline Setup for Single-Host Lab](Project_000531/README.md) |
+| 000532 | [Windows 11: Access Review — Automation for Single-Host Lab](Project_000532/README.md) |
+| 000533 | [Windows 11: Access Review — Recovery for Single-Host Lab](Project_000533/README.md) |
+| 000534 | [Windows 11: Access Review — Reporting for Single-Host Lab](Project_000534/README.md) |
+| 000535 | [Windows 11: Access Review — Usability Improvement for Single-Host Lab](Project_000535/README.md) |
+| 000536 | [Windows 11: Access Review — Baseline Setup for Two-Node Lab](Project_000536/README.md) |
+| 000537 | [Windows 11: Access Review — Automation for Two-Node Lab](Project_000537/README.md) |
+| 000538 | [Windows 11: Access Review — Recovery for Two-Node Lab](Project_000538/README.md) |
+| 000539 | [Windows 11: Access Review — Reporting for Two-Node Lab](Project_000539/README.md) |
+| 000540 | [Windows 11: Access Review — Usability Improvement for Two-Node Lab](Project_000540/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
