@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011378 | [pfSense: Dashboard — Recovery for Offline Classroom](Project_011378/README.md) |
 | 011379 | [pfSense: Dashboard — Reporting for Offline Classroom](Project_011379/README.md) |
 | 011380 | [pfSense: Dashboard — Usability Improvement for Offline Classroom](Project_011380/README.md) |
+| 011381 | [pfSense: Dashboard — Baseline Setup for Single-Host Lab](Project_011381/README.md) |
+| 011382 | [pfSense: Dashboard — Automation for Single-Host Lab](Project_011382/README.md) |
+| 011383 | [pfSense: Dashboard — Recovery for Single-Host Lab](Project_011383/README.md) |
+| 011384 | [pfSense: Dashboard — Reporting for Single-Host Lab](Project_011384/README.md) |
+| 011385 | [pfSense: Dashboard — Usability Improvement for Single-Host Lab](Project_011385/README.md) |
+| 011386 | [pfSense: Dashboard — Baseline Setup for Two-Node Lab](Project_011386/README.md) |
+| 011387 | [pfSense: Dashboard — Automation for Two-Node Lab](Project_011387/README.md) |
+| 011388 | [pfSense: Dashboard — Recovery for Two-Node Lab](Project_011388/README.md) |
+| 011389 | [pfSense: Dashboard — Reporting for Two-Node Lab](Project_011389/README.md) |
+| 011390 | [pfSense: Dashboard — Usability Improvement for Two-Node Lab](Project_011390/README.md) |
+| 011391 | [pfSense: Dashboard — Baseline Setup for Help Desk](Project_011391/README.md) |
+| 011392 | [pfSense: Dashboard — Automation for Help Desk](Project_011392/README.md) |
+| 011393 | [pfSense: Dashboard — Recovery for Help Desk](Project_011393/README.md) |
+| 011394 | [pfSense: Dashboard — Reporting for Help Desk](Project_011394/README.md) |
+| 011395 | [pfSense: Dashboard — Usability Improvement for Help Desk](Project_011395/README.md) |
+| 011396 | [pfSense: Dashboard — Baseline Setup for Portfolio Demo](Project_011396/README.md) |
+| 011397 | [pfSense: Dashboard — Automation for Portfolio Demo](Project_011397/README.md) |
+| 011398 | [pfSense: Dashboard — Recovery for Portfolio Demo](Project_011398/README.md) |
+| 011399 | [pfSense: Dashboard — Reporting for Portfolio Demo](Project_011399/README.md) |
+| 011400 | [pfSense: Dashboard — Usability Improvement for Portfolio Demo](Project_011400/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
