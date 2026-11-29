@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007938 | [Cisco IOS: Visual Reporting — Recovery for Two-Node Lab](Project_007938/README.md) |
 | 007939 | [Cisco IOS: Visual Reporting — Reporting for Two-Node Lab](Project_007939/README.md) |
 | 007940 | [Cisco IOS: Visual Reporting — Usability Improvement for Two-Node Lab](Project_007940/README.md) |
+| 007941 | [Cisco IOS: Visual Reporting — Baseline Setup for Help Desk](Project_007941/README.md) |
+| 007942 | [Cisco IOS: Visual Reporting — Automation for Help Desk](Project_007942/README.md) |
+| 007943 | [Cisco IOS: Visual Reporting — Recovery for Help Desk](Project_007943/README.md) |
+| 007944 | [Cisco IOS: Visual Reporting — Reporting for Help Desk](Project_007944/README.md) |
+| 007945 | [Cisco IOS: Visual Reporting — Usability Improvement for Help Desk](Project_007945/README.md) |
+| 007946 | [Cisco IOS: Visual Reporting — Baseline Setup for Portfolio Demo](Project_007946/README.md) |
+| 007947 | [Cisco IOS: Visual Reporting — Automation for Portfolio Demo](Project_007947/README.md) |
+| 007948 | [Cisco IOS: Visual Reporting — Recovery for Portfolio Demo](Project_007948/README.md) |
+| 007949 | [Cisco IOS: Visual Reporting — Reporting for Portfolio Demo](Project_007949/README.md) |
+| 007950 | [Cisco IOS: Visual Reporting — Usability Improvement for Portfolio Demo](Project_007950/README.md) |
+| 007951 | [Cisco IOS: Recovery Test — Baseline Setup for School Lab](Project_007951/README.md) |
+| 007952 | [Cisco IOS: Recovery Test — Automation for School Lab](Project_007952/README.md) |
+| 007953 | [Cisco IOS: Recovery Test — Recovery for School Lab](Project_007953/README.md) |
+| 007954 | [Cisco IOS: Recovery Test — Reporting for School Lab](Project_007954/README.md) |
+| 007955 | [Cisco IOS: Recovery Test — Usability Improvement for School Lab](Project_007955/README.md) |
+| 007956 | [Cisco IOS: Recovery Test — Baseline Setup for Small Business](Project_007956/README.md) |
+| 007957 | [Cisco IOS: Recovery Test — Automation for Small Business](Project_007957/README.md) |
+| 007958 | [Cisco IOS: Recovery Test — Recovery for Small Business](Project_007958/README.md) |
+| 007959 | [Cisco IOS: Recovery Test — Reporting for Small Business](Project_007959/README.md) |
+| 007960 | [Cisco IOS: Recovery Test — Usability Improvement for Small Business](Project_007960/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
