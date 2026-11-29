@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009538 | [VMware: Access Review — Recovery for Two-Node Lab](Project_009538/README.md) |
 | 009539 | [VMware: Access Review — Reporting for Two-Node Lab](Project_009539/README.md) |
 | 009540 | [VMware: Access Review — Usability Improvement for Two-Node Lab](Project_009540/README.md) |
+| 009541 | [VMware: Access Review — Baseline Setup for Help Desk](Project_009541/README.md) |
+| 009542 | [VMware: Access Review — Automation for Help Desk](Project_009542/README.md) |
+| 009543 | [VMware: Access Review — Recovery for Help Desk](Project_009543/README.md) |
+| 009544 | [VMware: Access Review — Reporting for Help Desk](Project_009544/README.md) |
+| 009545 | [VMware: Access Review — Usability Improvement for Help Desk](Project_009545/README.md) |
+| 009546 | [VMware: Access Review — Baseline Setup for Portfolio Demo](Project_009546/README.md) |
+| 009547 | [VMware: Access Review — Automation for Portfolio Demo](Project_009547/README.md) |
+| 009548 | [VMware: Access Review — Recovery for Portfolio Demo](Project_009548/README.md) |
+| 009549 | [VMware: Access Review — Reporting for Portfolio Demo](Project_009549/README.md) |
+| 009550 | [VMware: Access Review — Usability Improvement for Portfolio Demo](Project_009550/README.md) |
+| 009551 | [VMware: Performance Baseline — Baseline Setup for School Lab](Project_009551/README.md) |
+| 009552 | [VMware: Performance Baseline — Automation for School Lab](Project_009552/README.md) |
+| 009553 | [VMware: Performance Baseline — Recovery for School Lab](Project_009553/README.md) |
+| 009554 | [VMware: Performance Baseline — Reporting for School Lab](Project_009554/README.md) |
+| 009555 | [VMware: Performance Baseline — Usability Improvement for School Lab](Project_009555/README.md) |
+| 009556 | [VMware: Performance Baseline — Baseline Setup for Small Business](Project_009556/README.md) |
+| 009557 | [VMware: Performance Baseline — Automation for Small Business](Project_009557/README.md) |
+| 009558 | [VMware: Performance Baseline — Recovery for Small Business](Project_009558/README.md) |
+| 009559 | [VMware: Performance Baseline — Reporting for Small Business](Project_009559/README.md) |
+| 009560 | [VMware: Performance Baseline — Usability Improvement for Small Business](Project_009560/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
