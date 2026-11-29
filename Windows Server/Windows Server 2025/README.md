@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001258 | [Windows Server 2025: Data Import — Recovery for Small Business](Project_001258/README.md) |
 | 001259 | [Windows Server 2025: Data Import — Reporting for Small Business](Project_001259/README.md) |
 | 001260 | [Windows Server 2025: Data Import — Usability Improvement for Small Business](Project_001260/README.md) |
+| 001261 | [Windows Server 2025: Data Import — Baseline Setup for Home Development](Project_001261/README.md) |
+| 001262 | [Windows Server 2025: Data Import — Automation for Home Development](Project_001262/README.md) |
+| 001263 | [Windows Server 2025: Data Import — Recovery for Home Development](Project_001263/README.md) |
+| 001264 | [Windows Server 2025: Data Import — Reporting for Home Development](Project_001264/README.md) |
+| 001265 | [Windows Server 2025: Data Import — Usability Improvement for Home Development](Project_001265/README.md) |
+| 001266 | [Windows Server 2025: Data Import — Baseline Setup for Public Dataset](Project_001266/README.md) |
+| 001267 | [Windows Server 2025: Data Import — Automation for Public Dataset](Project_001267/README.md) |
+| 001268 | [Windows Server 2025: Data Import — Recovery for Public Dataset](Project_001268/README.md) |
+| 001269 | [Windows Server 2025: Data Import — Reporting for Public Dataset](Project_001269/README.md) |
+| 001270 | [Windows Server 2025: Data Import — Usability Improvement for Public Dataset](Project_001270/README.md) |
+| 001271 | [Windows Server 2025: Data Import — Baseline Setup for Branch Office Simulator](Project_001271/README.md) |
+| 001272 | [Windows Server 2025: Data Import — Automation for Branch Office Simulator](Project_001272/README.md) |
+| 001273 | [Windows Server 2025: Data Import — Recovery for Branch Office Simulator](Project_001273/README.md) |
+| 001274 | [Windows Server 2025: Data Import — Reporting for Branch Office Simulator](Project_001274/README.md) |
+| 001275 | [Windows Server 2025: Data Import — Usability Improvement for Branch Office Simulator](Project_001275/README.md) |
+| 001276 | [Windows Server 2025: Data Import — Baseline Setup for Offline Classroom](Project_001276/README.md) |
+| 001277 | [Windows Server 2025: Data Import — Automation for Offline Classroom](Project_001277/README.md) |
+| 001278 | [Windows Server 2025: Data Import — Recovery for Offline Classroom](Project_001278/README.md) |
+| 001279 | [Windows Server 2025: Data Import — Reporting for Offline Classroom](Project_001279/README.md) |
+| 001280 | [Windows Server 2025: Data Import — Usability Improvement for Offline Classroom](Project_001280/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
