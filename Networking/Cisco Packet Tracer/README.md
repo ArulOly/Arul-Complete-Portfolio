@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006338 | [Cisco Packet Tracer: Data Export — Recovery for Two-Node Lab](Project_006338/README.md) |
 | 006339 | [Cisco Packet Tracer: Data Export — Reporting for Two-Node Lab](Project_006339/README.md) |
 | 006340 | [Cisco Packet Tracer: Data Export — Usability Improvement for Two-Node Lab](Project_006340/README.md) |
+| 006341 | [Cisco Packet Tracer: Data Export — Baseline Setup for Help Desk](Project_006341/README.md) |
+| 006342 | [Cisco Packet Tracer: Data Export — Automation for Help Desk](Project_006342/README.md) |
+| 006343 | [Cisco Packet Tracer: Data Export — Recovery for Help Desk](Project_006343/README.md) |
+| 006344 | [Cisco Packet Tracer: Data Export — Reporting for Help Desk](Project_006344/README.md) |
+| 006345 | [Cisco Packet Tracer: Data Export — Usability Improvement for Help Desk](Project_006345/README.md) |
+| 006346 | [Cisco Packet Tracer: Data Export — Baseline Setup for Portfolio Demo](Project_006346/README.md) |
+| 006347 | [Cisco Packet Tracer: Data Export — Automation for Portfolio Demo](Project_006347/README.md) |
+| 006348 | [Cisco Packet Tracer: Data Export — Recovery for Portfolio Demo](Project_006348/README.md) |
+| 006349 | [Cisco Packet Tracer: Data Export — Reporting for Portfolio Demo](Project_006349/README.md) |
+| 006350 | [Cisco Packet Tracer: Data Export — Usability Improvement for Portfolio Demo](Project_006350/README.md) |
+| 006351 | [Cisco Packet Tracer: Dashboard — Baseline Setup for School Lab](Project_006351/README.md) |
+| 006352 | [Cisco Packet Tracer: Dashboard — Automation for School Lab](Project_006352/README.md) |
+| 006353 | [Cisco Packet Tracer: Dashboard — Recovery for School Lab](Project_006353/README.md) |
+| 006354 | [Cisco Packet Tracer: Dashboard — Reporting for School Lab](Project_006354/README.md) |
+| 006355 | [Cisco Packet Tracer: Dashboard — Usability Improvement for School Lab](Project_006355/README.md) |
+| 006356 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Small Business](Project_006356/README.md) |
+| 006357 | [Cisco Packet Tracer: Dashboard — Automation for Small Business](Project_006357/README.md) |
+| 006358 | [Cisco Packet Tracer: Dashboard — Recovery for Small Business](Project_006358/README.md) |
+| 006359 | [Cisco Packet Tracer: Dashboard — Reporting for Small Business](Project_006359/README.md) |
+| 006360 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Small Business](Project_006360/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
