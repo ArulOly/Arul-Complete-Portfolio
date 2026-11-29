@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011038 | [pfSense: Inventory — Recovery for Two-Node Lab](Project_011038/README.md) |
 | 011039 | [pfSense: Inventory — Reporting for Two-Node Lab](Project_011039/README.md) |
 | 011040 | [pfSense: Inventory — Usability Improvement for Two-Node Lab](Project_011040/README.md) |
+| 011041 | [pfSense: Inventory — Baseline Setup for Help Desk](Project_011041/README.md) |
+| 011042 | [pfSense: Inventory — Automation for Help Desk](Project_011042/README.md) |
+| 011043 | [pfSense: Inventory — Recovery for Help Desk](Project_011043/README.md) |
+| 011044 | [pfSense: Inventory — Reporting for Help Desk](Project_011044/README.md) |
+| 011045 | [pfSense: Inventory — Usability Improvement for Help Desk](Project_011045/README.md) |
+| 011046 | [pfSense: Inventory — Baseline Setup for Portfolio Demo](Project_011046/README.md) |
+| 011047 | [pfSense: Inventory — Automation for Portfolio Demo](Project_011047/README.md) |
+| 011048 | [pfSense: Inventory — Recovery for Portfolio Demo](Project_011048/README.md) |
+| 011049 | [pfSense: Inventory — Reporting for Portfolio Demo](Project_011049/README.md) |
+| 011050 | [pfSense: Inventory — Usability Improvement for Portfolio Demo](Project_011050/README.md) |
+| 011051 | [pfSense: Monitoring — Baseline Setup for School Lab](Project_011051/README.md) |
+| 011052 | [pfSense: Monitoring — Automation for School Lab](Project_011052/README.md) |
+| 011053 | [pfSense: Monitoring — Recovery for School Lab](Project_011053/README.md) |
+| 011054 | [pfSense: Monitoring — Reporting for School Lab](Project_011054/README.md) |
+| 011055 | [pfSense: Monitoring — Usability Improvement for School Lab](Project_011055/README.md) |
+| 011056 | [pfSense: Monitoring — Baseline Setup for Small Business](Project_011056/README.md) |
+| 011057 | [pfSense: Monitoring — Automation for Small Business](Project_011057/README.md) |
+| 011058 | [pfSense: Monitoring — Recovery for Small Business](Project_011058/README.md) |
+| 011059 | [pfSense: Monitoring — Reporting for Small Business](Project_011059/README.md) |
+| 011060 | [pfSense: Monitoring — Usability Improvement for Small Business](Project_011060/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
