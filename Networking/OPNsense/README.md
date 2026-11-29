@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012598 | [OPNsense: Performance Baseline — Recovery for Portfolio Demo](Project_012598/README.md) |
 | 012599 | [OPNsense: Performance Baseline — Reporting for Portfolio Demo](Project_012599/README.md) |
 | 012600 | [OPNsense: Performance Baseline — Usability Improvement for Portfolio Demo](Project_012600/README.md) |
+| 012601 | [OPNsense: Service Check — Baseline Setup for School Lab](Project_012601/README.md) |
+| 012602 | [OPNsense: Service Check — Automation for School Lab](Project_012602/README.md) |
+| 012603 | [OPNsense: Service Check — Recovery for School Lab](Project_012603/README.md) |
+| 012604 | [OPNsense: Service Check — Reporting for School Lab](Project_012604/README.md) |
+| 012605 | [OPNsense: Service Check — Usability Improvement for School Lab](Project_012605/README.md) |
+| 012606 | [OPNsense: Service Check — Baseline Setup for Small Business](Project_012606/README.md) |
+| 012607 | [OPNsense: Service Check — Automation for Small Business](Project_012607/README.md) |
+| 012608 | [OPNsense: Service Check — Recovery for Small Business](Project_012608/README.md) |
+| 012609 | [OPNsense: Service Check — Reporting for Small Business](Project_012609/README.md) |
+| 012610 | [OPNsense: Service Check — Usability Improvement for Small Business](Project_012610/README.md) |
+| 012611 | [OPNsense: Service Check — Baseline Setup for Home Development](Project_012611/README.md) |
+| 012612 | [OPNsense: Service Check — Automation for Home Development](Project_012612/README.md) |
+| 012613 | [OPNsense: Service Check — Recovery for Home Development](Project_012613/README.md) |
+| 012614 | [OPNsense: Service Check — Reporting for Home Development](Project_012614/README.md) |
+| 012615 | [OPNsense: Service Check — Usability Improvement for Home Development](Project_012615/README.md) |
+| 012616 | [OPNsense: Service Check — Baseline Setup for Public Dataset](Project_012616/README.md) |
+| 012617 | [OPNsense: Service Check — Automation for Public Dataset](Project_012617/README.md) |
+| 012618 | [OPNsense: Service Check — Recovery for Public Dataset](Project_012618/README.md) |
+| 012619 | [OPNsense: Service Check — Reporting for Public Dataset](Project_012619/README.md) |
+| 012620 | [OPNsense: Service Check — Usability Improvement for Public Dataset](Project_012620/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
