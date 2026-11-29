@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010118 | [Proxmox: Audit — Recovery for Public Dataset](Project_010118/README.md) |
 | 010119 | [Proxmox: Audit — Reporting for Public Dataset](Project_010119/README.md) |
 | 010120 | [Proxmox: Audit — Usability Improvement for Public Dataset](Project_010120/README.md) |
+| 010121 | [Proxmox: Audit — Baseline Setup for Branch Office Simulator](Project_010121/README.md) |
+| 010122 | [Proxmox: Audit — Automation for Branch Office Simulator](Project_010122/README.md) |
+| 010123 | [Proxmox: Audit — Recovery for Branch Office Simulator](Project_010123/README.md) |
+| 010124 | [Proxmox: Audit — Reporting for Branch Office Simulator](Project_010124/README.md) |
+| 010125 | [Proxmox: Audit — Usability Improvement for Branch Office Simulator](Project_010125/README.md) |
+| 010126 | [Proxmox: Audit — Baseline Setup for Offline Classroom](Project_010126/README.md) |
+| 010127 | [Proxmox: Audit — Automation for Offline Classroom](Project_010127/README.md) |
+| 010128 | [Proxmox: Audit — Recovery for Offline Classroom](Project_010128/README.md) |
+| 010129 | [Proxmox: Audit — Reporting for Offline Classroom](Project_010129/README.md) |
+| 010130 | [Proxmox: Audit — Usability Improvement for Offline Classroom](Project_010130/README.md) |
+| 010131 | [Proxmox: Audit — Baseline Setup for Single-Host Lab](Project_010131/README.md) |
+| 010132 | [Proxmox: Audit — Automation for Single-Host Lab](Project_010132/README.md) |
+| 010133 | [Proxmox: Audit — Recovery for Single-Host Lab](Project_010133/README.md) |
+| 010134 | [Proxmox: Audit — Reporting for Single-Host Lab](Project_010134/README.md) |
+| 010135 | [Proxmox: Audit — Usability Improvement for Single-Host Lab](Project_010135/README.md) |
+| 010136 | [Proxmox: Audit — Baseline Setup for Two-Node Lab](Project_010136/README.md) |
+| 010137 | [Proxmox: Audit — Automation for Two-Node Lab](Project_010137/README.md) |
+| 010138 | [Proxmox: Audit — Recovery for Two-Node Lab](Project_010138/README.md) |
+| 010139 | [Proxmox: Audit — Reporting for Two-Node Lab](Project_010139/README.md) |
+| 010140 | [Proxmox: Audit — Usability Improvement for Two-Node Lab](Project_010140/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
