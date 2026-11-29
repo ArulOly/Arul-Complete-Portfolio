@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009858 | [VMware: Automation — Recovery for Small Business](Project_009858/README.md) |
 | 009859 | [VMware: Automation — Reporting for Small Business](Project_009859/README.md) |
 | 009860 | [VMware: Automation — Usability Improvement for Small Business](Project_009860/README.md) |
+| 009861 | [VMware: Automation — Baseline Setup for Home Development](Project_009861/README.md) |
+| 009862 | [VMware: Automation — Automation for Home Development](Project_009862/README.md) |
+| 009863 | [VMware: Automation — Recovery for Home Development](Project_009863/README.md) |
+| 009864 | [VMware: Automation — Reporting for Home Development](Project_009864/README.md) |
+| 009865 | [VMware: Automation — Usability Improvement for Home Development](Project_009865/README.md) |
+| 009866 | [VMware: Automation — Baseline Setup for Public Dataset](Project_009866/README.md) |
+| 009867 | [VMware: Automation — Automation for Public Dataset](Project_009867/README.md) |
+| 009868 | [VMware: Automation — Recovery for Public Dataset](Project_009868/README.md) |
+| 009869 | [VMware: Automation — Reporting for Public Dataset](Project_009869/README.md) |
+| 009870 | [VMware: Automation — Usability Improvement for Public Dataset](Project_009870/README.md) |
+| 009871 | [VMware: Automation — Baseline Setup for Branch Office Simulator](Project_009871/README.md) |
+| 009872 | [VMware: Automation — Automation for Branch Office Simulator](Project_009872/README.md) |
+| 009873 | [VMware: Automation — Recovery for Branch Office Simulator](Project_009873/README.md) |
+| 009874 | [VMware: Automation — Reporting for Branch Office Simulator](Project_009874/README.md) |
+| 009875 | [VMware: Automation — Usability Improvement for Branch Office Simulator](Project_009875/README.md) |
+| 009876 | [VMware: Automation — Baseline Setup for Offline Classroom](Project_009876/README.md) |
+| 009877 | [VMware: Automation — Automation for Offline Classroom](Project_009877/README.md) |
+| 009878 | [VMware: Automation — Recovery for Offline Classroom](Project_009878/README.md) |
+| 009879 | [VMware: Automation — Reporting for Offline Classroom](Project_009879/README.md) |
+| 009880 | [VMware: Automation — Usability Improvement for Offline Classroom](Project_009880/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
