@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000698 | [Windows 11: Configuration Comparison — Recovery for Portfolio Demo](Project_000698/README.md) |
 | 000699 | [Windows 11: Configuration Comparison — Reporting for Portfolio Demo](Project_000699/README.md) |
 | 000700 | [Windows 11: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_000700/README.md) |
+| 000701 | [Windows 11: Error Handling — Baseline Setup for School Lab](Project_000701/README.md) |
+| 000702 | [Windows 11: Error Handling — Automation for School Lab](Project_000702/README.md) |
+| 000703 | [Windows 11: Error Handling — Recovery for School Lab](Project_000703/README.md) |
+| 000704 | [Windows 11: Error Handling — Reporting for School Lab](Project_000704/README.md) |
+| 000705 | [Windows 11: Error Handling — Usability Improvement for School Lab](Project_000705/README.md) |
+| 000706 | [Windows 11: Error Handling — Baseline Setup for Small Business](Project_000706/README.md) |
+| 000707 | [Windows 11: Error Handling — Automation for Small Business](Project_000707/README.md) |
+| 000708 | [Windows 11: Error Handling — Recovery for Small Business](Project_000708/README.md) |
+| 000709 | [Windows 11: Error Handling — Reporting for Small Business](Project_000709/README.md) |
+| 000710 | [Windows 11: Error Handling — Usability Improvement for Small Business](Project_000710/README.md) |
+| 000711 | [Windows 11: Error Handling — Baseline Setup for Home Development](Project_000711/README.md) |
+| 000712 | [Windows 11: Error Handling — Automation for Home Development](Project_000712/README.md) |
+| 000713 | [Windows 11: Error Handling — Recovery for Home Development](Project_000713/README.md) |
+| 000714 | [Windows 11: Error Handling — Reporting for Home Development](Project_000714/README.md) |
+| 000715 | [Windows 11: Error Handling — Usability Improvement for Home Development](Project_000715/README.md) |
+| 000716 | [Windows 11: Error Handling — Baseline Setup for Public Dataset](Project_000716/README.md) |
+| 000717 | [Windows 11: Error Handling — Automation for Public Dataset](Project_000717/README.md) |
+| 000718 | [Windows 11: Error Handling — Recovery for Public Dataset](Project_000718/README.md) |
+| 000719 | [Windows 11: Error Handling — Reporting for Public Dataset](Project_000719/README.md) |
+| 000720 | [Windows 11: Error Handling — Usability Improvement for Public Dataset](Project_000720/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
