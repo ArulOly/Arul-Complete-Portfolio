@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009578 | [VMware: Performance Baseline — Recovery for Offline Classroom](Project_009578/README.md) |
 | 009579 | [VMware: Performance Baseline — Reporting for Offline Classroom](Project_009579/README.md) |
 | 009580 | [VMware: Performance Baseline — Usability Improvement for Offline Classroom](Project_009580/README.md) |
+| 009581 | [VMware: Performance Baseline — Baseline Setup for Single-Host Lab](Project_009581/README.md) |
+| 009582 | [VMware: Performance Baseline — Automation for Single-Host Lab](Project_009582/README.md) |
+| 009583 | [VMware: Performance Baseline — Recovery for Single-Host Lab](Project_009583/README.md) |
+| 009584 | [VMware: Performance Baseline — Reporting for Single-Host Lab](Project_009584/README.md) |
+| 009585 | [VMware: Performance Baseline — Usability Improvement for Single-Host Lab](Project_009585/README.md) |
+| 009586 | [VMware: Performance Baseline — Baseline Setup for Two-Node Lab](Project_009586/README.md) |
+| 009587 | [VMware: Performance Baseline — Automation for Two-Node Lab](Project_009587/README.md) |
+| 009588 | [VMware: Performance Baseline — Recovery for Two-Node Lab](Project_009588/README.md) |
+| 009589 | [VMware: Performance Baseline — Reporting for Two-Node Lab](Project_009589/README.md) |
+| 009590 | [VMware: Performance Baseline — Usability Improvement for Two-Node Lab](Project_009590/README.md) |
+| 009591 | [VMware: Performance Baseline — Baseline Setup for Help Desk](Project_009591/README.md) |
+| 009592 | [VMware: Performance Baseline — Automation for Help Desk](Project_009592/README.md) |
+| 009593 | [VMware: Performance Baseline — Recovery for Help Desk](Project_009593/README.md) |
+| 009594 | [VMware: Performance Baseline — Reporting for Help Desk](Project_009594/README.md) |
+| 009595 | [VMware: Performance Baseline — Usability Improvement for Help Desk](Project_009595/README.md) |
+| 009596 | [VMware: Performance Baseline — Baseline Setup for Portfolio Demo](Project_009596/README.md) |
+| 009597 | [VMware: Performance Baseline — Automation for Portfolio Demo](Project_009597/README.md) |
+| 009598 | [VMware: Performance Baseline — Recovery for Portfolio Demo](Project_009598/README.md) |
+| 009599 | [VMware: Performance Baseline — Reporting for Portfolio Demo](Project_009599/README.md) |
+| 009600 | [VMware: Performance Baseline — Usability Improvement for Portfolio Demo](Project_009600/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
