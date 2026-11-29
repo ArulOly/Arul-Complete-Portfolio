@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006918 | [Cisco Packet Tracer: Visual Reporting — Recovery for Public Dataset](Project_006918/README.md) |
 | 006919 | [Cisco Packet Tracer: Visual Reporting — Reporting for Public Dataset](Project_006919/README.md) |
 | 006920 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Public Dataset](Project_006920/README.md) |
+| 006921 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_006921/README.md) |
+| 006922 | [Cisco Packet Tracer: Visual Reporting — Automation for Branch Office Simulator](Project_006922/README.md) |
+| 006923 | [Cisco Packet Tracer: Visual Reporting — Recovery for Branch Office Simulator](Project_006923/README.md) |
+| 006924 | [Cisco Packet Tracer: Visual Reporting — Reporting for Branch Office Simulator](Project_006924/README.md) |
+| 006925 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_006925/README.md) |
+| 006926 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Offline Classroom](Project_006926/README.md) |
+| 006927 | [Cisco Packet Tracer: Visual Reporting — Automation for Offline Classroom](Project_006927/README.md) |
+| 006928 | [Cisco Packet Tracer: Visual Reporting — Recovery for Offline Classroom](Project_006928/README.md) |
+| 006929 | [Cisco Packet Tracer: Visual Reporting — Reporting for Offline Classroom](Project_006929/README.md) |
+| 006930 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Offline Classroom](Project_006930/README.md) |
+| 006931 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Single-Host Lab](Project_006931/README.md) |
+| 006932 | [Cisco Packet Tracer: Visual Reporting — Automation for Single-Host Lab](Project_006932/README.md) |
+| 006933 | [Cisco Packet Tracer: Visual Reporting — Recovery for Single-Host Lab](Project_006933/README.md) |
+| 006934 | [Cisco Packet Tracer: Visual Reporting — Reporting for Single-Host Lab](Project_006934/README.md) |
+| 006935 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Single-Host Lab](Project_006935/README.md) |
+| 006936 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Two-Node Lab](Project_006936/README.md) |
+| 006937 | [Cisco Packet Tracer: Visual Reporting — Automation for Two-Node Lab](Project_006937/README.md) |
+| 006938 | [Cisco Packet Tracer: Visual Reporting — Recovery for Two-Node Lab](Project_006938/README.md) |
+| 006939 | [Cisco Packet Tracer: Visual Reporting — Reporting for Two-Node Lab](Project_006939/README.md) |
+| 006940 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Two-Node Lab](Project_006940/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
