@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001718 | [Windows Server 2025: Error Handling — Recovery for Public Dataset](Project_001718/README.md) |
 | 001719 | [Windows Server 2025: Error Handling — Reporting for Public Dataset](Project_001719/README.md) |
 | 001720 | [Windows Server 2025: Error Handling — Usability Improvement for Public Dataset](Project_001720/README.md) |
+| 001721 | [Windows Server 2025: Error Handling — Baseline Setup for Branch Office Simulator](Project_001721/README.md) |
+| 001722 | [Windows Server 2025: Error Handling — Automation for Branch Office Simulator](Project_001722/README.md) |
+| 001723 | [Windows Server 2025: Error Handling — Recovery for Branch Office Simulator](Project_001723/README.md) |
+| 001724 | [Windows Server 2025: Error Handling — Reporting for Branch Office Simulator](Project_001724/README.md) |
+| 001725 | [Windows Server 2025: Error Handling — Usability Improvement for Branch Office Simulator](Project_001725/README.md) |
+| 001726 | [Windows Server 2025: Error Handling — Baseline Setup for Offline Classroom](Project_001726/README.md) |
+| 001727 | [Windows Server 2025: Error Handling — Automation for Offline Classroom](Project_001727/README.md) |
+| 001728 | [Windows Server 2025: Error Handling — Recovery for Offline Classroom](Project_001728/README.md) |
+| 001729 | [Windows Server 2025: Error Handling — Reporting for Offline Classroom](Project_001729/README.md) |
+| 001730 | [Windows Server 2025: Error Handling — Usability Improvement for Offline Classroom](Project_001730/README.md) |
+| 001731 | [Windows Server 2025: Error Handling — Baseline Setup for Single-Host Lab](Project_001731/README.md) |
+| 001732 | [Windows Server 2025: Error Handling — Automation for Single-Host Lab](Project_001732/README.md) |
+| 001733 | [Windows Server 2025: Error Handling — Recovery for Single-Host Lab](Project_001733/README.md) |
+| 001734 | [Windows Server 2025: Error Handling — Reporting for Single-Host Lab](Project_001734/README.md) |
+| 001735 | [Windows Server 2025: Error Handling — Usability Improvement for Single-Host Lab](Project_001735/README.md) |
+| 001736 | [Windows Server 2025: Error Handling — Baseline Setup for Two-Node Lab](Project_001736/README.md) |
+| 001737 | [Windows Server 2025: Error Handling — Automation for Two-Node Lab](Project_001737/README.md) |
+| 001738 | [Windows Server 2025: Error Handling — Recovery for Two-Node Lab](Project_001738/README.md) |
+| 001739 | [Windows Server 2025: Error Handling — Reporting for Two-Node Lab](Project_001739/README.md) |
+| 001740 | [Windows Server 2025: Error Handling — Usability Improvement for Two-Node Lab](Project_001740/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
