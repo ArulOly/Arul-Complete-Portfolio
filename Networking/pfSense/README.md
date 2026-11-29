@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011438 | [pfSense: Alerting — Recovery for Two-Node Lab](Project_011438/README.md) |
 | 011439 | [pfSense: Alerting — Reporting for Two-Node Lab](Project_011439/README.md) |
 | 011440 | [pfSense: Alerting — Usability Improvement for Two-Node Lab](Project_011440/README.md) |
+| 011441 | [pfSense: Alerting — Baseline Setup for Help Desk](Project_011441/README.md) |
+| 011442 | [pfSense: Alerting — Automation for Help Desk](Project_011442/README.md) |
+| 011443 | [pfSense: Alerting — Recovery for Help Desk](Project_011443/README.md) |
+| 011444 | [pfSense: Alerting — Reporting for Help Desk](Project_011444/README.md) |
+| 011445 | [pfSense: Alerting — Usability Improvement for Help Desk](Project_011445/README.md) |
+| 011446 | [pfSense: Alerting — Baseline Setup for Portfolio Demo](Project_011446/README.md) |
+| 011447 | [pfSense: Alerting — Automation for Portfolio Demo](Project_011447/README.md) |
+| 011448 | [pfSense: Alerting — Recovery for Portfolio Demo](Project_011448/README.md) |
+| 011449 | [pfSense: Alerting — Reporting for Portfolio Demo](Project_011449/README.md) |
+| 011450 | [pfSense: Alerting — Usability Improvement for Portfolio Demo](Project_011450/README.md) |
+| 011451 | [pfSense: Scheduled Reporting — Baseline Setup for School Lab](Project_011451/README.md) |
+| 011452 | [pfSense: Scheduled Reporting — Automation for School Lab](Project_011452/README.md) |
+| 011453 | [pfSense: Scheduled Reporting — Recovery for School Lab](Project_011453/README.md) |
+| 011454 | [pfSense: Scheduled Reporting — Reporting for School Lab](Project_011454/README.md) |
+| 011455 | [pfSense: Scheduled Reporting — Usability Improvement for School Lab](Project_011455/README.md) |
+| 011456 | [pfSense: Scheduled Reporting — Baseline Setup for Small Business](Project_011456/README.md) |
+| 011457 | [pfSense: Scheduled Reporting — Automation for Small Business](Project_011457/README.md) |
+| 011458 | [pfSense: Scheduled Reporting — Recovery for Small Business](Project_011458/README.md) |
+| 011459 | [pfSense: Scheduled Reporting — Reporting for Small Business](Project_011459/README.md) |
+| 011460 | [pfSense: Scheduled Reporting — Usability Improvement for Small Business](Project_011460/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
