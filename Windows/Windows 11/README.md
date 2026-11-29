@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000558 | [Windows 11: Performance Baseline — Recovery for Small Business](Project_000558/README.md) |
 | 000559 | [Windows 11: Performance Baseline — Reporting for Small Business](Project_000559/README.md) |
 | 000560 | [Windows 11: Performance Baseline — Usability Improvement for Small Business](Project_000560/README.md) |
+| 000561 | [Windows 11: Performance Baseline — Baseline Setup for Home Development](Project_000561/README.md) |
+| 000562 | [Windows 11: Performance Baseline — Automation for Home Development](Project_000562/README.md) |
+| 000563 | [Windows 11: Performance Baseline — Recovery for Home Development](Project_000563/README.md) |
+| 000564 | [Windows 11: Performance Baseline — Reporting for Home Development](Project_000564/README.md) |
+| 000565 | [Windows 11: Performance Baseline — Usability Improvement for Home Development](Project_000565/README.md) |
+| 000566 | [Windows 11: Performance Baseline — Baseline Setup for Public Dataset](Project_000566/README.md) |
+| 000567 | [Windows 11: Performance Baseline — Automation for Public Dataset](Project_000567/README.md) |
+| 000568 | [Windows 11: Performance Baseline — Recovery for Public Dataset](Project_000568/README.md) |
+| 000569 | [Windows 11: Performance Baseline — Reporting for Public Dataset](Project_000569/README.md) |
+| 000570 | [Windows 11: Performance Baseline — Usability Improvement for Public Dataset](Project_000570/README.md) |
+| 000571 | [Windows 11: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_000571/README.md) |
+| 000572 | [Windows 11: Performance Baseline — Automation for Branch Office Simulator](Project_000572/README.md) |
+| 000573 | [Windows 11: Performance Baseline — Recovery for Branch Office Simulator](Project_000573/README.md) |
+| 000574 | [Windows 11: Performance Baseline — Reporting for Branch Office Simulator](Project_000574/README.md) |
+| 000575 | [Windows 11: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_000575/README.md) |
+| 000576 | [Windows 11: Performance Baseline — Baseline Setup for Offline Classroom](Project_000576/README.md) |
+| 000577 | [Windows 11: Performance Baseline — Automation for Offline Classroom](Project_000577/README.md) |
+| 000578 | [Windows 11: Performance Baseline — Recovery for Offline Classroom](Project_000578/README.md) |
+| 000579 | [Windows 11: Performance Baseline — Reporting for Offline Classroom](Project_000579/README.md) |
+| 000580 | [Windows 11: Performance Baseline — Usability Improvement for Offline Classroom](Project_000580/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
