@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010178 | [Proxmox: Log Analysis — Recovery for Offline Classroom](Project_010178/README.md) |
 | 010179 | [Proxmox: Log Analysis — Reporting for Offline Classroom](Project_010179/README.md) |
 | 010180 | [Proxmox: Log Analysis — Usability Improvement for Offline Classroom](Project_010180/README.md) |
+| 010181 | [Proxmox: Log Analysis — Baseline Setup for Single-Host Lab](Project_010181/README.md) |
+| 010182 | [Proxmox: Log Analysis — Automation for Single-Host Lab](Project_010182/README.md) |
+| 010183 | [Proxmox: Log Analysis — Recovery for Single-Host Lab](Project_010183/README.md) |
+| 010184 | [Proxmox: Log Analysis — Reporting for Single-Host Lab](Project_010184/README.md) |
+| 010185 | [Proxmox: Log Analysis — Usability Improvement for Single-Host Lab](Project_010185/README.md) |
+| 010186 | [Proxmox: Log Analysis — Baseline Setup for Two-Node Lab](Project_010186/README.md) |
+| 010187 | [Proxmox: Log Analysis — Automation for Two-Node Lab](Project_010187/README.md) |
+| 010188 | [Proxmox: Log Analysis — Recovery for Two-Node Lab](Project_010188/README.md) |
+| 010189 | [Proxmox: Log Analysis — Reporting for Two-Node Lab](Project_010189/README.md) |
+| 010190 | [Proxmox: Log Analysis — Usability Improvement for Two-Node Lab](Project_010190/README.md) |
+| 010191 | [Proxmox: Log Analysis — Baseline Setup for Help Desk](Project_010191/README.md) |
+| 010192 | [Proxmox: Log Analysis — Automation for Help Desk](Project_010192/README.md) |
+| 010193 | [Proxmox: Log Analysis — Recovery for Help Desk](Project_010193/README.md) |
+| 010194 | [Proxmox: Log Analysis — Reporting for Help Desk](Project_010194/README.md) |
+| 010195 | [Proxmox: Log Analysis — Usability Improvement for Help Desk](Project_010195/README.md) |
+| 010196 | [Proxmox: Log Analysis — Baseline Setup for Portfolio Demo](Project_010196/README.md) |
+| 010197 | [Proxmox: Log Analysis — Automation for Portfolio Demo](Project_010197/README.md) |
+| 010198 | [Proxmox: Log Analysis — Recovery for Portfolio Demo](Project_010198/README.md) |
+| 010199 | [Proxmox: Log Analysis — Reporting for Portfolio Demo](Project_010199/README.md) |
+| 010200 | [Proxmox: Log Analysis — Usability Improvement for Portfolio Demo](Project_010200/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
