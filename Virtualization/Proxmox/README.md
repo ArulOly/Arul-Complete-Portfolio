@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010038 | [Proxmox: Inventory — Recovery for Two-Node Lab](Project_010038/README.md) |
 | 010039 | [Proxmox: Inventory — Reporting for Two-Node Lab](Project_010039/README.md) |
 | 010040 | [Proxmox: Inventory — Usability Improvement for Two-Node Lab](Project_010040/README.md) |
+| 010041 | [Proxmox: Inventory — Baseline Setup for Help Desk](Project_010041/README.md) |
+| 010042 | [Proxmox: Inventory — Automation for Help Desk](Project_010042/README.md) |
+| 010043 | [Proxmox: Inventory — Recovery for Help Desk](Project_010043/README.md) |
+| 010044 | [Proxmox: Inventory — Reporting for Help Desk](Project_010044/README.md) |
+| 010045 | [Proxmox: Inventory — Usability Improvement for Help Desk](Project_010045/README.md) |
+| 010046 | [Proxmox: Inventory — Baseline Setup for Portfolio Demo](Project_010046/README.md) |
+| 010047 | [Proxmox: Inventory — Automation for Portfolio Demo](Project_010047/README.md) |
+| 010048 | [Proxmox: Inventory — Recovery for Portfolio Demo](Project_010048/README.md) |
+| 010049 | [Proxmox: Inventory — Reporting for Portfolio Demo](Project_010049/README.md) |
+| 010050 | [Proxmox: Inventory — Usability Improvement for Portfolio Demo](Project_010050/README.md) |
+| 010051 | [Proxmox: Monitoring — Baseline Setup for School Lab](Project_010051/README.md) |
+| 010052 | [Proxmox: Monitoring — Automation for School Lab](Project_010052/README.md) |
+| 010053 | [Proxmox: Monitoring — Recovery for School Lab](Project_010053/README.md) |
+| 010054 | [Proxmox: Monitoring — Reporting for School Lab](Project_010054/README.md) |
+| 010055 | [Proxmox: Monitoring — Usability Improvement for School Lab](Project_010055/README.md) |
+| 010056 | [Proxmox: Monitoring — Baseline Setup for Small Business](Project_010056/README.md) |
+| 010057 | [Proxmox: Monitoring — Automation for Small Business](Project_010057/README.md) |
+| 010058 | [Proxmox: Monitoring — Recovery for Small Business](Project_010058/README.md) |
+| 010059 | [Proxmox: Monitoring — Reporting for Small Business](Project_010059/README.md) |
+| 010060 | [Proxmox: Monitoring — Usability Improvement for Small Business](Project_010060/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
