@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008358 | [VirtualBox: Dashboard — Recovery for Small Business](Project_008358/README.md) |
 | 008359 | [VirtualBox: Dashboard — Reporting for Small Business](Project_008359/README.md) |
 | 008360 | [VirtualBox: Dashboard — Usability Improvement for Small Business](Project_008360/README.md) |
+| 008361 | [VirtualBox: Dashboard — Baseline Setup for Home Development](Project_008361/README.md) |
+| 008362 | [VirtualBox: Dashboard — Automation for Home Development](Project_008362/README.md) |
+| 008363 | [VirtualBox: Dashboard — Recovery for Home Development](Project_008363/README.md) |
+| 008364 | [VirtualBox: Dashboard — Reporting for Home Development](Project_008364/README.md) |
+| 008365 | [VirtualBox: Dashboard — Usability Improvement for Home Development](Project_008365/README.md) |
+| 008366 | [VirtualBox: Dashboard — Baseline Setup for Public Dataset](Project_008366/README.md) |
+| 008367 | [VirtualBox: Dashboard — Automation for Public Dataset](Project_008367/README.md) |
+| 008368 | [VirtualBox: Dashboard — Recovery for Public Dataset](Project_008368/README.md) |
+| 008369 | [VirtualBox: Dashboard — Reporting for Public Dataset](Project_008369/README.md) |
+| 008370 | [VirtualBox: Dashboard — Usability Improvement for Public Dataset](Project_008370/README.md) |
+| 008371 | [VirtualBox: Dashboard — Baseline Setup for Branch Office Simulator](Project_008371/README.md) |
+| 008372 | [VirtualBox: Dashboard — Automation for Branch Office Simulator](Project_008372/README.md) |
+| 008373 | [VirtualBox: Dashboard — Recovery for Branch Office Simulator](Project_008373/README.md) |
+| 008374 | [VirtualBox: Dashboard — Reporting for Branch Office Simulator](Project_008374/README.md) |
+| 008375 | [VirtualBox: Dashboard — Usability Improvement for Branch Office Simulator](Project_008375/README.md) |
+| 008376 | [VirtualBox: Dashboard — Baseline Setup for Offline Classroom](Project_008376/README.md) |
+| 008377 | [VirtualBox: Dashboard — Automation for Offline Classroom](Project_008377/README.md) |
+| 008378 | [VirtualBox: Dashboard — Recovery for Offline Classroom](Project_008378/README.md) |
+| 008379 | [VirtualBox: Dashboard — Reporting for Offline Classroom](Project_008379/README.md) |
+| 008380 | [VirtualBox: Dashboard — Usability Improvement for Offline Classroom](Project_008380/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
