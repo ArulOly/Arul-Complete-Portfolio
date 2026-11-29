@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007438 | [Cisco IOS: Alerting — Recovery for Two-Node Lab](Project_007438/README.md) |
 | 007439 | [Cisco IOS: Alerting — Reporting for Two-Node Lab](Project_007439/README.md) |
 | 007440 | [Cisco IOS: Alerting — Usability Improvement for Two-Node Lab](Project_007440/README.md) |
+| 007441 | [Cisco IOS: Alerting — Baseline Setup for Help Desk](Project_007441/README.md) |
+| 007442 | [Cisco IOS: Alerting — Automation for Help Desk](Project_007442/README.md) |
+| 007443 | [Cisco IOS: Alerting — Recovery for Help Desk](Project_007443/README.md) |
+| 007444 | [Cisco IOS: Alerting — Reporting for Help Desk](Project_007444/README.md) |
+| 007445 | [Cisco IOS: Alerting — Usability Improvement for Help Desk](Project_007445/README.md) |
+| 007446 | [Cisco IOS: Alerting — Baseline Setup for Portfolio Demo](Project_007446/README.md) |
+| 007447 | [Cisco IOS: Alerting — Automation for Portfolio Demo](Project_007447/README.md) |
+| 007448 | [Cisco IOS: Alerting — Recovery for Portfolio Demo](Project_007448/README.md) |
+| 007449 | [Cisco IOS: Alerting — Reporting for Portfolio Demo](Project_007449/README.md) |
+| 007450 | [Cisco IOS: Alerting — Usability Improvement for Portfolio Demo](Project_007450/README.md) |
+| 007451 | [Cisco IOS: Scheduled Reporting — Baseline Setup for School Lab](Project_007451/README.md) |
+| 007452 | [Cisco IOS: Scheduled Reporting — Automation for School Lab](Project_007452/README.md) |
+| 007453 | [Cisco IOS: Scheduled Reporting — Recovery for School Lab](Project_007453/README.md) |
+| 007454 | [Cisco IOS: Scheduled Reporting — Reporting for School Lab](Project_007454/README.md) |
+| 007455 | [Cisco IOS: Scheduled Reporting — Usability Improvement for School Lab](Project_007455/README.md) |
+| 007456 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Small Business](Project_007456/README.md) |
+| 007457 | [Cisco IOS: Scheduled Reporting — Automation for Small Business](Project_007457/README.md) |
+| 007458 | [Cisco IOS: Scheduled Reporting — Recovery for Small Business](Project_007458/README.md) |
+| 007459 | [Cisco IOS: Scheduled Reporting — Reporting for Small Business](Project_007459/README.md) |
+| 007460 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Small Business](Project_007460/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
