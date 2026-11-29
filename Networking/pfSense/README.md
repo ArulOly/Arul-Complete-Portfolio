@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011918 | [pfSense: Visual Reporting — Recovery for Public Dataset](Project_011918/README.md) |
 | 011919 | [pfSense: Visual Reporting — Reporting for Public Dataset](Project_011919/README.md) |
 | 011920 | [pfSense: Visual Reporting — Usability Improvement for Public Dataset](Project_011920/README.md) |
+| 011921 | [pfSense: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_011921/README.md) |
+| 011922 | [pfSense: Visual Reporting — Automation for Branch Office Simulator](Project_011922/README.md) |
+| 011923 | [pfSense: Visual Reporting — Recovery for Branch Office Simulator](Project_011923/README.md) |
+| 011924 | [pfSense: Visual Reporting — Reporting for Branch Office Simulator](Project_011924/README.md) |
+| 011925 | [pfSense: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_011925/README.md) |
+| 011926 | [pfSense: Visual Reporting — Baseline Setup for Offline Classroom](Project_011926/README.md) |
+| 011927 | [pfSense: Visual Reporting — Automation for Offline Classroom](Project_011927/README.md) |
+| 011928 | [pfSense: Visual Reporting — Recovery for Offline Classroom](Project_011928/README.md) |
+| 011929 | [pfSense: Visual Reporting — Reporting for Offline Classroom](Project_011929/README.md) |
+| 011930 | [pfSense: Visual Reporting — Usability Improvement for Offline Classroom](Project_011930/README.md) |
+| 011931 | [pfSense: Visual Reporting — Baseline Setup for Single-Host Lab](Project_011931/README.md) |
+| 011932 | [pfSense: Visual Reporting — Automation for Single-Host Lab](Project_011932/README.md) |
+| 011933 | [pfSense: Visual Reporting — Recovery for Single-Host Lab](Project_011933/README.md) |
+| 011934 | [pfSense: Visual Reporting — Reporting for Single-Host Lab](Project_011934/README.md) |
+| 011935 | [pfSense: Visual Reporting — Usability Improvement for Single-Host Lab](Project_011935/README.md) |
+| 011936 | [pfSense: Visual Reporting — Baseline Setup for Two-Node Lab](Project_011936/README.md) |
+| 011937 | [pfSense: Visual Reporting — Automation for Two-Node Lab](Project_011937/README.md) |
+| 011938 | [pfSense: Visual Reporting — Recovery for Two-Node Lab](Project_011938/README.md) |
+| 011939 | [pfSense: Visual Reporting — Reporting for Two-Node Lab](Project_011939/README.md) |
+| 011940 | [pfSense: Visual Reporting — Usability Improvement for Two-Node Lab](Project_011940/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
