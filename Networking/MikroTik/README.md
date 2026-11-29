@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013058 | [MikroTik: Monitoring — Recovery for Small Business](Project_013058/README.md) |
 | 013059 | [MikroTik: Monitoring — Reporting for Small Business](Project_013059/README.md) |
 | 013060 | [MikroTik: Monitoring — Usability Improvement for Small Business](Project_013060/README.md) |
+| 013061 | [MikroTik: Monitoring — Baseline Setup for Home Development](Project_013061/README.md) |
+| 013062 | [MikroTik: Monitoring — Automation for Home Development](Project_013062/README.md) |
+| 013063 | [MikroTik: Monitoring — Recovery for Home Development](Project_013063/README.md) |
+| 013064 | [MikroTik: Monitoring — Reporting for Home Development](Project_013064/README.md) |
+| 013065 | [MikroTik: Monitoring — Usability Improvement for Home Development](Project_013065/README.md) |
+| 013066 | [MikroTik: Monitoring — Baseline Setup for Public Dataset](Project_013066/README.md) |
+| 013067 | [MikroTik: Monitoring — Automation for Public Dataset](Project_013067/README.md) |
+| 013068 | [MikroTik: Monitoring — Recovery for Public Dataset](Project_013068/README.md) |
+| 013069 | [MikroTik: Monitoring — Reporting for Public Dataset](Project_013069/README.md) |
+| 013070 | [MikroTik: Monitoring — Usability Improvement for Public Dataset](Project_013070/README.md) |
+| 013071 | [MikroTik: Monitoring — Baseline Setup for Branch Office Simulator](Project_013071/README.md) |
+| 013072 | [MikroTik: Monitoring — Automation for Branch Office Simulator](Project_013072/README.md) |
+| 013073 | [MikroTik: Monitoring — Recovery for Branch Office Simulator](Project_013073/README.md) |
+| 013074 | [MikroTik: Monitoring — Reporting for Branch Office Simulator](Project_013074/README.md) |
+| 013075 | [MikroTik: Monitoring — Usability Improvement for Branch Office Simulator](Project_013075/README.md) |
+| 013076 | [MikroTik: Monitoring — Baseline Setup for Offline Classroom](Project_013076/README.md) |
+| 013077 | [MikroTik: Monitoring — Automation for Offline Classroom](Project_013077/README.md) |
+| 013078 | [MikroTik: Monitoring — Recovery for Offline Classroom](Project_013078/README.md) |
+| 013079 | [MikroTik: Monitoring — Reporting for Offline Classroom](Project_013079/README.md) |
+| 013080 | [MikroTik: Monitoring — Usability Improvement for Offline Classroom](Project_013080/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
