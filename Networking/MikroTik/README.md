@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013118 | [MikroTik: Audit — Recovery for Public Dataset](Project_013118/README.md) |
 | 013119 | [MikroTik: Audit — Reporting for Public Dataset](Project_013119/README.md) |
 | 013120 | [MikroTik: Audit — Usability Improvement for Public Dataset](Project_013120/README.md) |
+| 013121 | [MikroTik: Audit — Baseline Setup for Branch Office Simulator](Project_013121/README.md) |
+| 013122 | [MikroTik: Audit — Automation for Branch Office Simulator](Project_013122/README.md) |
+| 013123 | [MikroTik: Audit — Recovery for Branch Office Simulator](Project_013123/README.md) |
+| 013124 | [MikroTik: Audit — Reporting for Branch Office Simulator](Project_013124/README.md) |
+| 013125 | [MikroTik: Audit — Usability Improvement for Branch Office Simulator](Project_013125/README.md) |
+| 013126 | [MikroTik: Audit — Baseline Setup for Offline Classroom](Project_013126/README.md) |
+| 013127 | [MikroTik: Audit — Automation for Offline Classroom](Project_013127/README.md) |
+| 013128 | [MikroTik: Audit — Recovery for Offline Classroom](Project_013128/README.md) |
+| 013129 | [MikroTik: Audit — Reporting for Offline Classroom](Project_013129/README.md) |
+| 013130 | [MikroTik: Audit — Usability Improvement for Offline Classroom](Project_013130/README.md) |
+| 013131 | [MikroTik: Audit — Baseline Setup for Single-Host Lab](Project_013131/README.md) |
+| 013132 | [MikroTik: Audit — Automation for Single-Host Lab](Project_013132/README.md) |
+| 013133 | [MikroTik: Audit — Recovery for Single-Host Lab](Project_013133/README.md) |
+| 013134 | [MikroTik: Audit — Reporting for Single-Host Lab](Project_013134/README.md) |
+| 013135 | [MikroTik: Audit — Usability Improvement for Single-Host Lab](Project_013135/README.md) |
+| 013136 | [MikroTik: Audit — Baseline Setup for Two-Node Lab](Project_013136/README.md) |
+| 013137 | [MikroTik: Audit — Automation for Two-Node Lab](Project_013137/README.md) |
+| 013138 | [MikroTik: Audit — Recovery for Two-Node Lab](Project_013138/README.md) |
+| 013139 | [MikroTik: Audit — Reporting for Two-Node Lab](Project_013139/README.md) |
+| 013140 | [MikroTik: Audit — Usability Improvement for Two-Node Lab](Project_013140/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
