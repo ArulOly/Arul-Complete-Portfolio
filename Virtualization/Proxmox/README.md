@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010358 | [Proxmox: Dashboard — Recovery for Small Business](Project_010358/README.md) |
 | 010359 | [Proxmox: Dashboard — Reporting for Small Business](Project_010359/README.md) |
 | 010360 | [Proxmox: Dashboard — Usability Improvement for Small Business](Project_010360/README.md) |
+| 010361 | [Proxmox: Dashboard — Baseline Setup for Home Development](Project_010361/README.md) |
+| 010362 | [Proxmox: Dashboard — Automation for Home Development](Project_010362/README.md) |
+| 010363 | [Proxmox: Dashboard — Recovery for Home Development](Project_010363/README.md) |
+| 010364 | [Proxmox: Dashboard — Reporting for Home Development](Project_010364/README.md) |
+| 010365 | [Proxmox: Dashboard — Usability Improvement for Home Development](Project_010365/README.md) |
+| 010366 | [Proxmox: Dashboard — Baseline Setup for Public Dataset](Project_010366/README.md) |
+| 010367 | [Proxmox: Dashboard — Automation for Public Dataset](Project_010367/README.md) |
+| 010368 | [Proxmox: Dashboard — Recovery for Public Dataset](Project_010368/README.md) |
+| 010369 | [Proxmox: Dashboard — Reporting for Public Dataset](Project_010369/README.md) |
+| 010370 | [Proxmox: Dashboard — Usability Improvement for Public Dataset](Project_010370/README.md) |
+| 010371 | [Proxmox: Dashboard — Baseline Setup for Branch Office Simulator](Project_010371/README.md) |
+| 010372 | [Proxmox: Dashboard — Automation for Branch Office Simulator](Project_010372/README.md) |
+| 010373 | [Proxmox: Dashboard — Recovery for Branch Office Simulator](Project_010373/README.md) |
+| 010374 | [Proxmox: Dashboard — Reporting for Branch Office Simulator](Project_010374/README.md) |
+| 010375 | [Proxmox: Dashboard — Usability Improvement for Branch Office Simulator](Project_010375/README.md) |
+| 010376 | [Proxmox: Dashboard — Baseline Setup for Offline Classroom](Project_010376/README.md) |
+| 010377 | [Proxmox: Dashboard — Automation for Offline Classroom](Project_010377/README.md) |
+| 010378 | [Proxmox: Dashboard — Recovery for Offline Classroom](Project_010378/README.md) |
+| 010379 | [Proxmox: Dashboard — Reporting for Offline Classroom](Project_010379/README.md) |
+| 010380 | [Proxmox: Dashboard — Usability Improvement for Offline Classroom](Project_010380/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
