@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000138 | [Windows 11: Audit — Recovery for Two-Node Lab](Project_000138/README.md) |
 | 000139 | [Windows 11: Audit — Reporting for Two-Node Lab](Project_000139/README.md) |
 | 000140 | [Windows 11: Audit — Usability Improvement for Two-Node Lab](Project_000140/README.md) |
+| 000141 | [Windows 11: Audit — Baseline Setup for Help Desk](Project_000141/README.md) |
+| 000142 | [Windows 11: Audit — Automation for Help Desk](Project_000142/README.md) |
+| 000143 | [Windows 11: Audit — Recovery for Help Desk](Project_000143/README.md) |
+| 000144 | [Windows 11: Audit — Reporting for Help Desk](Project_000144/README.md) |
+| 000145 | [Windows 11: Audit — Usability Improvement for Help Desk](Project_000145/README.md) |
+| 000146 | [Windows 11: Audit — Baseline Setup for Portfolio Demo](Project_000146/README.md) |
+| 000147 | [Windows 11: Audit — Automation for Portfolio Demo](Project_000147/README.md) |
+| 000148 | [Windows 11: Audit — Recovery for Portfolio Demo](Project_000148/README.md) |
+| 000149 | [Windows 11: Audit — Reporting for Portfolio Demo](Project_000149/README.md) |
+| 000150 | [Windows 11: Audit — Usability Improvement for Portfolio Demo](Project_000150/README.md) |
+| 000151 | [Windows 11: Log Analysis — Baseline Setup for School Lab](Project_000151/README.md) |
+| 000152 | [Windows 11: Log Analysis — Automation for School Lab](Project_000152/README.md) |
+| 000153 | [Windows 11: Log Analysis — Recovery for School Lab](Project_000153/README.md) |
+| 000154 | [Windows 11: Log Analysis — Reporting for School Lab](Project_000154/README.md) |
+| 000155 | [Windows 11: Log Analysis — Usability Improvement for School Lab](Project_000155/README.md) |
+| 000156 | [Windows 11: Log Analysis — Baseline Setup for Small Business](Project_000156/README.md) |
+| 000157 | [Windows 11: Log Analysis — Automation for Small Business](Project_000157/README.md) |
+| 000158 | [Windows 11: Log Analysis — Recovery for Small Business](Project_000158/README.md) |
+| 000159 | [Windows 11: Log Analysis — Reporting for Small Business](Project_000159/README.md) |
+| 000160 | [Windows 11: Log Analysis — Usability Improvement for Small Business](Project_000160/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
