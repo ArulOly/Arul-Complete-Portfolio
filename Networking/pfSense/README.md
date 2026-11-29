@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011978 | [pfSense: Recovery Test — Recovery for Offline Classroom](Project_011978/README.md) |
 | 011979 | [pfSense: Recovery Test — Reporting for Offline Classroom](Project_011979/README.md) |
 | 011980 | [pfSense: Recovery Test — Usability Improvement for Offline Classroom](Project_011980/README.md) |
+| 011981 | [pfSense: Recovery Test — Baseline Setup for Single-Host Lab](Project_011981/README.md) |
+| 011982 | [pfSense: Recovery Test — Automation for Single-Host Lab](Project_011982/README.md) |
+| 011983 | [pfSense: Recovery Test — Recovery for Single-Host Lab](Project_011983/README.md) |
+| 011984 | [pfSense: Recovery Test — Reporting for Single-Host Lab](Project_011984/README.md) |
+| 011985 | [pfSense: Recovery Test — Usability Improvement for Single-Host Lab](Project_011985/README.md) |
+| 011986 | [pfSense: Recovery Test — Baseline Setup for Two-Node Lab](Project_011986/README.md) |
+| 011987 | [pfSense: Recovery Test — Automation for Two-Node Lab](Project_011987/README.md) |
+| 011988 | [pfSense: Recovery Test — Recovery for Two-Node Lab](Project_011988/README.md) |
+| 011989 | [pfSense: Recovery Test — Reporting for Two-Node Lab](Project_011989/README.md) |
+| 011990 | [pfSense: Recovery Test — Usability Improvement for Two-Node Lab](Project_011990/README.md) |
+| 011991 | [pfSense: Recovery Test — Baseline Setup for Help Desk](Project_011991/README.md) |
+| 011992 | [pfSense: Recovery Test — Automation for Help Desk](Project_011992/README.md) |
+| 011993 | [pfSense: Recovery Test — Recovery for Help Desk](Project_011993/README.md) |
+| 011994 | [pfSense: Recovery Test — Reporting for Help Desk](Project_011994/README.md) |
+| 011995 | [pfSense: Recovery Test — Usability Improvement for Help Desk](Project_011995/README.md) |
+| 011996 | [pfSense: Recovery Test — Baseline Setup for Portfolio Demo](Project_011996/README.md) |
+| 011997 | [pfSense: Recovery Test — Automation for Portfolio Demo](Project_011997/README.md) |
+| 011998 | [pfSense: Recovery Test — Recovery for Portfolio Demo](Project_011998/README.md) |
+| 011999 | [pfSense: Recovery Test — Reporting for Portfolio Demo](Project_011999/README.md) |
+| 012000 | [pfSense: Recovery Test — Usability Improvement for Portfolio Demo](Project_012000/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
