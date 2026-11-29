@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006098 | [Cisco Packet Tracer: Monitoring — Recovery for Portfolio Demo](Project_006098/README.md) |
 | 006099 | [Cisco Packet Tracer: Monitoring — Reporting for Portfolio Demo](Project_006099/README.md) |
 | 006100 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Portfolio Demo](Project_006100/README.md) |
+| 006101 | [Cisco Packet Tracer: Audit — Baseline Setup for School Lab](Project_006101/README.md) |
+| 006102 | [Cisco Packet Tracer: Audit — Automation for School Lab](Project_006102/README.md) |
+| 006103 | [Cisco Packet Tracer: Audit — Recovery for School Lab](Project_006103/README.md) |
+| 006104 | [Cisco Packet Tracer: Audit — Reporting for School Lab](Project_006104/README.md) |
+| 006105 | [Cisco Packet Tracer: Audit — Usability Improvement for School Lab](Project_006105/README.md) |
+| 006106 | [Cisco Packet Tracer: Audit — Baseline Setup for Small Business](Project_006106/README.md) |
+| 006107 | [Cisco Packet Tracer: Audit — Automation for Small Business](Project_006107/README.md) |
+| 006108 | [Cisco Packet Tracer: Audit — Recovery for Small Business](Project_006108/README.md) |
+| 006109 | [Cisco Packet Tracer: Audit — Reporting for Small Business](Project_006109/README.md) |
+| 006110 | [Cisco Packet Tracer: Audit — Usability Improvement for Small Business](Project_006110/README.md) |
+| 006111 | [Cisco Packet Tracer: Audit — Baseline Setup for Home Development](Project_006111/README.md) |
+| 006112 | [Cisco Packet Tracer: Audit — Automation for Home Development](Project_006112/README.md) |
+| 006113 | [Cisco Packet Tracer: Audit — Recovery for Home Development](Project_006113/README.md) |
+| 006114 | [Cisco Packet Tracer: Audit — Reporting for Home Development](Project_006114/README.md) |
+| 006115 | [Cisco Packet Tracer: Audit — Usability Improvement for Home Development](Project_006115/README.md) |
+| 006116 | [Cisco Packet Tracer: Audit — Baseline Setup for Public Dataset](Project_006116/README.md) |
+| 006117 | [Cisco Packet Tracer: Audit — Automation for Public Dataset](Project_006117/README.md) |
+| 006118 | [Cisco Packet Tracer: Audit — Recovery for Public Dataset](Project_006118/README.md) |
+| 006119 | [Cisco Packet Tracer: Audit — Reporting for Public Dataset](Project_006119/README.md) |
+| 006120 | [Cisco Packet Tracer: Audit — Usability Improvement for Public Dataset](Project_006120/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
