@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001878 | [Windows Server 2025: Automation — Recovery for Offline Classroom](Project_001878/README.md) |
 | 001879 | [Windows Server 2025: Automation — Reporting for Offline Classroom](Project_001879/README.md) |
 | 001880 | [Windows Server 2025: Automation — Usability Improvement for Offline Classroom](Project_001880/README.md) |
+| 001881 | [Windows Server 2025: Automation — Baseline Setup for Single-Host Lab](Project_001881/README.md) |
+| 001882 | [Windows Server 2025: Automation — Automation for Single-Host Lab](Project_001882/README.md) |
+| 001883 | [Windows Server 2025: Automation — Recovery for Single-Host Lab](Project_001883/README.md) |
+| 001884 | [Windows Server 2025: Automation — Reporting for Single-Host Lab](Project_001884/README.md) |
+| 001885 | [Windows Server 2025: Automation — Usability Improvement for Single-Host Lab](Project_001885/README.md) |
+| 001886 | [Windows Server 2025: Automation — Baseline Setup for Two-Node Lab](Project_001886/README.md) |
+| 001887 | [Windows Server 2025: Automation — Automation for Two-Node Lab](Project_001887/README.md) |
+| 001888 | [Windows Server 2025: Automation — Recovery for Two-Node Lab](Project_001888/README.md) |
+| 001889 | [Windows Server 2025: Automation — Reporting for Two-Node Lab](Project_001889/README.md) |
+| 001890 | [Windows Server 2025: Automation — Usability Improvement for Two-Node Lab](Project_001890/README.md) |
+| 001891 | [Windows Server 2025: Automation — Baseline Setup for Help Desk](Project_001891/README.md) |
+| 001892 | [Windows Server 2025: Automation — Automation for Help Desk](Project_001892/README.md) |
+| 001893 | [Windows Server 2025: Automation — Recovery for Help Desk](Project_001893/README.md) |
+| 001894 | [Windows Server 2025: Automation — Reporting for Help Desk](Project_001894/README.md) |
+| 001895 | [Windows Server 2025: Automation — Usability Improvement for Help Desk](Project_001895/README.md) |
+| 001896 | [Windows Server 2025: Automation — Baseline Setup for Portfolio Demo](Project_001896/README.md) |
+| 001897 | [Windows Server 2025: Automation — Automation for Portfolio Demo](Project_001897/README.md) |
+| 001898 | [Windows Server 2025: Automation — Recovery for Portfolio Demo](Project_001898/README.md) |
+| 001899 | [Windows Server 2025: Automation — Reporting for Portfolio Demo](Project_001899/README.md) |
+| 001900 | [Windows Server 2025: Automation — Usability Improvement for Portfolio Demo](Project_001900/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
