@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001538 | [Windows Server 2025: Access Review — Recovery for Two-Node Lab](Project_001538/README.md) |
 | 001539 | [Windows Server 2025: Access Review — Reporting for Two-Node Lab](Project_001539/README.md) |
 | 001540 | [Windows Server 2025: Access Review — Usability Improvement for Two-Node Lab](Project_001540/README.md) |
+| 001541 | [Windows Server 2025: Access Review — Baseline Setup for Help Desk](Project_001541/README.md) |
+| 001542 | [Windows Server 2025: Access Review — Automation for Help Desk](Project_001542/README.md) |
+| 001543 | [Windows Server 2025: Access Review — Recovery for Help Desk](Project_001543/README.md) |
+| 001544 | [Windows Server 2025: Access Review — Reporting for Help Desk](Project_001544/README.md) |
+| 001545 | [Windows Server 2025: Access Review — Usability Improvement for Help Desk](Project_001545/README.md) |
+| 001546 | [Windows Server 2025: Access Review — Baseline Setup for Portfolio Demo](Project_001546/README.md) |
+| 001547 | [Windows Server 2025: Access Review — Automation for Portfolio Demo](Project_001547/README.md) |
+| 001548 | [Windows Server 2025: Access Review — Recovery for Portfolio Demo](Project_001548/README.md) |
+| 001549 | [Windows Server 2025: Access Review — Reporting for Portfolio Demo](Project_001549/README.md) |
+| 001550 | [Windows Server 2025: Access Review — Usability Improvement for Portfolio Demo](Project_001550/README.md) |
+| 001551 | [Windows Server 2025: Performance Baseline — Baseline Setup for School Lab](Project_001551/README.md) |
+| 001552 | [Windows Server 2025: Performance Baseline — Automation for School Lab](Project_001552/README.md) |
+| 001553 | [Windows Server 2025: Performance Baseline — Recovery for School Lab](Project_001553/README.md) |
+| 001554 | [Windows Server 2025: Performance Baseline — Reporting for School Lab](Project_001554/README.md) |
+| 001555 | [Windows Server 2025: Performance Baseline — Usability Improvement for School Lab](Project_001555/README.md) |
+| 001556 | [Windows Server 2025: Performance Baseline — Baseline Setup for Small Business](Project_001556/README.md) |
+| 001557 | [Windows Server 2025: Performance Baseline — Automation for Small Business](Project_001557/README.md) |
+| 001558 | [Windows Server 2025: Performance Baseline — Recovery for Small Business](Project_001558/README.md) |
+| 001559 | [Windows Server 2025: Performance Baseline — Reporting for Small Business](Project_001559/README.md) |
+| 001560 | [Windows Server 2025: Performance Baseline — Usability Improvement for Small Business](Project_001560/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
