@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001118 | [Windows Server 2025: Audit — Recovery for Public Dataset](Project_001118/README.md) |
 | 001119 | [Windows Server 2025: Audit — Reporting for Public Dataset](Project_001119/README.md) |
 | 001120 | [Windows Server 2025: Audit — Usability Improvement for Public Dataset](Project_001120/README.md) |
+| 001121 | [Windows Server 2025: Audit — Baseline Setup for Branch Office Simulator](Project_001121/README.md) |
+| 001122 | [Windows Server 2025: Audit — Automation for Branch Office Simulator](Project_001122/README.md) |
+| 001123 | [Windows Server 2025: Audit — Recovery for Branch Office Simulator](Project_001123/README.md) |
+| 001124 | [Windows Server 2025: Audit — Reporting for Branch Office Simulator](Project_001124/README.md) |
+| 001125 | [Windows Server 2025: Audit — Usability Improvement for Branch Office Simulator](Project_001125/README.md) |
+| 001126 | [Windows Server 2025: Audit — Baseline Setup for Offline Classroom](Project_001126/README.md) |
+| 001127 | [Windows Server 2025: Audit — Automation for Offline Classroom](Project_001127/README.md) |
+| 001128 | [Windows Server 2025: Audit — Recovery for Offline Classroom](Project_001128/README.md) |
+| 001129 | [Windows Server 2025: Audit — Reporting for Offline Classroom](Project_001129/README.md) |
+| 001130 | [Windows Server 2025: Audit — Usability Improvement for Offline Classroom](Project_001130/README.md) |
+| 001131 | [Windows Server 2025: Audit — Baseline Setup for Single-Host Lab](Project_001131/README.md) |
+| 001132 | [Windows Server 2025: Audit — Automation for Single-Host Lab](Project_001132/README.md) |
+| 001133 | [Windows Server 2025: Audit — Recovery for Single-Host Lab](Project_001133/README.md) |
+| 001134 | [Windows Server 2025: Audit — Reporting for Single-Host Lab](Project_001134/README.md) |
+| 001135 | [Windows Server 2025: Audit — Usability Improvement for Single-Host Lab](Project_001135/README.md) |
+| 001136 | [Windows Server 2025: Audit — Baseline Setup for Two-Node Lab](Project_001136/README.md) |
+| 001137 | [Windows Server 2025: Audit — Automation for Two-Node Lab](Project_001137/README.md) |
+| 001138 | [Windows Server 2025: Audit — Recovery for Two-Node Lab](Project_001138/README.md) |
+| 001139 | [Windows Server 2025: Audit — Reporting for Two-Node Lab](Project_001139/README.md) |
+| 001140 | [Windows Server 2025: Audit — Usability Improvement for Two-Node Lab](Project_001140/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
