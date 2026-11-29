@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012898 | [OPNsense: Automation — Recovery for Portfolio Demo](Project_012898/README.md) |
 | 012899 | [OPNsense: Automation — Reporting for Portfolio Demo](Project_012899/README.md) |
 | 012900 | [OPNsense: Automation — Usability Improvement for Portfolio Demo](Project_012900/README.md) |
+| 012901 | [OPNsense: Visual Reporting — Baseline Setup for School Lab](Project_012901/README.md) |
+| 012902 | [OPNsense: Visual Reporting — Automation for School Lab](Project_012902/README.md) |
+| 012903 | [OPNsense: Visual Reporting — Recovery for School Lab](Project_012903/README.md) |
+| 012904 | [OPNsense: Visual Reporting — Reporting for School Lab](Project_012904/README.md) |
+| 012905 | [OPNsense: Visual Reporting — Usability Improvement for School Lab](Project_012905/README.md) |
+| 012906 | [OPNsense: Visual Reporting — Baseline Setup for Small Business](Project_012906/README.md) |
+| 012907 | [OPNsense: Visual Reporting — Automation for Small Business](Project_012907/README.md) |
+| 012908 | [OPNsense: Visual Reporting — Recovery for Small Business](Project_012908/README.md) |
+| 012909 | [OPNsense: Visual Reporting — Reporting for Small Business](Project_012909/README.md) |
+| 012910 | [OPNsense: Visual Reporting — Usability Improvement for Small Business](Project_012910/README.md) |
+| 012911 | [OPNsense: Visual Reporting — Baseline Setup for Home Development](Project_012911/README.md) |
+| 012912 | [OPNsense: Visual Reporting — Automation for Home Development](Project_012912/README.md) |
+| 012913 | [OPNsense: Visual Reporting — Recovery for Home Development](Project_012913/README.md) |
+| 012914 | [OPNsense: Visual Reporting — Reporting for Home Development](Project_012914/README.md) |
+| 012915 | [OPNsense: Visual Reporting — Usability Improvement for Home Development](Project_012915/README.md) |
+| 012916 | [OPNsense: Visual Reporting — Baseline Setup for Public Dataset](Project_012916/README.md) |
+| 012917 | [OPNsense: Visual Reporting — Automation for Public Dataset](Project_012917/README.md) |
+| 012918 | [OPNsense: Visual Reporting — Recovery for Public Dataset](Project_012918/README.md) |
+| 012919 | [OPNsense: Visual Reporting — Reporting for Public Dataset](Project_012919/README.md) |
+| 012920 | [OPNsense: Visual Reporting — Usability Improvement for Public Dataset](Project_012920/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
