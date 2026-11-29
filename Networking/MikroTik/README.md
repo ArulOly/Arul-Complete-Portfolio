@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013518 | [MikroTik: Access Review — Recovery for Public Dataset](Project_013518/README.md) |
 | 013519 | [MikroTik: Access Review — Reporting for Public Dataset](Project_013519/README.md) |
 | 013520 | [MikroTik: Access Review — Usability Improvement for Public Dataset](Project_013520/README.md) |
+| 013521 | [MikroTik: Access Review — Baseline Setup for Branch Office Simulator](Project_013521/README.md) |
+| 013522 | [MikroTik: Access Review — Automation for Branch Office Simulator](Project_013522/README.md) |
+| 013523 | [MikroTik: Access Review — Recovery for Branch Office Simulator](Project_013523/README.md) |
+| 013524 | [MikroTik: Access Review — Reporting for Branch Office Simulator](Project_013524/README.md) |
+| 013525 | [MikroTik: Access Review — Usability Improvement for Branch Office Simulator](Project_013525/README.md) |
+| 013526 | [MikroTik: Access Review — Baseline Setup for Offline Classroom](Project_013526/README.md) |
+| 013527 | [MikroTik: Access Review — Automation for Offline Classroom](Project_013527/README.md) |
+| 013528 | [MikroTik: Access Review — Recovery for Offline Classroom](Project_013528/README.md) |
+| 013529 | [MikroTik: Access Review — Reporting for Offline Classroom](Project_013529/README.md) |
+| 013530 | [MikroTik: Access Review — Usability Improvement for Offline Classroom](Project_013530/README.md) |
+| 013531 | [MikroTik: Access Review — Baseline Setup for Single-Host Lab](Project_013531/README.md) |
+| 013532 | [MikroTik: Access Review — Automation for Single-Host Lab](Project_013532/README.md) |
+| 013533 | [MikroTik: Access Review — Recovery for Single-Host Lab](Project_013533/README.md) |
+| 013534 | [MikroTik: Access Review — Reporting for Single-Host Lab](Project_013534/README.md) |
+| 013535 | [MikroTik: Access Review — Usability Improvement for Single-Host Lab](Project_013535/README.md) |
+| 013536 | [MikroTik: Access Review — Baseline Setup for Two-Node Lab](Project_013536/README.md) |
+| 013537 | [MikroTik: Access Review — Automation for Two-Node Lab](Project_013537/README.md) |
+| 013538 | [MikroTik: Access Review — Recovery for Two-Node Lab](Project_013538/README.md) |
+| 013539 | [MikroTik: Access Review — Reporting for Two-Node Lab](Project_013539/README.md) |
+| 013540 | [MikroTik: Access Review — Usability Improvement for Two-Node Lab](Project_013540/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
