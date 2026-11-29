@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009038 | [VMware: Inventory — Recovery for Two-Node Lab](Project_009038/README.md) |
 | 009039 | [VMware: Inventory — Reporting for Two-Node Lab](Project_009039/README.md) |
 | 009040 | [VMware: Inventory — Usability Improvement for Two-Node Lab](Project_009040/README.md) |
+| 009041 | [VMware: Inventory — Baseline Setup for Help Desk](Project_009041/README.md) |
+| 009042 | [VMware: Inventory — Automation for Help Desk](Project_009042/README.md) |
+| 009043 | [VMware: Inventory — Recovery for Help Desk](Project_009043/README.md) |
+| 009044 | [VMware: Inventory — Reporting for Help Desk](Project_009044/README.md) |
+| 009045 | [VMware: Inventory — Usability Improvement for Help Desk](Project_009045/README.md) |
+| 009046 | [VMware: Inventory — Baseline Setup for Portfolio Demo](Project_009046/README.md) |
+| 009047 | [VMware: Inventory — Automation for Portfolio Demo](Project_009047/README.md) |
+| 009048 | [VMware: Inventory — Recovery for Portfolio Demo](Project_009048/README.md) |
+| 009049 | [VMware: Inventory — Reporting for Portfolio Demo](Project_009049/README.md) |
+| 009050 | [VMware: Inventory — Usability Improvement for Portfolio Demo](Project_009050/README.md) |
+| 009051 | [VMware: Monitoring — Baseline Setup for School Lab](Project_009051/README.md) |
+| 009052 | [VMware: Monitoring — Automation for School Lab](Project_009052/README.md) |
+| 009053 | [VMware: Monitoring — Recovery for School Lab](Project_009053/README.md) |
+| 009054 | [VMware: Monitoring — Reporting for School Lab](Project_009054/README.md) |
+| 009055 | [VMware: Monitoring — Usability Improvement for School Lab](Project_009055/README.md) |
+| 009056 | [VMware: Monitoring — Baseline Setup for Small Business](Project_009056/README.md) |
+| 009057 | [VMware: Monitoring — Automation for Small Business](Project_009057/README.md) |
+| 009058 | [VMware: Monitoring — Recovery for Small Business](Project_009058/README.md) |
+| 009059 | [VMware: Monitoring — Reporting for Small Business](Project_009059/README.md) |
+| 009060 | [VMware: Monitoring — Usability Improvement for Small Business](Project_009060/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
