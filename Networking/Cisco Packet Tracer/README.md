@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006878 | [Cisco Packet Tracer: Automation — Recovery for Offline Classroom](Project_006878/README.md) |
 | 006879 | [Cisco Packet Tracer: Automation — Reporting for Offline Classroom](Project_006879/README.md) |
 | 006880 | [Cisco Packet Tracer: Automation — Usability Improvement for Offline Classroom](Project_006880/README.md) |
+| 006881 | [Cisco Packet Tracer: Automation — Baseline Setup for Single-Host Lab](Project_006881/README.md) |
+| 006882 | [Cisco Packet Tracer: Automation — Automation for Single-Host Lab](Project_006882/README.md) |
+| 006883 | [Cisco Packet Tracer: Automation — Recovery for Single-Host Lab](Project_006883/README.md) |
+| 006884 | [Cisco Packet Tracer: Automation — Reporting for Single-Host Lab](Project_006884/README.md) |
+| 006885 | [Cisco Packet Tracer: Automation — Usability Improvement for Single-Host Lab](Project_006885/README.md) |
+| 006886 | [Cisco Packet Tracer: Automation — Baseline Setup for Two-Node Lab](Project_006886/README.md) |
+| 006887 | [Cisco Packet Tracer: Automation — Automation for Two-Node Lab](Project_006887/README.md) |
+| 006888 | [Cisco Packet Tracer: Automation — Recovery for Two-Node Lab](Project_006888/README.md) |
+| 006889 | [Cisco Packet Tracer: Automation — Reporting for Two-Node Lab](Project_006889/README.md) |
+| 006890 | [Cisco Packet Tracer: Automation — Usability Improvement for Two-Node Lab](Project_006890/README.md) |
+| 006891 | [Cisco Packet Tracer: Automation — Baseline Setup for Help Desk](Project_006891/README.md) |
+| 006892 | [Cisco Packet Tracer: Automation — Automation for Help Desk](Project_006892/README.md) |
+| 006893 | [Cisco Packet Tracer: Automation — Recovery for Help Desk](Project_006893/README.md) |
+| 006894 | [Cisco Packet Tracer: Automation — Reporting for Help Desk](Project_006894/README.md) |
+| 006895 | [Cisco Packet Tracer: Automation — Usability Improvement for Help Desk](Project_006895/README.md) |
+| 006896 | [Cisco Packet Tracer: Automation — Baseline Setup for Portfolio Demo](Project_006896/README.md) |
+| 006897 | [Cisco Packet Tracer: Automation — Automation for Portfolio Demo](Project_006897/README.md) |
+| 006898 | [Cisco Packet Tracer: Automation — Recovery for Portfolio Demo](Project_006898/README.md) |
+| 006899 | [Cisco Packet Tracer: Automation — Reporting for Portfolio Demo](Project_006899/README.md) |
+| 006900 | [Cisco Packet Tracer: Automation — Usability Improvement for Portfolio Demo](Project_006900/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
