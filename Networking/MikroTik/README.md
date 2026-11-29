@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013398 | [MikroTik: Dashboard — Recovery for Portfolio Demo](Project_013398/README.md) |
 | 013399 | [MikroTik: Dashboard — Reporting for Portfolio Demo](Project_013399/README.md) |
 | 013400 | [MikroTik: Dashboard — Usability Improvement for Portfolio Demo](Project_013400/README.md) |
+| 013401 | [MikroTik: Alerting — Baseline Setup for School Lab](Project_013401/README.md) |
+| 013402 | [MikroTik: Alerting — Automation for School Lab](Project_013402/README.md) |
+| 013403 | [MikroTik: Alerting — Recovery for School Lab](Project_013403/README.md) |
+| 013404 | [MikroTik: Alerting — Reporting for School Lab](Project_013404/README.md) |
+| 013405 | [MikroTik: Alerting — Usability Improvement for School Lab](Project_013405/README.md) |
+| 013406 | [MikroTik: Alerting — Baseline Setup for Small Business](Project_013406/README.md) |
+| 013407 | [MikroTik: Alerting — Automation for Small Business](Project_013407/README.md) |
+| 013408 | [MikroTik: Alerting — Recovery for Small Business](Project_013408/README.md) |
+| 013409 | [MikroTik: Alerting — Reporting for Small Business](Project_013409/README.md) |
+| 013410 | [MikroTik: Alerting — Usability Improvement for Small Business](Project_013410/README.md) |
+| 013411 | [MikroTik: Alerting — Baseline Setup for Home Development](Project_013411/README.md) |
+| 013412 | [MikroTik: Alerting — Automation for Home Development](Project_013412/README.md) |
+| 013413 | [MikroTik: Alerting — Recovery for Home Development](Project_013413/README.md) |
+| 013414 | [MikroTik: Alerting — Reporting for Home Development](Project_013414/README.md) |
+| 013415 | [MikroTik: Alerting — Usability Improvement for Home Development](Project_013415/README.md) |
+| 013416 | [MikroTik: Alerting — Baseline Setup for Public Dataset](Project_013416/README.md) |
+| 013417 | [MikroTik: Alerting — Automation for Public Dataset](Project_013417/README.md) |
+| 013418 | [MikroTik: Alerting — Recovery for Public Dataset](Project_013418/README.md) |
+| 013419 | [MikroTik: Alerting — Reporting for Public Dataset](Project_013419/README.md) |
+| 013420 | [MikroTik: Alerting — Usability Improvement for Public Dataset](Project_013420/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
