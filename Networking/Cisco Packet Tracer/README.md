@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006418 | [Cisco Packet Tracer: Alerting — Recovery for Public Dataset](Project_006418/README.md) |
 | 006419 | [Cisco Packet Tracer: Alerting — Reporting for Public Dataset](Project_006419/README.md) |
 | 006420 | [Cisco Packet Tracer: Alerting — Usability Improvement for Public Dataset](Project_006420/README.md) |
+| 006421 | [Cisco Packet Tracer: Alerting — Baseline Setup for Branch Office Simulator](Project_006421/README.md) |
+| 006422 | [Cisco Packet Tracer: Alerting — Automation for Branch Office Simulator](Project_006422/README.md) |
+| 006423 | [Cisco Packet Tracer: Alerting — Recovery for Branch Office Simulator](Project_006423/README.md) |
+| 006424 | [Cisco Packet Tracer: Alerting — Reporting for Branch Office Simulator](Project_006424/README.md) |
+| 006425 | [Cisco Packet Tracer: Alerting — Usability Improvement for Branch Office Simulator](Project_006425/README.md) |
+| 006426 | [Cisco Packet Tracer: Alerting — Baseline Setup for Offline Classroom](Project_006426/README.md) |
+| 006427 | [Cisco Packet Tracer: Alerting — Automation for Offline Classroom](Project_006427/README.md) |
+| 006428 | [Cisco Packet Tracer: Alerting — Recovery for Offline Classroom](Project_006428/README.md) |
+| 006429 | [Cisco Packet Tracer: Alerting — Reporting for Offline Classroom](Project_006429/README.md) |
+| 006430 | [Cisco Packet Tracer: Alerting — Usability Improvement for Offline Classroom](Project_006430/README.md) |
+| 006431 | [Cisco Packet Tracer: Alerting — Baseline Setup for Single-Host Lab](Project_006431/README.md) |
+| 006432 | [Cisco Packet Tracer: Alerting — Automation for Single-Host Lab](Project_006432/README.md) |
+| 006433 | [Cisco Packet Tracer: Alerting — Recovery for Single-Host Lab](Project_006433/README.md) |
+| 006434 | [Cisco Packet Tracer: Alerting — Reporting for Single-Host Lab](Project_006434/README.md) |
+| 006435 | [Cisco Packet Tracer: Alerting — Usability Improvement for Single-Host Lab](Project_006435/README.md) |
+| 006436 | [Cisco Packet Tracer: Alerting — Baseline Setup for Two-Node Lab](Project_006436/README.md) |
+| 006437 | [Cisco Packet Tracer: Alerting — Automation for Two-Node Lab](Project_006437/README.md) |
+| 006438 | [Cisco Packet Tracer: Alerting — Recovery for Two-Node Lab](Project_006438/README.md) |
+| 006439 | [Cisco Packet Tracer: Alerting — Reporting for Two-Node Lab](Project_006439/README.md) |
+| 006440 | [Cisco Packet Tracer: Alerting — Usability Improvement for Two-Node Lab](Project_006440/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
