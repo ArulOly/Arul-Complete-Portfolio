@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006758 | [Cisco Packet Tracer: Data Validation — Recovery for Small Business](Project_006758/README.md) |
 | 006759 | [Cisco Packet Tracer: Data Validation — Reporting for Small Business](Project_006759/README.md) |
 | 006760 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Small Business](Project_006760/README.md) |
+| 006761 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Home Development](Project_006761/README.md) |
+| 006762 | [Cisco Packet Tracer: Data Validation — Automation for Home Development](Project_006762/README.md) |
+| 006763 | [Cisco Packet Tracer: Data Validation — Recovery for Home Development](Project_006763/README.md) |
+| 006764 | [Cisco Packet Tracer: Data Validation — Reporting for Home Development](Project_006764/README.md) |
+| 006765 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Home Development](Project_006765/README.md) |
+| 006766 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Public Dataset](Project_006766/README.md) |
+| 006767 | [Cisco Packet Tracer: Data Validation — Automation for Public Dataset](Project_006767/README.md) |
+| 006768 | [Cisco Packet Tracer: Data Validation — Recovery for Public Dataset](Project_006768/README.md) |
+| 006769 | [Cisco Packet Tracer: Data Validation — Reporting for Public Dataset](Project_006769/README.md) |
+| 006770 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Public Dataset](Project_006770/README.md) |
+| 006771 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Branch Office Simulator](Project_006771/README.md) |
+| 006772 | [Cisco Packet Tracer: Data Validation — Automation for Branch Office Simulator](Project_006772/README.md) |
+| 006773 | [Cisco Packet Tracer: Data Validation — Recovery for Branch Office Simulator](Project_006773/README.md) |
+| 006774 | [Cisco Packet Tracer: Data Validation — Reporting for Branch Office Simulator](Project_006774/README.md) |
+| 006775 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Branch Office Simulator](Project_006775/README.md) |
+| 006776 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Offline Classroom](Project_006776/README.md) |
+| 006777 | [Cisco Packet Tracer: Data Validation — Automation for Offline Classroom](Project_006777/README.md) |
+| 006778 | [Cisco Packet Tracer: Data Validation — Recovery for Offline Classroom](Project_006778/README.md) |
+| 006779 | [Cisco Packet Tracer: Data Validation — Reporting for Offline Classroom](Project_006779/README.md) |
+| 006780 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Offline Classroom](Project_006780/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
