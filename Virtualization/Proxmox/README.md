@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010658 | [Proxmox: Configuration Comparison — Recovery for Small Business](Project_010658/README.md) |
 | 010659 | [Proxmox: Configuration Comparison — Reporting for Small Business](Project_010659/README.md) |
 | 010660 | [Proxmox: Configuration Comparison — Usability Improvement for Small Business](Project_010660/README.md) |
+| 010661 | [Proxmox: Configuration Comparison — Baseline Setup for Home Development](Project_010661/README.md) |
+| 010662 | [Proxmox: Configuration Comparison — Automation for Home Development](Project_010662/README.md) |
+| 010663 | [Proxmox: Configuration Comparison — Recovery for Home Development](Project_010663/README.md) |
+| 010664 | [Proxmox: Configuration Comparison — Reporting for Home Development](Project_010664/README.md) |
+| 010665 | [Proxmox: Configuration Comparison — Usability Improvement for Home Development](Project_010665/README.md) |
+| 010666 | [Proxmox: Configuration Comparison — Baseline Setup for Public Dataset](Project_010666/README.md) |
+| 010667 | [Proxmox: Configuration Comparison — Automation for Public Dataset](Project_010667/README.md) |
+| 010668 | [Proxmox: Configuration Comparison — Recovery for Public Dataset](Project_010668/README.md) |
+| 010669 | [Proxmox: Configuration Comparison — Reporting for Public Dataset](Project_010669/README.md) |
+| 010670 | [Proxmox: Configuration Comparison — Usability Improvement for Public Dataset](Project_010670/README.md) |
+| 010671 | [Proxmox: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_010671/README.md) |
+| 010672 | [Proxmox: Configuration Comparison — Automation for Branch Office Simulator](Project_010672/README.md) |
+| 010673 | [Proxmox: Configuration Comparison — Recovery for Branch Office Simulator](Project_010673/README.md) |
+| 010674 | [Proxmox: Configuration Comparison — Reporting for Branch Office Simulator](Project_010674/README.md) |
+| 010675 | [Proxmox: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_010675/README.md) |
+| 010676 | [Proxmox: Configuration Comparison — Baseline Setup for Offline Classroom](Project_010676/README.md) |
+| 010677 | [Proxmox: Configuration Comparison — Automation for Offline Classroom](Project_010677/README.md) |
+| 010678 | [Proxmox: Configuration Comparison — Recovery for Offline Classroom](Project_010678/README.md) |
+| 010679 | [Proxmox: Configuration Comparison — Reporting for Offline Classroom](Project_010679/README.md) |
+| 010680 | [Proxmox: Configuration Comparison — Usability Improvement for Offline Classroom](Project_010680/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
