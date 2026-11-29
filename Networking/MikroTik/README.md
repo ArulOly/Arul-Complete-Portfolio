@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013698 | [MikroTik: Configuration Comparison — Recovery for Portfolio Demo](Project_013698/README.md) |
 | 013699 | [MikroTik: Configuration Comparison — Reporting for Portfolio Demo](Project_013699/README.md) |
 | 013700 | [MikroTik: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_013700/README.md) |
+| 013701 | [MikroTik: Error Handling — Baseline Setup for School Lab](Project_013701/README.md) |
+| 013702 | [MikroTik: Error Handling — Automation for School Lab](Project_013702/README.md) |
+| 013703 | [MikroTik: Error Handling — Recovery for School Lab](Project_013703/README.md) |
+| 013704 | [MikroTik: Error Handling — Reporting for School Lab](Project_013704/README.md) |
+| 013705 | [MikroTik: Error Handling — Usability Improvement for School Lab](Project_013705/README.md) |
+| 013706 | [MikroTik: Error Handling — Baseline Setup for Small Business](Project_013706/README.md) |
+| 013707 | [MikroTik: Error Handling — Automation for Small Business](Project_013707/README.md) |
+| 013708 | [MikroTik: Error Handling — Recovery for Small Business](Project_013708/README.md) |
+| 013709 | [MikroTik: Error Handling — Reporting for Small Business](Project_013709/README.md) |
+| 013710 | [MikroTik: Error Handling — Usability Improvement for Small Business](Project_013710/README.md) |
+| 013711 | [MikroTik: Error Handling — Baseline Setup for Home Development](Project_013711/README.md) |
+| 013712 | [MikroTik: Error Handling — Automation for Home Development](Project_013712/README.md) |
+| 013713 | [MikroTik: Error Handling — Recovery for Home Development](Project_013713/README.md) |
+| 013714 | [MikroTik: Error Handling — Reporting for Home Development](Project_013714/README.md) |
+| 013715 | [MikroTik: Error Handling — Usability Improvement for Home Development](Project_013715/README.md) |
+| 013716 | [MikroTik: Error Handling — Baseline Setup for Public Dataset](Project_013716/README.md) |
+| 013717 | [MikroTik: Error Handling — Automation for Public Dataset](Project_013717/README.md) |
+| 013718 | [MikroTik: Error Handling — Recovery for Public Dataset](Project_013718/README.md) |
+| 013719 | [MikroTik: Error Handling — Reporting for Public Dataset](Project_013719/README.md) |
+| 013720 | [MikroTik: Error Handling — Usability Improvement for Public Dataset](Project_013720/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
