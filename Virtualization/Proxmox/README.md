@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010398 | [Proxmox: Dashboard — Recovery for Portfolio Demo](Project_010398/README.md) |
 | 010399 | [Proxmox: Dashboard — Reporting for Portfolio Demo](Project_010399/README.md) |
 | 010400 | [Proxmox: Dashboard — Usability Improvement for Portfolio Demo](Project_010400/README.md) |
+| 010401 | [Proxmox: Alerting — Baseline Setup for School Lab](Project_010401/README.md) |
+| 010402 | [Proxmox: Alerting — Automation for School Lab](Project_010402/README.md) |
+| 010403 | [Proxmox: Alerting — Recovery for School Lab](Project_010403/README.md) |
+| 010404 | [Proxmox: Alerting — Reporting for School Lab](Project_010404/README.md) |
+| 010405 | [Proxmox: Alerting — Usability Improvement for School Lab](Project_010405/README.md) |
+| 010406 | [Proxmox: Alerting — Baseline Setup for Small Business](Project_010406/README.md) |
+| 010407 | [Proxmox: Alerting — Automation for Small Business](Project_010407/README.md) |
+| 010408 | [Proxmox: Alerting — Recovery for Small Business](Project_010408/README.md) |
+| 010409 | [Proxmox: Alerting — Reporting for Small Business](Project_010409/README.md) |
+| 010410 | [Proxmox: Alerting — Usability Improvement for Small Business](Project_010410/README.md) |
+| 010411 | [Proxmox: Alerting — Baseline Setup for Home Development](Project_010411/README.md) |
+| 010412 | [Proxmox: Alerting — Automation for Home Development](Project_010412/README.md) |
+| 010413 | [Proxmox: Alerting — Recovery for Home Development](Project_010413/README.md) |
+| 010414 | [Proxmox: Alerting — Reporting for Home Development](Project_010414/README.md) |
+| 010415 | [Proxmox: Alerting — Usability Improvement for Home Development](Project_010415/README.md) |
+| 010416 | [Proxmox: Alerting — Baseline Setup for Public Dataset](Project_010416/README.md) |
+| 010417 | [Proxmox: Alerting — Automation for Public Dataset](Project_010417/README.md) |
+| 010418 | [Proxmox: Alerting — Recovery for Public Dataset](Project_010418/README.md) |
+| 010419 | [Proxmox: Alerting — Reporting for Public Dataset](Project_010419/README.md) |
+| 010420 | [Proxmox: Alerting — Usability Improvement for Public Dataset](Project_010420/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
