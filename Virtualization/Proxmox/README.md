@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010878 | [Proxmox: Automation — Recovery for Offline Classroom](Project_010878/README.md) |
 | 010879 | [Proxmox: Automation — Reporting for Offline Classroom](Project_010879/README.md) |
 | 010880 | [Proxmox: Automation — Usability Improvement for Offline Classroom](Project_010880/README.md) |
+| 010881 | [Proxmox: Automation — Baseline Setup for Single-Host Lab](Project_010881/README.md) |
+| 010882 | [Proxmox: Automation — Automation for Single-Host Lab](Project_010882/README.md) |
+| 010883 | [Proxmox: Automation — Recovery for Single-Host Lab](Project_010883/README.md) |
+| 010884 | [Proxmox: Automation — Reporting for Single-Host Lab](Project_010884/README.md) |
+| 010885 | [Proxmox: Automation — Usability Improvement for Single-Host Lab](Project_010885/README.md) |
+| 010886 | [Proxmox: Automation — Baseline Setup for Two-Node Lab](Project_010886/README.md) |
+| 010887 | [Proxmox: Automation — Automation for Two-Node Lab](Project_010887/README.md) |
+| 010888 | [Proxmox: Automation — Recovery for Two-Node Lab](Project_010888/README.md) |
+| 010889 | [Proxmox: Automation — Reporting for Two-Node Lab](Project_010889/README.md) |
+| 010890 | [Proxmox: Automation — Usability Improvement for Two-Node Lab](Project_010890/README.md) |
+| 010891 | [Proxmox: Automation — Baseline Setup for Help Desk](Project_010891/README.md) |
+| 010892 | [Proxmox: Automation — Automation for Help Desk](Project_010892/README.md) |
+| 010893 | [Proxmox: Automation — Recovery for Help Desk](Project_010893/README.md) |
+| 010894 | [Proxmox: Automation — Reporting for Help Desk](Project_010894/README.md) |
+| 010895 | [Proxmox: Automation — Usability Improvement for Help Desk](Project_010895/README.md) |
+| 010896 | [Proxmox: Automation — Baseline Setup for Portfolio Demo](Project_010896/README.md) |
+| 010897 | [Proxmox: Automation — Automation for Portfolio Demo](Project_010897/README.md) |
+| 010898 | [Proxmox: Automation — Recovery for Portfolio Demo](Project_010898/README.md) |
+| 010899 | [Proxmox: Automation — Reporting for Portfolio Demo](Project_010899/README.md) |
+| 010900 | [Proxmox: Automation — Usability Improvement for Portfolio Demo](Project_010900/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
