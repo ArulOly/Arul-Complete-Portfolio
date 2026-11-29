@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008158 | [VirtualBox: Log Analysis — Recovery for Small Business](Project_008158/README.md) |
 | 008159 | [VirtualBox: Log Analysis — Reporting for Small Business](Project_008159/README.md) |
 | 008160 | [VirtualBox: Log Analysis — Usability Improvement for Small Business](Project_008160/README.md) |
+| 008161 | [VirtualBox: Log Analysis — Baseline Setup for Home Development](Project_008161/README.md) |
+| 008162 | [VirtualBox: Log Analysis — Automation for Home Development](Project_008162/README.md) |
+| 008163 | [VirtualBox: Log Analysis — Recovery for Home Development](Project_008163/README.md) |
+| 008164 | [VirtualBox: Log Analysis — Reporting for Home Development](Project_008164/README.md) |
+| 008165 | [VirtualBox: Log Analysis — Usability Improvement for Home Development](Project_008165/README.md) |
+| 008166 | [VirtualBox: Log Analysis — Baseline Setup for Public Dataset](Project_008166/README.md) |
+| 008167 | [VirtualBox: Log Analysis — Automation for Public Dataset](Project_008167/README.md) |
+| 008168 | [VirtualBox: Log Analysis — Recovery for Public Dataset](Project_008168/README.md) |
+| 008169 | [VirtualBox: Log Analysis — Reporting for Public Dataset](Project_008169/README.md) |
+| 008170 | [VirtualBox: Log Analysis — Usability Improvement for Public Dataset](Project_008170/README.md) |
+| 008171 | [VirtualBox: Log Analysis — Baseline Setup for Branch Office Simulator](Project_008171/README.md) |
+| 008172 | [VirtualBox: Log Analysis — Automation for Branch Office Simulator](Project_008172/README.md) |
+| 008173 | [VirtualBox: Log Analysis — Recovery for Branch Office Simulator](Project_008173/README.md) |
+| 008174 | [VirtualBox: Log Analysis — Reporting for Branch Office Simulator](Project_008174/README.md) |
+| 008175 | [VirtualBox: Log Analysis — Usability Improvement for Branch Office Simulator](Project_008175/README.md) |
+| 008176 | [VirtualBox: Log Analysis — Baseline Setup for Offline Classroom](Project_008176/README.md) |
+| 008177 | [VirtualBox: Log Analysis — Automation for Offline Classroom](Project_008177/README.md) |
+| 008178 | [VirtualBox: Log Analysis — Recovery for Offline Classroom](Project_008178/README.md) |
+| 008179 | [VirtualBox: Log Analysis — Reporting for Offline Classroom](Project_008179/README.md) |
+| 008180 | [VirtualBox: Log Analysis — Usability Improvement for Offline Classroom](Project_008180/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
