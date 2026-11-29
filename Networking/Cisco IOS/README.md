@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007038 | [Cisco IOS: Inventory — Recovery for Two-Node Lab](Project_007038/README.md) |
 | 007039 | [Cisco IOS: Inventory — Reporting for Two-Node Lab](Project_007039/README.md) |
 | 007040 | [Cisco IOS: Inventory — Usability Improvement for Two-Node Lab](Project_007040/README.md) |
+| 007041 | [Cisco IOS: Inventory — Baseline Setup for Help Desk](Project_007041/README.md) |
+| 007042 | [Cisco IOS: Inventory — Automation for Help Desk](Project_007042/README.md) |
+| 007043 | [Cisco IOS: Inventory — Recovery for Help Desk](Project_007043/README.md) |
+| 007044 | [Cisco IOS: Inventory — Reporting for Help Desk](Project_007044/README.md) |
+| 007045 | [Cisco IOS: Inventory — Usability Improvement for Help Desk](Project_007045/README.md) |
+| 007046 | [Cisco IOS: Inventory — Baseline Setup for Portfolio Demo](Project_007046/README.md) |
+| 007047 | [Cisco IOS: Inventory — Automation for Portfolio Demo](Project_007047/README.md) |
+| 007048 | [Cisco IOS: Inventory — Recovery for Portfolio Demo](Project_007048/README.md) |
+| 007049 | [Cisco IOS: Inventory — Reporting for Portfolio Demo](Project_007049/README.md) |
+| 007050 | [Cisco IOS: Inventory — Usability Improvement for Portfolio Demo](Project_007050/README.md) |
+| 007051 | [Cisco IOS: Monitoring — Baseline Setup for School Lab](Project_007051/README.md) |
+| 007052 | [Cisco IOS: Monitoring — Automation for School Lab](Project_007052/README.md) |
+| 007053 | [Cisco IOS: Monitoring — Recovery for School Lab](Project_007053/README.md) |
+| 007054 | [Cisco IOS: Monitoring — Reporting for School Lab](Project_007054/README.md) |
+| 007055 | [Cisco IOS: Monitoring — Usability Improvement for School Lab](Project_007055/README.md) |
+| 007056 | [Cisco IOS: Monitoring — Baseline Setup for Small Business](Project_007056/README.md) |
+| 007057 | [Cisco IOS: Monitoring — Automation for Small Business](Project_007057/README.md) |
+| 007058 | [Cisco IOS: Monitoring — Recovery for Small Business](Project_007058/README.md) |
+| 007059 | [Cisco IOS: Monitoring — Reporting for Small Business](Project_007059/README.md) |
+| 007060 | [Cisco IOS: Monitoring — Usability Improvement for Small Business](Project_007060/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
