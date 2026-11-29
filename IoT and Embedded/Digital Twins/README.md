@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,900 of 2,000
+**Documented** 2,000 of 2,000
 
 ## Projects
 
@@ -1908,5 +1908,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 065898 | [Build A Report Scheduling Simulator — Conference Schedule](Project_065898/README.md) |
 | 065899 | [Build A Report Scheduling Simulator — Public Datasets Catalog](Project_065899/README.md) |
 | 065900 | [Build A Report Scheduling Simulator — Personal Knowledge Base](Project_065900/README.md) |
+| 065901 | [Design A Tutorial Walkthrough — School Library](Project_065901/README.md) |
+| 065902 | [Design A Tutorial Walkthrough — Community Garden](Project_065902/README.md) |
+| 065903 | [Design A Tutorial Walkthrough — Public Transport Timetable](Project_065903/README.md) |
+| 065904 | [Design A Tutorial Walkthrough — Museum Exhibit](Project_065904/README.md) |
+| 065905 | [Design A Tutorial Walkthrough — Local Weather Archive](Project_065905/README.md) |
+| 065906 | [Design A Tutorial Walkthrough — Student Club](Project_065906/README.md) |
+| 065907 | [Design A Tutorial Walkthrough — Sports Tournament](Project_065907/README.md) |
+| 065908 | [Design A Tutorial Walkthrough — Recycling Program](Project_065908/README.md) |
+| 065909 | [Design A Tutorial Walkthrough — City Tree Inventory](Project_065909/README.md) |
+| 065910 | [Design A Tutorial Walkthrough — Classroom Attendance](Project_065910/README.md) |
+| 065911 | [Design A Tutorial Walkthrough — Volunteer Roster](Project_065911/README.md) |
+| 065912 | [Design A Tutorial Walkthrough — Small Bookstore](Project_065912/README.md) |
+| 065913 | [Design A Tutorial Walkthrough — Campus Cafeteria](Project_065913/README.md) |
+| 065914 | [Design A Tutorial Walkthrough — Science Fair](Project_065914/README.md) |
+| 065915 | [Design A Tutorial Walkthrough — Animal Shelter](Project_065915/README.md) |
+| 065916 | [Design A Tutorial Walkthrough — Local History Archive](Project_065916/README.md) |
+| 065917 | [Design A Tutorial Walkthrough — Neighborhood Events](Project_065917/README.md) |
+| 065918 | [Design A Tutorial Walkthrough — Bike Share Station](Project_065918/README.md) |
+| 065919 | [Design A Tutorial Walkthrough — School Timetable](Project_065919/README.md) |
+| 065920 | [Design A Tutorial Walkthrough — Art Gallery](Project_065920/README.md) |
+| 065921 | [Design A Tutorial Walkthrough — Community Health Education](Project_065921/README.md) |
+| 065922 | [Design A Tutorial Walkthrough — Food Donation Inventory](Project_065922/README.md) |
+| 065923 | [Design A Tutorial Walkthrough — Language Learning Group](Project_065923/README.md) |
+| 065924 | [Design A Tutorial Walkthrough — Public Park Maintenance](Project_065924/README.md) |
+| 065925 | [Design A Tutorial Walkthrough — Energy Usage Sample](Project_065925/README.md) |
+| 065926 | [Design A Tutorial Walkthrough — Water Consumption Sample](Project_065926/README.md) |
+| 065927 | [Design A Tutorial Walkthrough — School Equipment Checkout](Project_065927/README.md) |
+| 065928 | [Design A Tutorial Walkthrough — Charity Fundraiser](Project_065928/README.md) |
+| 065929 | [Design A Tutorial Walkthrough — Music Practice Log](Project_065929/README.md) |
+| 065930 | [Design A Tutorial Walkthrough — Reading Challenge](Project_065930/README.md) |
+| 065931 | [Design A Tutorial Walkthrough — Online Course Catalog](Project_065931/README.md) |
+| 065932 | [Design A Tutorial Walkthrough — Farmers Market](Project_065932/README.md) |
+| 065933 | [Design A Tutorial Walkthrough — Accessible Travel Guide](Project_065933/README.md) |
+| 065934 | [Design A Tutorial Walkthrough — Wildlife Observation](Project_065934/README.md) |
+| 065935 | [Design A Tutorial Walkthrough — Campus Room Booking](Project_065935/README.md) |
+| 065936 | [Design A Tutorial Walkthrough — Photography Collection](Project_065936/README.md) |
+| 065937 | [Design A Tutorial Walkthrough — Study Planner](Project_065937/README.md) |
+| 065938 | [Design A Tutorial Walkthrough — Plant Nursery](Project_065938/README.md) |
+| 065939 | [Design A Tutorial Walkthrough — Makerspace Equipment](Project_065939/README.md) |
+| 065940 | [Design A Tutorial Walkthrough — Heritage Trail](Project_065940/README.md) |
+| 065941 | [Design A Tutorial Walkthrough — Community Workshop](Project_065941/README.md) |
+| 065942 | [Design A Tutorial Walkthrough — Movie Review Collection](Project_065942/README.md) |
+| 065943 | [Design A Tutorial Walkthrough — Digital Recipe Book](Project_065943/README.md) |
+| 065944 | [Design A Tutorial Walkthrough — School Newsletter](Project_065944/README.md) |
+| 065945 | [Design A Tutorial Walkthrough — Science Experiment Log](Project_065945/README.md) |
+| 065946 | [Design A Tutorial Walkthrough — Fictional Retail Store](Project_065946/README.md) |
+| 065947 | [Design A Tutorial Walkthrough — Board Game Collection](Project_065947/README.md) |
+| 065948 | [Design A Tutorial Walkthrough — Conference Schedule](Project_065948/README.md) |
+| 065949 | [Design A Tutorial Walkthrough — Public Datasets Catalog](Project_065949/README.md) |
+| 065950 | [Design A Tutorial Walkthrough — Personal Knowledge Base](Project_065950/README.md) |
+| 065951 | [Create A Project Handover Pack — School Library](Project_065951/README.md) |
+| 065952 | [Create A Project Handover Pack — Community Garden](Project_065952/README.md) |
+| 065953 | [Create A Project Handover Pack — Public Transport Timetable](Project_065953/README.md) |
+| 065954 | [Create A Project Handover Pack — Museum Exhibit](Project_065954/README.md) |
+| 065955 | [Create A Project Handover Pack — Local Weather Archive](Project_065955/README.md) |
+| 065956 | [Create A Project Handover Pack — Student Club](Project_065956/README.md) |
+| 065957 | [Create A Project Handover Pack — Sports Tournament](Project_065957/README.md) |
+| 065958 | [Create A Project Handover Pack — Recycling Program](Project_065958/README.md) |
+| 065959 | [Create A Project Handover Pack — City Tree Inventory](Project_065959/README.md) |
+| 065960 | [Create A Project Handover Pack — Classroom Attendance](Project_065960/README.md) |
+| 065961 | [Create A Project Handover Pack — Volunteer Roster](Project_065961/README.md) |
+| 065962 | [Create A Project Handover Pack — Small Bookstore](Project_065962/README.md) |
+| 065963 | [Create A Project Handover Pack — Campus Cafeteria](Project_065963/README.md) |
+| 065964 | [Create A Project Handover Pack — Science Fair](Project_065964/README.md) |
+| 065965 | [Create A Project Handover Pack — Animal Shelter](Project_065965/README.md) |
+| 065966 | [Create A Project Handover Pack — Local History Archive](Project_065966/README.md) |
+| 065967 | [Create A Project Handover Pack — Neighborhood Events](Project_065967/README.md) |
+| 065968 | [Create A Project Handover Pack — Bike Share Station](Project_065968/README.md) |
+| 065969 | [Create A Project Handover Pack — School Timetable](Project_065969/README.md) |
+| 065970 | [Create A Project Handover Pack — Art Gallery](Project_065970/README.md) |
+| 065971 | [Create A Project Handover Pack — Community Health Education](Project_065971/README.md) |
+| 065972 | [Create A Project Handover Pack — Food Donation Inventory](Project_065972/README.md) |
+| 065973 | [Create A Project Handover Pack — Language Learning Group](Project_065973/README.md) |
+| 065974 | [Create A Project Handover Pack — Public Park Maintenance](Project_065974/README.md) |
+| 065975 | [Create A Project Handover Pack — Energy Usage Sample](Project_065975/README.md) |
+| 065976 | [Create A Project Handover Pack — Water Consumption Sample](Project_065976/README.md) |
+| 065977 | [Create A Project Handover Pack — School Equipment Checkout](Project_065977/README.md) |
+| 065978 | [Create A Project Handover Pack — Charity Fundraiser](Project_065978/README.md) |
+| 065979 | [Create A Project Handover Pack — Music Practice Log](Project_065979/README.md) |
+| 065980 | [Create A Project Handover Pack — Reading Challenge](Project_065980/README.md) |
+| 065981 | [Create A Project Handover Pack — Online Course Catalog](Project_065981/README.md) |
+| 065982 | [Create A Project Handover Pack — Farmers Market](Project_065982/README.md) |
+| 065983 | [Create A Project Handover Pack — Accessible Travel Guide](Project_065983/README.md) |
+| 065984 | [Create A Project Handover Pack — Wildlife Observation](Project_065984/README.md) |
+| 065985 | [Create A Project Handover Pack — Campus Room Booking](Project_065985/README.md) |
+| 065986 | [Create A Project Handover Pack — Photography Collection](Project_065986/README.md) |
+| 065987 | [Create A Project Handover Pack — Study Planner](Project_065987/README.md) |
+| 065988 | [Create A Project Handover Pack — Plant Nursery](Project_065988/README.md) |
+| 065989 | [Create A Project Handover Pack — Makerspace Equipment](Project_065989/README.md) |
+| 065990 | [Create A Project Handover Pack — Heritage Trail](Project_065990/README.md) |
+| 065991 | [Create A Project Handover Pack — Community Workshop](Project_065991/README.md) |
+| 065992 | [Create A Project Handover Pack — Movie Review Collection](Project_065992/README.md) |
+| 065993 | [Create A Project Handover Pack — Digital Recipe Book](Project_065993/README.md) |
+| 065994 | [Create A Project Handover Pack — School Newsletter](Project_065994/README.md) |
+| 065995 | [Create A Project Handover Pack — Science Experiment Log](Project_065995/README.md) |
+| 065996 | [Create A Project Handover Pack — Fictional Retail Store](Project_065996/README.md) |
+| 065997 | [Create A Project Handover Pack — Board Game Collection](Project_065997/README.md) |
+| 065998 | [Create A Project Handover Pack — Conference Schedule](Project_065998/README.md) |
+| 065999 | [Create A Project Handover Pack — Public Datasets Catalog](Project_065999/README.md) |
+| 066000 | [Create A Project Handover Pack — Personal Knowledge Base](Project_066000/README.md) |
 
 [Browse IoT and Embedded](../README.md) · [Portfolio home](../../README.md)
