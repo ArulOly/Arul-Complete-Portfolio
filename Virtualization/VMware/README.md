@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009778 | [VMware: Data Validation — Recovery for Offline Classroom](Project_009778/README.md) |
 | 009779 | [VMware: Data Validation — Reporting for Offline Classroom](Project_009779/README.md) |
 | 009780 | [VMware: Data Validation — Usability Improvement for Offline Classroom](Project_009780/README.md) |
+| 009781 | [VMware: Data Validation — Baseline Setup for Single-Host Lab](Project_009781/README.md) |
+| 009782 | [VMware: Data Validation — Automation for Single-Host Lab](Project_009782/README.md) |
+| 009783 | [VMware: Data Validation — Recovery for Single-Host Lab](Project_009783/README.md) |
+| 009784 | [VMware: Data Validation — Reporting for Single-Host Lab](Project_009784/README.md) |
+| 009785 | [VMware: Data Validation — Usability Improvement for Single-Host Lab](Project_009785/README.md) |
+| 009786 | [VMware: Data Validation — Baseline Setup for Two-Node Lab](Project_009786/README.md) |
+| 009787 | [VMware: Data Validation — Automation for Two-Node Lab](Project_009787/README.md) |
+| 009788 | [VMware: Data Validation — Recovery for Two-Node Lab](Project_009788/README.md) |
+| 009789 | [VMware: Data Validation — Reporting for Two-Node Lab](Project_009789/README.md) |
+| 009790 | [VMware: Data Validation — Usability Improvement for Two-Node Lab](Project_009790/README.md) |
+| 009791 | [VMware: Data Validation — Baseline Setup for Help Desk](Project_009791/README.md) |
+| 009792 | [VMware: Data Validation — Automation for Help Desk](Project_009792/README.md) |
+| 009793 | [VMware: Data Validation — Recovery for Help Desk](Project_009793/README.md) |
+| 009794 | [VMware: Data Validation — Reporting for Help Desk](Project_009794/README.md) |
+| 009795 | [VMware: Data Validation — Usability Improvement for Help Desk](Project_009795/README.md) |
+| 009796 | [VMware: Data Validation — Baseline Setup for Portfolio Demo](Project_009796/README.md) |
+| 009797 | [VMware: Data Validation — Automation for Portfolio Demo](Project_009797/README.md) |
+| 009798 | [VMware: Data Validation — Recovery for Portfolio Demo](Project_009798/README.md) |
+| 009799 | [VMware: Data Validation — Reporting for Portfolio Demo](Project_009799/README.md) |
+| 009800 | [VMware: Data Validation — Usability Improvement for Portfolio Demo](Project_009800/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
