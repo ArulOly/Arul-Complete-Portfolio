@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000298 | [Windows 11: Data Import — Recovery for Portfolio Demo](Project_000298/README.md) |
 | 000299 | [Windows 11: Data Import — Reporting for Portfolio Demo](Project_000299/README.md) |
 | 000300 | [Windows 11: Data Import — Usability Improvement for Portfolio Demo](Project_000300/README.md) |
+| 000301 | [Windows 11: Data Export — Baseline Setup for School Lab](Project_000301/README.md) |
+| 000302 | [Windows 11: Data Export — Automation for School Lab](Project_000302/README.md) |
+| 000303 | [Windows 11: Data Export — Recovery for School Lab](Project_000303/README.md) |
+| 000304 | [Windows 11: Data Export — Reporting for School Lab](Project_000304/README.md) |
+| 000305 | [Windows 11: Data Export — Usability Improvement for School Lab](Project_000305/README.md) |
+| 000306 | [Windows 11: Data Export — Baseline Setup for Small Business](Project_000306/README.md) |
+| 000307 | [Windows 11: Data Export — Automation for Small Business](Project_000307/README.md) |
+| 000308 | [Windows 11: Data Export — Recovery for Small Business](Project_000308/README.md) |
+| 000309 | [Windows 11: Data Export — Reporting for Small Business](Project_000309/README.md) |
+| 000310 | [Windows 11: Data Export — Usability Improvement for Small Business](Project_000310/README.md) |
+| 000311 | [Windows 11: Data Export — Baseline Setup for Home Development](Project_000311/README.md) |
+| 000312 | [Windows 11: Data Export — Automation for Home Development](Project_000312/README.md) |
+| 000313 | [Windows 11: Data Export — Recovery for Home Development](Project_000313/README.md) |
+| 000314 | [Windows 11: Data Export — Reporting for Home Development](Project_000314/README.md) |
+| 000315 | [Windows 11: Data Export — Usability Improvement for Home Development](Project_000315/README.md) |
+| 000316 | [Windows 11: Data Export — Baseline Setup for Public Dataset](Project_000316/README.md) |
+| 000317 | [Windows 11: Data Export — Automation for Public Dataset](Project_000317/README.md) |
+| 000318 | [Windows 11: Data Export — Recovery for Public Dataset](Project_000318/README.md) |
+| 000319 | [Windows 11: Data Export — Reporting for Public Dataset](Project_000319/README.md) |
+| 000320 | [Windows 11: Data Export — Usability Improvement for Public Dataset](Project_000320/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
