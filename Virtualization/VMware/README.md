@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009978 | [VMware: Recovery Test — Recovery for Offline Classroom](Project_009978/README.md) |
 | 009979 | [VMware: Recovery Test — Reporting for Offline Classroom](Project_009979/README.md) |
 | 009980 | [VMware: Recovery Test — Usability Improvement for Offline Classroom](Project_009980/README.md) |
+| 009981 | [VMware: Recovery Test — Baseline Setup for Single-Host Lab](Project_009981/README.md) |
+| 009982 | [VMware: Recovery Test — Automation for Single-Host Lab](Project_009982/README.md) |
+| 009983 | [VMware: Recovery Test — Recovery for Single-Host Lab](Project_009983/README.md) |
+| 009984 | [VMware: Recovery Test — Reporting for Single-Host Lab](Project_009984/README.md) |
+| 009985 | [VMware: Recovery Test — Usability Improvement for Single-Host Lab](Project_009985/README.md) |
+| 009986 | [VMware: Recovery Test — Baseline Setup for Two-Node Lab](Project_009986/README.md) |
+| 009987 | [VMware: Recovery Test — Automation for Two-Node Lab](Project_009987/README.md) |
+| 009988 | [VMware: Recovery Test — Recovery for Two-Node Lab](Project_009988/README.md) |
+| 009989 | [VMware: Recovery Test — Reporting for Two-Node Lab](Project_009989/README.md) |
+| 009990 | [VMware: Recovery Test — Usability Improvement for Two-Node Lab](Project_009990/README.md) |
+| 009991 | [VMware: Recovery Test — Baseline Setup for Help Desk](Project_009991/README.md) |
+| 009992 | [VMware: Recovery Test — Automation for Help Desk](Project_009992/README.md) |
+| 009993 | [VMware: Recovery Test — Recovery for Help Desk](Project_009993/README.md) |
+| 009994 | [VMware: Recovery Test — Reporting for Help Desk](Project_009994/README.md) |
+| 009995 | [VMware: Recovery Test — Usability Improvement for Help Desk](Project_009995/README.md) |
+| 009996 | [VMware: Recovery Test — Baseline Setup for Portfolio Demo](Project_009996/README.md) |
+| 009997 | [VMware: Recovery Test — Automation for Portfolio Demo](Project_009997/README.md) |
+| 009998 | [VMware: Recovery Test — Recovery for Portfolio Demo](Project_009998/README.md) |
+| 009999 | [VMware: Recovery Test — Reporting for Portfolio Demo](Project_009999/README.md) |
+| 010000 | [VMware: Recovery Test — Usability Improvement for Portfolio Demo](Project_010000/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
