@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012018 | [OPNsense: Inventory — Recovery for Public Dataset](Project_012018/README.md) |
 | 012019 | [OPNsense: Inventory — Reporting for Public Dataset](Project_012019/README.md) |
 | 012020 | [OPNsense: Inventory — Usability Improvement for Public Dataset](Project_012020/README.md) |
+| 012021 | [OPNsense: Inventory — Baseline Setup for Branch Office Simulator](Project_012021/README.md) |
+| 012022 | [OPNsense: Inventory — Automation for Branch Office Simulator](Project_012022/README.md) |
+| 012023 | [OPNsense: Inventory — Recovery for Branch Office Simulator](Project_012023/README.md) |
+| 012024 | [OPNsense: Inventory — Reporting for Branch Office Simulator](Project_012024/README.md) |
+| 012025 | [OPNsense: Inventory — Usability Improvement for Branch Office Simulator](Project_012025/README.md) |
+| 012026 | [OPNsense: Inventory — Baseline Setup for Offline Classroom](Project_012026/README.md) |
+| 012027 | [OPNsense: Inventory — Automation for Offline Classroom](Project_012027/README.md) |
+| 012028 | [OPNsense: Inventory — Recovery for Offline Classroom](Project_012028/README.md) |
+| 012029 | [OPNsense: Inventory — Reporting for Offline Classroom](Project_012029/README.md) |
+| 012030 | [OPNsense: Inventory — Usability Improvement for Offline Classroom](Project_012030/README.md) |
+| 012031 | [OPNsense: Inventory — Baseline Setup for Single-Host Lab](Project_012031/README.md) |
+| 012032 | [OPNsense: Inventory — Automation for Single-Host Lab](Project_012032/README.md) |
+| 012033 | [OPNsense: Inventory — Recovery for Single-Host Lab](Project_012033/README.md) |
+| 012034 | [OPNsense: Inventory — Reporting for Single-Host Lab](Project_012034/README.md) |
+| 012035 | [OPNsense: Inventory — Usability Improvement for Single-Host Lab](Project_012035/README.md) |
+| 012036 | [OPNsense: Inventory — Baseline Setup for Two-Node Lab](Project_012036/README.md) |
+| 012037 | [OPNsense: Inventory — Automation for Two-Node Lab](Project_012037/README.md) |
+| 012038 | [OPNsense: Inventory — Recovery for Two-Node Lab](Project_012038/README.md) |
+| 012039 | [OPNsense: Inventory — Reporting for Two-Node Lab](Project_012039/README.md) |
+| 012040 | [OPNsense: Inventory — Usability Improvement for Two-Node Lab](Project_012040/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
