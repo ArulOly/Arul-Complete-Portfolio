@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012278 | [OPNsense: Data Import — Recovery for Offline Classroom](Project_012278/README.md) |
 | 012279 | [OPNsense: Data Import — Reporting for Offline Classroom](Project_012279/README.md) |
 | 012280 | [OPNsense: Data Import — Usability Improvement for Offline Classroom](Project_012280/README.md) |
+| 012281 | [OPNsense: Data Import — Baseline Setup for Single-Host Lab](Project_012281/README.md) |
+| 012282 | [OPNsense: Data Import — Automation for Single-Host Lab](Project_012282/README.md) |
+| 012283 | [OPNsense: Data Import — Recovery for Single-Host Lab](Project_012283/README.md) |
+| 012284 | [OPNsense: Data Import — Reporting for Single-Host Lab](Project_012284/README.md) |
+| 012285 | [OPNsense: Data Import — Usability Improvement for Single-Host Lab](Project_012285/README.md) |
+| 012286 | [OPNsense: Data Import — Baseline Setup for Two-Node Lab](Project_012286/README.md) |
+| 012287 | [OPNsense: Data Import — Automation for Two-Node Lab](Project_012287/README.md) |
+| 012288 | [OPNsense: Data Import — Recovery for Two-Node Lab](Project_012288/README.md) |
+| 012289 | [OPNsense: Data Import — Reporting for Two-Node Lab](Project_012289/README.md) |
+| 012290 | [OPNsense: Data Import — Usability Improvement for Two-Node Lab](Project_012290/README.md) |
+| 012291 | [OPNsense: Data Import — Baseline Setup for Help Desk](Project_012291/README.md) |
+| 012292 | [OPNsense: Data Import — Automation for Help Desk](Project_012292/README.md) |
+| 012293 | [OPNsense: Data Import — Recovery for Help Desk](Project_012293/README.md) |
+| 012294 | [OPNsense: Data Import — Reporting for Help Desk](Project_012294/README.md) |
+| 012295 | [OPNsense: Data Import — Usability Improvement for Help Desk](Project_012295/README.md) |
+| 012296 | [OPNsense: Data Import — Baseline Setup for Portfolio Demo](Project_012296/README.md) |
+| 012297 | [OPNsense: Data Import — Automation for Portfolio Demo](Project_012297/README.md) |
+| 012298 | [OPNsense: Data Import — Recovery for Portfolio Demo](Project_012298/README.md) |
+| 012299 | [OPNsense: Data Import — Reporting for Portfolio Demo](Project_012299/README.md) |
+| 012300 | [OPNsense: Data Import — Usability Improvement for Portfolio Demo](Project_012300/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
