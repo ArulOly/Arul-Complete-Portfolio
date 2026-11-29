@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 400 of 2,000
+**Documented** 500 of 2,000
 
 ## Projects
 
@@ -408,5 +408,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 068398 | [Design A Configurable Alert System — Conference Schedule](Project_068398/README.md) |
 | 068399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_068399/README.md) |
 | 068400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_068400/README.md) |
+| 068401 | [Build An Interactive Explainer — School Library](Project_068401/README.md) |
+| 068402 | [Build An Interactive Explainer — Community Garden](Project_068402/README.md) |
+| 068403 | [Build An Interactive Explainer — Public Transport Timetable](Project_068403/README.md) |
+| 068404 | [Build An Interactive Explainer — Museum Exhibit](Project_068404/README.md) |
+| 068405 | [Build An Interactive Explainer — Local Weather Archive](Project_068405/README.md) |
+| 068406 | [Build An Interactive Explainer — Student Club](Project_068406/README.md) |
+| 068407 | [Build An Interactive Explainer — Sports Tournament](Project_068407/README.md) |
+| 068408 | [Build An Interactive Explainer — Recycling Program](Project_068408/README.md) |
+| 068409 | [Build An Interactive Explainer — City Tree Inventory](Project_068409/README.md) |
+| 068410 | [Build An Interactive Explainer — Classroom Attendance](Project_068410/README.md) |
+| 068411 | [Build An Interactive Explainer — Volunteer Roster](Project_068411/README.md) |
+| 068412 | [Build An Interactive Explainer — Small Bookstore](Project_068412/README.md) |
+| 068413 | [Build An Interactive Explainer — Campus Cafeteria](Project_068413/README.md) |
+| 068414 | [Build An Interactive Explainer — Science Fair](Project_068414/README.md) |
+| 068415 | [Build An Interactive Explainer — Animal Shelter](Project_068415/README.md) |
+| 068416 | [Build An Interactive Explainer — Local History Archive](Project_068416/README.md) |
+| 068417 | [Build An Interactive Explainer — Neighborhood Events](Project_068417/README.md) |
+| 068418 | [Build An Interactive Explainer — Bike Share Station](Project_068418/README.md) |
+| 068419 | [Build An Interactive Explainer — School Timetable](Project_068419/README.md) |
+| 068420 | [Build An Interactive Explainer — Art Gallery](Project_068420/README.md) |
+| 068421 | [Build An Interactive Explainer — Community Health Education](Project_068421/README.md) |
+| 068422 | [Build An Interactive Explainer — Food Donation Inventory](Project_068422/README.md) |
+| 068423 | [Build An Interactive Explainer — Language Learning Group](Project_068423/README.md) |
+| 068424 | [Build An Interactive Explainer — Public Park Maintenance](Project_068424/README.md) |
+| 068425 | [Build An Interactive Explainer — Energy Usage Sample](Project_068425/README.md) |
+| 068426 | [Build An Interactive Explainer — Water Consumption Sample](Project_068426/README.md) |
+| 068427 | [Build An Interactive Explainer — School Equipment Checkout](Project_068427/README.md) |
+| 068428 | [Build An Interactive Explainer — Charity Fundraiser](Project_068428/README.md) |
+| 068429 | [Build An Interactive Explainer — Music Practice Log](Project_068429/README.md) |
+| 068430 | [Build An Interactive Explainer — Reading Challenge](Project_068430/README.md) |
+| 068431 | [Build An Interactive Explainer — Online Course Catalog](Project_068431/README.md) |
+| 068432 | [Build An Interactive Explainer — Farmers Market](Project_068432/README.md) |
+| 068433 | [Build An Interactive Explainer — Accessible Travel Guide](Project_068433/README.md) |
+| 068434 | [Build An Interactive Explainer — Wildlife Observation](Project_068434/README.md) |
+| 068435 | [Build An Interactive Explainer — Campus Room Booking](Project_068435/README.md) |
+| 068436 | [Build An Interactive Explainer — Photography Collection](Project_068436/README.md) |
+| 068437 | [Build An Interactive Explainer — Study Planner](Project_068437/README.md) |
+| 068438 | [Build An Interactive Explainer — Plant Nursery](Project_068438/README.md) |
+| 068439 | [Build An Interactive Explainer — Makerspace Equipment](Project_068439/README.md) |
+| 068440 | [Build An Interactive Explainer — Heritage Trail](Project_068440/README.md) |
+| 068441 | [Build An Interactive Explainer — Community Workshop](Project_068441/README.md) |
+| 068442 | [Build An Interactive Explainer — Movie Review Collection](Project_068442/README.md) |
+| 068443 | [Build An Interactive Explainer — Digital Recipe Book](Project_068443/README.md) |
+| 068444 | [Build An Interactive Explainer — School Newsletter](Project_068444/README.md) |
+| 068445 | [Build An Interactive Explainer — Science Experiment Log](Project_068445/README.md) |
+| 068446 | [Build An Interactive Explainer — Fictional Retail Store](Project_068446/README.md) |
+| 068447 | [Build An Interactive Explainer — Board Game Collection](Project_068447/README.md) |
+| 068448 | [Build An Interactive Explainer — Conference Schedule](Project_068448/README.md) |
+| 068449 | [Build An Interactive Explainer — Public Datasets Catalog](Project_068449/README.md) |
+| 068450 | [Build An Interactive Explainer — Personal Knowledge Base](Project_068450/README.md) |
+| 068451 | [Create A Visual Trend Analyzer — School Library](Project_068451/README.md) |
+| 068452 | [Create A Visual Trend Analyzer — Community Garden](Project_068452/README.md) |
+| 068453 | [Create A Visual Trend Analyzer — Public Transport Timetable](Project_068453/README.md) |
+| 068454 | [Create A Visual Trend Analyzer — Museum Exhibit](Project_068454/README.md) |
+| 068455 | [Create A Visual Trend Analyzer — Local Weather Archive](Project_068455/README.md) |
+| 068456 | [Create A Visual Trend Analyzer — Student Club](Project_068456/README.md) |
+| 068457 | [Create A Visual Trend Analyzer — Sports Tournament](Project_068457/README.md) |
+| 068458 | [Create A Visual Trend Analyzer — Recycling Program](Project_068458/README.md) |
+| 068459 | [Create A Visual Trend Analyzer — City Tree Inventory](Project_068459/README.md) |
+| 068460 | [Create A Visual Trend Analyzer — Classroom Attendance](Project_068460/README.md) |
+| 068461 | [Create A Visual Trend Analyzer — Volunteer Roster](Project_068461/README.md) |
+| 068462 | [Create A Visual Trend Analyzer — Small Bookstore](Project_068462/README.md) |
+| 068463 | [Create A Visual Trend Analyzer — Campus Cafeteria](Project_068463/README.md) |
+| 068464 | [Create A Visual Trend Analyzer — Science Fair](Project_068464/README.md) |
+| 068465 | [Create A Visual Trend Analyzer — Animal Shelter](Project_068465/README.md) |
+| 068466 | [Create A Visual Trend Analyzer — Local History Archive](Project_068466/README.md) |
+| 068467 | [Create A Visual Trend Analyzer — Neighborhood Events](Project_068467/README.md) |
+| 068468 | [Create A Visual Trend Analyzer — Bike Share Station](Project_068468/README.md) |
+| 068469 | [Create A Visual Trend Analyzer — School Timetable](Project_068469/README.md) |
+| 068470 | [Create A Visual Trend Analyzer — Art Gallery](Project_068470/README.md) |
+| 068471 | [Create A Visual Trend Analyzer — Community Health Education](Project_068471/README.md) |
+| 068472 | [Create A Visual Trend Analyzer — Food Donation Inventory](Project_068472/README.md) |
+| 068473 | [Create A Visual Trend Analyzer — Language Learning Group](Project_068473/README.md) |
+| 068474 | [Create A Visual Trend Analyzer — Public Park Maintenance](Project_068474/README.md) |
+| 068475 | [Create A Visual Trend Analyzer — Energy Usage Sample](Project_068475/README.md) |
+| 068476 | [Create A Visual Trend Analyzer — Water Consumption Sample](Project_068476/README.md) |
+| 068477 | [Create A Visual Trend Analyzer — School Equipment Checkout](Project_068477/README.md) |
+| 068478 | [Create A Visual Trend Analyzer — Charity Fundraiser](Project_068478/README.md) |
+| 068479 | [Create A Visual Trend Analyzer — Music Practice Log](Project_068479/README.md) |
+| 068480 | [Create A Visual Trend Analyzer — Reading Challenge](Project_068480/README.md) |
+| 068481 | [Create A Visual Trend Analyzer — Online Course Catalog](Project_068481/README.md) |
+| 068482 | [Create A Visual Trend Analyzer — Farmers Market](Project_068482/README.md) |
+| 068483 | [Create A Visual Trend Analyzer — Accessible Travel Guide](Project_068483/README.md) |
+| 068484 | [Create A Visual Trend Analyzer — Wildlife Observation](Project_068484/README.md) |
+| 068485 | [Create A Visual Trend Analyzer — Campus Room Booking](Project_068485/README.md) |
+| 068486 | [Create A Visual Trend Analyzer — Photography Collection](Project_068486/README.md) |
+| 068487 | [Create A Visual Trend Analyzer — Study Planner](Project_068487/README.md) |
+| 068488 | [Create A Visual Trend Analyzer — Plant Nursery](Project_068488/README.md) |
+| 068489 | [Create A Visual Trend Analyzer — Makerspace Equipment](Project_068489/README.md) |
+| 068490 | [Create A Visual Trend Analyzer — Heritage Trail](Project_068490/README.md) |
+| 068491 | [Create A Visual Trend Analyzer — Community Workshop](Project_068491/README.md) |
+| 068492 | [Create A Visual Trend Analyzer — Movie Review Collection](Project_068492/README.md) |
+| 068493 | [Create A Visual Trend Analyzer — Digital Recipe Book](Project_068493/README.md) |
+| 068494 | [Create A Visual Trend Analyzer — School Newsletter](Project_068494/README.md) |
+| 068495 | [Create A Visual Trend Analyzer — Science Experiment Log](Project_068495/README.md) |
+| 068496 | [Create A Visual Trend Analyzer — Fictional Retail Store](Project_068496/README.md) |
+| 068497 | [Create A Visual Trend Analyzer — Board Game Collection](Project_068497/README.md) |
+| 068498 | [Create A Visual Trend Analyzer — Conference Schedule](Project_068498/README.md) |
+| 068499 | [Create A Visual Trend Analyzer — Public Datasets Catalog](Project_068499/README.md) |
+| 068500 | [Create A Visual Trend Analyzer — Personal Knowledge Base](Project_068500/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
