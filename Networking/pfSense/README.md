@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011398 | [pfSense: Dashboard — Recovery for Portfolio Demo](Project_011398/README.md) |
 | 011399 | [pfSense: Dashboard — Reporting for Portfolio Demo](Project_011399/README.md) |
 | 011400 | [pfSense: Dashboard — Usability Improvement for Portfolio Demo](Project_011400/README.md) |
+| 011401 | [pfSense: Alerting — Baseline Setup for School Lab](Project_011401/README.md) |
+| 011402 | [pfSense: Alerting — Automation for School Lab](Project_011402/README.md) |
+| 011403 | [pfSense: Alerting — Recovery for School Lab](Project_011403/README.md) |
+| 011404 | [pfSense: Alerting — Reporting for School Lab](Project_011404/README.md) |
+| 011405 | [pfSense: Alerting — Usability Improvement for School Lab](Project_011405/README.md) |
+| 011406 | [pfSense: Alerting — Baseline Setup for Small Business](Project_011406/README.md) |
+| 011407 | [pfSense: Alerting — Automation for Small Business](Project_011407/README.md) |
+| 011408 | [pfSense: Alerting — Recovery for Small Business](Project_011408/README.md) |
+| 011409 | [pfSense: Alerting — Reporting for Small Business](Project_011409/README.md) |
+| 011410 | [pfSense: Alerting — Usability Improvement for Small Business](Project_011410/README.md) |
+| 011411 | [pfSense: Alerting — Baseline Setup for Home Development](Project_011411/README.md) |
+| 011412 | [pfSense: Alerting — Automation for Home Development](Project_011412/README.md) |
+| 011413 | [pfSense: Alerting — Recovery for Home Development](Project_011413/README.md) |
+| 011414 | [pfSense: Alerting — Reporting for Home Development](Project_011414/README.md) |
+| 011415 | [pfSense: Alerting — Usability Improvement for Home Development](Project_011415/README.md) |
+| 011416 | [pfSense: Alerting — Baseline Setup for Public Dataset](Project_011416/README.md) |
+| 011417 | [pfSense: Alerting — Automation for Public Dataset](Project_011417/README.md) |
+| 011418 | [pfSense: Alerting — Recovery for Public Dataset](Project_011418/README.md) |
+| 011419 | [pfSense: Alerting — Reporting for Public Dataset](Project_011419/README.md) |
+| 011420 | [pfSense: Alerting — Usability Improvement for Public Dataset](Project_011420/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
