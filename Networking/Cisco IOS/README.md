@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007218 | [Cisco IOS: Backup Verification — Recovery for Public Dataset](Project_007218/README.md) |
 | 007219 | [Cisco IOS: Backup Verification — Reporting for Public Dataset](Project_007219/README.md) |
 | 007220 | [Cisco IOS: Backup Verification — Usability Improvement for Public Dataset](Project_007220/README.md) |
+| 007221 | [Cisco IOS: Backup Verification — Baseline Setup for Branch Office Simulator](Project_007221/README.md) |
+| 007222 | [Cisco IOS: Backup Verification — Automation for Branch Office Simulator](Project_007222/README.md) |
+| 007223 | [Cisco IOS: Backup Verification — Recovery for Branch Office Simulator](Project_007223/README.md) |
+| 007224 | [Cisco IOS: Backup Verification — Reporting for Branch Office Simulator](Project_007224/README.md) |
+| 007225 | [Cisco IOS: Backup Verification — Usability Improvement for Branch Office Simulator](Project_007225/README.md) |
+| 007226 | [Cisco IOS: Backup Verification — Baseline Setup for Offline Classroom](Project_007226/README.md) |
+| 007227 | [Cisco IOS: Backup Verification — Automation for Offline Classroom](Project_007227/README.md) |
+| 007228 | [Cisco IOS: Backup Verification — Recovery for Offline Classroom](Project_007228/README.md) |
+| 007229 | [Cisco IOS: Backup Verification — Reporting for Offline Classroom](Project_007229/README.md) |
+| 007230 | [Cisco IOS: Backup Verification — Usability Improvement for Offline Classroom](Project_007230/README.md) |
+| 007231 | [Cisco IOS: Backup Verification — Baseline Setup for Single-Host Lab](Project_007231/README.md) |
+| 007232 | [Cisco IOS: Backup Verification — Automation for Single-Host Lab](Project_007232/README.md) |
+| 007233 | [Cisco IOS: Backup Verification — Recovery for Single-Host Lab](Project_007233/README.md) |
+| 007234 | [Cisco IOS: Backup Verification — Reporting for Single-Host Lab](Project_007234/README.md) |
+| 007235 | [Cisco IOS: Backup Verification — Usability Improvement for Single-Host Lab](Project_007235/README.md) |
+| 007236 | [Cisco IOS: Backup Verification — Baseline Setup for Two-Node Lab](Project_007236/README.md) |
+| 007237 | [Cisco IOS: Backup Verification — Automation for Two-Node Lab](Project_007237/README.md) |
+| 007238 | [Cisco IOS: Backup Verification — Recovery for Two-Node Lab](Project_007238/README.md) |
+| 007239 | [Cisco IOS: Backup Verification — Reporting for Two-Node Lab](Project_007239/README.md) |
+| 007240 | [Cisco IOS: Backup Verification — Usability Improvement for Two-Node Lab](Project_007240/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
