@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000178 | [Windows 11: Log Analysis — Recovery for Offline Classroom](Project_000178/README.md) |
 | 000179 | [Windows 11: Log Analysis — Reporting for Offline Classroom](Project_000179/README.md) |
 | 000180 | [Windows 11: Log Analysis — Usability Improvement for Offline Classroom](Project_000180/README.md) |
+| 000181 | [Windows 11: Log Analysis — Baseline Setup for Single-Host Lab](Project_000181/README.md) |
+| 000182 | [Windows 11: Log Analysis — Automation for Single-Host Lab](Project_000182/README.md) |
+| 000183 | [Windows 11: Log Analysis — Recovery for Single-Host Lab](Project_000183/README.md) |
+| 000184 | [Windows 11: Log Analysis — Reporting for Single-Host Lab](Project_000184/README.md) |
+| 000185 | [Windows 11: Log Analysis — Usability Improvement for Single-Host Lab](Project_000185/README.md) |
+| 000186 | [Windows 11: Log Analysis — Baseline Setup for Two-Node Lab](Project_000186/README.md) |
+| 000187 | [Windows 11: Log Analysis — Automation for Two-Node Lab](Project_000187/README.md) |
+| 000188 | [Windows 11: Log Analysis — Recovery for Two-Node Lab](Project_000188/README.md) |
+| 000189 | [Windows 11: Log Analysis — Reporting for Two-Node Lab](Project_000189/README.md) |
+| 000190 | [Windows 11: Log Analysis — Usability Improvement for Two-Node Lab](Project_000190/README.md) |
+| 000191 | [Windows 11: Log Analysis — Baseline Setup for Help Desk](Project_000191/README.md) |
+| 000192 | [Windows 11: Log Analysis — Automation for Help Desk](Project_000192/README.md) |
+| 000193 | [Windows 11: Log Analysis — Recovery for Help Desk](Project_000193/README.md) |
+| 000194 | [Windows 11: Log Analysis — Reporting for Help Desk](Project_000194/README.md) |
+| 000195 | [Windows 11: Log Analysis — Usability Improvement for Help Desk](Project_000195/README.md) |
+| 000196 | [Windows 11: Log Analysis — Baseline Setup for Portfolio Demo](Project_000196/README.md) |
+| 000197 | [Windows 11: Log Analysis — Automation for Portfolio Demo](Project_000197/README.md) |
+| 000198 | [Windows 11: Log Analysis — Recovery for Portfolio Demo](Project_000198/README.md) |
+| 000199 | [Windows 11: Log Analysis — Reporting for Portfolio Demo](Project_000199/README.md) |
+| 000200 | [Windows 11: Log Analysis — Usability Improvement for Portfolio Demo](Project_000200/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
