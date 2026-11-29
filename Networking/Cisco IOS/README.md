@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007318 | [Cisco IOS: Data Export — Recovery for Public Dataset](Project_007318/README.md) |
 | 007319 | [Cisco IOS: Data Export — Reporting for Public Dataset](Project_007319/README.md) |
 | 007320 | [Cisco IOS: Data Export — Usability Improvement for Public Dataset](Project_007320/README.md) |
+| 007321 | [Cisco IOS: Data Export — Baseline Setup for Branch Office Simulator](Project_007321/README.md) |
+| 007322 | [Cisco IOS: Data Export — Automation for Branch Office Simulator](Project_007322/README.md) |
+| 007323 | [Cisco IOS: Data Export — Recovery for Branch Office Simulator](Project_007323/README.md) |
+| 007324 | [Cisco IOS: Data Export — Reporting for Branch Office Simulator](Project_007324/README.md) |
+| 007325 | [Cisco IOS: Data Export — Usability Improvement for Branch Office Simulator](Project_007325/README.md) |
+| 007326 | [Cisco IOS: Data Export — Baseline Setup for Offline Classroom](Project_007326/README.md) |
+| 007327 | [Cisco IOS: Data Export — Automation for Offline Classroom](Project_007327/README.md) |
+| 007328 | [Cisco IOS: Data Export — Recovery for Offline Classroom](Project_007328/README.md) |
+| 007329 | [Cisco IOS: Data Export — Reporting for Offline Classroom](Project_007329/README.md) |
+| 007330 | [Cisco IOS: Data Export — Usability Improvement for Offline Classroom](Project_007330/README.md) |
+| 007331 | [Cisco IOS: Data Export — Baseline Setup for Single-Host Lab](Project_007331/README.md) |
+| 007332 | [Cisco IOS: Data Export — Automation for Single-Host Lab](Project_007332/README.md) |
+| 007333 | [Cisco IOS: Data Export — Recovery for Single-Host Lab](Project_007333/README.md) |
+| 007334 | [Cisco IOS: Data Export — Reporting for Single-Host Lab](Project_007334/README.md) |
+| 007335 | [Cisco IOS: Data Export — Usability Improvement for Single-Host Lab](Project_007335/README.md) |
+| 007336 | [Cisco IOS: Data Export — Baseline Setup for Two-Node Lab](Project_007336/README.md) |
+| 007337 | [Cisco IOS: Data Export — Automation for Two-Node Lab](Project_007337/README.md) |
+| 007338 | [Cisco IOS: Data Export — Recovery for Two-Node Lab](Project_007338/README.md) |
+| 007339 | [Cisco IOS: Data Export — Reporting for Two-Node Lab](Project_007339/README.md) |
+| 007340 | [Cisco IOS: Data Export — Usability Improvement for Two-Node Lab](Project_007340/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
