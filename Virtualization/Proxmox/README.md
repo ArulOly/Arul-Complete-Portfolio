@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010738 | [Proxmox: Error Handling — Recovery for Two-Node Lab](Project_010738/README.md) |
 | 010739 | [Proxmox: Error Handling — Reporting for Two-Node Lab](Project_010739/README.md) |
 | 010740 | [Proxmox: Error Handling — Usability Improvement for Two-Node Lab](Project_010740/README.md) |
+| 010741 | [Proxmox: Error Handling — Baseline Setup for Help Desk](Project_010741/README.md) |
+| 010742 | [Proxmox: Error Handling — Automation for Help Desk](Project_010742/README.md) |
+| 010743 | [Proxmox: Error Handling — Recovery for Help Desk](Project_010743/README.md) |
+| 010744 | [Proxmox: Error Handling — Reporting for Help Desk](Project_010744/README.md) |
+| 010745 | [Proxmox: Error Handling — Usability Improvement for Help Desk](Project_010745/README.md) |
+| 010746 | [Proxmox: Error Handling — Baseline Setup for Portfolio Demo](Project_010746/README.md) |
+| 010747 | [Proxmox: Error Handling — Automation for Portfolio Demo](Project_010747/README.md) |
+| 010748 | [Proxmox: Error Handling — Recovery for Portfolio Demo](Project_010748/README.md) |
+| 010749 | [Proxmox: Error Handling — Reporting for Portfolio Demo](Project_010749/README.md) |
+| 010750 | [Proxmox: Error Handling — Usability Improvement for Portfolio Demo](Project_010750/README.md) |
+| 010751 | [Proxmox: Data Validation — Baseline Setup for School Lab](Project_010751/README.md) |
+| 010752 | [Proxmox: Data Validation — Automation for School Lab](Project_010752/README.md) |
+| 010753 | [Proxmox: Data Validation — Recovery for School Lab](Project_010753/README.md) |
+| 010754 | [Proxmox: Data Validation — Reporting for School Lab](Project_010754/README.md) |
+| 010755 | [Proxmox: Data Validation — Usability Improvement for School Lab](Project_010755/README.md) |
+| 010756 | [Proxmox: Data Validation — Baseline Setup for Small Business](Project_010756/README.md) |
+| 010757 | [Proxmox: Data Validation — Automation for Small Business](Project_010757/README.md) |
+| 010758 | [Proxmox: Data Validation — Recovery for Small Business](Project_010758/README.md) |
+| 010759 | [Proxmox: Data Validation — Reporting for Small Business](Project_010759/README.md) |
+| 010760 | [Proxmox: Data Validation — Usability Improvement for Small Business](Project_010760/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
