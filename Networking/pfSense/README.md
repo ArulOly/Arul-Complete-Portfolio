@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011878 | [pfSense: Automation — Recovery for Offline Classroom](Project_011878/README.md) |
 | 011879 | [pfSense: Automation — Reporting for Offline Classroom](Project_011879/README.md) |
 | 011880 | [pfSense: Automation — Usability Improvement for Offline Classroom](Project_011880/README.md) |
+| 011881 | [pfSense: Automation — Baseline Setup for Single-Host Lab](Project_011881/README.md) |
+| 011882 | [pfSense: Automation — Automation for Single-Host Lab](Project_011882/README.md) |
+| 011883 | [pfSense: Automation — Recovery for Single-Host Lab](Project_011883/README.md) |
+| 011884 | [pfSense: Automation — Reporting for Single-Host Lab](Project_011884/README.md) |
+| 011885 | [pfSense: Automation — Usability Improvement for Single-Host Lab](Project_011885/README.md) |
+| 011886 | [pfSense: Automation — Baseline Setup for Two-Node Lab](Project_011886/README.md) |
+| 011887 | [pfSense: Automation — Automation for Two-Node Lab](Project_011887/README.md) |
+| 011888 | [pfSense: Automation — Recovery for Two-Node Lab](Project_011888/README.md) |
+| 011889 | [pfSense: Automation — Reporting for Two-Node Lab](Project_011889/README.md) |
+| 011890 | [pfSense: Automation — Usability Improvement for Two-Node Lab](Project_011890/README.md) |
+| 011891 | [pfSense: Automation — Baseline Setup for Help Desk](Project_011891/README.md) |
+| 011892 | [pfSense: Automation — Automation for Help Desk](Project_011892/README.md) |
+| 011893 | [pfSense: Automation — Recovery for Help Desk](Project_011893/README.md) |
+| 011894 | [pfSense: Automation — Reporting for Help Desk](Project_011894/README.md) |
+| 011895 | [pfSense: Automation — Usability Improvement for Help Desk](Project_011895/README.md) |
+| 011896 | [pfSense: Automation — Baseline Setup for Portfolio Demo](Project_011896/README.md) |
+| 011897 | [pfSense: Automation — Automation for Portfolio Demo](Project_011897/README.md) |
+| 011898 | [pfSense: Automation — Recovery for Portfolio Demo](Project_011898/README.md) |
+| 011899 | [pfSense: Automation — Reporting for Portfolio Demo](Project_011899/README.md) |
+| 011900 | [pfSense: Automation — Usability Improvement for Portfolio Demo](Project_011900/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
