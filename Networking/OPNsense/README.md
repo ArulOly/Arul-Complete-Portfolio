@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012658 | [OPNsense: Configuration Comparison — Recovery for Small Business](Project_012658/README.md) |
 | 012659 | [OPNsense: Configuration Comparison — Reporting for Small Business](Project_012659/README.md) |
 | 012660 | [OPNsense: Configuration Comparison — Usability Improvement for Small Business](Project_012660/README.md) |
+| 012661 | [OPNsense: Configuration Comparison — Baseline Setup for Home Development](Project_012661/README.md) |
+| 012662 | [OPNsense: Configuration Comparison — Automation for Home Development](Project_012662/README.md) |
+| 012663 | [OPNsense: Configuration Comparison — Recovery for Home Development](Project_012663/README.md) |
+| 012664 | [OPNsense: Configuration Comparison — Reporting for Home Development](Project_012664/README.md) |
+| 012665 | [OPNsense: Configuration Comparison — Usability Improvement for Home Development](Project_012665/README.md) |
+| 012666 | [OPNsense: Configuration Comparison — Baseline Setup for Public Dataset](Project_012666/README.md) |
+| 012667 | [OPNsense: Configuration Comparison — Automation for Public Dataset](Project_012667/README.md) |
+| 012668 | [OPNsense: Configuration Comparison — Recovery for Public Dataset](Project_012668/README.md) |
+| 012669 | [OPNsense: Configuration Comparison — Reporting for Public Dataset](Project_012669/README.md) |
+| 012670 | [OPNsense: Configuration Comparison — Usability Improvement for Public Dataset](Project_012670/README.md) |
+| 012671 | [OPNsense: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_012671/README.md) |
+| 012672 | [OPNsense: Configuration Comparison — Automation for Branch Office Simulator](Project_012672/README.md) |
+| 012673 | [OPNsense: Configuration Comparison — Recovery for Branch Office Simulator](Project_012673/README.md) |
+| 012674 | [OPNsense: Configuration Comparison — Reporting for Branch Office Simulator](Project_012674/README.md) |
+| 012675 | [OPNsense: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_012675/README.md) |
+| 012676 | [OPNsense: Configuration Comparison — Baseline Setup for Offline Classroom](Project_012676/README.md) |
+| 012677 | [OPNsense: Configuration Comparison — Automation for Offline Classroom](Project_012677/README.md) |
+| 012678 | [OPNsense: Configuration Comparison — Recovery for Offline Classroom](Project_012678/README.md) |
+| 012679 | [OPNsense: Configuration Comparison — Reporting for Offline Classroom](Project_012679/README.md) |
+| 012680 | [OPNsense: Configuration Comparison — Usability Improvement for Offline Classroom](Project_012680/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
