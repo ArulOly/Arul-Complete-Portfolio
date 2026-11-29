@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010078 | [Proxmox: Monitoring — Recovery for Offline Classroom](Project_010078/README.md) |
 | 010079 | [Proxmox: Monitoring — Reporting for Offline Classroom](Project_010079/README.md) |
 | 010080 | [Proxmox: Monitoring — Usability Improvement for Offline Classroom](Project_010080/README.md) |
+| 010081 | [Proxmox: Monitoring — Baseline Setup for Single-Host Lab](Project_010081/README.md) |
+| 010082 | [Proxmox: Monitoring — Automation for Single-Host Lab](Project_010082/README.md) |
+| 010083 | [Proxmox: Monitoring — Recovery for Single-Host Lab](Project_010083/README.md) |
+| 010084 | [Proxmox: Monitoring — Reporting for Single-Host Lab](Project_010084/README.md) |
+| 010085 | [Proxmox: Monitoring — Usability Improvement for Single-Host Lab](Project_010085/README.md) |
+| 010086 | [Proxmox: Monitoring — Baseline Setup for Two-Node Lab](Project_010086/README.md) |
+| 010087 | [Proxmox: Monitoring — Automation for Two-Node Lab](Project_010087/README.md) |
+| 010088 | [Proxmox: Monitoring — Recovery for Two-Node Lab](Project_010088/README.md) |
+| 010089 | [Proxmox: Monitoring — Reporting for Two-Node Lab](Project_010089/README.md) |
+| 010090 | [Proxmox: Monitoring — Usability Improvement for Two-Node Lab](Project_010090/README.md) |
+| 010091 | [Proxmox: Monitoring — Baseline Setup for Help Desk](Project_010091/README.md) |
+| 010092 | [Proxmox: Monitoring — Automation for Help Desk](Project_010092/README.md) |
+| 010093 | [Proxmox: Monitoring — Recovery for Help Desk](Project_010093/README.md) |
+| 010094 | [Proxmox: Monitoring — Reporting for Help Desk](Project_010094/README.md) |
+| 010095 | [Proxmox: Monitoring — Usability Improvement for Help Desk](Project_010095/README.md) |
+| 010096 | [Proxmox: Monitoring — Baseline Setup for Portfolio Demo](Project_010096/README.md) |
+| 010097 | [Proxmox: Monitoring — Automation for Portfolio Demo](Project_010097/README.md) |
+| 010098 | [Proxmox: Monitoring — Recovery for Portfolio Demo](Project_010098/README.md) |
+| 010099 | [Proxmox: Monitoring — Reporting for Portfolio Demo](Project_010099/README.md) |
+| 010100 | [Proxmox: Monitoring — Usability Improvement for Portfolio Demo](Project_010100/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
