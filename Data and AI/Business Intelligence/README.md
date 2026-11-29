@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,000 of 2,000
+**Documented** 1,100 of 2,000
 
 ## Projects
 
@@ -1008,5 +1008,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 060998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_060998/README.md) |
 | 060999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_060999/README.md) |
 | 061000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_061000/README.md) |
+| 061001 | [Create A Tagging And Filtering Interface — School Library](Project_061001/README.md) |
+| 061002 | [Create A Tagging And Filtering Interface — Community Garden](Project_061002/README.md) |
+| 061003 | [Create A Tagging And Filtering Interface — Public Transport Timetable](Project_061003/README.md) |
+| 061004 | [Create A Tagging And Filtering Interface — Museum Exhibit](Project_061004/README.md) |
+| 061005 | [Create A Tagging And Filtering Interface — Local Weather Archive](Project_061005/README.md) |
+| 061006 | [Create A Tagging And Filtering Interface — Student Club](Project_061006/README.md) |
+| 061007 | [Create A Tagging And Filtering Interface — Sports Tournament](Project_061007/README.md) |
+| 061008 | [Create A Tagging And Filtering Interface — Recycling Program](Project_061008/README.md) |
+| 061009 | [Create A Tagging And Filtering Interface — City Tree Inventory](Project_061009/README.md) |
+| 061010 | [Create A Tagging And Filtering Interface — Classroom Attendance](Project_061010/README.md) |
+| 061011 | [Create A Tagging And Filtering Interface — Volunteer Roster](Project_061011/README.md) |
+| 061012 | [Create A Tagging And Filtering Interface — Small Bookstore](Project_061012/README.md) |
+| 061013 | [Create A Tagging And Filtering Interface — Campus Cafeteria](Project_061013/README.md) |
+| 061014 | [Create A Tagging And Filtering Interface — Science Fair](Project_061014/README.md) |
+| 061015 | [Create A Tagging And Filtering Interface — Animal Shelter](Project_061015/README.md) |
+| 061016 | [Create A Tagging And Filtering Interface — Local History Archive](Project_061016/README.md) |
+| 061017 | [Create A Tagging And Filtering Interface — Neighborhood Events](Project_061017/README.md) |
+| 061018 | [Create A Tagging And Filtering Interface — Bike Share Station](Project_061018/README.md) |
+| 061019 | [Create A Tagging And Filtering Interface — School Timetable](Project_061019/README.md) |
+| 061020 | [Create A Tagging And Filtering Interface — Art Gallery](Project_061020/README.md) |
+| 061021 | [Create A Tagging And Filtering Interface — Community Health Education](Project_061021/README.md) |
+| 061022 | [Create A Tagging And Filtering Interface — Food Donation Inventory](Project_061022/README.md) |
+| 061023 | [Create A Tagging And Filtering Interface — Language Learning Group](Project_061023/README.md) |
+| 061024 | [Create A Tagging And Filtering Interface — Public Park Maintenance](Project_061024/README.md) |
+| 061025 | [Create A Tagging And Filtering Interface — Energy Usage Sample](Project_061025/README.md) |
+| 061026 | [Create A Tagging And Filtering Interface — Water Consumption Sample](Project_061026/README.md) |
+| 061027 | [Create A Tagging And Filtering Interface — School Equipment Checkout](Project_061027/README.md) |
+| 061028 | [Create A Tagging And Filtering Interface — Charity Fundraiser](Project_061028/README.md) |
+| 061029 | [Create A Tagging And Filtering Interface — Music Practice Log](Project_061029/README.md) |
+| 061030 | [Create A Tagging And Filtering Interface — Reading Challenge](Project_061030/README.md) |
+| 061031 | [Create A Tagging And Filtering Interface — Online Course Catalog](Project_061031/README.md) |
+| 061032 | [Create A Tagging And Filtering Interface — Farmers Market](Project_061032/README.md) |
+| 061033 | [Create A Tagging And Filtering Interface — Accessible Travel Guide](Project_061033/README.md) |
+| 061034 | [Create A Tagging And Filtering Interface — Wildlife Observation](Project_061034/README.md) |
+| 061035 | [Create A Tagging And Filtering Interface — Campus Room Booking](Project_061035/README.md) |
+| 061036 | [Create A Tagging And Filtering Interface — Photography Collection](Project_061036/README.md) |
+| 061037 | [Create A Tagging And Filtering Interface — Study Planner](Project_061037/README.md) |
+| 061038 | [Create A Tagging And Filtering Interface — Plant Nursery](Project_061038/README.md) |
+| 061039 | [Create A Tagging And Filtering Interface — Makerspace Equipment](Project_061039/README.md) |
+| 061040 | [Create A Tagging And Filtering Interface — Heritage Trail](Project_061040/README.md) |
+| 061041 | [Create A Tagging And Filtering Interface — Community Workshop](Project_061041/README.md) |
+| 061042 | [Create A Tagging And Filtering Interface — Movie Review Collection](Project_061042/README.md) |
+| 061043 | [Create A Tagging And Filtering Interface — Digital Recipe Book](Project_061043/README.md) |
+| 061044 | [Create A Tagging And Filtering Interface — School Newsletter](Project_061044/README.md) |
+| 061045 | [Create A Tagging And Filtering Interface — Science Experiment Log](Project_061045/README.md) |
+| 061046 | [Create A Tagging And Filtering Interface — Fictional Retail Store](Project_061046/README.md) |
+| 061047 | [Create A Tagging And Filtering Interface — Board Game Collection](Project_061047/README.md) |
+| 061048 | [Create A Tagging And Filtering Interface — Conference Schedule](Project_061048/README.md) |
+| 061049 | [Create A Tagging And Filtering Interface — Public Datasets Catalog](Project_061049/README.md) |
+| 061050 | [Create A Tagging And Filtering Interface — Personal Knowledge Base](Project_061050/README.md) |
+| 061051 | [Design An Audit Log Viewer — School Library](Project_061051/README.md) |
+| 061052 | [Design An Audit Log Viewer — Community Garden](Project_061052/README.md) |
+| 061053 | [Design An Audit Log Viewer — Public Transport Timetable](Project_061053/README.md) |
+| 061054 | [Design An Audit Log Viewer — Museum Exhibit](Project_061054/README.md) |
+| 061055 | [Design An Audit Log Viewer — Local Weather Archive](Project_061055/README.md) |
+| 061056 | [Design An Audit Log Viewer — Student Club](Project_061056/README.md) |
+| 061057 | [Design An Audit Log Viewer — Sports Tournament](Project_061057/README.md) |
+| 061058 | [Design An Audit Log Viewer — Recycling Program](Project_061058/README.md) |
+| 061059 | [Design An Audit Log Viewer — City Tree Inventory](Project_061059/README.md) |
+| 061060 | [Design An Audit Log Viewer — Classroom Attendance](Project_061060/README.md) |
+| 061061 | [Design An Audit Log Viewer — Volunteer Roster](Project_061061/README.md) |
+| 061062 | [Design An Audit Log Viewer — Small Bookstore](Project_061062/README.md) |
+| 061063 | [Design An Audit Log Viewer — Campus Cafeteria](Project_061063/README.md) |
+| 061064 | [Design An Audit Log Viewer — Science Fair](Project_061064/README.md) |
+| 061065 | [Design An Audit Log Viewer — Animal Shelter](Project_061065/README.md) |
+| 061066 | [Design An Audit Log Viewer — Local History Archive](Project_061066/README.md) |
+| 061067 | [Design An Audit Log Viewer — Neighborhood Events](Project_061067/README.md) |
+| 061068 | [Design An Audit Log Viewer — Bike Share Station](Project_061068/README.md) |
+| 061069 | [Design An Audit Log Viewer — School Timetable](Project_061069/README.md) |
+| 061070 | [Design An Audit Log Viewer — Art Gallery](Project_061070/README.md) |
+| 061071 | [Design An Audit Log Viewer — Community Health Education](Project_061071/README.md) |
+| 061072 | [Design An Audit Log Viewer — Food Donation Inventory](Project_061072/README.md) |
+| 061073 | [Design An Audit Log Viewer — Language Learning Group](Project_061073/README.md) |
+| 061074 | [Design An Audit Log Viewer — Public Park Maintenance](Project_061074/README.md) |
+| 061075 | [Design An Audit Log Viewer — Energy Usage Sample](Project_061075/README.md) |
+| 061076 | [Design An Audit Log Viewer — Water Consumption Sample](Project_061076/README.md) |
+| 061077 | [Design An Audit Log Viewer — School Equipment Checkout](Project_061077/README.md) |
+| 061078 | [Design An Audit Log Viewer — Charity Fundraiser](Project_061078/README.md) |
+| 061079 | [Design An Audit Log Viewer — Music Practice Log](Project_061079/README.md) |
+| 061080 | [Design An Audit Log Viewer — Reading Challenge](Project_061080/README.md) |
+| 061081 | [Design An Audit Log Viewer — Online Course Catalog](Project_061081/README.md) |
+| 061082 | [Design An Audit Log Viewer — Farmers Market](Project_061082/README.md) |
+| 061083 | [Design An Audit Log Viewer — Accessible Travel Guide](Project_061083/README.md) |
+| 061084 | [Design An Audit Log Viewer — Wildlife Observation](Project_061084/README.md) |
+| 061085 | [Design An Audit Log Viewer — Campus Room Booking](Project_061085/README.md) |
+| 061086 | [Design An Audit Log Viewer — Photography Collection](Project_061086/README.md) |
+| 061087 | [Design An Audit Log Viewer — Study Planner](Project_061087/README.md) |
+| 061088 | [Design An Audit Log Viewer — Plant Nursery](Project_061088/README.md) |
+| 061089 | [Design An Audit Log Viewer — Makerspace Equipment](Project_061089/README.md) |
+| 061090 | [Design An Audit Log Viewer — Heritage Trail](Project_061090/README.md) |
+| 061091 | [Design An Audit Log Viewer — Community Workshop](Project_061091/README.md) |
+| 061092 | [Design An Audit Log Viewer — Movie Review Collection](Project_061092/README.md) |
+| 061093 | [Design An Audit Log Viewer — Digital Recipe Book](Project_061093/README.md) |
+| 061094 | [Design An Audit Log Viewer — School Newsletter](Project_061094/README.md) |
+| 061095 | [Design An Audit Log Viewer — Science Experiment Log](Project_061095/README.md) |
+| 061096 | [Design An Audit Log Viewer — Fictional Retail Store](Project_061096/README.md) |
+| 061097 | [Design An Audit Log Viewer — Board Game Collection](Project_061097/README.md) |
+| 061098 | [Design An Audit Log Viewer — Conference Schedule](Project_061098/README.md) |
+| 061099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_061099/README.md) |
+| 061100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_061100/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
