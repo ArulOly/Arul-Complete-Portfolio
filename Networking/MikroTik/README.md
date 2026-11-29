@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013278 | [MikroTik: Data Import — Recovery for Offline Classroom](Project_013278/README.md) |
 | 013279 | [MikroTik: Data Import — Reporting for Offline Classroom](Project_013279/README.md) |
 | 013280 | [MikroTik: Data Import — Usability Improvement for Offline Classroom](Project_013280/README.md) |
+| 013281 | [MikroTik: Data Import — Baseline Setup for Single-Host Lab](Project_013281/README.md) |
+| 013282 | [MikroTik: Data Import — Automation for Single-Host Lab](Project_013282/README.md) |
+| 013283 | [MikroTik: Data Import — Recovery for Single-Host Lab](Project_013283/README.md) |
+| 013284 | [MikroTik: Data Import — Reporting for Single-Host Lab](Project_013284/README.md) |
+| 013285 | [MikroTik: Data Import — Usability Improvement for Single-Host Lab](Project_013285/README.md) |
+| 013286 | [MikroTik: Data Import — Baseline Setup for Two-Node Lab](Project_013286/README.md) |
+| 013287 | [MikroTik: Data Import — Automation for Two-Node Lab](Project_013287/README.md) |
+| 013288 | [MikroTik: Data Import — Recovery for Two-Node Lab](Project_013288/README.md) |
+| 013289 | [MikroTik: Data Import — Reporting for Two-Node Lab](Project_013289/README.md) |
+| 013290 | [MikroTik: Data Import — Usability Improvement for Two-Node Lab](Project_013290/README.md) |
+| 013291 | [MikroTik: Data Import — Baseline Setup for Help Desk](Project_013291/README.md) |
+| 013292 | [MikroTik: Data Import — Automation for Help Desk](Project_013292/README.md) |
+| 013293 | [MikroTik: Data Import — Recovery for Help Desk](Project_013293/README.md) |
+| 013294 | [MikroTik: Data Import — Reporting for Help Desk](Project_013294/README.md) |
+| 013295 | [MikroTik: Data Import — Usability Improvement for Help Desk](Project_013295/README.md) |
+| 013296 | [MikroTik: Data Import — Baseline Setup for Portfolio Demo](Project_013296/README.md) |
+| 013297 | [MikroTik: Data Import — Automation for Portfolio Demo](Project_013297/README.md) |
+| 013298 | [MikroTik: Data Import — Recovery for Portfolio Demo](Project_013298/README.md) |
+| 013299 | [MikroTik: Data Import — Reporting for Portfolio Demo](Project_013299/README.md) |
+| 013300 | [MikroTik: Data Import — Usability Improvement for Portfolio Demo](Project_013300/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
