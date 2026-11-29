@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010238 | [Proxmox: Backup Verification — Recovery for Two-Node Lab](Project_010238/README.md) |
 | 010239 | [Proxmox: Backup Verification — Reporting for Two-Node Lab](Project_010239/README.md) |
 | 010240 | [Proxmox: Backup Verification — Usability Improvement for Two-Node Lab](Project_010240/README.md) |
+| 010241 | [Proxmox: Backup Verification — Baseline Setup for Help Desk](Project_010241/README.md) |
+| 010242 | [Proxmox: Backup Verification — Automation for Help Desk](Project_010242/README.md) |
+| 010243 | [Proxmox: Backup Verification — Recovery for Help Desk](Project_010243/README.md) |
+| 010244 | [Proxmox: Backup Verification — Reporting for Help Desk](Project_010244/README.md) |
+| 010245 | [Proxmox: Backup Verification — Usability Improvement for Help Desk](Project_010245/README.md) |
+| 010246 | [Proxmox: Backup Verification — Baseline Setup for Portfolio Demo](Project_010246/README.md) |
+| 010247 | [Proxmox: Backup Verification — Automation for Portfolio Demo](Project_010247/README.md) |
+| 010248 | [Proxmox: Backup Verification — Recovery for Portfolio Demo](Project_010248/README.md) |
+| 010249 | [Proxmox: Backup Verification — Reporting for Portfolio Demo](Project_010249/README.md) |
+| 010250 | [Proxmox: Backup Verification — Usability Improvement for Portfolio Demo](Project_010250/README.md) |
+| 010251 | [Proxmox: Data Import — Baseline Setup for School Lab](Project_010251/README.md) |
+| 010252 | [Proxmox: Data Import — Automation for School Lab](Project_010252/README.md) |
+| 010253 | [Proxmox: Data Import — Recovery for School Lab](Project_010253/README.md) |
+| 010254 | [Proxmox: Data Import — Reporting for School Lab](Project_010254/README.md) |
+| 010255 | [Proxmox: Data Import — Usability Improvement for School Lab](Project_010255/README.md) |
+| 010256 | [Proxmox: Data Import — Baseline Setup for Small Business](Project_010256/README.md) |
+| 010257 | [Proxmox: Data Import — Automation for Small Business](Project_010257/README.md) |
+| 010258 | [Proxmox: Data Import — Recovery for Small Business](Project_010258/README.md) |
+| 010259 | [Proxmox: Data Import — Reporting for Small Business](Project_010259/README.md) |
+| 010260 | [Proxmox: Data Import — Usability Improvement for Small Business](Project_010260/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
