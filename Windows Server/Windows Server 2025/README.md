@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001098 | [Windows Server 2025: Monitoring — Recovery for Portfolio Demo](Project_001098/README.md) |
 | 001099 | [Windows Server 2025: Monitoring — Reporting for Portfolio Demo](Project_001099/README.md) |
 | 001100 | [Windows Server 2025: Monitoring — Usability Improvement for Portfolio Demo](Project_001100/README.md) |
+| 001101 | [Windows Server 2025: Audit — Baseline Setup for School Lab](Project_001101/README.md) |
+| 001102 | [Windows Server 2025: Audit — Automation for School Lab](Project_001102/README.md) |
+| 001103 | [Windows Server 2025: Audit — Recovery for School Lab](Project_001103/README.md) |
+| 001104 | [Windows Server 2025: Audit — Reporting for School Lab](Project_001104/README.md) |
+| 001105 | [Windows Server 2025: Audit — Usability Improvement for School Lab](Project_001105/README.md) |
+| 001106 | [Windows Server 2025: Audit — Baseline Setup for Small Business](Project_001106/README.md) |
+| 001107 | [Windows Server 2025: Audit — Automation for Small Business](Project_001107/README.md) |
+| 001108 | [Windows Server 2025: Audit — Recovery for Small Business](Project_001108/README.md) |
+| 001109 | [Windows Server 2025: Audit — Reporting for Small Business](Project_001109/README.md) |
+| 001110 | [Windows Server 2025: Audit — Usability Improvement for Small Business](Project_001110/README.md) |
+| 001111 | [Windows Server 2025: Audit — Baseline Setup for Home Development](Project_001111/README.md) |
+| 001112 | [Windows Server 2025: Audit — Automation for Home Development](Project_001112/README.md) |
+| 001113 | [Windows Server 2025: Audit — Recovery for Home Development](Project_001113/README.md) |
+| 001114 | [Windows Server 2025: Audit — Reporting for Home Development](Project_001114/README.md) |
+| 001115 | [Windows Server 2025: Audit — Usability Improvement for Home Development](Project_001115/README.md) |
+| 001116 | [Windows Server 2025: Audit — Baseline Setup for Public Dataset](Project_001116/README.md) |
+| 001117 | [Windows Server 2025: Audit — Automation for Public Dataset](Project_001117/README.md) |
+| 001118 | [Windows Server 2025: Audit — Recovery for Public Dataset](Project_001118/README.md) |
+| 001119 | [Windows Server 2025: Audit — Reporting for Public Dataset](Project_001119/README.md) |
+| 001120 | [Windows Server 2025: Audit — Usability Improvement for Public Dataset](Project_001120/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
