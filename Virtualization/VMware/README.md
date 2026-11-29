@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009738 | [VMware: Error Handling — Recovery for Two-Node Lab](Project_009738/README.md) |
 | 009739 | [VMware: Error Handling — Reporting for Two-Node Lab](Project_009739/README.md) |
 | 009740 | [VMware: Error Handling — Usability Improvement for Two-Node Lab](Project_009740/README.md) |
+| 009741 | [VMware: Error Handling — Baseline Setup for Help Desk](Project_009741/README.md) |
+| 009742 | [VMware: Error Handling — Automation for Help Desk](Project_009742/README.md) |
+| 009743 | [VMware: Error Handling — Recovery for Help Desk](Project_009743/README.md) |
+| 009744 | [VMware: Error Handling — Reporting for Help Desk](Project_009744/README.md) |
+| 009745 | [VMware: Error Handling — Usability Improvement for Help Desk](Project_009745/README.md) |
+| 009746 | [VMware: Error Handling — Baseline Setup for Portfolio Demo](Project_009746/README.md) |
+| 009747 | [VMware: Error Handling — Automation for Portfolio Demo](Project_009747/README.md) |
+| 009748 | [VMware: Error Handling — Recovery for Portfolio Demo](Project_009748/README.md) |
+| 009749 | [VMware: Error Handling — Reporting for Portfolio Demo](Project_009749/README.md) |
+| 009750 | [VMware: Error Handling — Usability Improvement for Portfolio Demo](Project_009750/README.md) |
+| 009751 | [VMware: Data Validation — Baseline Setup for School Lab](Project_009751/README.md) |
+| 009752 | [VMware: Data Validation — Automation for School Lab](Project_009752/README.md) |
+| 009753 | [VMware: Data Validation — Recovery for School Lab](Project_009753/README.md) |
+| 009754 | [VMware: Data Validation — Reporting for School Lab](Project_009754/README.md) |
+| 009755 | [VMware: Data Validation — Usability Improvement for School Lab](Project_009755/README.md) |
+| 009756 | [VMware: Data Validation — Baseline Setup for Small Business](Project_009756/README.md) |
+| 009757 | [VMware: Data Validation — Automation for Small Business](Project_009757/README.md) |
+| 009758 | [VMware: Data Validation — Recovery for Small Business](Project_009758/README.md) |
+| 009759 | [VMware: Data Validation — Reporting for Small Business](Project_009759/README.md) |
+| 009760 | [VMware: Data Validation — Usability Improvement for Small Business](Project_009760/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
