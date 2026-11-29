@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010018 | [Proxmox: Inventory — Recovery for Public Dataset](Project_010018/README.md) |
 | 010019 | [Proxmox: Inventory — Reporting for Public Dataset](Project_010019/README.md) |
 | 010020 | [Proxmox: Inventory — Usability Improvement for Public Dataset](Project_010020/README.md) |
+| 010021 | [Proxmox: Inventory — Baseline Setup for Branch Office Simulator](Project_010021/README.md) |
+| 010022 | [Proxmox: Inventory — Automation for Branch Office Simulator](Project_010022/README.md) |
+| 010023 | [Proxmox: Inventory — Recovery for Branch Office Simulator](Project_010023/README.md) |
+| 010024 | [Proxmox: Inventory — Reporting for Branch Office Simulator](Project_010024/README.md) |
+| 010025 | [Proxmox: Inventory — Usability Improvement for Branch Office Simulator](Project_010025/README.md) |
+| 010026 | [Proxmox: Inventory — Baseline Setup for Offline Classroom](Project_010026/README.md) |
+| 010027 | [Proxmox: Inventory — Automation for Offline Classroom](Project_010027/README.md) |
+| 010028 | [Proxmox: Inventory — Recovery for Offline Classroom](Project_010028/README.md) |
+| 010029 | [Proxmox: Inventory — Reporting for Offline Classroom](Project_010029/README.md) |
+| 010030 | [Proxmox: Inventory — Usability Improvement for Offline Classroom](Project_010030/README.md) |
+| 010031 | [Proxmox: Inventory — Baseline Setup for Single-Host Lab](Project_010031/README.md) |
+| 010032 | [Proxmox: Inventory — Automation for Single-Host Lab](Project_010032/README.md) |
+| 010033 | [Proxmox: Inventory — Recovery for Single-Host Lab](Project_010033/README.md) |
+| 010034 | [Proxmox: Inventory — Reporting for Single-Host Lab](Project_010034/README.md) |
+| 010035 | [Proxmox: Inventory — Usability Improvement for Single-Host Lab](Project_010035/README.md) |
+| 010036 | [Proxmox: Inventory — Baseline Setup for Two-Node Lab](Project_010036/README.md) |
+| 010037 | [Proxmox: Inventory — Automation for Two-Node Lab](Project_010037/README.md) |
+| 010038 | [Proxmox: Inventory — Recovery for Two-Node Lab](Project_010038/README.md) |
+| 010039 | [Proxmox: Inventory — Reporting for Two-Node Lab](Project_010039/README.md) |
+| 010040 | [Proxmox: Inventory — Usability Improvement for Two-Node Lab](Project_010040/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
