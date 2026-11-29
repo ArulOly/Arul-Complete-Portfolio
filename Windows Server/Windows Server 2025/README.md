@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001978 | [Windows Server 2025: Recovery Test — Recovery for Offline Classroom](Project_001978/README.md) |
 | 001979 | [Windows Server 2025: Recovery Test — Reporting for Offline Classroom](Project_001979/README.md) |
 | 001980 | [Windows Server 2025: Recovery Test — Usability Improvement for Offline Classroom](Project_001980/README.md) |
+| 001981 | [Windows Server 2025: Recovery Test — Baseline Setup for Single-Host Lab](Project_001981/README.md) |
+| 001982 | [Windows Server 2025: Recovery Test — Automation for Single-Host Lab](Project_001982/README.md) |
+| 001983 | [Windows Server 2025: Recovery Test — Recovery for Single-Host Lab](Project_001983/README.md) |
+| 001984 | [Windows Server 2025: Recovery Test — Reporting for Single-Host Lab](Project_001984/README.md) |
+| 001985 | [Windows Server 2025: Recovery Test — Usability Improvement for Single-Host Lab](Project_001985/README.md) |
+| 001986 | [Windows Server 2025: Recovery Test — Baseline Setup for Two-Node Lab](Project_001986/README.md) |
+| 001987 | [Windows Server 2025: Recovery Test — Automation for Two-Node Lab](Project_001987/README.md) |
+| 001988 | [Windows Server 2025: Recovery Test — Recovery for Two-Node Lab](Project_001988/README.md) |
+| 001989 | [Windows Server 2025: Recovery Test — Reporting for Two-Node Lab](Project_001989/README.md) |
+| 001990 | [Windows Server 2025: Recovery Test — Usability Improvement for Two-Node Lab](Project_001990/README.md) |
+| 001991 | [Windows Server 2025: Recovery Test — Baseline Setup for Help Desk](Project_001991/README.md) |
+| 001992 | [Windows Server 2025: Recovery Test — Automation for Help Desk](Project_001992/README.md) |
+| 001993 | [Windows Server 2025: Recovery Test — Recovery for Help Desk](Project_001993/README.md) |
+| 001994 | [Windows Server 2025: Recovery Test — Reporting for Help Desk](Project_001994/README.md) |
+| 001995 | [Windows Server 2025: Recovery Test — Usability Improvement for Help Desk](Project_001995/README.md) |
+| 001996 | [Windows Server 2025: Recovery Test — Baseline Setup for Portfolio Demo](Project_001996/README.md) |
+| 001997 | [Windows Server 2025: Recovery Test — Automation for Portfolio Demo](Project_001997/README.md) |
+| 001998 | [Windows Server 2025: Recovery Test — Recovery for Portfolio Demo](Project_001998/README.md) |
+| 001999 | [Windows Server 2025: Recovery Test — Reporting for Portfolio Demo](Project_001999/README.md) |
+| 002000 | [Windows Server 2025: Recovery Test — Usability Improvement for Portfolio Demo](Project_002000/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
