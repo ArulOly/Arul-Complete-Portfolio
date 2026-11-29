@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,200 of 2,000
+**Documented** 1,300 of 2,000
 
 ## Projects
 
@@ -1208,5 +1208,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 061198 | [Create A File Consistency Checker — Conference Schedule](Project_061198/README.md) |
 | 061199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_061199/README.md) |
 | 061200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_061200/README.md) |
+| 061201 | [Implement A Searchable Faq — School Library](Project_061201/README.md) |
+| 061202 | [Implement A Searchable Faq — Community Garden](Project_061202/README.md) |
+| 061203 | [Implement A Searchable Faq — Public Transport Timetable](Project_061203/README.md) |
+| 061204 | [Implement A Searchable Faq — Museum Exhibit](Project_061204/README.md) |
+| 061205 | [Implement A Searchable Faq — Local Weather Archive](Project_061205/README.md) |
+| 061206 | [Implement A Searchable Faq — Student Club](Project_061206/README.md) |
+| 061207 | [Implement A Searchable Faq — Sports Tournament](Project_061207/README.md) |
+| 061208 | [Implement A Searchable Faq — Recycling Program](Project_061208/README.md) |
+| 061209 | [Implement A Searchable Faq — City Tree Inventory](Project_061209/README.md) |
+| 061210 | [Implement A Searchable Faq — Classroom Attendance](Project_061210/README.md) |
+| 061211 | [Implement A Searchable Faq — Volunteer Roster](Project_061211/README.md) |
+| 061212 | [Implement A Searchable Faq — Small Bookstore](Project_061212/README.md) |
+| 061213 | [Implement A Searchable Faq — Campus Cafeteria](Project_061213/README.md) |
+| 061214 | [Implement A Searchable Faq — Science Fair](Project_061214/README.md) |
+| 061215 | [Implement A Searchable Faq — Animal Shelter](Project_061215/README.md) |
+| 061216 | [Implement A Searchable Faq — Local History Archive](Project_061216/README.md) |
+| 061217 | [Implement A Searchable Faq — Neighborhood Events](Project_061217/README.md) |
+| 061218 | [Implement A Searchable Faq — Bike Share Station](Project_061218/README.md) |
+| 061219 | [Implement A Searchable Faq — School Timetable](Project_061219/README.md) |
+| 061220 | [Implement A Searchable Faq — Art Gallery](Project_061220/README.md) |
+| 061221 | [Implement A Searchable Faq — Community Health Education](Project_061221/README.md) |
+| 061222 | [Implement A Searchable Faq — Food Donation Inventory](Project_061222/README.md) |
+| 061223 | [Implement A Searchable Faq — Language Learning Group](Project_061223/README.md) |
+| 061224 | [Implement A Searchable Faq — Public Park Maintenance](Project_061224/README.md) |
+| 061225 | [Implement A Searchable Faq — Energy Usage Sample](Project_061225/README.md) |
+| 061226 | [Implement A Searchable Faq — Water Consumption Sample](Project_061226/README.md) |
+| 061227 | [Implement A Searchable Faq — School Equipment Checkout](Project_061227/README.md) |
+| 061228 | [Implement A Searchable Faq — Charity Fundraiser](Project_061228/README.md) |
+| 061229 | [Implement A Searchable Faq — Music Practice Log](Project_061229/README.md) |
+| 061230 | [Implement A Searchable Faq — Reading Challenge](Project_061230/README.md) |
+| 061231 | [Implement A Searchable Faq — Online Course Catalog](Project_061231/README.md) |
+| 061232 | [Implement A Searchable Faq — Farmers Market](Project_061232/README.md) |
+| 061233 | [Implement A Searchable Faq — Accessible Travel Guide](Project_061233/README.md) |
+| 061234 | [Implement A Searchable Faq — Wildlife Observation](Project_061234/README.md) |
+| 061235 | [Implement A Searchable Faq — Campus Room Booking](Project_061235/README.md) |
+| 061236 | [Implement A Searchable Faq — Photography Collection](Project_061236/README.md) |
+| 061237 | [Implement A Searchable Faq — Study Planner](Project_061237/README.md) |
+| 061238 | [Implement A Searchable Faq — Plant Nursery](Project_061238/README.md) |
+| 061239 | [Implement A Searchable Faq — Makerspace Equipment](Project_061239/README.md) |
+| 061240 | [Implement A Searchable Faq — Heritage Trail](Project_061240/README.md) |
+| 061241 | [Implement A Searchable Faq — Community Workshop](Project_061241/README.md) |
+| 061242 | [Implement A Searchable Faq — Movie Review Collection](Project_061242/README.md) |
+| 061243 | [Implement A Searchable Faq — Digital Recipe Book](Project_061243/README.md) |
+| 061244 | [Implement A Searchable Faq — School Newsletter](Project_061244/README.md) |
+| 061245 | [Implement A Searchable Faq — Science Experiment Log](Project_061245/README.md) |
+| 061246 | [Implement A Searchable Faq — Fictional Retail Store](Project_061246/README.md) |
+| 061247 | [Implement A Searchable Faq — Board Game Collection](Project_061247/README.md) |
+| 061248 | [Implement A Searchable Faq — Conference Schedule](Project_061248/README.md) |
+| 061249 | [Implement A Searchable Faq — Public Datasets Catalog](Project_061249/README.md) |
+| 061250 | [Implement A Searchable Faq — Personal Knowledge Base](Project_061250/README.md) |
+| 061251 | [Develop A Chart Export Tool — School Library](Project_061251/README.md) |
+| 061252 | [Develop A Chart Export Tool — Community Garden](Project_061252/README.md) |
+| 061253 | [Develop A Chart Export Tool — Public Transport Timetable](Project_061253/README.md) |
+| 061254 | [Develop A Chart Export Tool — Museum Exhibit](Project_061254/README.md) |
+| 061255 | [Develop A Chart Export Tool — Local Weather Archive](Project_061255/README.md) |
+| 061256 | [Develop A Chart Export Tool — Student Club](Project_061256/README.md) |
+| 061257 | [Develop A Chart Export Tool — Sports Tournament](Project_061257/README.md) |
+| 061258 | [Develop A Chart Export Tool — Recycling Program](Project_061258/README.md) |
+| 061259 | [Develop A Chart Export Tool — City Tree Inventory](Project_061259/README.md) |
+| 061260 | [Develop A Chart Export Tool — Classroom Attendance](Project_061260/README.md) |
+| 061261 | [Develop A Chart Export Tool — Volunteer Roster](Project_061261/README.md) |
+| 061262 | [Develop A Chart Export Tool — Small Bookstore](Project_061262/README.md) |
+| 061263 | [Develop A Chart Export Tool — Campus Cafeteria](Project_061263/README.md) |
+| 061264 | [Develop A Chart Export Tool — Science Fair](Project_061264/README.md) |
+| 061265 | [Develop A Chart Export Tool — Animal Shelter](Project_061265/README.md) |
+| 061266 | [Develop A Chart Export Tool — Local History Archive](Project_061266/README.md) |
+| 061267 | [Develop A Chart Export Tool — Neighborhood Events](Project_061267/README.md) |
+| 061268 | [Develop A Chart Export Tool — Bike Share Station](Project_061268/README.md) |
+| 061269 | [Develop A Chart Export Tool — School Timetable](Project_061269/README.md) |
+| 061270 | [Develop A Chart Export Tool — Art Gallery](Project_061270/README.md) |
+| 061271 | [Develop A Chart Export Tool — Community Health Education](Project_061271/README.md) |
+| 061272 | [Develop A Chart Export Tool — Food Donation Inventory](Project_061272/README.md) |
+| 061273 | [Develop A Chart Export Tool — Language Learning Group](Project_061273/README.md) |
+| 061274 | [Develop A Chart Export Tool — Public Park Maintenance](Project_061274/README.md) |
+| 061275 | [Develop A Chart Export Tool — Energy Usage Sample](Project_061275/README.md) |
+| 061276 | [Develop A Chart Export Tool — Water Consumption Sample](Project_061276/README.md) |
+| 061277 | [Develop A Chart Export Tool — School Equipment Checkout](Project_061277/README.md) |
+| 061278 | [Develop A Chart Export Tool — Charity Fundraiser](Project_061278/README.md) |
+| 061279 | [Develop A Chart Export Tool — Music Practice Log](Project_061279/README.md) |
+| 061280 | [Develop A Chart Export Tool — Reading Challenge](Project_061280/README.md) |
+| 061281 | [Develop A Chart Export Tool — Online Course Catalog](Project_061281/README.md) |
+| 061282 | [Develop A Chart Export Tool — Farmers Market](Project_061282/README.md) |
+| 061283 | [Develop A Chart Export Tool — Accessible Travel Guide](Project_061283/README.md) |
+| 061284 | [Develop A Chart Export Tool — Wildlife Observation](Project_061284/README.md) |
+| 061285 | [Develop A Chart Export Tool — Campus Room Booking](Project_061285/README.md) |
+| 061286 | [Develop A Chart Export Tool — Photography Collection](Project_061286/README.md) |
+| 061287 | [Develop A Chart Export Tool — Study Planner](Project_061287/README.md) |
+| 061288 | [Develop A Chart Export Tool — Plant Nursery](Project_061288/README.md) |
+| 061289 | [Develop A Chart Export Tool — Makerspace Equipment](Project_061289/README.md) |
+| 061290 | [Develop A Chart Export Tool — Heritage Trail](Project_061290/README.md) |
+| 061291 | [Develop A Chart Export Tool — Community Workshop](Project_061291/README.md) |
+| 061292 | [Develop A Chart Export Tool — Movie Review Collection](Project_061292/README.md) |
+| 061293 | [Develop A Chart Export Tool — Digital Recipe Book](Project_061293/README.md) |
+| 061294 | [Develop A Chart Export Tool — School Newsletter](Project_061294/README.md) |
+| 061295 | [Develop A Chart Export Tool — Science Experiment Log](Project_061295/README.md) |
+| 061296 | [Develop A Chart Export Tool — Fictional Retail Store](Project_061296/README.md) |
+| 061297 | [Develop A Chart Export Tool — Board Game Collection](Project_061297/README.md) |
+| 061298 | [Develop A Chart Export Tool — Conference Schedule](Project_061298/README.md) |
+| 061299 | [Develop A Chart Export Tool — Public Datasets Catalog](Project_061299/README.md) |
+| 061300 | [Develop A Chart Export Tool — Personal Knowledge Base](Project_061300/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
