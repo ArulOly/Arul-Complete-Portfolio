@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009498 | [VMware: Scheduled Reporting — Recovery for Portfolio Demo](Project_009498/README.md) |
 | 009499 | [VMware: Scheduled Reporting — Reporting for Portfolio Demo](Project_009499/README.md) |
 | 009500 | [VMware: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_009500/README.md) |
+| 009501 | [VMware: Access Review — Baseline Setup for School Lab](Project_009501/README.md) |
+| 009502 | [VMware: Access Review — Automation for School Lab](Project_009502/README.md) |
+| 009503 | [VMware: Access Review — Recovery for School Lab](Project_009503/README.md) |
+| 009504 | [VMware: Access Review — Reporting for School Lab](Project_009504/README.md) |
+| 009505 | [VMware: Access Review — Usability Improvement for School Lab](Project_009505/README.md) |
+| 009506 | [VMware: Access Review — Baseline Setup for Small Business](Project_009506/README.md) |
+| 009507 | [VMware: Access Review — Automation for Small Business](Project_009507/README.md) |
+| 009508 | [VMware: Access Review — Recovery for Small Business](Project_009508/README.md) |
+| 009509 | [VMware: Access Review — Reporting for Small Business](Project_009509/README.md) |
+| 009510 | [VMware: Access Review — Usability Improvement for Small Business](Project_009510/README.md) |
+| 009511 | [VMware: Access Review — Baseline Setup for Home Development](Project_009511/README.md) |
+| 009512 | [VMware: Access Review — Automation for Home Development](Project_009512/README.md) |
+| 009513 | [VMware: Access Review — Recovery for Home Development](Project_009513/README.md) |
+| 009514 | [VMware: Access Review — Reporting for Home Development](Project_009514/README.md) |
+| 009515 | [VMware: Access Review — Usability Improvement for Home Development](Project_009515/README.md) |
+| 009516 | [VMware: Access Review — Baseline Setup for Public Dataset](Project_009516/README.md) |
+| 009517 | [VMware: Access Review — Automation for Public Dataset](Project_009517/README.md) |
+| 009518 | [VMware: Access Review — Recovery for Public Dataset](Project_009518/README.md) |
+| 009519 | [VMware: Access Review — Reporting for Public Dataset](Project_009519/README.md) |
+| 009520 | [VMware: Access Review — Usability Improvement for Public Dataset](Project_009520/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
