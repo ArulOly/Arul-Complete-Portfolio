@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001018 | [Windows Server 2025: Inventory — Recovery for Public Dataset](Project_001018/README.md) |
 | 001019 | [Windows Server 2025: Inventory — Reporting for Public Dataset](Project_001019/README.md) |
 | 001020 | [Windows Server 2025: Inventory — Usability Improvement for Public Dataset](Project_001020/README.md) |
+| 001021 | [Windows Server 2025: Inventory — Baseline Setup for Branch Office Simulator](Project_001021/README.md) |
+| 001022 | [Windows Server 2025: Inventory — Automation for Branch Office Simulator](Project_001022/README.md) |
+| 001023 | [Windows Server 2025: Inventory — Recovery for Branch Office Simulator](Project_001023/README.md) |
+| 001024 | [Windows Server 2025: Inventory — Reporting for Branch Office Simulator](Project_001024/README.md) |
+| 001025 | [Windows Server 2025: Inventory — Usability Improvement for Branch Office Simulator](Project_001025/README.md) |
+| 001026 | [Windows Server 2025: Inventory — Baseline Setup for Offline Classroom](Project_001026/README.md) |
+| 001027 | [Windows Server 2025: Inventory — Automation for Offline Classroom](Project_001027/README.md) |
+| 001028 | [Windows Server 2025: Inventory — Recovery for Offline Classroom](Project_001028/README.md) |
+| 001029 | [Windows Server 2025: Inventory — Reporting for Offline Classroom](Project_001029/README.md) |
+| 001030 | [Windows Server 2025: Inventory — Usability Improvement for Offline Classroom](Project_001030/README.md) |
+| 001031 | [Windows Server 2025: Inventory — Baseline Setup for Single-Host Lab](Project_001031/README.md) |
+| 001032 | [Windows Server 2025: Inventory — Automation for Single-Host Lab](Project_001032/README.md) |
+| 001033 | [Windows Server 2025: Inventory — Recovery for Single-Host Lab](Project_001033/README.md) |
+| 001034 | [Windows Server 2025: Inventory — Reporting for Single-Host Lab](Project_001034/README.md) |
+| 001035 | [Windows Server 2025: Inventory — Usability Improvement for Single-Host Lab](Project_001035/README.md) |
+| 001036 | [Windows Server 2025: Inventory — Baseline Setup for Two-Node Lab](Project_001036/README.md) |
+| 001037 | [Windows Server 2025: Inventory — Automation for Two-Node Lab](Project_001037/README.md) |
+| 001038 | [Windows Server 2025: Inventory — Recovery for Two-Node Lab](Project_001038/README.md) |
+| 001039 | [Windows Server 2025: Inventory — Reporting for Two-Node Lab](Project_001039/README.md) |
+| 001040 | [Windows Server 2025: Inventory — Usability Improvement for Two-Node Lab](Project_001040/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
