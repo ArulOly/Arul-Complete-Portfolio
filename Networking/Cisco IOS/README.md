@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007178 | [Cisco IOS: Log Analysis — Recovery for Offline Classroom](Project_007178/README.md) |
 | 007179 | [Cisco IOS: Log Analysis — Reporting for Offline Classroom](Project_007179/README.md) |
 | 007180 | [Cisco IOS: Log Analysis — Usability Improvement for Offline Classroom](Project_007180/README.md) |
+| 007181 | [Cisco IOS: Log Analysis — Baseline Setup for Single-Host Lab](Project_007181/README.md) |
+| 007182 | [Cisco IOS: Log Analysis — Automation for Single-Host Lab](Project_007182/README.md) |
+| 007183 | [Cisco IOS: Log Analysis — Recovery for Single-Host Lab](Project_007183/README.md) |
+| 007184 | [Cisco IOS: Log Analysis — Reporting for Single-Host Lab](Project_007184/README.md) |
+| 007185 | [Cisco IOS: Log Analysis — Usability Improvement for Single-Host Lab](Project_007185/README.md) |
+| 007186 | [Cisco IOS: Log Analysis — Baseline Setup for Two-Node Lab](Project_007186/README.md) |
+| 007187 | [Cisco IOS: Log Analysis — Automation for Two-Node Lab](Project_007187/README.md) |
+| 007188 | [Cisco IOS: Log Analysis — Recovery for Two-Node Lab](Project_007188/README.md) |
+| 007189 | [Cisco IOS: Log Analysis — Reporting for Two-Node Lab](Project_007189/README.md) |
+| 007190 | [Cisco IOS: Log Analysis — Usability Improvement for Two-Node Lab](Project_007190/README.md) |
+| 007191 | [Cisco IOS: Log Analysis — Baseline Setup for Help Desk](Project_007191/README.md) |
+| 007192 | [Cisco IOS: Log Analysis — Automation for Help Desk](Project_007192/README.md) |
+| 007193 | [Cisco IOS: Log Analysis — Recovery for Help Desk](Project_007193/README.md) |
+| 007194 | [Cisco IOS: Log Analysis — Reporting for Help Desk](Project_007194/README.md) |
+| 007195 | [Cisco IOS: Log Analysis — Usability Improvement for Help Desk](Project_007195/README.md) |
+| 007196 | [Cisco IOS: Log Analysis — Baseline Setup for Portfolio Demo](Project_007196/README.md) |
+| 007197 | [Cisco IOS: Log Analysis — Automation for Portfolio Demo](Project_007197/README.md) |
+| 007198 | [Cisco IOS: Log Analysis — Recovery for Portfolio Demo](Project_007198/README.md) |
+| 007199 | [Cisco IOS: Log Analysis — Reporting for Portfolio Demo](Project_007199/README.md) |
+| 007200 | [Cisco IOS: Log Analysis — Usability Improvement for Portfolio Demo](Project_007200/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
