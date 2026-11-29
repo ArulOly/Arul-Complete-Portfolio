@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006678 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Offline Classroom](Project_006678/README.md) |
 | 006679 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Offline Classroom](Project_006679/README.md) |
 | 006680 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Offline Classroom](Project_006680/README.md) |
+| 006681 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_006681/README.md) |
+| 006682 | [Cisco Packet Tracer: Configuration Comparison — Automation for Single-Host Lab](Project_006682/README.md) |
+| 006683 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Single-Host Lab](Project_006683/README.md) |
+| 006684 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Single-Host Lab](Project_006684/README.md) |
+| 006685 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_006685/README.md) |
+| 006686 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_006686/README.md) |
+| 006687 | [Cisco Packet Tracer: Configuration Comparison — Automation for Two-Node Lab](Project_006687/README.md) |
+| 006688 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Two-Node Lab](Project_006688/README.md) |
+| 006689 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Two-Node Lab](Project_006689/README.md) |
+| 006690 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_006690/README.md) |
+| 006691 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Help Desk](Project_006691/README.md) |
+| 006692 | [Cisco Packet Tracer: Configuration Comparison — Automation for Help Desk](Project_006692/README.md) |
+| 006693 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Help Desk](Project_006693/README.md) |
+| 006694 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Help Desk](Project_006694/README.md) |
+| 006695 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Help Desk](Project_006695/README.md) |
+| 006696 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_006696/README.md) |
+| 006697 | [Cisco Packet Tracer: Configuration Comparison — Automation for Portfolio Demo](Project_006697/README.md) |
+| 006698 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Portfolio Demo](Project_006698/README.md) |
+| 006699 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Portfolio Demo](Project_006699/README.md) |
+| 006700 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_006700/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
