@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008058 | [VirtualBox: Monitoring — Recovery for Small Business](Project_008058/README.md) |
 | 008059 | [VirtualBox: Monitoring — Reporting for Small Business](Project_008059/README.md) |
 | 008060 | [VirtualBox: Monitoring — Usability Improvement for Small Business](Project_008060/README.md) |
+| 008061 | [VirtualBox: Monitoring — Baseline Setup for Home Development](Project_008061/README.md) |
+| 008062 | [VirtualBox: Monitoring — Automation for Home Development](Project_008062/README.md) |
+| 008063 | [VirtualBox: Monitoring — Recovery for Home Development](Project_008063/README.md) |
+| 008064 | [VirtualBox: Monitoring — Reporting for Home Development](Project_008064/README.md) |
+| 008065 | [VirtualBox: Monitoring — Usability Improvement for Home Development](Project_008065/README.md) |
+| 008066 | [VirtualBox: Monitoring — Baseline Setup for Public Dataset](Project_008066/README.md) |
+| 008067 | [VirtualBox: Monitoring — Automation for Public Dataset](Project_008067/README.md) |
+| 008068 | [VirtualBox: Monitoring — Recovery for Public Dataset](Project_008068/README.md) |
+| 008069 | [VirtualBox: Monitoring — Reporting for Public Dataset](Project_008069/README.md) |
+| 008070 | [VirtualBox: Monitoring — Usability Improvement for Public Dataset](Project_008070/README.md) |
+| 008071 | [VirtualBox: Monitoring — Baseline Setup for Branch Office Simulator](Project_008071/README.md) |
+| 008072 | [VirtualBox: Monitoring — Automation for Branch Office Simulator](Project_008072/README.md) |
+| 008073 | [VirtualBox: Monitoring — Recovery for Branch Office Simulator](Project_008073/README.md) |
+| 008074 | [VirtualBox: Monitoring — Reporting for Branch Office Simulator](Project_008074/README.md) |
+| 008075 | [VirtualBox: Monitoring — Usability Improvement for Branch Office Simulator](Project_008075/README.md) |
+| 008076 | [VirtualBox: Monitoring — Baseline Setup for Offline Classroom](Project_008076/README.md) |
+| 008077 | [VirtualBox: Monitoring — Automation for Offline Classroom](Project_008077/README.md) |
+| 008078 | [VirtualBox: Monitoring — Recovery for Offline Classroom](Project_008078/README.md) |
+| 008079 | [VirtualBox: Monitoring — Reporting for Offline Classroom](Project_008079/README.md) |
+| 008080 | [VirtualBox: Monitoring — Usability Improvement for Offline Classroom](Project_008080/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
