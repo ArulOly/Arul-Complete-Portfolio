@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009478 | [VMware: Scheduled Reporting — Recovery for Offline Classroom](Project_009478/README.md) |
 | 009479 | [VMware: Scheduled Reporting — Reporting for Offline Classroom](Project_009479/README.md) |
 | 009480 | [VMware: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_009480/README.md) |
+| 009481 | [VMware: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_009481/README.md) |
+| 009482 | [VMware: Scheduled Reporting — Automation for Single-Host Lab](Project_009482/README.md) |
+| 009483 | [VMware: Scheduled Reporting — Recovery for Single-Host Lab](Project_009483/README.md) |
+| 009484 | [VMware: Scheduled Reporting — Reporting for Single-Host Lab](Project_009484/README.md) |
+| 009485 | [VMware: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_009485/README.md) |
+| 009486 | [VMware: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_009486/README.md) |
+| 009487 | [VMware: Scheduled Reporting — Automation for Two-Node Lab](Project_009487/README.md) |
+| 009488 | [VMware: Scheduled Reporting — Recovery for Two-Node Lab](Project_009488/README.md) |
+| 009489 | [VMware: Scheduled Reporting — Reporting for Two-Node Lab](Project_009489/README.md) |
+| 009490 | [VMware: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_009490/README.md) |
+| 009491 | [VMware: Scheduled Reporting — Baseline Setup for Help Desk](Project_009491/README.md) |
+| 009492 | [VMware: Scheduled Reporting — Automation for Help Desk](Project_009492/README.md) |
+| 009493 | [VMware: Scheduled Reporting — Recovery for Help Desk](Project_009493/README.md) |
+| 009494 | [VMware: Scheduled Reporting — Reporting for Help Desk](Project_009494/README.md) |
+| 009495 | [VMware: Scheduled Reporting — Usability Improvement for Help Desk](Project_009495/README.md) |
+| 009496 | [VMware: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_009496/README.md) |
+| 009497 | [VMware: Scheduled Reporting — Automation for Portfolio Demo](Project_009497/README.md) |
+| 009498 | [VMware: Scheduled Reporting — Recovery for Portfolio Demo](Project_009498/README.md) |
+| 009499 | [VMware: Scheduled Reporting — Reporting for Portfolio Demo](Project_009499/README.md) |
+| 009500 | [VMware: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_009500/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
