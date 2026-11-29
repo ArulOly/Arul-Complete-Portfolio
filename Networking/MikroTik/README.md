@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013918 | [MikroTik: Visual Reporting — Recovery for Public Dataset](Project_013918/README.md) |
 | 013919 | [MikroTik: Visual Reporting — Reporting for Public Dataset](Project_013919/README.md) |
 | 013920 | [MikroTik: Visual Reporting — Usability Improvement for Public Dataset](Project_013920/README.md) |
+| 013921 | [MikroTik: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_013921/README.md) |
+| 013922 | [MikroTik: Visual Reporting — Automation for Branch Office Simulator](Project_013922/README.md) |
+| 013923 | [MikroTik: Visual Reporting — Recovery for Branch Office Simulator](Project_013923/README.md) |
+| 013924 | [MikroTik: Visual Reporting — Reporting for Branch Office Simulator](Project_013924/README.md) |
+| 013925 | [MikroTik: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_013925/README.md) |
+| 013926 | [MikroTik: Visual Reporting — Baseline Setup for Offline Classroom](Project_013926/README.md) |
+| 013927 | [MikroTik: Visual Reporting — Automation for Offline Classroom](Project_013927/README.md) |
+| 013928 | [MikroTik: Visual Reporting — Recovery for Offline Classroom](Project_013928/README.md) |
+| 013929 | [MikroTik: Visual Reporting — Reporting for Offline Classroom](Project_013929/README.md) |
+| 013930 | [MikroTik: Visual Reporting — Usability Improvement for Offline Classroom](Project_013930/README.md) |
+| 013931 | [MikroTik: Visual Reporting — Baseline Setup for Single-Host Lab](Project_013931/README.md) |
+| 013932 | [MikroTik: Visual Reporting — Automation for Single-Host Lab](Project_013932/README.md) |
+| 013933 | [MikroTik: Visual Reporting — Recovery for Single-Host Lab](Project_013933/README.md) |
+| 013934 | [MikroTik: Visual Reporting — Reporting for Single-Host Lab](Project_013934/README.md) |
+| 013935 | [MikroTik: Visual Reporting — Usability Improvement for Single-Host Lab](Project_013935/README.md) |
+| 013936 | [MikroTik: Visual Reporting — Baseline Setup for Two-Node Lab](Project_013936/README.md) |
+| 013937 | [MikroTik: Visual Reporting — Automation for Two-Node Lab](Project_013937/README.md) |
+| 013938 | [MikroTik: Visual Reporting — Recovery for Two-Node Lab](Project_013938/README.md) |
+| 013939 | [MikroTik: Visual Reporting — Reporting for Two-Node Lab](Project_013939/README.md) |
+| 013940 | [MikroTik: Visual Reporting — Usability Improvement for Two-Node Lab](Project_013940/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
