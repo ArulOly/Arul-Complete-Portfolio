@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000078 | [Windows 11: Monitoring — Recovery for Offline Classroom](Project_000078/README.md) |
 | 000079 | [Windows 11: Monitoring — Reporting for Offline Classroom](Project_000079/README.md) |
 | 000080 | [Windows 11: Monitoring — Usability Improvement for Offline Classroom](Project_000080/README.md) |
+| 000081 | [Windows 11: Monitoring — Baseline Setup for Single-Host Lab](Project_000081/README.md) |
+| 000082 | [Windows 11: Monitoring — Automation for Single-Host Lab](Project_000082/README.md) |
+| 000083 | [Windows 11: Monitoring — Recovery for Single-Host Lab](Project_000083/README.md) |
+| 000084 | [Windows 11: Monitoring — Reporting for Single-Host Lab](Project_000084/README.md) |
+| 000085 | [Windows 11: Monitoring — Usability Improvement for Single-Host Lab](Project_000085/README.md) |
+| 000086 | [Windows 11: Monitoring — Baseline Setup for Two-Node Lab](Project_000086/README.md) |
+| 000087 | [Windows 11: Monitoring — Automation for Two-Node Lab](Project_000087/README.md) |
+| 000088 | [Windows 11: Monitoring — Recovery for Two-Node Lab](Project_000088/README.md) |
+| 000089 | [Windows 11: Monitoring — Reporting for Two-Node Lab](Project_000089/README.md) |
+| 000090 | [Windows 11: Monitoring — Usability Improvement for Two-Node Lab](Project_000090/README.md) |
+| 000091 | [Windows 11: Monitoring — Baseline Setup for Help Desk](Project_000091/README.md) |
+| 000092 | [Windows 11: Monitoring — Automation for Help Desk](Project_000092/README.md) |
+| 000093 | [Windows 11: Monitoring — Recovery for Help Desk](Project_000093/README.md) |
+| 000094 | [Windows 11: Monitoring — Reporting for Help Desk](Project_000094/README.md) |
+| 000095 | [Windows 11: Monitoring — Usability Improvement for Help Desk](Project_000095/README.md) |
+| 000096 | [Windows 11: Monitoring — Baseline Setup for Portfolio Demo](Project_000096/README.md) |
+| 000097 | [Windows 11: Monitoring — Automation for Portfolio Demo](Project_000097/README.md) |
+| 000098 | [Windows 11: Monitoring — Recovery for Portfolio Demo](Project_000098/README.md) |
+| 000099 | [Windows 11: Monitoring — Reporting for Portfolio Demo](Project_000099/README.md) |
+| 000100 | [Windows 11: Monitoring — Usability Improvement for Portfolio Demo](Project_000100/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
