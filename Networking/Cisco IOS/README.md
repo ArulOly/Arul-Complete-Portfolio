@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007638 | [Cisco IOS: Service Check — Recovery for Two-Node Lab](Project_007638/README.md) |
 | 007639 | [Cisco IOS: Service Check — Reporting for Two-Node Lab](Project_007639/README.md) |
 | 007640 | [Cisco IOS: Service Check — Usability Improvement for Two-Node Lab](Project_007640/README.md) |
+| 007641 | [Cisco IOS: Service Check — Baseline Setup for Help Desk](Project_007641/README.md) |
+| 007642 | [Cisco IOS: Service Check — Automation for Help Desk](Project_007642/README.md) |
+| 007643 | [Cisco IOS: Service Check — Recovery for Help Desk](Project_007643/README.md) |
+| 007644 | [Cisco IOS: Service Check — Reporting for Help Desk](Project_007644/README.md) |
+| 007645 | [Cisco IOS: Service Check — Usability Improvement for Help Desk](Project_007645/README.md) |
+| 007646 | [Cisco IOS: Service Check — Baseline Setup for Portfolio Demo](Project_007646/README.md) |
+| 007647 | [Cisco IOS: Service Check — Automation for Portfolio Demo](Project_007647/README.md) |
+| 007648 | [Cisco IOS: Service Check — Recovery for Portfolio Demo](Project_007648/README.md) |
+| 007649 | [Cisco IOS: Service Check — Reporting for Portfolio Demo](Project_007649/README.md) |
+| 007650 | [Cisco IOS: Service Check — Usability Improvement for Portfolio Demo](Project_007650/README.md) |
+| 007651 | [Cisco IOS: Configuration Comparison — Baseline Setup for School Lab](Project_007651/README.md) |
+| 007652 | [Cisco IOS: Configuration Comparison — Automation for School Lab](Project_007652/README.md) |
+| 007653 | [Cisco IOS: Configuration Comparison — Recovery for School Lab](Project_007653/README.md) |
+| 007654 | [Cisco IOS: Configuration Comparison — Reporting for School Lab](Project_007654/README.md) |
+| 007655 | [Cisco IOS: Configuration Comparison — Usability Improvement for School Lab](Project_007655/README.md) |
+| 007656 | [Cisco IOS: Configuration Comparison — Baseline Setup for Small Business](Project_007656/README.md) |
+| 007657 | [Cisco IOS: Configuration Comparison — Automation for Small Business](Project_007657/README.md) |
+| 007658 | [Cisco IOS: Configuration Comparison — Recovery for Small Business](Project_007658/README.md) |
+| 007659 | [Cisco IOS: Configuration Comparison — Reporting for Small Business](Project_007659/README.md) |
+| 007660 | [Cisco IOS: Configuration Comparison — Usability Improvement for Small Business](Project_007660/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
