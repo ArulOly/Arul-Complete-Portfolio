@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000238 | [Windows 11: Backup Verification — Recovery for Two-Node Lab](Project_000238/README.md) |
 | 000239 | [Windows 11: Backup Verification — Reporting for Two-Node Lab](Project_000239/README.md) |
 | 000240 | [Windows 11: Backup Verification — Usability Improvement for Two-Node Lab](Project_000240/README.md) |
+| 000241 | [Windows 11: Backup Verification — Baseline Setup for Help Desk](Project_000241/README.md) |
+| 000242 | [Windows 11: Backup Verification — Automation for Help Desk](Project_000242/README.md) |
+| 000243 | [Windows 11: Backup Verification — Recovery for Help Desk](Project_000243/README.md) |
+| 000244 | [Windows 11: Backup Verification — Reporting for Help Desk](Project_000244/README.md) |
+| 000245 | [Windows 11: Backup Verification — Usability Improvement for Help Desk](Project_000245/README.md) |
+| 000246 | [Windows 11: Backup Verification — Baseline Setup for Portfolio Demo](Project_000246/README.md) |
+| 000247 | [Windows 11: Backup Verification — Automation for Portfolio Demo](Project_000247/README.md) |
+| 000248 | [Windows 11: Backup Verification — Recovery for Portfolio Demo](Project_000248/README.md) |
+| 000249 | [Windows 11: Backup Verification — Reporting for Portfolio Demo](Project_000249/README.md) |
+| 000250 | [Windows 11: Backup Verification — Usability Improvement for Portfolio Demo](Project_000250/README.md) |
+| 000251 | [Windows 11: Data Import — Baseline Setup for School Lab](Project_000251/README.md) |
+| 000252 | [Windows 11: Data Import — Automation for School Lab](Project_000252/README.md) |
+| 000253 | [Windows 11: Data Import — Recovery for School Lab](Project_000253/README.md) |
+| 000254 | [Windows 11: Data Import — Reporting for School Lab](Project_000254/README.md) |
+| 000255 | [Windows 11: Data Import — Usability Improvement for School Lab](Project_000255/README.md) |
+| 000256 | [Windows 11: Data Import — Baseline Setup for Small Business](Project_000256/README.md) |
+| 000257 | [Windows 11: Data Import — Automation for Small Business](Project_000257/README.md) |
+| 000258 | [Windows 11: Data Import — Recovery for Small Business](Project_000258/README.md) |
+| 000259 | [Windows 11: Data Import — Reporting for Small Business](Project_000259/README.md) |
+| 000260 | [Windows 11: Data Import — Usability Improvement for Small Business](Project_000260/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
