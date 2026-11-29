@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009238 | [VMware: Backup Verification — Recovery for Two-Node Lab](Project_009238/README.md) |
 | 009239 | [VMware: Backup Verification — Reporting for Two-Node Lab](Project_009239/README.md) |
 | 009240 | [VMware: Backup Verification — Usability Improvement for Two-Node Lab](Project_009240/README.md) |
+| 009241 | [VMware: Backup Verification — Baseline Setup for Help Desk](Project_009241/README.md) |
+| 009242 | [VMware: Backup Verification — Automation for Help Desk](Project_009242/README.md) |
+| 009243 | [VMware: Backup Verification — Recovery for Help Desk](Project_009243/README.md) |
+| 009244 | [VMware: Backup Verification — Reporting for Help Desk](Project_009244/README.md) |
+| 009245 | [VMware: Backup Verification — Usability Improvement for Help Desk](Project_009245/README.md) |
+| 009246 | [VMware: Backup Verification — Baseline Setup for Portfolio Demo](Project_009246/README.md) |
+| 009247 | [VMware: Backup Verification — Automation for Portfolio Demo](Project_009247/README.md) |
+| 009248 | [VMware: Backup Verification — Recovery for Portfolio Demo](Project_009248/README.md) |
+| 009249 | [VMware: Backup Verification — Reporting for Portfolio Demo](Project_009249/README.md) |
+| 009250 | [VMware: Backup Verification — Usability Improvement for Portfolio Demo](Project_009250/README.md) |
+| 009251 | [VMware: Data Import — Baseline Setup for School Lab](Project_009251/README.md) |
+| 009252 | [VMware: Data Import — Automation for School Lab](Project_009252/README.md) |
+| 009253 | [VMware: Data Import — Recovery for School Lab](Project_009253/README.md) |
+| 009254 | [VMware: Data Import — Reporting for School Lab](Project_009254/README.md) |
+| 009255 | [VMware: Data Import — Usability Improvement for School Lab](Project_009255/README.md) |
+| 009256 | [VMware: Data Import — Baseline Setup for Small Business](Project_009256/README.md) |
+| 009257 | [VMware: Data Import — Automation for Small Business](Project_009257/README.md) |
+| 009258 | [VMware: Data Import — Recovery for Small Business](Project_009258/README.md) |
+| 009259 | [VMware: Data Import — Reporting for Small Business](Project_009259/README.md) |
+| 009260 | [VMware: Data Import — Usability Improvement for Small Business](Project_009260/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
