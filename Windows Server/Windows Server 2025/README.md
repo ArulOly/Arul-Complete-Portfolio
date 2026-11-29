@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001398 | [Windows Server 2025: Dashboard — Recovery for Portfolio Demo](Project_001398/README.md) |
 | 001399 | [Windows Server 2025: Dashboard — Reporting for Portfolio Demo](Project_001399/README.md) |
 | 001400 | [Windows Server 2025: Dashboard — Usability Improvement for Portfolio Demo](Project_001400/README.md) |
+| 001401 | [Windows Server 2025: Alerting — Baseline Setup for School Lab](Project_001401/README.md) |
+| 001402 | [Windows Server 2025: Alerting — Automation for School Lab](Project_001402/README.md) |
+| 001403 | [Windows Server 2025: Alerting — Recovery for School Lab](Project_001403/README.md) |
+| 001404 | [Windows Server 2025: Alerting — Reporting for School Lab](Project_001404/README.md) |
+| 001405 | [Windows Server 2025: Alerting — Usability Improvement for School Lab](Project_001405/README.md) |
+| 001406 | [Windows Server 2025: Alerting — Baseline Setup for Small Business](Project_001406/README.md) |
+| 001407 | [Windows Server 2025: Alerting — Automation for Small Business](Project_001407/README.md) |
+| 001408 | [Windows Server 2025: Alerting — Recovery for Small Business](Project_001408/README.md) |
+| 001409 | [Windows Server 2025: Alerting — Reporting for Small Business](Project_001409/README.md) |
+| 001410 | [Windows Server 2025: Alerting — Usability Improvement for Small Business](Project_001410/README.md) |
+| 001411 | [Windows Server 2025: Alerting — Baseline Setup for Home Development](Project_001411/README.md) |
+| 001412 | [Windows Server 2025: Alerting — Automation for Home Development](Project_001412/README.md) |
+| 001413 | [Windows Server 2025: Alerting — Recovery for Home Development](Project_001413/README.md) |
+| 001414 | [Windows Server 2025: Alerting — Reporting for Home Development](Project_001414/README.md) |
+| 001415 | [Windows Server 2025: Alerting — Usability Improvement for Home Development](Project_001415/README.md) |
+| 001416 | [Windows Server 2025: Alerting — Baseline Setup for Public Dataset](Project_001416/README.md) |
+| 001417 | [Windows Server 2025: Alerting — Automation for Public Dataset](Project_001417/README.md) |
+| 001418 | [Windows Server 2025: Alerting — Recovery for Public Dataset](Project_001418/README.md) |
+| 001419 | [Windows Server 2025: Alerting — Reporting for Public Dataset](Project_001419/README.md) |
+| 001420 | [Windows Server 2025: Alerting — Usability Improvement for Public Dataset](Project_001420/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
