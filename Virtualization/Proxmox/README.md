@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010318 | [Proxmox: Data Export — Recovery for Public Dataset](Project_010318/README.md) |
 | 010319 | [Proxmox: Data Export — Reporting for Public Dataset](Project_010319/README.md) |
 | 010320 | [Proxmox: Data Export — Usability Improvement for Public Dataset](Project_010320/README.md) |
+| 010321 | [Proxmox: Data Export — Baseline Setup for Branch Office Simulator](Project_010321/README.md) |
+| 010322 | [Proxmox: Data Export — Automation for Branch Office Simulator](Project_010322/README.md) |
+| 010323 | [Proxmox: Data Export — Recovery for Branch Office Simulator](Project_010323/README.md) |
+| 010324 | [Proxmox: Data Export — Reporting for Branch Office Simulator](Project_010324/README.md) |
+| 010325 | [Proxmox: Data Export — Usability Improvement for Branch Office Simulator](Project_010325/README.md) |
+| 010326 | [Proxmox: Data Export — Baseline Setup for Offline Classroom](Project_010326/README.md) |
+| 010327 | [Proxmox: Data Export — Automation for Offline Classroom](Project_010327/README.md) |
+| 010328 | [Proxmox: Data Export — Recovery for Offline Classroom](Project_010328/README.md) |
+| 010329 | [Proxmox: Data Export — Reporting for Offline Classroom](Project_010329/README.md) |
+| 010330 | [Proxmox: Data Export — Usability Improvement for Offline Classroom](Project_010330/README.md) |
+| 010331 | [Proxmox: Data Export — Baseline Setup for Single-Host Lab](Project_010331/README.md) |
+| 010332 | [Proxmox: Data Export — Automation for Single-Host Lab](Project_010332/README.md) |
+| 010333 | [Proxmox: Data Export — Recovery for Single-Host Lab](Project_010333/README.md) |
+| 010334 | [Proxmox: Data Export — Reporting for Single-Host Lab](Project_010334/README.md) |
+| 010335 | [Proxmox: Data Export — Usability Improvement for Single-Host Lab](Project_010335/README.md) |
+| 010336 | [Proxmox: Data Export — Baseline Setup for Two-Node Lab](Project_010336/README.md) |
+| 010337 | [Proxmox: Data Export — Automation for Two-Node Lab](Project_010337/README.md) |
+| 010338 | [Proxmox: Data Export — Recovery for Two-Node Lab](Project_010338/README.md) |
+| 010339 | [Proxmox: Data Export — Reporting for Two-Node Lab](Project_010339/README.md) |
+| 010340 | [Proxmox: Data Export — Usability Improvement for Two-Node Lab](Project_010340/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
