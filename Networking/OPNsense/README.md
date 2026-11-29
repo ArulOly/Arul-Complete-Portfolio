@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012418 | [OPNsense: Alerting — Recovery for Public Dataset](Project_012418/README.md) |
 | 012419 | [OPNsense: Alerting — Reporting for Public Dataset](Project_012419/README.md) |
 | 012420 | [OPNsense: Alerting — Usability Improvement for Public Dataset](Project_012420/README.md) |
+| 012421 | [OPNsense: Alerting — Baseline Setup for Branch Office Simulator](Project_012421/README.md) |
+| 012422 | [OPNsense: Alerting — Automation for Branch Office Simulator](Project_012422/README.md) |
+| 012423 | [OPNsense: Alerting — Recovery for Branch Office Simulator](Project_012423/README.md) |
+| 012424 | [OPNsense: Alerting — Reporting for Branch Office Simulator](Project_012424/README.md) |
+| 012425 | [OPNsense: Alerting — Usability Improvement for Branch Office Simulator](Project_012425/README.md) |
+| 012426 | [OPNsense: Alerting — Baseline Setup for Offline Classroom](Project_012426/README.md) |
+| 012427 | [OPNsense: Alerting — Automation for Offline Classroom](Project_012427/README.md) |
+| 012428 | [OPNsense: Alerting — Recovery for Offline Classroom](Project_012428/README.md) |
+| 012429 | [OPNsense: Alerting — Reporting for Offline Classroom](Project_012429/README.md) |
+| 012430 | [OPNsense: Alerting — Usability Improvement for Offline Classroom](Project_012430/README.md) |
+| 012431 | [OPNsense: Alerting — Baseline Setup for Single-Host Lab](Project_012431/README.md) |
+| 012432 | [OPNsense: Alerting — Automation for Single-Host Lab](Project_012432/README.md) |
+| 012433 | [OPNsense: Alerting — Recovery for Single-Host Lab](Project_012433/README.md) |
+| 012434 | [OPNsense: Alerting — Reporting for Single-Host Lab](Project_012434/README.md) |
+| 012435 | [OPNsense: Alerting — Usability Improvement for Single-Host Lab](Project_012435/README.md) |
+| 012436 | [OPNsense: Alerting — Baseline Setup for Two-Node Lab](Project_012436/README.md) |
+| 012437 | [OPNsense: Alerting — Automation for Two-Node Lab](Project_012437/README.md) |
+| 012438 | [OPNsense: Alerting — Recovery for Two-Node Lab](Project_012438/README.md) |
+| 012439 | [OPNsense: Alerting — Reporting for Two-Node Lab](Project_012439/README.md) |
+| 012440 | [OPNsense: Alerting — Usability Improvement for Two-Node Lab](Project_012440/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
