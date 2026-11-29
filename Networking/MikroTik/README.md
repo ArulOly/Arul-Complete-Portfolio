@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013898 | [MikroTik: Automation — Recovery for Portfolio Demo](Project_013898/README.md) |
 | 013899 | [MikroTik: Automation — Reporting for Portfolio Demo](Project_013899/README.md) |
 | 013900 | [MikroTik: Automation — Usability Improvement for Portfolio Demo](Project_013900/README.md) |
+| 013901 | [MikroTik: Visual Reporting — Baseline Setup for School Lab](Project_013901/README.md) |
+| 013902 | [MikroTik: Visual Reporting — Automation for School Lab](Project_013902/README.md) |
+| 013903 | [MikroTik: Visual Reporting — Recovery for School Lab](Project_013903/README.md) |
+| 013904 | [MikroTik: Visual Reporting — Reporting for School Lab](Project_013904/README.md) |
+| 013905 | [MikroTik: Visual Reporting — Usability Improvement for School Lab](Project_013905/README.md) |
+| 013906 | [MikroTik: Visual Reporting — Baseline Setup for Small Business](Project_013906/README.md) |
+| 013907 | [MikroTik: Visual Reporting — Automation for Small Business](Project_013907/README.md) |
+| 013908 | [MikroTik: Visual Reporting — Recovery for Small Business](Project_013908/README.md) |
+| 013909 | [MikroTik: Visual Reporting — Reporting for Small Business](Project_013909/README.md) |
+| 013910 | [MikroTik: Visual Reporting — Usability Improvement for Small Business](Project_013910/README.md) |
+| 013911 | [MikroTik: Visual Reporting — Baseline Setup for Home Development](Project_013911/README.md) |
+| 013912 | [MikroTik: Visual Reporting — Automation for Home Development](Project_013912/README.md) |
+| 013913 | [MikroTik: Visual Reporting — Recovery for Home Development](Project_013913/README.md) |
+| 013914 | [MikroTik: Visual Reporting — Reporting for Home Development](Project_013914/README.md) |
+| 013915 | [MikroTik: Visual Reporting — Usability Improvement for Home Development](Project_013915/README.md) |
+| 013916 | [MikroTik: Visual Reporting — Baseline Setup for Public Dataset](Project_013916/README.md) |
+| 013917 | [MikroTik: Visual Reporting — Automation for Public Dataset](Project_013917/README.md) |
+| 013918 | [MikroTik: Visual Reporting — Recovery for Public Dataset](Project_013918/README.md) |
+| 013919 | [MikroTik: Visual Reporting — Reporting for Public Dataset](Project_013919/README.md) |
+| 013920 | [MikroTik: Visual Reporting — Usability Improvement for Public Dataset](Project_013920/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
