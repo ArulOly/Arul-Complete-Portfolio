@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008658 | [VirtualBox: Configuration Comparison — Recovery for Small Business](Project_008658/README.md) |
 | 008659 | [VirtualBox: Configuration Comparison — Reporting for Small Business](Project_008659/README.md) |
 | 008660 | [VirtualBox: Configuration Comparison — Usability Improvement for Small Business](Project_008660/README.md) |
+| 008661 | [VirtualBox: Configuration Comparison — Baseline Setup for Home Development](Project_008661/README.md) |
+| 008662 | [VirtualBox: Configuration Comparison — Automation for Home Development](Project_008662/README.md) |
+| 008663 | [VirtualBox: Configuration Comparison — Recovery for Home Development](Project_008663/README.md) |
+| 008664 | [VirtualBox: Configuration Comparison — Reporting for Home Development](Project_008664/README.md) |
+| 008665 | [VirtualBox: Configuration Comparison — Usability Improvement for Home Development](Project_008665/README.md) |
+| 008666 | [VirtualBox: Configuration Comparison — Baseline Setup for Public Dataset](Project_008666/README.md) |
+| 008667 | [VirtualBox: Configuration Comparison — Automation for Public Dataset](Project_008667/README.md) |
+| 008668 | [VirtualBox: Configuration Comparison — Recovery for Public Dataset](Project_008668/README.md) |
+| 008669 | [VirtualBox: Configuration Comparison — Reporting for Public Dataset](Project_008669/README.md) |
+| 008670 | [VirtualBox: Configuration Comparison — Usability Improvement for Public Dataset](Project_008670/README.md) |
+| 008671 | [VirtualBox: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_008671/README.md) |
+| 008672 | [VirtualBox: Configuration Comparison — Automation for Branch Office Simulator](Project_008672/README.md) |
+| 008673 | [VirtualBox: Configuration Comparison — Recovery for Branch Office Simulator](Project_008673/README.md) |
+| 008674 | [VirtualBox: Configuration Comparison — Reporting for Branch Office Simulator](Project_008674/README.md) |
+| 008675 | [VirtualBox: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_008675/README.md) |
+| 008676 | [VirtualBox: Configuration Comparison — Baseline Setup for Offline Classroom](Project_008676/README.md) |
+| 008677 | [VirtualBox: Configuration Comparison — Automation for Offline Classroom](Project_008677/README.md) |
+| 008678 | [VirtualBox: Configuration Comparison — Recovery for Offline Classroom](Project_008678/README.md) |
+| 008679 | [VirtualBox: Configuration Comparison — Reporting for Offline Classroom](Project_008679/README.md) |
+| 008680 | [VirtualBox: Configuration Comparison — Usability Improvement for Offline Classroom](Project_008680/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
