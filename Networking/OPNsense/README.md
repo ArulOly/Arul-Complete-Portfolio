@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012098 | [OPNsense: Monitoring — Recovery for Portfolio Demo](Project_012098/README.md) |
 | 012099 | [OPNsense: Monitoring — Reporting for Portfolio Demo](Project_012099/README.md) |
 | 012100 | [OPNsense: Monitoring — Usability Improvement for Portfolio Demo](Project_012100/README.md) |
+| 012101 | [OPNsense: Audit — Baseline Setup for School Lab](Project_012101/README.md) |
+| 012102 | [OPNsense: Audit — Automation for School Lab](Project_012102/README.md) |
+| 012103 | [OPNsense: Audit — Recovery for School Lab](Project_012103/README.md) |
+| 012104 | [OPNsense: Audit — Reporting for School Lab](Project_012104/README.md) |
+| 012105 | [OPNsense: Audit — Usability Improvement for School Lab](Project_012105/README.md) |
+| 012106 | [OPNsense: Audit — Baseline Setup for Small Business](Project_012106/README.md) |
+| 012107 | [OPNsense: Audit — Automation for Small Business](Project_012107/README.md) |
+| 012108 | [OPNsense: Audit — Recovery for Small Business](Project_012108/README.md) |
+| 012109 | [OPNsense: Audit — Reporting for Small Business](Project_012109/README.md) |
+| 012110 | [OPNsense: Audit — Usability Improvement for Small Business](Project_012110/README.md) |
+| 012111 | [OPNsense: Audit — Baseline Setup for Home Development](Project_012111/README.md) |
+| 012112 | [OPNsense: Audit — Automation for Home Development](Project_012112/README.md) |
+| 012113 | [OPNsense: Audit — Recovery for Home Development](Project_012113/README.md) |
+| 012114 | [OPNsense: Audit — Reporting for Home Development](Project_012114/README.md) |
+| 012115 | [OPNsense: Audit — Usability Improvement for Home Development](Project_012115/README.md) |
+| 012116 | [OPNsense: Audit — Baseline Setup for Public Dataset](Project_012116/README.md) |
+| 012117 | [OPNsense: Audit — Automation for Public Dataset](Project_012117/README.md) |
+| 012118 | [OPNsense: Audit — Recovery for Public Dataset](Project_012118/README.md) |
+| 012119 | [OPNsense: Audit — Reporting for Public Dataset](Project_012119/README.md) |
+| 012120 | [OPNsense: Audit — Usability Improvement for Public Dataset](Project_012120/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
