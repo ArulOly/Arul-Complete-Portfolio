@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000758 | [Windows 11: Data Validation — Recovery for Small Business](Project_000758/README.md) |
 | 000759 | [Windows 11: Data Validation — Reporting for Small Business](Project_000759/README.md) |
 | 000760 | [Windows 11: Data Validation — Usability Improvement for Small Business](Project_000760/README.md) |
+| 000761 | [Windows 11: Data Validation — Baseline Setup for Home Development](Project_000761/README.md) |
+| 000762 | [Windows 11: Data Validation — Automation for Home Development](Project_000762/README.md) |
+| 000763 | [Windows 11: Data Validation — Recovery for Home Development](Project_000763/README.md) |
+| 000764 | [Windows 11: Data Validation — Reporting for Home Development](Project_000764/README.md) |
+| 000765 | [Windows 11: Data Validation — Usability Improvement for Home Development](Project_000765/README.md) |
+| 000766 | [Windows 11: Data Validation — Baseline Setup for Public Dataset](Project_000766/README.md) |
+| 000767 | [Windows 11: Data Validation — Automation for Public Dataset](Project_000767/README.md) |
+| 000768 | [Windows 11: Data Validation — Recovery for Public Dataset](Project_000768/README.md) |
+| 000769 | [Windows 11: Data Validation — Reporting for Public Dataset](Project_000769/README.md) |
+| 000770 | [Windows 11: Data Validation — Usability Improvement for Public Dataset](Project_000770/README.md) |
+| 000771 | [Windows 11: Data Validation — Baseline Setup for Branch Office Simulator](Project_000771/README.md) |
+| 000772 | [Windows 11: Data Validation — Automation for Branch Office Simulator](Project_000772/README.md) |
+| 000773 | [Windows 11: Data Validation — Recovery for Branch Office Simulator](Project_000773/README.md) |
+| 000774 | [Windows 11: Data Validation — Reporting for Branch Office Simulator](Project_000774/README.md) |
+| 000775 | [Windows 11: Data Validation — Usability Improvement for Branch Office Simulator](Project_000775/README.md) |
+| 000776 | [Windows 11: Data Validation — Baseline Setup for Offline Classroom](Project_000776/README.md) |
+| 000777 | [Windows 11: Data Validation — Automation for Offline Classroom](Project_000777/README.md) |
+| 000778 | [Windows 11: Data Validation — Recovery for Offline Classroom](Project_000778/README.md) |
+| 000779 | [Windows 11: Data Validation — Reporting for Offline Classroom](Project_000779/README.md) |
+| 000780 | [Windows 11: Data Validation — Usability Improvement for Offline Classroom](Project_000780/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
