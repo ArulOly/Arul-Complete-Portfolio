@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010898 | [Proxmox: Automation — Recovery for Portfolio Demo](Project_010898/README.md) |
 | 010899 | [Proxmox: Automation — Reporting for Portfolio Demo](Project_010899/README.md) |
 | 010900 | [Proxmox: Automation — Usability Improvement for Portfolio Demo](Project_010900/README.md) |
+| 010901 | [Proxmox: Visual Reporting — Baseline Setup for School Lab](Project_010901/README.md) |
+| 010902 | [Proxmox: Visual Reporting — Automation for School Lab](Project_010902/README.md) |
+| 010903 | [Proxmox: Visual Reporting — Recovery for School Lab](Project_010903/README.md) |
+| 010904 | [Proxmox: Visual Reporting — Reporting for School Lab](Project_010904/README.md) |
+| 010905 | [Proxmox: Visual Reporting — Usability Improvement for School Lab](Project_010905/README.md) |
+| 010906 | [Proxmox: Visual Reporting — Baseline Setup for Small Business](Project_010906/README.md) |
+| 010907 | [Proxmox: Visual Reporting — Automation for Small Business](Project_010907/README.md) |
+| 010908 | [Proxmox: Visual Reporting — Recovery for Small Business](Project_010908/README.md) |
+| 010909 | [Proxmox: Visual Reporting — Reporting for Small Business](Project_010909/README.md) |
+| 010910 | [Proxmox: Visual Reporting — Usability Improvement for Small Business](Project_010910/README.md) |
+| 010911 | [Proxmox: Visual Reporting — Baseline Setup for Home Development](Project_010911/README.md) |
+| 010912 | [Proxmox: Visual Reporting — Automation for Home Development](Project_010912/README.md) |
+| 010913 | [Proxmox: Visual Reporting — Recovery for Home Development](Project_010913/README.md) |
+| 010914 | [Proxmox: Visual Reporting — Reporting for Home Development](Project_010914/README.md) |
+| 010915 | [Proxmox: Visual Reporting — Usability Improvement for Home Development](Project_010915/README.md) |
+| 010916 | [Proxmox: Visual Reporting — Baseline Setup for Public Dataset](Project_010916/README.md) |
+| 010917 | [Proxmox: Visual Reporting — Automation for Public Dataset](Project_010917/README.md) |
+| 010918 | [Proxmox: Visual Reporting — Recovery for Public Dataset](Project_010918/README.md) |
+| 010919 | [Proxmox: Visual Reporting — Reporting for Public Dataset](Project_010919/README.md) |
+| 010920 | [Proxmox: Visual Reporting — Usability Improvement for Public Dataset](Project_010920/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
