@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000258 | [Windows 11: Data Import — Recovery for Small Business](Project_000258/README.md) |
 | 000259 | [Windows 11: Data Import — Reporting for Small Business](Project_000259/README.md) |
 | 000260 | [Windows 11: Data Import — Usability Improvement for Small Business](Project_000260/README.md) |
+| 000261 | [Windows 11: Data Import — Baseline Setup for Home Development](Project_000261/README.md) |
+| 000262 | [Windows 11: Data Import — Automation for Home Development](Project_000262/README.md) |
+| 000263 | [Windows 11: Data Import — Recovery for Home Development](Project_000263/README.md) |
+| 000264 | [Windows 11: Data Import — Reporting for Home Development](Project_000264/README.md) |
+| 000265 | [Windows 11: Data Import — Usability Improvement for Home Development](Project_000265/README.md) |
+| 000266 | [Windows 11: Data Import — Baseline Setup for Public Dataset](Project_000266/README.md) |
+| 000267 | [Windows 11: Data Import — Automation for Public Dataset](Project_000267/README.md) |
+| 000268 | [Windows 11: Data Import — Recovery for Public Dataset](Project_000268/README.md) |
+| 000269 | [Windows 11: Data Import — Reporting for Public Dataset](Project_000269/README.md) |
+| 000270 | [Windows 11: Data Import — Usability Improvement for Public Dataset](Project_000270/README.md) |
+| 000271 | [Windows 11: Data Import — Baseline Setup for Branch Office Simulator](Project_000271/README.md) |
+| 000272 | [Windows 11: Data Import — Automation for Branch Office Simulator](Project_000272/README.md) |
+| 000273 | [Windows 11: Data Import — Recovery for Branch Office Simulator](Project_000273/README.md) |
+| 000274 | [Windows 11: Data Import — Reporting for Branch Office Simulator](Project_000274/README.md) |
+| 000275 | [Windows 11: Data Import — Usability Improvement for Branch Office Simulator](Project_000275/README.md) |
+| 000276 | [Windows 11: Data Import — Baseline Setup for Offline Classroom](Project_000276/README.md) |
+| 000277 | [Windows 11: Data Import — Automation for Offline Classroom](Project_000277/README.md) |
+| 000278 | [Windows 11: Data Import — Recovery for Offline Classroom](Project_000278/README.md) |
+| 000279 | [Windows 11: Data Import — Reporting for Offline Classroom](Project_000279/README.md) |
+| 000280 | [Windows 11: Data Import — Usability Improvement for Offline Classroom](Project_000280/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
