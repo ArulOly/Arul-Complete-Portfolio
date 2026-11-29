@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001478 | [Windows Server 2025: Scheduled Reporting — Recovery for Offline Classroom](Project_001478/README.md) |
 | 001479 | [Windows Server 2025: Scheduled Reporting — Reporting for Offline Classroom](Project_001479/README.md) |
 | 001480 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_001480/README.md) |
+| 001481 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_001481/README.md) |
+| 001482 | [Windows Server 2025: Scheduled Reporting — Automation for Single-Host Lab](Project_001482/README.md) |
+| 001483 | [Windows Server 2025: Scheduled Reporting — Recovery for Single-Host Lab](Project_001483/README.md) |
+| 001484 | [Windows Server 2025: Scheduled Reporting — Reporting for Single-Host Lab](Project_001484/README.md) |
+| 001485 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_001485/README.md) |
+| 001486 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_001486/README.md) |
+| 001487 | [Windows Server 2025: Scheduled Reporting — Automation for Two-Node Lab](Project_001487/README.md) |
+| 001488 | [Windows Server 2025: Scheduled Reporting — Recovery for Two-Node Lab](Project_001488/README.md) |
+| 001489 | [Windows Server 2025: Scheduled Reporting — Reporting for Two-Node Lab](Project_001489/README.md) |
+| 001490 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_001490/README.md) |
+| 001491 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Help Desk](Project_001491/README.md) |
+| 001492 | [Windows Server 2025: Scheduled Reporting — Automation for Help Desk](Project_001492/README.md) |
+| 001493 | [Windows Server 2025: Scheduled Reporting — Recovery for Help Desk](Project_001493/README.md) |
+| 001494 | [Windows Server 2025: Scheduled Reporting — Reporting for Help Desk](Project_001494/README.md) |
+| 001495 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Help Desk](Project_001495/README.md) |
+| 001496 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_001496/README.md) |
+| 001497 | [Windows Server 2025: Scheduled Reporting — Automation for Portfolio Demo](Project_001497/README.md) |
+| 001498 | [Windows Server 2025: Scheduled Reporting — Recovery for Portfolio Demo](Project_001498/README.md) |
+| 001499 | [Windows Server 2025: Scheduled Reporting — Reporting for Portfolio Demo](Project_001499/README.md) |
+| 001500 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_001500/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
