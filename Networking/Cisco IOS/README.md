@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007918 | [Cisco IOS: Visual Reporting — Recovery for Public Dataset](Project_007918/README.md) |
 | 007919 | [Cisco IOS: Visual Reporting — Reporting for Public Dataset](Project_007919/README.md) |
 | 007920 | [Cisco IOS: Visual Reporting — Usability Improvement for Public Dataset](Project_007920/README.md) |
+| 007921 | [Cisco IOS: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_007921/README.md) |
+| 007922 | [Cisco IOS: Visual Reporting — Automation for Branch Office Simulator](Project_007922/README.md) |
+| 007923 | [Cisco IOS: Visual Reporting — Recovery for Branch Office Simulator](Project_007923/README.md) |
+| 007924 | [Cisco IOS: Visual Reporting — Reporting for Branch Office Simulator](Project_007924/README.md) |
+| 007925 | [Cisco IOS: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_007925/README.md) |
+| 007926 | [Cisco IOS: Visual Reporting — Baseline Setup for Offline Classroom](Project_007926/README.md) |
+| 007927 | [Cisco IOS: Visual Reporting — Automation for Offline Classroom](Project_007927/README.md) |
+| 007928 | [Cisco IOS: Visual Reporting — Recovery for Offline Classroom](Project_007928/README.md) |
+| 007929 | [Cisco IOS: Visual Reporting — Reporting for Offline Classroom](Project_007929/README.md) |
+| 007930 | [Cisco IOS: Visual Reporting — Usability Improvement for Offline Classroom](Project_007930/README.md) |
+| 007931 | [Cisco IOS: Visual Reporting — Baseline Setup for Single-Host Lab](Project_007931/README.md) |
+| 007932 | [Cisco IOS: Visual Reporting — Automation for Single-Host Lab](Project_007932/README.md) |
+| 007933 | [Cisco IOS: Visual Reporting — Recovery for Single-Host Lab](Project_007933/README.md) |
+| 007934 | [Cisco IOS: Visual Reporting — Reporting for Single-Host Lab](Project_007934/README.md) |
+| 007935 | [Cisco IOS: Visual Reporting — Usability Improvement for Single-Host Lab](Project_007935/README.md) |
+| 007936 | [Cisco IOS: Visual Reporting — Baseline Setup for Two-Node Lab](Project_007936/README.md) |
+| 007937 | [Cisco IOS: Visual Reporting — Automation for Two-Node Lab](Project_007937/README.md) |
+| 007938 | [Cisco IOS: Visual Reporting — Recovery for Two-Node Lab](Project_007938/README.md) |
+| 007939 | [Cisco IOS: Visual Reporting — Reporting for Two-Node Lab](Project_007939/README.md) |
+| 007940 | [Cisco IOS: Visual Reporting — Usability Improvement for Two-Node Lab](Project_007940/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
