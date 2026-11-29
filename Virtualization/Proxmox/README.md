@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010478 | [Proxmox: Scheduled Reporting — Recovery for Offline Classroom](Project_010478/README.md) |
 | 010479 | [Proxmox: Scheduled Reporting — Reporting for Offline Classroom](Project_010479/README.md) |
 | 010480 | [Proxmox: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_010480/README.md) |
+| 010481 | [Proxmox: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_010481/README.md) |
+| 010482 | [Proxmox: Scheduled Reporting — Automation for Single-Host Lab](Project_010482/README.md) |
+| 010483 | [Proxmox: Scheduled Reporting — Recovery for Single-Host Lab](Project_010483/README.md) |
+| 010484 | [Proxmox: Scheduled Reporting — Reporting for Single-Host Lab](Project_010484/README.md) |
+| 010485 | [Proxmox: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_010485/README.md) |
+| 010486 | [Proxmox: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_010486/README.md) |
+| 010487 | [Proxmox: Scheduled Reporting — Automation for Two-Node Lab](Project_010487/README.md) |
+| 010488 | [Proxmox: Scheduled Reporting — Recovery for Two-Node Lab](Project_010488/README.md) |
+| 010489 | [Proxmox: Scheduled Reporting — Reporting for Two-Node Lab](Project_010489/README.md) |
+| 010490 | [Proxmox: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_010490/README.md) |
+| 010491 | [Proxmox: Scheduled Reporting — Baseline Setup for Help Desk](Project_010491/README.md) |
+| 010492 | [Proxmox: Scheduled Reporting — Automation for Help Desk](Project_010492/README.md) |
+| 010493 | [Proxmox: Scheduled Reporting — Recovery for Help Desk](Project_010493/README.md) |
+| 010494 | [Proxmox: Scheduled Reporting — Reporting for Help Desk](Project_010494/README.md) |
+| 010495 | [Proxmox: Scheduled Reporting — Usability Improvement for Help Desk](Project_010495/README.md) |
+| 010496 | [Proxmox: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_010496/README.md) |
+| 010497 | [Proxmox: Scheduled Reporting — Automation for Portfolio Demo](Project_010497/README.md) |
+| 010498 | [Proxmox: Scheduled Reporting — Recovery for Portfolio Demo](Project_010498/README.md) |
+| 010499 | [Proxmox: Scheduled Reporting — Reporting for Portfolio Demo](Project_010499/README.md) |
+| 010500 | [Proxmox: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_010500/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
