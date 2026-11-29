@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007878 | [Cisco IOS: Automation — Recovery for Offline Classroom](Project_007878/README.md) |
 | 007879 | [Cisco IOS: Automation — Reporting for Offline Classroom](Project_007879/README.md) |
 | 007880 | [Cisco IOS: Automation — Usability Improvement for Offline Classroom](Project_007880/README.md) |
+| 007881 | [Cisco IOS: Automation — Baseline Setup for Single-Host Lab](Project_007881/README.md) |
+| 007882 | [Cisco IOS: Automation — Automation for Single-Host Lab](Project_007882/README.md) |
+| 007883 | [Cisco IOS: Automation — Recovery for Single-Host Lab](Project_007883/README.md) |
+| 007884 | [Cisco IOS: Automation — Reporting for Single-Host Lab](Project_007884/README.md) |
+| 007885 | [Cisco IOS: Automation — Usability Improvement for Single-Host Lab](Project_007885/README.md) |
+| 007886 | [Cisco IOS: Automation — Baseline Setup for Two-Node Lab](Project_007886/README.md) |
+| 007887 | [Cisco IOS: Automation — Automation for Two-Node Lab](Project_007887/README.md) |
+| 007888 | [Cisco IOS: Automation — Recovery for Two-Node Lab](Project_007888/README.md) |
+| 007889 | [Cisco IOS: Automation — Reporting for Two-Node Lab](Project_007889/README.md) |
+| 007890 | [Cisco IOS: Automation — Usability Improvement for Two-Node Lab](Project_007890/README.md) |
+| 007891 | [Cisco IOS: Automation — Baseline Setup for Help Desk](Project_007891/README.md) |
+| 007892 | [Cisco IOS: Automation — Automation for Help Desk](Project_007892/README.md) |
+| 007893 | [Cisco IOS: Automation — Recovery for Help Desk](Project_007893/README.md) |
+| 007894 | [Cisco IOS: Automation — Reporting for Help Desk](Project_007894/README.md) |
+| 007895 | [Cisco IOS: Automation — Usability Improvement for Help Desk](Project_007895/README.md) |
+| 007896 | [Cisco IOS: Automation — Baseline Setup for Portfolio Demo](Project_007896/README.md) |
+| 007897 | [Cisco IOS: Automation — Automation for Portfolio Demo](Project_007897/README.md) |
+| 007898 | [Cisco IOS: Automation — Recovery for Portfolio Demo](Project_007898/README.md) |
+| 007899 | [Cisco IOS: Automation — Reporting for Portfolio Demo](Project_007899/README.md) |
+| 007900 | [Cisco IOS: Automation — Usability Improvement for Portfolio Demo](Project_007900/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
