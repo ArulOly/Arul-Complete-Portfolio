@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009618 | [VMware: Service Check — Recovery for Public Dataset](Project_009618/README.md) |
 | 009619 | [VMware: Service Check — Reporting for Public Dataset](Project_009619/README.md) |
 | 009620 | [VMware: Service Check — Usability Improvement for Public Dataset](Project_009620/README.md) |
+| 009621 | [VMware: Service Check — Baseline Setup for Branch Office Simulator](Project_009621/README.md) |
+| 009622 | [VMware: Service Check — Automation for Branch Office Simulator](Project_009622/README.md) |
+| 009623 | [VMware: Service Check — Recovery for Branch Office Simulator](Project_009623/README.md) |
+| 009624 | [VMware: Service Check — Reporting for Branch Office Simulator](Project_009624/README.md) |
+| 009625 | [VMware: Service Check — Usability Improvement for Branch Office Simulator](Project_009625/README.md) |
+| 009626 | [VMware: Service Check — Baseline Setup for Offline Classroom](Project_009626/README.md) |
+| 009627 | [VMware: Service Check — Automation for Offline Classroom](Project_009627/README.md) |
+| 009628 | [VMware: Service Check — Recovery for Offline Classroom](Project_009628/README.md) |
+| 009629 | [VMware: Service Check — Reporting for Offline Classroom](Project_009629/README.md) |
+| 009630 | [VMware: Service Check — Usability Improvement for Offline Classroom](Project_009630/README.md) |
+| 009631 | [VMware: Service Check — Baseline Setup for Single-Host Lab](Project_009631/README.md) |
+| 009632 | [VMware: Service Check — Automation for Single-Host Lab](Project_009632/README.md) |
+| 009633 | [VMware: Service Check — Recovery for Single-Host Lab](Project_009633/README.md) |
+| 009634 | [VMware: Service Check — Reporting for Single-Host Lab](Project_009634/README.md) |
+| 009635 | [VMware: Service Check — Usability Improvement for Single-Host Lab](Project_009635/README.md) |
+| 009636 | [VMware: Service Check — Baseline Setup for Two-Node Lab](Project_009636/README.md) |
+| 009637 | [VMware: Service Check — Automation for Two-Node Lab](Project_009637/README.md) |
+| 009638 | [VMware: Service Check — Recovery for Two-Node Lab](Project_009638/README.md) |
+| 009639 | [VMware: Service Check — Reporting for Two-Node Lab](Project_009639/README.md) |
+| 009640 | [VMware: Service Check — Usability Improvement for Two-Node Lab](Project_009640/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
