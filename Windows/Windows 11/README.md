@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000918 | [Windows 11: Visual Reporting — Recovery for Public Dataset](Project_000918/README.md) |
 | 000919 | [Windows 11: Visual Reporting — Reporting for Public Dataset](Project_000919/README.md) |
 | 000920 | [Windows 11: Visual Reporting — Usability Improvement for Public Dataset](Project_000920/README.md) |
+| 000921 | [Windows 11: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_000921/README.md) |
+| 000922 | [Windows 11: Visual Reporting — Automation for Branch Office Simulator](Project_000922/README.md) |
+| 000923 | [Windows 11: Visual Reporting — Recovery for Branch Office Simulator](Project_000923/README.md) |
+| 000924 | [Windows 11: Visual Reporting — Reporting for Branch Office Simulator](Project_000924/README.md) |
+| 000925 | [Windows 11: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_000925/README.md) |
+| 000926 | [Windows 11: Visual Reporting — Baseline Setup for Offline Classroom](Project_000926/README.md) |
+| 000927 | [Windows 11: Visual Reporting — Automation for Offline Classroom](Project_000927/README.md) |
+| 000928 | [Windows 11: Visual Reporting — Recovery for Offline Classroom](Project_000928/README.md) |
+| 000929 | [Windows 11: Visual Reporting — Reporting for Offline Classroom](Project_000929/README.md) |
+| 000930 | [Windows 11: Visual Reporting — Usability Improvement for Offline Classroom](Project_000930/README.md) |
+| 000931 | [Windows 11: Visual Reporting — Baseline Setup for Single-Host Lab](Project_000931/README.md) |
+| 000932 | [Windows 11: Visual Reporting — Automation for Single-Host Lab](Project_000932/README.md) |
+| 000933 | [Windows 11: Visual Reporting — Recovery for Single-Host Lab](Project_000933/README.md) |
+| 000934 | [Windows 11: Visual Reporting — Reporting for Single-Host Lab](Project_000934/README.md) |
+| 000935 | [Windows 11: Visual Reporting — Usability Improvement for Single-Host Lab](Project_000935/README.md) |
+| 000936 | [Windows 11: Visual Reporting — Baseline Setup for Two-Node Lab](Project_000936/README.md) |
+| 000937 | [Windows 11: Visual Reporting — Automation for Two-Node Lab](Project_000937/README.md) |
+| 000938 | [Windows 11: Visual Reporting — Recovery for Two-Node Lab](Project_000938/README.md) |
+| 000939 | [Windows 11: Visual Reporting — Reporting for Two-Node Lab](Project_000939/README.md) |
+| 000940 | [Windows 11: Visual Reporting — Usability Improvement for Two-Node Lab](Project_000940/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
