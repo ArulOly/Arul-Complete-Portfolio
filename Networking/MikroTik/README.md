@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013138 | [MikroTik: Audit — Recovery for Two-Node Lab](Project_013138/README.md) |
 | 013139 | [MikroTik: Audit — Reporting for Two-Node Lab](Project_013139/README.md) |
 | 013140 | [MikroTik: Audit — Usability Improvement for Two-Node Lab](Project_013140/README.md) |
+| 013141 | [MikroTik: Audit — Baseline Setup for Help Desk](Project_013141/README.md) |
+| 013142 | [MikroTik: Audit — Automation for Help Desk](Project_013142/README.md) |
+| 013143 | [MikroTik: Audit — Recovery for Help Desk](Project_013143/README.md) |
+| 013144 | [MikroTik: Audit — Reporting for Help Desk](Project_013144/README.md) |
+| 013145 | [MikroTik: Audit — Usability Improvement for Help Desk](Project_013145/README.md) |
+| 013146 | [MikroTik: Audit — Baseline Setup for Portfolio Demo](Project_013146/README.md) |
+| 013147 | [MikroTik: Audit — Automation for Portfolio Demo](Project_013147/README.md) |
+| 013148 | [MikroTik: Audit — Recovery for Portfolio Demo](Project_013148/README.md) |
+| 013149 | [MikroTik: Audit — Reporting for Portfolio Demo](Project_013149/README.md) |
+| 013150 | [MikroTik: Audit — Usability Improvement for Portfolio Demo](Project_013150/README.md) |
+| 013151 | [MikroTik: Log Analysis — Baseline Setup for School Lab](Project_013151/README.md) |
+| 013152 | [MikroTik: Log Analysis — Automation for School Lab](Project_013152/README.md) |
+| 013153 | [MikroTik: Log Analysis — Recovery for School Lab](Project_013153/README.md) |
+| 013154 | [MikroTik: Log Analysis — Reporting for School Lab](Project_013154/README.md) |
+| 013155 | [MikroTik: Log Analysis — Usability Improvement for School Lab](Project_013155/README.md) |
+| 013156 | [MikroTik: Log Analysis — Baseline Setup for Small Business](Project_013156/README.md) |
+| 013157 | [MikroTik: Log Analysis — Automation for Small Business](Project_013157/README.md) |
+| 013158 | [MikroTik: Log Analysis — Recovery for Small Business](Project_013158/README.md) |
+| 013159 | [MikroTik: Log Analysis — Reporting for Small Business](Project_013159/README.md) |
+| 013160 | [MikroTik: Log Analysis — Usability Improvement for Small Business](Project_013160/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
