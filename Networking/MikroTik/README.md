@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013658 | [MikroTik: Configuration Comparison — Recovery for Small Business](Project_013658/README.md) |
 | 013659 | [MikroTik: Configuration Comparison — Reporting for Small Business](Project_013659/README.md) |
 | 013660 | [MikroTik: Configuration Comparison — Usability Improvement for Small Business](Project_013660/README.md) |
+| 013661 | [MikroTik: Configuration Comparison — Baseline Setup for Home Development](Project_013661/README.md) |
+| 013662 | [MikroTik: Configuration Comparison — Automation for Home Development](Project_013662/README.md) |
+| 013663 | [MikroTik: Configuration Comparison — Recovery for Home Development](Project_013663/README.md) |
+| 013664 | [MikroTik: Configuration Comparison — Reporting for Home Development](Project_013664/README.md) |
+| 013665 | [MikroTik: Configuration Comparison — Usability Improvement for Home Development](Project_013665/README.md) |
+| 013666 | [MikroTik: Configuration Comparison — Baseline Setup for Public Dataset](Project_013666/README.md) |
+| 013667 | [MikroTik: Configuration Comparison — Automation for Public Dataset](Project_013667/README.md) |
+| 013668 | [MikroTik: Configuration Comparison — Recovery for Public Dataset](Project_013668/README.md) |
+| 013669 | [MikroTik: Configuration Comparison — Reporting for Public Dataset](Project_013669/README.md) |
+| 013670 | [MikroTik: Configuration Comparison — Usability Improvement for Public Dataset](Project_013670/README.md) |
+| 013671 | [MikroTik: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_013671/README.md) |
+| 013672 | [MikroTik: Configuration Comparison — Automation for Branch Office Simulator](Project_013672/README.md) |
+| 013673 | [MikroTik: Configuration Comparison — Recovery for Branch Office Simulator](Project_013673/README.md) |
+| 013674 | [MikroTik: Configuration Comparison — Reporting for Branch Office Simulator](Project_013674/README.md) |
+| 013675 | [MikroTik: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_013675/README.md) |
+| 013676 | [MikroTik: Configuration Comparison — Baseline Setup for Offline Classroom](Project_013676/README.md) |
+| 013677 | [MikroTik: Configuration Comparison — Automation for Offline Classroom](Project_013677/README.md) |
+| 013678 | [MikroTik: Configuration Comparison — Recovery for Offline Classroom](Project_013678/README.md) |
+| 013679 | [MikroTik: Configuration Comparison — Reporting for Offline Classroom](Project_013679/README.md) |
+| 013680 | [MikroTik: Configuration Comparison — Usability Improvement for Offline Classroom](Project_013680/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
