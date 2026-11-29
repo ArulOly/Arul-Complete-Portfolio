@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008138 | [VirtualBox: Audit — Recovery for Two-Node Lab](Project_008138/README.md) |
 | 008139 | [VirtualBox: Audit — Reporting for Two-Node Lab](Project_008139/README.md) |
 | 008140 | [VirtualBox: Audit — Usability Improvement for Two-Node Lab](Project_008140/README.md) |
+| 008141 | [VirtualBox: Audit — Baseline Setup for Help Desk](Project_008141/README.md) |
+| 008142 | [VirtualBox: Audit — Automation for Help Desk](Project_008142/README.md) |
+| 008143 | [VirtualBox: Audit — Recovery for Help Desk](Project_008143/README.md) |
+| 008144 | [VirtualBox: Audit — Reporting for Help Desk](Project_008144/README.md) |
+| 008145 | [VirtualBox: Audit — Usability Improvement for Help Desk](Project_008145/README.md) |
+| 008146 | [VirtualBox: Audit — Baseline Setup for Portfolio Demo](Project_008146/README.md) |
+| 008147 | [VirtualBox: Audit — Automation for Portfolio Demo](Project_008147/README.md) |
+| 008148 | [VirtualBox: Audit — Recovery for Portfolio Demo](Project_008148/README.md) |
+| 008149 | [VirtualBox: Audit — Reporting for Portfolio Demo](Project_008149/README.md) |
+| 008150 | [VirtualBox: Audit — Usability Improvement for Portfolio Demo](Project_008150/README.md) |
+| 008151 | [VirtualBox: Log Analysis — Baseline Setup for School Lab](Project_008151/README.md) |
+| 008152 | [VirtualBox: Log Analysis — Automation for School Lab](Project_008152/README.md) |
+| 008153 | [VirtualBox: Log Analysis — Recovery for School Lab](Project_008153/README.md) |
+| 008154 | [VirtualBox: Log Analysis — Reporting for School Lab](Project_008154/README.md) |
+| 008155 | [VirtualBox: Log Analysis — Usability Improvement for School Lab](Project_008155/README.md) |
+| 008156 | [VirtualBox: Log Analysis — Baseline Setup for Small Business](Project_008156/README.md) |
+| 008157 | [VirtualBox: Log Analysis — Automation for Small Business](Project_008157/README.md) |
+| 008158 | [VirtualBox: Log Analysis — Recovery for Small Business](Project_008158/README.md) |
+| 008159 | [VirtualBox: Log Analysis — Reporting for Small Business](Project_008159/README.md) |
+| 008160 | [VirtualBox: Log Analysis — Usability Improvement for Small Business](Project_008160/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
