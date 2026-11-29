@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000838 | [Windows 11: Documentation Generation — Recovery for Two-Node Lab](Project_000838/README.md) |
 | 000839 | [Windows 11: Documentation Generation — Reporting for Two-Node Lab](Project_000839/README.md) |
 | 000840 | [Windows 11: Documentation Generation — Usability Improvement for Two-Node Lab](Project_000840/README.md) |
+| 000841 | [Windows 11: Documentation Generation — Baseline Setup for Help Desk](Project_000841/README.md) |
+| 000842 | [Windows 11: Documentation Generation — Automation for Help Desk](Project_000842/README.md) |
+| 000843 | [Windows 11: Documentation Generation — Recovery for Help Desk](Project_000843/README.md) |
+| 000844 | [Windows 11: Documentation Generation — Reporting for Help Desk](Project_000844/README.md) |
+| 000845 | [Windows 11: Documentation Generation — Usability Improvement for Help Desk](Project_000845/README.md) |
+| 000846 | [Windows 11: Documentation Generation — Baseline Setup for Portfolio Demo](Project_000846/README.md) |
+| 000847 | [Windows 11: Documentation Generation — Automation for Portfolio Demo](Project_000847/README.md) |
+| 000848 | [Windows 11: Documentation Generation — Recovery for Portfolio Demo](Project_000848/README.md) |
+| 000849 | [Windows 11: Documentation Generation — Reporting for Portfolio Demo](Project_000849/README.md) |
+| 000850 | [Windows 11: Documentation Generation — Usability Improvement for Portfolio Demo](Project_000850/README.md) |
+| 000851 | [Windows 11: Automation — Baseline Setup for School Lab](Project_000851/README.md) |
+| 000852 | [Windows 11: Automation — Automation for School Lab](Project_000852/README.md) |
+| 000853 | [Windows 11: Automation — Recovery for School Lab](Project_000853/README.md) |
+| 000854 | [Windows 11: Automation — Reporting for School Lab](Project_000854/README.md) |
+| 000855 | [Windows 11: Automation — Usability Improvement for School Lab](Project_000855/README.md) |
+| 000856 | [Windows 11: Automation — Baseline Setup for Small Business](Project_000856/README.md) |
+| 000857 | [Windows 11: Automation — Automation for Small Business](Project_000857/README.md) |
+| 000858 | [Windows 11: Automation — Recovery for Small Business](Project_000858/README.md) |
+| 000859 | [Windows 11: Automation — Reporting for Small Business](Project_000859/README.md) |
+| 000860 | [Windows 11: Automation — Usability Improvement for Small Business](Project_000860/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
