@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008438 | [VirtualBox: Alerting — Recovery for Two-Node Lab](Project_008438/README.md) |
 | 008439 | [VirtualBox: Alerting — Reporting for Two-Node Lab](Project_008439/README.md) |
 | 008440 | [VirtualBox: Alerting — Usability Improvement for Two-Node Lab](Project_008440/README.md) |
+| 008441 | [VirtualBox: Alerting — Baseline Setup for Help Desk](Project_008441/README.md) |
+| 008442 | [VirtualBox: Alerting — Automation for Help Desk](Project_008442/README.md) |
+| 008443 | [VirtualBox: Alerting — Recovery for Help Desk](Project_008443/README.md) |
+| 008444 | [VirtualBox: Alerting — Reporting for Help Desk](Project_008444/README.md) |
+| 008445 | [VirtualBox: Alerting — Usability Improvement for Help Desk](Project_008445/README.md) |
+| 008446 | [VirtualBox: Alerting — Baseline Setup for Portfolio Demo](Project_008446/README.md) |
+| 008447 | [VirtualBox: Alerting — Automation for Portfolio Demo](Project_008447/README.md) |
+| 008448 | [VirtualBox: Alerting — Recovery for Portfolio Demo](Project_008448/README.md) |
+| 008449 | [VirtualBox: Alerting — Reporting for Portfolio Demo](Project_008449/README.md) |
+| 008450 | [VirtualBox: Alerting — Usability Improvement for Portfolio Demo](Project_008450/README.md) |
+| 008451 | [VirtualBox: Scheduled Reporting — Baseline Setup for School Lab](Project_008451/README.md) |
+| 008452 | [VirtualBox: Scheduled Reporting — Automation for School Lab](Project_008452/README.md) |
+| 008453 | [VirtualBox: Scheduled Reporting — Recovery for School Lab](Project_008453/README.md) |
+| 008454 | [VirtualBox: Scheduled Reporting — Reporting for School Lab](Project_008454/README.md) |
+| 008455 | [VirtualBox: Scheduled Reporting — Usability Improvement for School Lab](Project_008455/README.md) |
+| 008456 | [VirtualBox: Scheduled Reporting — Baseline Setup for Small Business](Project_008456/README.md) |
+| 008457 | [VirtualBox: Scheduled Reporting — Automation for Small Business](Project_008457/README.md) |
+| 008458 | [VirtualBox: Scheduled Reporting — Recovery for Small Business](Project_008458/README.md) |
+| 008459 | [VirtualBox: Scheduled Reporting — Reporting for Small Business](Project_008459/README.md) |
+| 008460 | [VirtualBox: Scheduled Reporting — Usability Improvement for Small Business](Project_008460/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
