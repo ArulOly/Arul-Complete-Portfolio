@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008178 | [VirtualBox: Log Analysis — Recovery for Offline Classroom](Project_008178/README.md) |
 | 008179 | [VirtualBox: Log Analysis — Reporting for Offline Classroom](Project_008179/README.md) |
 | 008180 | [VirtualBox: Log Analysis — Usability Improvement for Offline Classroom](Project_008180/README.md) |
+| 008181 | [VirtualBox: Log Analysis — Baseline Setup for Single-Host Lab](Project_008181/README.md) |
+| 008182 | [VirtualBox: Log Analysis — Automation for Single-Host Lab](Project_008182/README.md) |
+| 008183 | [VirtualBox: Log Analysis — Recovery for Single-Host Lab](Project_008183/README.md) |
+| 008184 | [VirtualBox: Log Analysis — Reporting for Single-Host Lab](Project_008184/README.md) |
+| 008185 | [VirtualBox: Log Analysis — Usability Improvement for Single-Host Lab](Project_008185/README.md) |
+| 008186 | [VirtualBox: Log Analysis — Baseline Setup for Two-Node Lab](Project_008186/README.md) |
+| 008187 | [VirtualBox: Log Analysis — Automation for Two-Node Lab](Project_008187/README.md) |
+| 008188 | [VirtualBox: Log Analysis — Recovery for Two-Node Lab](Project_008188/README.md) |
+| 008189 | [VirtualBox: Log Analysis — Reporting for Two-Node Lab](Project_008189/README.md) |
+| 008190 | [VirtualBox: Log Analysis — Usability Improvement for Two-Node Lab](Project_008190/README.md) |
+| 008191 | [VirtualBox: Log Analysis — Baseline Setup for Help Desk](Project_008191/README.md) |
+| 008192 | [VirtualBox: Log Analysis — Automation for Help Desk](Project_008192/README.md) |
+| 008193 | [VirtualBox: Log Analysis — Recovery for Help Desk](Project_008193/README.md) |
+| 008194 | [VirtualBox: Log Analysis — Reporting for Help Desk](Project_008194/README.md) |
+| 008195 | [VirtualBox: Log Analysis — Usability Improvement for Help Desk](Project_008195/README.md) |
+| 008196 | [VirtualBox: Log Analysis — Baseline Setup for Portfolio Demo](Project_008196/README.md) |
+| 008197 | [VirtualBox: Log Analysis — Automation for Portfolio Demo](Project_008197/README.md) |
+| 008198 | [VirtualBox: Log Analysis — Recovery for Portfolio Demo](Project_008198/README.md) |
+| 008199 | [VirtualBox: Log Analysis — Reporting for Portfolio Demo](Project_008199/README.md) |
+| 008200 | [VirtualBox: Log Analysis — Usability Improvement for Portfolio Demo](Project_008200/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
