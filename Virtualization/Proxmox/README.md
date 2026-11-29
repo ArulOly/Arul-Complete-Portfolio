@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010578 | [Proxmox: Performance Baseline — Recovery for Offline Classroom](Project_010578/README.md) |
 | 010579 | [Proxmox: Performance Baseline — Reporting for Offline Classroom](Project_010579/README.md) |
 | 010580 | [Proxmox: Performance Baseline — Usability Improvement for Offline Classroom](Project_010580/README.md) |
+| 010581 | [Proxmox: Performance Baseline — Baseline Setup for Single-Host Lab](Project_010581/README.md) |
+| 010582 | [Proxmox: Performance Baseline — Automation for Single-Host Lab](Project_010582/README.md) |
+| 010583 | [Proxmox: Performance Baseline — Recovery for Single-Host Lab](Project_010583/README.md) |
+| 010584 | [Proxmox: Performance Baseline — Reporting for Single-Host Lab](Project_010584/README.md) |
+| 010585 | [Proxmox: Performance Baseline — Usability Improvement for Single-Host Lab](Project_010585/README.md) |
+| 010586 | [Proxmox: Performance Baseline — Baseline Setup for Two-Node Lab](Project_010586/README.md) |
+| 010587 | [Proxmox: Performance Baseline — Automation for Two-Node Lab](Project_010587/README.md) |
+| 010588 | [Proxmox: Performance Baseline — Recovery for Two-Node Lab](Project_010588/README.md) |
+| 010589 | [Proxmox: Performance Baseline — Reporting for Two-Node Lab](Project_010589/README.md) |
+| 010590 | [Proxmox: Performance Baseline — Usability Improvement for Two-Node Lab](Project_010590/README.md) |
+| 010591 | [Proxmox: Performance Baseline — Baseline Setup for Help Desk](Project_010591/README.md) |
+| 010592 | [Proxmox: Performance Baseline — Automation for Help Desk](Project_010592/README.md) |
+| 010593 | [Proxmox: Performance Baseline — Recovery for Help Desk](Project_010593/README.md) |
+| 010594 | [Proxmox: Performance Baseline — Reporting for Help Desk](Project_010594/README.md) |
+| 010595 | [Proxmox: Performance Baseline — Usability Improvement for Help Desk](Project_010595/README.md) |
+| 010596 | [Proxmox: Performance Baseline — Baseline Setup for Portfolio Demo](Project_010596/README.md) |
+| 010597 | [Proxmox: Performance Baseline — Automation for Portfolio Demo](Project_010597/README.md) |
+| 010598 | [Proxmox: Performance Baseline — Recovery for Portfolio Demo](Project_010598/README.md) |
+| 010599 | [Proxmox: Performance Baseline — Reporting for Portfolio Demo](Project_010599/README.md) |
+| 010600 | [Proxmox: Performance Baseline — Usability Improvement for Portfolio Demo](Project_010600/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
