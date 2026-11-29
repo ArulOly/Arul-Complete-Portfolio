@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000778 | [Windows 11: Data Validation — Recovery for Offline Classroom](Project_000778/README.md) |
 | 000779 | [Windows 11: Data Validation — Reporting for Offline Classroom](Project_000779/README.md) |
 | 000780 | [Windows 11: Data Validation — Usability Improvement for Offline Classroom](Project_000780/README.md) |
+| 000781 | [Windows 11: Data Validation — Baseline Setup for Single-Host Lab](Project_000781/README.md) |
+| 000782 | [Windows 11: Data Validation — Automation for Single-Host Lab](Project_000782/README.md) |
+| 000783 | [Windows 11: Data Validation — Recovery for Single-Host Lab](Project_000783/README.md) |
+| 000784 | [Windows 11: Data Validation — Reporting for Single-Host Lab](Project_000784/README.md) |
+| 000785 | [Windows 11: Data Validation — Usability Improvement for Single-Host Lab](Project_000785/README.md) |
+| 000786 | [Windows 11: Data Validation — Baseline Setup for Two-Node Lab](Project_000786/README.md) |
+| 000787 | [Windows 11: Data Validation — Automation for Two-Node Lab](Project_000787/README.md) |
+| 000788 | [Windows 11: Data Validation — Recovery for Two-Node Lab](Project_000788/README.md) |
+| 000789 | [Windows 11: Data Validation — Reporting for Two-Node Lab](Project_000789/README.md) |
+| 000790 | [Windows 11: Data Validation — Usability Improvement for Two-Node Lab](Project_000790/README.md) |
+| 000791 | [Windows 11: Data Validation — Baseline Setup for Help Desk](Project_000791/README.md) |
+| 000792 | [Windows 11: Data Validation — Automation for Help Desk](Project_000792/README.md) |
+| 000793 | [Windows 11: Data Validation — Recovery for Help Desk](Project_000793/README.md) |
+| 000794 | [Windows 11: Data Validation — Reporting for Help Desk](Project_000794/README.md) |
+| 000795 | [Windows 11: Data Validation — Usability Improvement for Help Desk](Project_000795/README.md) |
+| 000796 | [Windows 11: Data Validation — Baseline Setup for Portfolio Demo](Project_000796/README.md) |
+| 000797 | [Windows 11: Data Validation — Automation for Portfolio Demo](Project_000797/README.md) |
+| 000798 | [Windows 11: Data Validation — Recovery for Portfolio Demo](Project_000798/README.md) |
+| 000799 | [Windows 11: Data Validation — Reporting for Portfolio Demo](Project_000799/README.md) |
+| 000800 | [Windows 11: Data Validation — Usability Improvement for Portfolio Demo](Project_000800/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
