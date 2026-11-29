@@ -1,38 +1,32 @@
 # Complete IT Portfolio
 
-Browse guide-based IT exercises by category. Each project includes source code, sample data, and instructions to run it.
+Explore **100,000 IT projects** with source code, sample data, and instructions to run them.
 
-## Additional project domains
+[Browse project domains](#project-domains) · [Browse technology categories](#technology-categories)
 
-| Domain | Projects |
-| --- | ---: |
-| [Accessibility_Technology](./Accessibility_Technology/README.md) | 2,000 |
-| [AI_Machine_Learning](./AI_Machine_Learning/README.md) | 2,000 |
-| [API_Design](./API_Design/README.md) | 2,000 |
-| [Business_Intelligence](./Business_Intelligence/README.md) | 2,000 |
-| [Computer_Vision](./Computer_Vision/README.md) | 2,000 |
-| [Data_Engineering](./Data_Engineering/README.md) | 2,000 |
-| [Digital_Twins](./Digital_Twins/README.md) | 2,000 |
-| [Education_Technology](./Education_Technology/README.md) | 2,000 |
-| [Enterprise_Integration](./Enterprise_Integration/README.md) | 2,000 |
-| [FinTech_Simulation](./FinTech_Simulation/README.md) | 2,000 |
-| [Game_Development](./Game_Development/README.md) | 2,000 |
-| [Generative_AI](./Generative_AI/README.md) | 2,000 |
-| [Geospatial_IT](./Geospatial_IT/README.md) | 2,000 |
-| [Green_IT](./Green_IT/README.md) | 2,000 |
-| [Health_Informatics](./Health_Informatics/README.md) | 2,000 |
-| [Human_Computer_Interaction](./Human_Computer_Interaction/README.md) | 2,000 |
-| [Knowledge_Management](./Knowledge_Management/README.md) | 2,000 |
-| [Media_Technology](./Media_Technology/README.md) | 2,000 |
-| [Mobile_App_Prototyping](./Mobile_App_Prototyping/README.md) | 2,000 |
-| [Natural_Language_Processing](./Natural_Language_Processing/README.md) | 2,000 |
-| [Privacy_Engineering](./Privacy_Engineering/README.md) | 2,000 |
-| [Robotics_Simulation](./Robotics_Simulation/README.md) | 2,000 |
-| [Scientific_Computing](./Scientific_Computing/README.md) | 2,000 |
-| [Search_Information_Retrieval](./Search_Information_Retrieval/README.md) | 2,000 |
-| [Software_Quality_Engineering](./Software_Quality_Engineering/README.md) | 2,000 |
+## Project domains
 
-## Categories
+Open any of the 25 standalone domains. Each contains 2,000 projects.
+
+| Domain | Domain |
+| --- | --- |
+| [Accessibility Technology](./Accessibility_Technology/README.md) | [AI Machine Learning](./AI_Machine_Learning/README.md) |
+| [API Design](./API_Design/README.md) | [Business Intelligence](./Business_Intelligence/README.md) |
+| [Computer Vision](./Computer_Vision/README.md) | [Data Engineering](./Data_Engineering/README.md) |
+| [Digital Twins](./Digital_Twins/README.md) | [Education Technology](./Education_Technology/README.md) |
+| [Enterprise Integration](./Enterprise_Integration/README.md) | [FinTech Simulation](./FinTech_Simulation/README.md) |
+| [Game Development](./Game_Development/README.md) | [Generative AI](./Generative_AI/README.md) |
+| [Geospatial IT](./Geospatial_IT/README.md) | [Green IT](./Green_IT/README.md) |
+| [Health Informatics](./Health_Informatics/README.md) | [Human Computer Interaction](./Human_Computer_Interaction/README.md) |
+| [Knowledge Management](./Knowledge_Management/README.md) | [Media Technology](./Media_Technology/README.md) |
+| [Mobile App Prototyping](./Mobile_App_Prototyping/README.md) | [Natural Language Processing](./Natural_Language_Processing/README.md) |
+| [Privacy Engineering](./Privacy_Engineering/README.md) | [Robotics Simulation](./Robotics_Simulation/README.md) |
+| [Scientific Computing](./Scientific_Computing/README.md) | [Search Information Retrieval](./Search_Information_Retrieval/README.md) |
+| [Software Quality Engineering](./Software_Quality_Engineering/README.md) |  |
+
+## Technology categories
+
+Browse the original portfolio by technology.
 
 | Category | Topics |
 | --- | --- |
@@ -50,8 +44,10 @@ Browse guide-based IT exercises by category. Each project includes source code, 
 | [Windows](./Windows/README.md) | Windows desktop workflows |
 | [Windows Server](./Windows%20Server/README.md) | Windows Server administration exercises |
 
-## Using the portfolio
+## How to use a project
 
-Open a domain directly, or browse a category and choose a technology. Select a project from its index. The project README contains its sample, run instructions, and validation notes.
+1. Open a domain or category and choose a project from its index.
+2. Follow the project's setup and run instructions using the included sample data.
+3. Read **Testing and validation** to see what was tested and in which environment.
 
-See the [native examples and category audit](./Native_Examples.md) for the earlier review of platform-specific implementations.
+[Native examples and category audit](./Native_Examples.md)
