@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012518 | [OPNsense: Access Review — Recovery for Public Dataset](Project_012518/README.md) |
 | 012519 | [OPNsense: Access Review — Reporting for Public Dataset](Project_012519/README.md) |
 | 012520 | [OPNsense: Access Review — Usability Improvement for Public Dataset](Project_012520/README.md) |
+| 012521 | [OPNsense: Access Review — Baseline Setup for Branch Office Simulator](Project_012521/README.md) |
+| 012522 | [OPNsense: Access Review — Automation for Branch Office Simulator](Project_012522/README.md) |
+| 012523 | [OPNsense: Access Review — Recovery for Branch Office Simulator](Project_012523/README.md) |
+| 012524 | [OPNsense: Access Review — Reporting for Branch Office Simulator](Project_012524/README.md) |
+| 012525 | [OPNsense: Access Review — Usability Improvement for Branch Office Simulator](Project_012525/README.md) |
+| 012526 | [OPNsense: Access Review — Baseline Setup for Offline Classroom](Project_012526/README.md) |
+| 012527 | [OPNsense: Access Review — Automation for Offline Classroom](Project_012527/README.md) |
+| 012528 | [OPNsense: Access Review — Recovery for Offline Classroom](Project_012528/README.md) |
+| 012529 | [OPNsense: Access Review — Reporting for Offline Classroom](Project_012529/README.md) |
+| 012530 | [OPNsense: Access Review — Usability Improvement for Offline Classroom](Project_012530/README.md) |
+| 012531 | [OPNsense: Access Review — Baseline Setup for Single-Host Lab](Project_012531/README.md) |
+| 012532 | [OPNsense: Access Review — Automation for Single-Host Lab](Project_012532/README.md) |
+| 012533 | [OPNsense: Access Review — Recovery for Single-Host Lab](Project_012533/README.md) |
+| 012534 | [OPNsense: Access Review — Reporting for Single-Host Lab](Project_012534/README.md) |
+| 012535 | [OPNsense: Access Review — Usability Improvement for Single-Host Lab](Project_012535/README.md) |
+| 012536 | [OPNsense: Access Review — Baseline Setup for Two-Node Lab](Project_012536/README.md) |
+| 012537 | [OPNsense: Access Review — Automation for Two-Node Lab](Project_012537/README.md) |
+| 012538 | [OPNsense: Access Review — Recovery for Two-Node Lab](Project_012538/README.md) |
+| 012539 | [OPNsense: Access Review — Reporting for Two-Node Lab](Project_012539/README.md) |
+| 012540 | [OPNsense: Access Review — Usability Improvement for Two-Node Lab](Project_012540/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
