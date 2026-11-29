@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006838 | [Cisco Packet Tracer: Documentation Generation — Recovery for Two-Node Lab](Project_006838/README.md) |
 | 006839 | [Cisco Packet Tracer: Documentation Generation — Reporting for Two-Node Lab](Project_006839/README.md) |
 | 006840 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Two-Node Lab](Project_006840/README.md) |
+| 006841 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Help Desk](Project_006841/README.md) |
+| 006842 | [Cisco Packet Tracer: Documentation Generation — Automation for Help Desk](Project_006842/README.md) |
+| 006843 | [Cisco Packet Tracer: Documentation Generation — Recovery for Help Desk](Project_006843/README.md) |
+| 006844 | [Cisco Packet Tracer: Documentation Generation — Reporting for Help Desk](Project_006844/README.md) |
+| 006845 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Help Desk](Project_006845/README.md) |
+| 006846 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Portfolio Demo](Project_006846/README.md) |
+| 006847 | [Cisco Packet Tracer: Documentation Generation — Automation for Portfolio Demo](Project_006847/README.md) |
+| 006848 | [Cisco Packet Tracer: Documentation Generation — Recovery for Portfolio Demo](Project_006848/README.md) |
+| 006849 | [Cisco Packet Tracer: Documentation Generation — Reporting for Portfolio Demo](Project_006849/README.md) |
+| 006850 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Portfolio Demo](Project_006850/README.md) |
+| 006851 | [Cisco Packet Tracer: Automation — Baseline Setup for School Lab](Project_006851/README.md) |
+| 006852 | [Cisco Packet Tracer: Automation — Automation for School Lab](Project_006852/README.md) |
+| 006853 | [Cisco Packet Tracer: Automation — Recovery for School Lab](Project_006853/README.md) |
+| 006854 | [Cisco Packet Tracer: Automation — Reporting for School Lab](Project_006854/README.md) |
+| 006855 | [Cisco Packet Tracer: Automation — Usability Improvement for School Lab](Project_006855/README.md) |
+| 006856 | [Cisco Packet Tracer: Automation — Baseline Setup for Small Business](Project_006856/README.md) |
+| 006857 | [Cisco Packet Tracer: Automation — Automation for Small Business](Project_006857/README.md) |
+| 006858 | [Cisco Packet Tracer: Automation — Recovery for Small Business](Project_006858/README.md) |
+| 006859 | [Cisco Packet Tracer: Automation — Reporting for Small Business](Project_006859/README.md) |
+| 006860 | [Cisco Packet Tracer: Automation — Usability Improvement for Small Business](Project_006860/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
