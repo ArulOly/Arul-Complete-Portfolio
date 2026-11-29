@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008898 | [VirtualBox: Automation — Recovery for Portfolio Demo](Project_008898/README.md) |
 | 008899 | [VirtualBox: Automation — Reporting for Portfolio Demo](Project_008899/README.md) |
 | 008900 | [VirtualBox: Automation — Usability Improvement for Portfolio Demo](Project_008900/README.md) |
+| 008901 | [VirtualBox: Visual Reporting — Baseline Setup for School Lab](Project_008901/README.md) |
+| 008902 | [VirtualBox: Visual Reporting — Automation for School Lab](Project_008902/README.md) |
+| 008903 | [VirtualBox: Visual Reporting — Recovery for School Lab](Project_008903/README.md) |
+| 008904 | [VirtualBox: Visual Reporting — Reporting for School Lab](Project_008904/README.md) |
+| 008905 | [VirtualBox: Visual Reporting — Usability Improvement for School Lab](Project_008905/README.md) |
+| 008906 | [VirtualBox: Visual Reporting — Baseline Setup for Small Business](Project_008906/README.md) |
+| 008907 | [VirtualBox: Visual Reporting — Automation for Small Business](Project_008907/README.md) |
+| 008908 | [VirtualBox: Visual Reporting — Recovery for Small Business](Project_008908/README.md) |
+| 008909 | [VirtualBox: Visual Reporting — Reporting for Small Business](Project_008909/README.md) |
+| 008910 | [VirtualBox: Visual Reporting — Usability Improvement for Small Business](Project_008910/README.md) |
+| 008911 | [VirtualBox: Visual Reporting — Baseline Setup for Home Development](Project_008911/README.md) |
+| 008912 | [VirtualBox: Visual Reporting — Automation for Home Development](Project_008912/README.md) |
+| 008913 | [VirtualBox: Visual Reporting — Recovery for Home Development](Project_008913/README.md) |
+| 008914 | [VirtualBox: Visual Reporting — Reporting for Home Development](Project_008914/README.md) |
+| 008915 | [VirtualBox: Visual Reporting — Usability Improvement for Home Development](Project_008915/README.md) |
+| 008916 | [VirtualBox: Visual Reporting — Baseline Setup for Public Dataset](Project_008916/README.md) |
+| 008917 | [VirtualBox: Visual Reporting — Automation for Public Dataset](Project_008917/README.md) |
+| 008918 | [VirtualBox: Visual Reporting — Recovery for Public Dataset](Project_008918/README.md) |
+| 008919 | [VirtualBox: Visual Reporting — Reporting for Public Dataset](Project_008919/README.md) |
+| 008920 | [VirtualBox: Visual Reporting — Usability Improvement for Public Dataset](Project_008920/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
