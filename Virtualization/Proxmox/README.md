@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010498 | [Proxmox: Scheduled Reporting — Recovery for Portfolio Demo](Project_010498/README.md) |
 | 010499 | [Proxmox: Scheduled Reporting — Reporting for Portfolio Demo](Project_010499/README.md) |
 | 010500 | [Proxmox: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_010500/README.md) |
+| 010501 | [Proxmox: Access Review — Baseline Setup for School Lab](Project_010501/README.md) |
+| 010502 | [Proxmox: Access Review — Automation for School Lab](Project_010502/README.md) |
+| 010503 | [Proxmox: Access Review — Recovery for School Lab](Project_010503/README.md) |
+| 010504 | [Proxmox: Access Review — Reporting for School Lab](Project_010504/README.md) |
+| 010505 | [Proxmox: Access Review — Usability Improvement for School Lab](Project_010505/README.md) |
+| 010506 | [Proxmox: Access Review — Baseline Setup for Small Business](Project_010506/README.md) |
+| 010507 | [Proxmox: Access Review — Automation for Small Business](Project_010507/README.md) |
+| 010508 | [Proxmox: Access Review — Recovery for Small Business](Project_010508/README.md) |
+| 010509 | [Proxmox: Access Review — Reporting for Small Business](Project_010509/README.md) |
+| 010510 | [Proxmox: Access Review — Usability Improvement for Small Business](Project_010510/README.md) |
+| 010511 | [Proxmox: Access Review — Baseline Setup for Home Development](Project_010511/README.md) |
+| 010512 | [Proxmox: Access Review — Automation for Home Development](Project_010512/README.md) |
+| 010513 | [Proxmox: Access Review — Recovery for Home Development](Project_010513/README.md) |
+| 010514 | [Proxmox: Access Review — Reporting for Home Development](Project_010514/README.md) |
+| 010515 | [Proxmox: Access Review — Usability Improvement for Home Development](Project_010515/README.md) |
+| 010516 | [Proxmox: Access Review — Baseline Setup for Public Dataset](Project_010516/README.md) |
+| 010517 | [Proxmox: Access Review — Automation for Public Dataset](Project_010517/README.md) |
+| 010518 | [Proxmox: Access Review — Recovery for Public Dataset](Project_010518/README.md) |
+| 010519 | [Proxmox: Access Review — Reporting for Public Dataset](Project_010519/README.md) |
+| 010520 | [Proxmox: Access Review — Usability Improvement for Public Dataset](Project_010520/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
