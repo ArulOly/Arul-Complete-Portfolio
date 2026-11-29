@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008458 | [VirtualBox: Scheduled Reporting — Recovery for Small Business](Project_008458/README.md) |
 | 008459 | [VirtualBox: Scheduled Reporting — Reporting for Small Business](Project_008459/README.md) |
 | 008460 | [VirtualBox: Scheduled Reporting — Usability Improvement for Small Business](Project_008460/README.md) |
+| 008461 | [VirtualBox: Scheduled Reporting — Baseline Setup for Home Development](Project_008461/README.md) |
+| 008462 | [VirtualBox: Scheduled Reporting — Automation for Home Development](Project_008462/README.md) |
+| 008463 | [VirtualBox: Scheduled Reporting — Recovery for Home Development](Project_008463/README.md) |
+| 008464 | [VirtualBox: Scheduled Reporting — Reporting for Home Development](Project_008464/README.md) |
+| 008465 | [VirtualBox: Scheduled Reporting — Usability Improvement for Home Development](Project_008465/README.md) |
+| 008466 | [VirtualBox: Scheduled Reporting — Baseline Setup for Public Dataset](Project_008466/README.md) |
+| 008467 | [VirtualBox: Scheduled Reporting — Automation for Public Dataset](Project_008467/README.md) |
+| 008468 | [VirtualBox: Scheduled Reporting — Recovery for Public Dataset](Project_008468/README.md) |
+| 008469 | [VirtualBox: Scheduled Reporting — Reporting for Public Dataset](Project_008469/README.md) |
+| 008470 | [VirtualBox: Scheduled Reporting — Usability Improvement for Public Dataset](Project_008470/README.md) |
+| 008471 | [VirtualBox: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_008471/README.md) |
+| 008472 | [VirtualBox: Scheduled Reporting — Automation for Branch Office Simulator](Project_008472/README.md) |
+| 008473 | [VirtualBox: Scheduled Reporting — Recovery for Branch Office Simulator](Project_008473/README.md) |
+| 008474 | [VirtualBox: Scheduled Reporting — Reporting for Branch Office Simulator](Project_008474/README.md) |
+| 008475 | [VirtualBox: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_008475/README.md) |
+| 008476 | [VirtualBox: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_008476/README.md) |
+| 008477 | [VirtualBox: Scheduled Reporting — Automation for Offline Classroom](Project_008477/README.md) |
+| 008478 | [VirtualBox: Scheduled Reporting — Recovery for Offline Classroom](Project_008478/README.md) |
+| 008479 | [VirtualBox: Scheduled Reporting — Reporting for Offline Classroom](Project_008479/README.md) |
+| 008480 | [VirtualBox: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_008480/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
