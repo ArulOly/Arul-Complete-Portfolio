@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001938 | [Windows Server 2025: Visual Reporting — Recovery for Two-Node Lab](Project_001938/README.md) |
 | 001939 | [Windows Server 2025: Visual Reporting — Reporting for Two-Node Lab](Project_001939/README.md) |
 | 001940 | [Windows Server 2025: Visual Reporting — Usability Improvement for Two-Node Lab](Project_001940/README.md) |
+| 001941 | [Windows Server 2025: Visual Reporting — Baseline Setup for Help Desk](Project_001941/README.md) |
+| 001942 | [Windows Server 2025: Visual Reporting — Automation for Help Desk](Project_001942/README.md) |
+| 001943 | [Windows Server 2025: Visual Reporting — Recovery for Help Desk](Project_001943/README.md) |
+| 001944 | [Windows Server 2025: Visual Reporting — Reporting for Help Desk](Project_001944/README.md) |
+| 001945 | [Windows Server 2025: Visual Reporting — Usability Improvement for Help Desk](Project_001945/README.md) |
+| 001946 | [Windows Server 2025: Visual Reporting — Baseline Setup for Portfolio Demo](Project_001946/README.md) |
+| 001947 | [Windows Server 2025: Visual Reporting — Automation for Portfolio Demo](Project_001947/README.md) |
+| 001948 | [Windows Server 2025: Visual Reporting — Recovery for Portfolio Demo](Project_001948/README.md) |
+| 001949 | [Windows Server 2025: Visual Reporting — Reporting for Portfolio Demo](Project_001949/README.md) |
+| 001950 | [Windows Server 2025: Visual Reporting — Usability Improvement for Portfolio Demo](Project_001950/README.md) |
+| 001951 | [Windows Server 2025: Recovery Test — Baseline Setup for School Lab](Project_001951/README.md) |
+| 001952 | [Windows Server 2025: Recovery Test — Automation for School Lab](Project_001952/README.md) |
+| 001953 | [Windows Server 2025: Recovery Test — Recovery for School Lab](Project_001953/README.md) |
+| 001954 | [Windows Server 2025: Recovery Test — Reporting for School Lab](Project_001954/README.md) |
+| 001955 | [Windows Server 2025: Recovery Test — Usability Improvement for School Lab](Project_001955/README.md) |
+| 001956 | [Windows Server 2025: Recovery Test — Baseline Setup for Small Business](Project_001956/README.md) |
+| 001957 | [Windows Server 2025: Recovery Test — Automation for Small Business](Project_001957/README.md) |
+| 001958 | [Windows Server 2025: Recovery Test — Recovery for Small Business](Project_001958/README.md) |
+| 001959 | [Windows Server 2025: Recovery Test — Reporting for Small Business](Project_001959/README.md) |
+| 001960 | [Windows Server 2025: Recovery Test — Usability Improvement for Small Business](Project_001960/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
