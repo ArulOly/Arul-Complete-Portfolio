@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011298 | [pfSense: Data Import — Recovery for Portfolio Demo](Project_011298/README.md) |
 | 011299 | [pfSense: Data Import — Reporting for Portfolio Demo](Project_011299/README.md) |
 | 011300 | [pfSense: Data Import — Usability Improvement for Portfolio Demo](Project_011300/README.md) |
+| 011301 | [pfSense: Data Export — Baseline Setup for School Lab](Project_011301/README.md) |
+| 011302 | [pfSense: Data Export — Automation for School Lab](Project_011302/README.md) |
+| 011303 | [pfSense: Data Export — Recovery for School Lab](Project_011303/README.md) |
+| 011304 | [pfSense: Data Export — Reporting for School Lab](Project_011304/README.md) |
+| 011305 | [pfSense: Data Export — Usability Improvement for School Lab](Project_011305/README.md) |
+| 011306 | [pfSense: Data Export — Baseline Setup for Small Business](Project_011306/README.md) |
+| 011307 | [pfSense: Data Export — Automation for Small Business](Project_011307/README.md) |
+| 011308 | [pfSense: Data Export — Recovery for Small Business](Project_011308/README.md) |
+| 011309 | [pfSense: Data Export — Reporting for Small Business](Project_011309/README.md) |
+| 011310 | [pfSense: Data Export — Usability Improvement for Small Business](Project_011310/README.md) |
+| 011311 | [pfSense: Data Export — Baseline Setup for Home Development](Project_011311/README.md) |
+| 011312 | [pfSense: Data Export — Automation for Home Development](Project_011312/README.md) |
+| 011313 | [pfSense: Data Export — Recovery for Home Development](Project_011313/README.md) |
+| 011314 | [pfSense: Data Export — Reporting for Home Development](Project_011314/README.md) |
+| 011315 | [pfSense: Data Export — Usability Improvement for Home Development](Project_011315/README.md) |
+| 011316 | [pfSense: Data Export — Baseline Setup for Public Dataset](Project_011316/README.md) |
+| 011317 | [pfSense: Data Export — Automation for Public Dataset](Project_011317/README.md) |
+| 011318 | [pfSense: Data Export — Recovery for Public Dataset](Project_011318/README.md) |
+| 011319 | [pfSense: Data Export — Reporting for Public Dataset](Project_011319/README.md) |
+| 011320 | [pfSense: Data Export — Usability Improvement for Public Dataset](Project_011320/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
