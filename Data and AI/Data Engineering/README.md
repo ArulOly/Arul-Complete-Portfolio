@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,600 of 2,000
+**Documented** 1,700 of 2,000
 
 ## Projects
 
@@ -1608,5 +1608,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 059598 | [Implement A Local Api Client — Conference Schedule](Project_059598/README.md) |
 | 059599 | [Implement A Local Api Client — Public Datasets Catalog](Project_059599/README.md) |
 | 059600 | [Implement A Local Api Client — Personal Knowledge Base](Project_059600/README.md) |
+| 059601 | [Create A Test Case Generator — School Library](Project_059601/README.md) |
+| 059602 | [Create A Test Case Generator — Community Garden](Project_059602/README.md) |
+| 059603 | [Create A Test Case Generator — Public Transport Timetable](Project_059603/README.md) |
+| 059604 | [Create A Test Case Generator — Museum Exhibit](Project_059604/README.md) |
+| 059605 | [Create A Test Case Generator — Local Weather Archive](Project_059605/README.md) |
+| 059606 | [Create A Test Case Generator — Student Club](Project_059606/README.md) |
+| 059607 | [Create A Test Case Generator — Sports Tournament](Project_059607/README.md) |
+| 059608 | [Create A Test Case Generator — Recycling Program](Project_059608/README.md) |
+| 059609 | [Create A Test Case Generator — City Tree Inventory](Project_059609/README.md) |
+| 059610 | [Create A Test Case Generator — Classroom Attendance](Project_059610/README.md) |
+| 059611 | [Create A Test Case Generator — Volunteer Roster](Project_059611/README.md) |
+| 059612 | [Create A Test Case Generator — Small Bookstore](Project_059612/README.md) |
+| 059613 | [Create A Test Case Generator — Campus Cafeteria](Project_059613/README.md) |
+| 059614 | [Create A Test Case Generator — Science Fair](Project_059614/README.md) |
+| 059615 | [Create A Test Case Generator — Animal Shelter](Project_059615/README.md) |
+| 059616 | [Create A Test Case Generator — Local History Archive](Project_059616/README.md) |
+| 059617 | [Create A Test Case Generator — Neighborhood Events](Project_059617/README.md) |
+| 059618 | [Create A Test Case Generator — Bike Share Station](Project_059618/README.md) |
+| 059619 | [Create A Test Case Generator — School Timetable](Project_059619/README.md) |
+| 059620 | [Create A Test Case Generator — Art Gallery](Project_059620/README.md) |
+| 059621 | [Create A Test Case Generator — Community Health Education](Project_059621/README.md) |
+| 059622 | [Create A Test Case Generator — Food Donation Inventory](Project_059622/README.md) |
+| 059623 | [Create A Test Case Generator — Language Learning Group](Project_059623/README.md) |
+| 059624 | [Create A Test Case Generator — Public Park Maintenance](Project_059624/README.md) |
+| 059625 | [Create A Test Case Generator — Energy Usage Sample](Project_059625/README.md) |
+| 059626 | [Create A Test Case Generator — Water Consumption Sample](Project_059626/README.md) |
+| 059627 | [Create A Test Case Generator — School Equipment Checkout](Project_059627/README.md) |
+| 059628 | [Create A Test Case Generator — Charity Fundraiser](Project_059628/README.md) |
+| 059629 | [Create A Test Case Generator — Music Practice Log](Project_059629/README.md) |
+| 059630 | [Create A Test Case Generator — Reading Challenge](Project_059630/README.md) |
+| 059631 | [Create A Test Case Generator — Online Course Catalog](Project_059631/README.md) |
+| 059632 | [Create A Test Case Generator — Farmers Market](Project_059632/README.md) |
+| 059633 | [Create A Test Case Generator — Accessible Travel Guide](Project_059633/README.md) |
+| 059634 | [Create A Test Case Generator — Wildlife Observation](Project_059634/README.md) |
+| 059635 | [Create A Test Case Generator — Campus Room Booking](Project_059635/README.md) |
+| 059636 | [Create A Test Case Generator — Photography Collection](Project_059636/README.md) |
+| 059637 | [Create A Test Case Generator — Study Planner](Project_059637/README.md) |
+| 059638 | [Create A Test Case Generator — Plant Nursery](Project_059638/README.md) |
+| 059639 | [Create A Test Case Generator — Makerspace Equipment](Project_059639/README.md) |
+| 059640 | [Create A Test Case Generator — Heritage Trail](Project_059640/README.md) |
+| 059641 | [Create A Test Case Generator — Community Workshop](Project_059641/README.md) |
+| 059642 | [Create A Test Case Generator — Movie Review Collection](Project_059642/README.md) |
+| 059643 | [Create A Test Case Generator — Digital Recipe Book](Project_059643/README.md) |
+| 059644 | [Create A Test Case Generator — School Newsletter](Project_059644/README.md) |
+| 059645 | [Create A Test Case Generator — Science Experiment Log](Project_059645/README.md) |
+| 059646 | [Create A Test Case Generator — Fictional Retail Store](Project_059646/README.md) |
+| 059647 | [Create A Test Case Generator — Board Game Collection](Project_059647/README.md) |
+| 059648 | [Create A Test Case Generator — Conference Schedule](Project_059648/README.md) |
+| 059649 | [Create A Test Case Generator — Public Datasets Catalog](Project_059649/README.md) |
+| 059650 | [Create A Test Case Generator — Personal Knowledge Base](Project_059650/README.md) |
+| 059651 | [Design A Reusable Component — School Library](Project_059651/README.md) |
+| 059652 | [Design A Reusable Component — Community Garden](Project_059652/README.md) |
+| 059653 | [Design A Reusable Component — Public Transport Timetable](Project_059653/README.md) |
+| 059654 | [Design A Reusable Component — Museum Exhibit](Project_059654/README.md) |
+| 059655 | [Design A Reusable Component — Local Weather Archive](Project_059655/README.md) |
+| 059656 | [Design A Reusable Component — Student Club](Project_059656/README.md) |
+| 059657 | [Design A Reusable Component — Sports Tournament](Project_059657/README.md) |
+| 059658 | [Design A Reusable Component — Recycling Program](Project_059658/README.md) |
+| 059659 | [Design A Reusable Component — City Tree Inventory](Project_059659/README.md) |
+| 059660 | [Design A Reusable Component — Classroom Attendance](Project_059660/README.md) |
+| 059661 | [Design A Reusable Component — Volunteer Roster](Project_059661/README.md) |
+| 059662 | [Design A Reusable Component — Small Bookstore](Project_059662/README.md) |
+| 059663 | [Design A Reusable Component — Campus Cafeteria](Project_059663/README.md) |
+| 059664 | [Design A Reusable Component — Science Fair](Project_059664/README.md) |
+| 059665 | [Design A Reusable Component — Animal Shelter](Project_059665/README.md) |
+| 059666 | [Design A Reusable Component — Local History Archive](Project_059666/README.md) |
+| 059667 | [Design A Reusable Component — Neighborhood Events](Project_059667/README.md) |
+| 059668 | [Design A Reusable Component — Bike Share Station](Project_059668/README.md) |
+| 059669 | [Design A Reusable Component — School Timetable](Project_059669/README.md) |
+| 059670 | [Design A Reusable Component — Art Gallery](Project_059670/README.md) |
+| 059671 | [Design A Reusable Component — Community Health Education](Project_059671/README.md) |
+| 059672 | [Design A Reusable Component — Food Donation Inventory](Project_059672/README.md) |
+| 059673 | [Design A Reusable Component — Language Learning Group](Project_059673/README.md) |
+| 059674 | [Design A Reusable Component — Public Park Maintenance](Project_059674/README.md) |
+| 059675 | [Design A Reusable Component — Energy Usage Sample](Project_059675/README.md) |
+| 059676 | [Design A Reusable Component — Water Consumption Sample](Project_059676/README.md) |
+| 059677 | [Design A Reusable Component — School Equipment Checkout](Project_059677/README.md) |
+| 059678 | [Design A Reusable Component — Charity Fundraiser](Project_059678/README.md) |
+| 059679 | [Design A Reusable Component — Music Practice Log](Project_059679/README.md) |
+| 059680 | [Design A Reusable Component — Reading Challenge](Project_059680/README.md) |
+| 059681 | [Design A Reusable Component — Online Course Catalog](Project_059681/README.md) |
+| 059682 | [Design A Reusable Component — Farmers Market](Project_059682/README.md) |
+| 059683 | [Design A Reusable Component — Accessible Travel Guide](Project_059683/README.md) |
+| 059684 | [Design A Reusable Component — Wildlife Observation](Project_059684/README.md) |
+| 059685 | [Design A Reusable Component — Campus Room Booking](Project_059685/README.md) |
+| 059686 | [Design A Reusable Component — Photography Collection](Project_059686/README.md) |
+| 059687 | [Design A Reusable Component — Study Planner](Project_059687/README.md) |
+| 059688 | [Design A Reusable Component — Plant Nursery](Project_059688/README.md) |
+| 059689 | [Design A Reusable Component — Makerspace Equipment](Project_059689/README.md) |
+| 059690 | [Design A Reusable Component — Heritage Trail](Project_059690/README.md) |
+| 059691 | [Design A Reusable Component — Community Workshop](Project_059691/README.md) |
+| 059692 | [Design A Reusable Component — Movie Review Collection](Project_059692/README.md) |
+| 059693 | [Design A Reusable Component — Digital Recipe Book](Project_059693/README.md) |
+| 059694 | [Design A Reusable Component — School Newsletter](Project_059694/README.md) |
+| 059695 | [Design A Reusable Component — Science Experiment Log](Project_059695/README.md) |
+| 059696 | [Design A Reusable Component — Fictional Retail Store](Project_059696/README.md) |
+| 059697 | [Design A Reusable Component — Board Game Collection](Project_059697/README.md) |
+| 059698 | [Design A Reusable Component — Conference Schedule](Project_059698/README.md) |
+| 059699 | [Design A Reusable Component — Public Datasets Catalog](Project_059699/README.md) |
+| 059700 | [Design A Reusable Component — Personal Knowledge Base](Project_059700/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
