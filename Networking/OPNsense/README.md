@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012198 | [OPNsense: Log Analysis — Recovery for Portfolio Demo](Project_012198/README.md) |
 | 012199 | [OPNsense: Log Analysis — Reporting for Portfolio Demo](Project_012199/README.md) |
 | 012200 | [OPNsense: Log Analysis — Usability Improvement for Portfolio Demo](Project_012200/README.md) |
+| 012201 | [OPNsense: Backup Verification — Baseline Setup for School Lab](Project_012201/README.md) |
+| 012202 | [OPNsense: Backup Verification — Automation for School Lab](Project_012202/README.md) |
+| 012203 | [OPNsense: Backup Verification — Recovery for School Lab](Project_012203/README.md) |
+| 012204 | [OPNsense: Backup Verification — Reporting for School Lab](Project_012204/README.md) |
+| 012205 | [OPNsense: Backup Verification — Usability Improvement for School Lab](Project_012205/README.md) |
+| 012206 | [OPNsense: Backup Verification — Baseline Setup for Small Business](Project_012206/README.md) |
+| 012207 | [OPNsense: Backup Verification — Automation for Small Business](Project_012207/README.md) |
+| 012208 | [OPNsense: Backup Verification — Recovery for Small Business](Project_012208/README.md) |
+| 012209 | [OPNsense: Backup Verification — Reporting for Small Business](Project_012209/README.md) |
+| 012210 | [OPNsense: Backup Verification — Usability Improvement for Small Business](Project_012210/README.md) |
+| 012211 | [OPNsense: Backup Verification — Baseline Setup for Home Development](Project_012211/README.md) |
+| 012212 | [OPNsense: Backup Verification — Automation for Home Development](Project_012212/README.md) |
+| 012213 | [OPNsense: Backup Verification — Recovery for Home Development](Project_012213/README.md) |
+| 012214 | [OPNsense: Backup Verification — Reporting for Home Development](Project_012214/README.md) |
+| 012215 | [OPNsense: Backup Verification — Usability Improvement for Home Development](Project_012215/README.md) |
+| 012216 | [OPNsense: Backup Verification — Baseline Setup for Public Dataset](Project_012216/README.md) |
+| 012217 | [OPNsense: Backup Verification — Automation for Public Dataset](Project_012217/README.md) |
+| 012218 | [OPNsense: Backup Verification — Recovery for Public Dataset](Project_012218/README.md) |
+| 012219 | [OPNsense: Backup Verification — Reporting for Public Dataset](Project_012219/README.md) |
+| 012220 | [OPNsense: Backup Verification — Usability Improvement for Public Dataset](Project_012220/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
