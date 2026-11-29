@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009918 | [VMware: Visual Reporting — Recovery for Public Dataset](Project_009918/README.md) |
 | 009919 | [VMware: Visual Reporting — Reporting for Public Dataset](Project_009919/README.md) |
 | 009920 | [VMware: Visual Reporting — Usability Improvement for Public Dataset](Project_009920/README.md) |
+| 009921 | [VMware: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_009921/README.md) |
+| 009922 | [VMware: Visual Reporting — Automation for Branch Office Simulator](Project_009922/README.md) |
+| 009923 | [VMware: Visual Reporting — Recovery for Branch Office Simulator](Project_009923/README.md) |
+| 009924 | [VMware: Visual Reporting — Reporting for Branch Office Simulator](Project_009924/README.md) |
+| 009925 | [VMware: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_009925/README.md) |
+| 009926 | [VMware: Visual Reporting — Baseline Setup for Offline Classroom](Project_009926/README.md) |
+| 009927 | [VMware: Visual Reporting — Automation for Offline Classroom](Project_009927/README.md) |
+| 009928 | [VMware: Visual Reporting — Recovery for Offline Classroom](Project_009928/README.md) |
+| 009929 | [VMware: Visual Reporting — Reporting for Offline Classroom](Project_009929/README.md) |
+| 009930 | [VMware: Visual Reporting — Usability Improvement for Offline Classroom](Project_009930/README.md) |
+| 009931 | [VMware: Visual Reporting — Baseline Setup for Single-Host Lab](Project_009931/README.md) |
+| 009932 | [VMware: Visual Reporting — Automation for Single-Host Lab](Project_009932/README.md) |
+| 009933 | [VMware: Visual Reporting — Recovery for Single-Host Lab](Project_009933/README.md) |
+| 009934 | [VMware: Visual Reporting — Reporting for Single-Host Lab](Project_009934/README.md) |
+| 009935 | [VMware: Visual Reporting — Usability Improvement for Single-Host Lab](Project_009935/README.md) |
+| 009936 | [VMware: Visual Reporting — Baseline Setup for Two-Node Lab](Project_009936/README.md) |
+| 009937 | [VMware: Visual Reporting — Automation for Two-Node Lab](Project_009937/README.md) |
+| 009938 | [VMware: Visual Reporting — Recovery for Two-Node Lab](Project_009938/README.md) |
+| 009939 | [VMware: Visual Reporting — Reporting for Two-Node Lab](Project_009939/README.md) |
+| 009940 | [VMware: Visual Reporting — Usability Improvement for Two-Node Lab](Project_009940/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
