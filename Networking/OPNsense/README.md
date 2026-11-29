@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012618 | [OPNsense: Service Check — Recovery for Public Dataset](Project_012618/README.md) |
 | 012619 | [OPNsense: Service Check — Reporting for Public Dataset](Project_012619/README.md) |
 | 012620 | [OPNsense: Service Check — Usability Improvement for Public Dataset](Project_012620/README.md) |
+| 012621 | [OPNsense: Service Check — Baseline Setup for Branch Office Simulator](Project_012621/README.md) |
+| 012622 | [OPNsense: Service Check — Automation for Branch Office Simulator](Project_012622/README.md) |
+| 012623 | [OPNsense: Service Check — Recovery for Branch Office Simulator](Project_012623/README.md) |
+| 012624 | [OPNsense: Service Check — Reporting for Branch Office Simulator](Project_012624/README.md) |
+| 012625 | [OPNsense: Service Check — Usability Improvement for Branch Office Simulator](Project_012625/README.md) |
+| 012626 | [OPNsense: Service Check — Baseline Setup for Offline Classroom](Project_012626/README.md) |
+| 012627 | [OPNsense: Service Check — Automation for Offline Classroom](Project_012627/README.md) |
+| 012628 | [OPNsense: Service Check — Recovery for Offline Classroom](Project_012628/README.md) |
+| 012629 | [OPNsense: Service Check — Reporting for Offline Classroom](Project_012629/README.md) |
+| 012630 | [OPNsense: Service Check — Usability Improvement for Offline Classroom](Project_012630/README.md) |
+| 012631 | [OPNsense: Service Check — Baseline Setup for Single-Host Lab](Project_012631/README.md) |
+| 012632 | [OPNsense: Service Check — Automation for Single-Host Lab](Project_012632/README.md) |
+| 012633 | [OPNsense: Service Check — Recovery for Single-Host Lab](Project_012633/README.md) |
+| 012634 | [OPNsense: Service Check — Reporting for Single-Host Lab](Project_012634/README.md) |
+| 012635 | [OPNsense: Service Check — Usability Improvement for Single-Host Lab](Project_012635/README.md) |
+| 012636 | [OPNsense: Service Check — Baseline Setup for Two-Node Lab](Project_012636/README.md) |
+| 012637 | [OPNsense: Service Check — Automation for Two-Node Lab](Project_012637/README.md) |
+| 012638 | [OPNsense: Service Check — Recovery for Two-Node Lab](Project_012638/README.md) |
+| 012639 | [OPNsense: Service Check — Reporting for Two-Node Lab](Project_012639/README.md) |
+| 012640 | [OPNsense: Service Check — Usability Improvement for Two-Node Lab](Project_012640/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
