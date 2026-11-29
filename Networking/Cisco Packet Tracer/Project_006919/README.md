@@ -1,0 +1,155 @@
+# Cisco Packet Tracer: Visual Reporting — Reporting for Public Dataset (Project 006919)
+
+## Project overview
+
+A synthetic public-data exercise provides the setting for this visual reporting exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The public dataset setting needs a repeatable check for visual reporting using a documented sample.
+
+## Project objectives
+
+- Check summary categories with a local sample and a documented threshold.
+- Return the detailed readings and flag count for review.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+Cisco Packet Tracer practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check summary categories with a local sample and a documented threshold.
+- Return the detailed readings and flag count for review.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated Cisco Packet Tracer practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete Cisco Packet Tracer source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=report
+threshold=5
+operator=gt
+primary=(6 5)
+fallback=()
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 5 with comparison gt. A flagged observation means chart needs a larger display.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "006919",
+  "asset": "DATA-12",
+  "metric": "summary categories",
+  "limit": 5,
+  "comparison": "gt",
+  "finding": "chart needs a larger display",
+  "mode": "report",
+  "primary": [
+    6,
+    5
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+Run these read-only commands in the CLI of your isolated practice router. Command availability varies by device model. Use the displayed observations to create your own fixture.
+
+```text
+show version
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate Cisco Packet Tracer example has not been executed on the target platform.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice visual reporting using Cisco Packet Tracer and check a repeatable reporting workflow in the public dataset scenario.
+
+## Conclusion
+
+The project records an observable visual reporting result for training case `DATA-12`.
+
+[Back to the Cisco Packet Tracer project index](../README.md)

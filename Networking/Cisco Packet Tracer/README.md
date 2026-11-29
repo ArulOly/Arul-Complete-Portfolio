@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006898 | [Cisco Packet Tracer: Automation — Recovery for Portfolio Demo](Project_006898/README.md) |
 | 006899 | [Cisco Packet Tracer: Automation — Reporting for Portfolio Demo](Project_006899/README.md) |
 | 006900 | [Cisco Packet Tracer: Automation — Usability Improvement for Portfolio Demo](Project_006900/README.md) |
+| 006901 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for School Lab](Project_006901/README.md) |
+| 006902 | [Cisco Packet Tracer: Visual Reporting — Automation for School Lab](Project_006902/README.md) |
+| 006903 | [Cisco Packet Tracer: Visual Reporting — Recovery for School Lab](Project_006903/README.md) |
+| 006904 | [Cisco Packet Tracer: Visual Reporting — Reporting for School Lab](Project_006904/README.md) |
+| 006905 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for School Lab](Project_006905/README.md) |
+| 006906 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Small Business](Project_006906/README.md) |
+| 006907 | [Cisco Packet Tracer: Visual Reporting — Automation for Small Business](Project_006907/README.md) |
+| 006908 | [Cisco Packet Tracer: Visual Reporting — Recovery for Small Business](Project_006908/README.md) |
+| 006909 | [Cisco Packet Tracer: Visual Reporting — Reporting for Small Business](Project_006909/README.md) |
+| 006910 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Small Business](Project_006910/README.md) |
+| 006911 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Home Development](Project_006911/README.md) |
+| 006912 | [Cisco Packet Tracer: Visual Reporting — Automation for Home Development](Project_006912/README.md) |
+| 006913 | [Cisco Packet Tracer: Visual Reporting — Recovery for Home Development](Project_006913/README.md) |
+| 006914 | [Cisco Packet Tracer: Visual Reporting — Reporting for Home Development](Project_006914/README.md) |
+| 006915 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Home Development](Project_006915/README.md) |
+| 006916 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Public Dataset](Project_006916/README.md) |
+| 006917 | [Cisco Packet Tracer: Visual Reporting — Automation for Public Dataset](Project_006917/README.md) |
+| 006918 | [Cisco Packet Tracer: Visual Reporting — Recovery for Public Dataset](Project_006918/README.md) |
+| 006919 | [Cisco Packet Tracer: Visual Reporting — Reporting for Public Dataset](Project_006919/README.md) |
+| 006920 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Public Dataset](Project_006920/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
