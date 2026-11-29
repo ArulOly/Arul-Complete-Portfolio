@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006218 | [Cisco Packet Tracer: Backup Verification — Recovery for Public Dataset](Project_006218/README.md) |
 | 006219 | [Cisco Packet Tracer: Backup Verification — Reporting for Public Dataset](Project_006219/README.md) |
 | 006220 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Public Dataset](Project_006220/README.md) |
+| 006221 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Branch Office Simulator](Project_006221/README.md) |
+| 006222 | [Cisco Packet Tracer: Backup Verification — Automation for Branch Office Simulator](Project_006222/README.md) |
+| 006223 | [Cisco Packet Tracer: Backup Verification — Recovery for Branch Office Simulator](Project_006223/README.md) |
+| 006224 | [Cisco Packet Tracer: Backup Verification — Reporting for Branch Office Simulator](Project_006224/README.md) |
+| 006225 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Branch Office Simulator](Project_006225/README.md) |
+| 006226 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Offline Classroom](Project_006226/README.md) |
+| 006227 | [Cisco Packet Tracer: Backup Verification — Automation for Offline Classroom](Project_006227/README.md) |
+| 006228 | [Cisco Packet Tracer: Backup Verification — Recovery for Offline Classroom](Project_006228/README.md) |
+| 006229 | [Cisco Packet Tracer: Backup Verification — Reporting for Offline Classroom](Project_006229/README.md) |
+| 006230 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Offline Classroom](Project_006230/README.md) |
+| 006231 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Single-Host Lab](Project_006231/README.md) |
+| 006232 | [Cisco Packet Tracer: Backup Verification — Automation for Single-Host Lab](Project_006232/README.md) |
+| 006233 | [Cisco Packet Tracer: Backup Verification — Recovery for Single-Host Lab](Project_006233/README.md) |
+| 006234 | [Cisco Packet Tracer: Backup Verification — Reporting for Single-Host Lab](Project_006234/README.md) |
+| 006235 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Single-Host Lab](Project_006235/README.md) |
+| 006236 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Two-Node Lab](Project_006236/README.md) |
+| 006237 | [Cisco Packet Tracer: Backup Verification — Automation for Two-Node Lab](Project_006237/README.md) |
+| 006238 | [Cisco Packet Tracer: Backup Verification — Recovery for Two-Node Lab](Project_006238/README.md) |
+| 006239 | [Cisco Packet Tracer: Backup Verification — Reporting for Two-Node Lab](Project_006239/README.md) |
+| 006240 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Two-Node Lab](Project_006240/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
