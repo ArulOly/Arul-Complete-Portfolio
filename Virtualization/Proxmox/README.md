@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010338 | [Proxmox: Data Export — Recovery for Two-Node Lab](Project_010338/README.md) |
 | 010339 | [Proxmox: Data Export — Reporting for Two-Node Lab](Project_010339/README.md) |
 | 010340 | [Proxmox: Data Export — Usability Improvement for Two-Node Lab](Project_010340/README.md) |
+| 010341 | [Proxmox: Data Export — Baseline Setup for Help Desk](Project_010341/README.md) |
+| 010342 | [Proxmox: Data Export — Automation for Help Desk](Project_010342/README.md) |
+| 010343 | [Proxmox: Data Export — Recovery for Help Desk](Project_010343/README.md) |
+| 010344 | [Proxmox: Data Export — Reporting for Help Desk](Project_010344/README.md) |
+| 010345 | [Proxmox: Data Export — Usability Improvement for Help Desk](Project_010345/README.md) |
+| 010346 | [Proxmox: Data Export — Baseline Setup for Portfolio Demo](Project_010346/README.md) |
+| 010347 | [Proxmox: Data Export — Automation for Portfolio Demo](Project_010347/README.md) |
+| 010348 | [Proxmox: Data Export — Recovery for Portfolio Demo](Project_010348/README.md) |
+| 010349 | [Proxmox: Data Export — Reporting for Portfolio Demo](Project_010349/README.md) |
+| 010350 | [Proxmox: Data Export — Usability Improvement for Portfolio Demo](Project_010350/README.md) |
+| 010351 | [Proxmox: Dashboard — Baseline Setup for School Lab](Project_010351/README.md) |
+| 010352 | [Proxmox: Dashboard — Automation for School Lab](Project_010352/README.md) |
+| 010353 | [Proxmox: Dashboard — Recovery for School Lab](Project_010353/README.md) |
+| 010354 | [Proxmox: Dashboard — Reporting for School Lab](Project_010354/README.md) |
+| 010355 | [Proxmox: Dashboard — Usability Improvement for School Lab](Project_010355/README.md) |
+| 010356 | [Proxmox: Dashboard — Baseline Setup for Small Business](Project_010356/README.md) |
+| 010357 | [Proxmox: Dashboard — Automation for Small Business](Project_010357/README.md) |
+| 010358 | [Proxmox: Dashboard — Recovery for Small Business](Project_010358/README.md) |
+| 010359 | [Proxmox: Dashboard — Reporting for Small Business](Project_010359/README.md) |
+| 010360 | [Proxmox: Dashboard — Usability Improvement for Small Business](Project_010360/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
