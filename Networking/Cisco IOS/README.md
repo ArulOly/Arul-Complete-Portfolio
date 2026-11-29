@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007778 | [Cisco IOS: Data Validation — Recovery for Offline Classroom](Project_007778/README.md) |
 | 007779 | [Cisco IOS: Data Validation — Reporting for Offline Classroom](Project_007779/README.md) |
 | 007780 | [Cisco IOS: Data Validation — Usability Improvement for Offline Classroom](Project_007780/README.md) |
+| 007781 | [Cisco IOS: Data Validation — Baseline Setup for Single-Host Lab](Project_007781/README.md) |
+| 007782 | [Cisco IOS: Data Validation — Automation for Single-Host Lab](Project_007782/README.md) |
+| 007783 | [Cisco IOS: Data Validation — Recovery for Single-Host Lab](Project_007783/README.md) |
+| 007784 | [Cisco IOS: Data Validation — Reporting for Single-Host Lab](Project_007784/README.md) |
+| 007785 | [Cisco IOS: Data Validation — Usability Improvement for Single-Host Lab](Project_007785/README.md) |
+| 007786 | [Cisco IOS: Data Validation — Baseline Setup for Two-Node Lab](Project_007786/README.md) |
+| 007787 | [Cisco IOS: Data Validation — Automation for Two-Node Lab](Project_007787/README.md) |
+| 007788 | [Cisco IOS: Data Validation — Recovery for Two-Node Lab](Project_007788/README.md) |
+| 007789 | [Cisco IOS: Data Validation — Reporting for Two-Node Lab](Project_007789/README.md) |
+| 007790 | [Cisco IOS: Data Validation — Usability Improvement for Two-Node Lab](Project_007790/README.md) |
+| 007791 | [Cisco IOS: Data Validation — Baseline Setup for Help Desk](Project_007791/README.md) |
+| 007792 | [Cisco IOS: Data Validation — Automation for Help Desk](Project_007792/README.md) |
+| 007793 | [Cisco IOS: Data Validation — Recovery for Help Desk](Project_007793/README.md) |
+| 007794 | [Cisco IOS: Data Validation — Reporting for Help Desk](Project_007794/README.md) |
+| 007795 | [Cisco IOS: Data Validation — Usability Improvement for Help Desk](Project_007795/README.md) |
+| 007796 | [Cisco IOS: Data Validation — Baseline Setup for Portfolio Demo](Project_007796/README.md) |
+| 007797 | [Cisco IOS: Data Validation — Automation for Portfolio Demo](Project_007797/README.md) |
+| 007798 | [Cisco IOS: Data Validation — Recovery for Portfolio Demo](Project_007798/README.md) |
+| 007799 | [Cisco IOS: Data Validation — Reporting for Portfolio Demo](Project_007799/README.md) |
+| 007800 | [Cisco IOS: Data Validation — Usability Improvement for Portfolio Demo](Project_007800/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
