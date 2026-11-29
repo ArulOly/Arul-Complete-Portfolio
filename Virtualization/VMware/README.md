@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009338 | [VMware: Data Export — Recovery for Two-Node Lab](Project_009338/README.md) |
 | 009339 | [VMware: Data Export — Reporting for Two-Node Lab](Project_009339/README.md) |
 | 009340 | [VMware: Data Export — Usability Improvement for Two-Node Lab](Project_009340/README.md) |
+| 009341 | [VMware: Data Export — Baseline Setup for Help Desk](Project_009341/README.md) |
+| 009342 | [VMware: Data Export — Automation for Help Desk](Project_009342/README.md) |
+| 009343 | [VMware: Data Export — Recovery for Help Desk](Project_009343/README.md) |
+| 009344 | [VMware: Data Export — Reporting for Help Desk](Project_009344/README.md) |
+| 009345 | [VMware: Data Export — Usability Improvement for Help Desk](Project_009345/README.md) |
+| 009346 | [VMware: Data Export — Baseline Setup for Portfolio Demo](Project_009346/README.md) |
+| 009347 | [VMware: Data Export — Automation for Portfolio Demo](Project_009347/README.md) |
+| 009348 | [VMware: Data Export — Recovery for Portfolio Demo](Project_009348/README.md) |
+| 009349 | [VMware: Data Export — Reporting for Portfolio Demo](Project_009349/README.md) |
+| 009350 | [VMware: Data Export — Usability Improvement for Portfolio Demo](Project_009350/README.md) |
+| 009351 | [VMware: Dashboard — Baseline Setup for School Lab](Project_009351/README.md) |
+| 009352 | [VMware: Dashboard — Automation for School Lab](Project_009352/README.md) |
+| 009353 | [VMware: Dashboard — Recovery for School Lab](Project_009353/README.md) |
+| 009354 | [VMware: Dashboard — Reporting for School Lab](Project_009354/README.md) |
+| 009355 | [VMware: Dashboard — Usability Improvement for School Lab](Project_009355/README.md) |
+| 009356 | [VMware: Dashboard — Baseline Setup for Small Business](Project_009356/README.md) |
+| 009357 | [VMware: Dashboard — Automation for Small Business](Project_009357/README.md) |
+| 009358 | [VMware: Dashboard — Recovery for Small Business](Project_009358/README.md) |
+| 009359 | [VMware: Dashboard — Reporting for Small Business](Project_009359/README.md) |
+| 009360 | [VMware: Dashboard — Usability Improvement for Small Business](Project_009360/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
