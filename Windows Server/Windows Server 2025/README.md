@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001178 | [Windows Server 2025: Log Analysis — Recovery for Offline Classroom](Project_001178/README.md) |
 | 001179 | [Windows Server 2025: Log Analysis — Reporting for Offline Classroom](Project_001179/README.md) |
 | 001180 | [Windows Server 2025: Log Analysis — Usability Improvement for Offline Classroom](Project_001180/README.md) |
+| 001181 | [Windows Server 2025: Log Analysis — Baseline Setup for Single-Host Lab](Project_001181/README.md) |
+| 001182 | [Windows Server 2025: Log Analysis — Automation for Single-Host Lab](Project_001182/README.md) |
+| 001183 | [Windows Server 2025: Log Analysis — Recovery for Single-Host Lab](Project_001183/README.md) |
+| 001184 | [Windows Server 2025: Log Analysis — Reporting for Single-Host Lab](Project_001184/README.md) |
+| 001185 | [Windows Server 2025: Log Analysis — Usability Improvement for Single-Host Lab](Project_001185/README.md) |
+| 001186 | [Windows Server 2025: Log Analysis — Baseline Setup for Two-Node Lab](Project_001186/README.md) |
+| 001187 | [Windows Server 2025: Log Analysis — Automation for Two-Node Lab](Project_001187/README.md) |
+| 001188 | [Windows Server 2025: Log Analysis — Recovery for Two-Node Lab](Project_001188/README.md) |
+| 001189 | [Windows Server 2025: Log Analysis — Reporting for Two-Node Lab](Project_001189/README.md) |
+| 001190 | [Windows Server 2025: Log Analysis — Usability Improvement for Two-Node Lab](Project_001190/README.md) |
+| 001191 | [Windows Server 2025: Log Analysis — Baseline Setup for Help Desk](Project_001191/README.md) |
+| 001192 | [Windows Server 2025: Log Analysis — Automation for Help Desk](Project_001192/README.md) |
+| 001193 | [Windows Server 2025: Log Analysis — Recovery for Help Desk](Project_001193/README.md) |
+| 001194 | [Windows Server 2025: Log Analysis — Reporting for Help Desk](Project_001194/README.md) |
+| 001195 | [Windows Server 2025: Log Analysis — Usability Improvement for Help Desk](Project_001195/README.md) |
+| 001196 | [Windows Server 2025: Log Analysis — Baseline Setup for Portfolio Demo](Project_001196/README.md) |
+| 001197 | [Windows Server 2025: Log Analysis — Automation for Portfolio Demo](Project_001197/README.md) |
+| 001198 | [Windows Server 2025: Log Analysis — Recovery for Portfolio Demo](Project_001198/README.md) |
+| 001199 | [Windows Server 2025: Log Analysis — Reporting for Portfolio Demo](Project_001199/README.md) |
+| 001200 | [Windows Server 2025: Log Analysis — Usability Improvement for Portfolio Demo](Project_001200/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
