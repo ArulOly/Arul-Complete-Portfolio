@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011558 | [pfSense: Performance Baseline — Recovery for Small Business](Project_011558/README.md) |
 | 011559 | [pfSense: Performance Baseline — Reporting for Small Business](Project_011559/README.md) |
 | 011560 | [pfSense: Performance Baseline — Usability Improvement for Small Business](Project_011560/README.md) |
+| 011561 | [pfSense: Performance Baseline — Baseline Setup for Home Development](Project_011561/README.md) |
+| 011562 | [pfSense: Performance Baseline — Automation for Home Development](Project_011562/README.md) |
+| 011563 | [pfSense: Performance Baseline — Recovery for Home Development](Project_011563/README.md) |
+| 011564 | [pfSense: Performance Baseline — Reporting for Home Development](Project_011564/README.md) |
+| 011565 | [pfSense: Performance Baseline — Usability Improvement for Home Development](Project_011565/README.md) |
+| 011566 | [pfSense: Performance Baseline — Baseline Setup for Public Dataset](Project_011566/README.md) |
+| 011567 | [pfSense: Performance Baseline — Automation for Public Dataset](Project_011567/README.md) |
+| 011568 | [pfSense: Performance Baseline — Recovery for Public Dataset](Project_011568/README.md) |
+| 011569 | [pfSense: Performance Baseline — Reporting for Public Dataset](Project_011569/README.md) |
+| 011570 | [pfSense: Performance Baseline — Usability Improvement for Public Dataset](Project_011570/README.md) |
+| 011571 | [pfSense: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_011571/README.md) |
+| 011572 | [pfSense: Performance Baseline — Automation for Branch Office Simulator](Project_011572/README.md) |
+| 011573 | [pfSense: Performance Baseline — Recovery for Branch Office Simulator](Project_011573/README.md) |
+| 011574 | [pfSense: Performance Baseline — Reporting for Branch Office Simulator](Project_011574/README.md) |
+| 011575 | [pfSense: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_011575/README.md) |
+| 011576 | [pfSense: Performance Baseline — Baseline Setup for Offline Classroom](Project_011576/README.md) |
+| 011577 | [pfSense: Performance Baseline — Automation for Offline Classroom](Project_011577/README.md) |
+| 011578 | [pfSense: Performance Baseline — Recovery for Offline Classroom](Project_011578/README.md) |
+| 011579 | [pfSense: Performance Baseline — Reporting for Offline Classroom](Project_011579/README.md) |
+| 011580 | [pfSense: Performance Baseline — Usability Improvement for Offline Classroom](Project_011580/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
