@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007858 | [Cisco IOS: Automation — Recovery for Small Business](Project_007858/README.md) |
 | 007859 | [Cisco IOS: Automation — Reporting for Small Business](Project_007859/README.md) |
 | 007860 | [Cisco IOS: Automation — Usability Improvement for Small Business](Project_007860/README.md) |
+| 007861 | [Cisco IOS: Automation — Baseline Setup for Home Development](Project_007861/README.md) |
+| 007862 | [Cisco IOS: Automation — Automation for Home Development](Project_007862/README.md) |
+| 007863 | [Cisco IOS: Automation — Recovery for Home Development](Project_007863/README.md) |
+| 007864 | [Cisco IOS: Automation — Reporting for Home Development](Project_007864/README.md) |
+| 007865 | [Cisco IOS: Automation — Usability Improvement for Home Development](Project_007865/README.md) |
+| 007866 | [Cisco IOS: Automation — Baseline Setup for Public Dataset](Project_007866/README.md) |
+| 007867 | [Cisco IOS: Automation — Automation for Public Dataset](Project_007867/README.md) |
+| 007868 | [Cisco IOS: Automation — Recovery for Public Dataset](Project_007868/README.md) |
+| 007869 | [Cisco IOS: Automation — Reporting for Public Dataset](Project_007869/README.md) |
+| 007870 | [Cisco IOS: Automation — Usability Improvement for Public Dataset](Project_007870/README.md) |
+| 007871 | [Cisco IOS: Automation — Baseline Setup for Branch Office Simulator](Project_007871/README.md) |
+| 007872 | [Cisco IOS: Automation — Automation for Branch Office Simulator](Project_007872/README.md) |
+| 007873 | [Cisco IOS: Automation — Recovery for Branch Office Simulator](Project_007873/README.md) |
+| 007874 | [Cisco IOS: Automation — Reporting for Branch Office Simulator](Project_007874/README.md) |
+| 007875 | [Cisco IOS: Automation — Usability Improvement for Branch Office Simulator](Project_007875/README.md) |
+| 007876 | [Cisco IOS: Automation — Baseline Setup for Offline Classroom](Project_007876/README.md) |
+| 007877 | [Cisco IOS: Automation — Automation for Offline Classroom](Project_007877/README.md) |
+| 007878 | [Cisco IOS: Automation — Recovery for Offline Classroom](Project_007878/README.md) |
+| 007879 | [Cisco IOS: Automation — Reporting for Offline Classroom](Project_007879/README.md) |
+| 007880 | [Cisco IOS: Automation — Usability Improvement for Offline Classroom](Project_007880/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
