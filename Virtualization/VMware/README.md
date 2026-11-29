@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009838 | [VMware: Documentation Generation — Recovery for Two-Node Lab](Project_009838/README.md) |
 | 009839 | [VMware: Documentation Generation — Reporting for Two-Node Lab](Project_009839/README.md) |
 | 009840 | [VMware: Documentation Generation — Usability Improvement for Two-Node Lab](Project_009840/README.md) |
+| 009841 | [VMware: Documentation Generation — Baseline Setup for Help Desk](Project_009841/README.md) |
+| 009842 | [VMware: Documentation Generation — Automation for Help Desk](Project_009842/README.md) |
+| 009843 | [VMware: Documentation Generation — Recovery for Help Desk](Project_009843/README.md) |
+| 009844 | [VMware: Documentation Generation — Reporting for Help Desk](Project_009844/README.md) |
+| 009845 | [VMware: Documentation Generation — Usability Improvement for Help Desk](Project_009845/README.md) |
+| 009846 | [VMware: Documentation Generation — Baseline Setup for Portfolio Demo](Project_009846/README.md) |
+| 009847 | [VMware: Documentation Generation — Automation for Portfolio Demo](Project_009847/README.md) |
+| 009848 | [VMware: Documentation Generation — Recovery for Portfolio Demo](Project_009848/README.md) |
+| 009849 | [VMware: Documentation Generation — Reporting for Portfolio Demo](Project_009849/README.md) |
+| 009850 | [VMware: Documentation Generation — Usability Improvement for Portfolio Demo](Project_009850/README.md) |
+| 009851 | [VMware: Automation — Baseline Setup for School Lab](Project_009851/README.md) |
+| 009852 | [VMware: Automation — Automation for School Lab](Project_009852/README.md) |
+| 009853 | [VMware: Automation — Recovery for School Lab](Project_009853/README.md) |
+| 009854 | [VMware: Automation — Reporting for School Lab](Project_009854/README.md) |
+| 009855 | [VMware: Automation — Usability Improvement for School Lab](Project_009855/README.md) |
+| 009856 | [VMware: Automation — Baseline Setup for Small Business](Project_009856/README.md) |
+| 009857 | [VMware: Automation — Automation for Small Business](Project_009857/README.md) |
+| 009858 | [VMware: Automation — Recovery for Small Business](Project_009858/README.md) |
+| 009859 | [VMware: Automation — Reporting for Small Business](Project_009859/README.md) |
+| 009860 | [VMware: Automation — Usability Improvement for Small Business](Project_009860/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
