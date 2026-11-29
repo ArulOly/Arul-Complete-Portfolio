@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013418 | [MikroTik: Alerting — Recovery for Public Dataset](Project_013418/README.md) |
 | 013419 | [MikroTik: Alerting — Reporting for Public Dataset](Project_013419/README.md) |
 | 013420 | [MikroTik: Alerting — Usability Improvement for Public Dataset](Project_013420/README.md) |
+| 013421 | [MikroTik: Alerting — Baseline Setup for Branch Office Simulator](Project_013421/README.md) |
+| 013422 | [MikroTik: Alerting — Automation for Branch Office Simulator](Project_013422/README.md) |
+| 013423 | [MikroTik: Alerting — Recovery for Branch Office Simulator](Project_013423/README.md) |
+| 013424 | [MikroTik: Alerting — Reporting for Branch Office Simulator](Project_013424/README.md) |
+| 013425 | [MikroTik: Alerting — Usability Improvement for Branch Office Simulator](Project_013425/README.md) |
+| 013426 | [MikroTik: Alerting — Baseline Setup for Offline Classroom](Project_013426/README.md) |
+| 013427 | [MikroTik: Alerting — Automation for Offline Classroom](Project_013427/README.md) |
+| 013428 | [MikroTik: Alerting — Recovery for Offline Classroom](Project_013428/README.md) |
+| 013429 | [MikroTik: Alerting — Reporting for Offline Classroom](Project_013429/README.md) |
+| 013430 | [MikroTik: Alerting — Usability Improvement for Offline Classroom](Project_013430/README.md) |
+| 013431 | [MikroTik: Alerting — Baseline Setup for Single-Host Lab](Project_013431/README.md) |
+| 013432 | [MikroTik: Alerting — Automation for Single-Host Lab](Project_013432/README.md) |
+| 013433 | [MikroTik: Alerting — Recovery for Single-Host Lab](Project_013433/README.md) |
+| 013434 | [MikroTik: Alerting — Reporting for Single-Host Lab](Project_013434/README.md) |
+| 013435 | [MikroTik: Alerting — Usability Improvement for Single-Host Lab](Project_013435/README.md) |
+| 013436 | [MikroTik: Alerting — Baseline Setup for Two-Node Lab](Project_013436/README.md) |
+| 013437 | [MikroTik: Alerting — Automation for Two-Node Lab](Project_013437/README.md) |
+| 013438 | [MikroTik: Alerting — Recovery for Two-Node Lab](Project_013438/README.md) |
+| 013439 | [MikroTik: Alerting — Reporting for Two-Node Lab](Project_013439/README.md) |
+| 013440 | [MikroTik: Alerting — Usability Improvement for Two-Node Lab](Project_013440/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
