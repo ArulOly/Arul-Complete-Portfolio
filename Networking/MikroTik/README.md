@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 180
+**Projects documented** 200
 
 ## Technology and setup
 
@@ -194,5 +194,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013178 | [MikroTik: Log Analysis — Recovery for Offline Classroom](Project_013178/README.md) |
 | 013179 | [MikroTik: Log Analysis — Reporting for Offline Classroom](Project_013179/README.md) |
 | 013180 | [MikroTik: Log Analysis — Usability Improvement for Offline Classroom](Project_013180/README.md) |
+| 013181 | [MikroTik: Log Analysis — Baseline Setup for Single-Host Lab](Project_013181/README.md) |
+| 013182 | [MikroTik: Log Analysis — Automation for Single-Host Lab](Project_013182/README.md) |
+| 013183 | [MikroTik: Log Analysis — Recovery for Single-Host Lab](Project_013183/README.md) |
+| 013184 | [MikroTik: Log Analysis — Reporting for Single-Host Lab](Project_013184/README.md) |
+| 013185 | [MikroTik: Log Analysis — Usability Improvement for Single-Host Lab](Project_013185/README.md) |
+| 013186 | [MikroTik: Log Analysis — Baseline Setup for Two-Node Lab](Project_013186/README.md) |
+| 013187 | [MikroTik: Log Analysis — Automation for Two-Node Lab](Project_013187/README.md) |
+| 013188 | [MikroTik: Log Analysis — Recovery for Two-Node Lab](Project_013188/README.md) |
+| 013189 | [MikroTik: Log Analysis — Reporting for Two-Node Lab](Project_013189/README.md) |
+| 013190 | [MikroTik: Log Analysis — Usability Improvement for Two-Node Lab](Project_013190/README.md) |
+| 013191 | [MikroTik: Log Analysis — Baseline Setup for Help Desk](Project_013191/README.md) |
+| 013192 | [MikroTik: Log Analysis — Automation for Help Desk](Project_013192/README.md) |
+| 013193 | [MikroTik: Log Analysis — Recovery for Help Desk](Project_013193/README.md) |
+| 013194 | [MikroTik: Log Analysis — Reporting for Help Desk](Project_013194/README.md) |
+| 013195 | [MikroTik: Log Analysis — Usability Improvement for Help Desk](Project_013195/README.md) |
+| 013196 | [MikroTik: Log Analysis — Baseline Setup for Portfolio Demo](Project_013196/README.md) |
+| 013197 | [MikroTik: Log Analysis — Automation for Portfolio Demo](Project_013197/README.md) |
+| 013198 | [MikroTik: Log Analysis — Recovery for Portfolio Demo](Project_013198/README.md) |
+| 013199 | [MikroTik: Log Analysis — Reporting for Portfolio Demo](Project_013199/README.md) |
+| 013200 | [MikroTik: Log Analysis — Usability Improvement for Portfolio Demo](Project_013200/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
