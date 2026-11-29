@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007698 | [Cisco IOS: Configuration Comparison — Recovery for Portfolio Demo](Project_007698/README.md) |
 | 007699 | [Cisco IOS: Configuration Comparison — Reporting for Portfolio Demo](Project_007699/README.md) |
 | 007700 | [Cisco IOS: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_007700/README.md) |
+| 007701 | [Cisco IOS: Error Handling — Baseline Setup for School Lab](Project_007701/README.md) |
+| 007702 | [Cisco IOS: Error Handling — Automation for School Lab](Project_007702/README.md) |
+| 007703 | [Cisco IOS: Error Handling — Recovery for School Lab](Project_007703/README.md) |
+| 007704 | [Cisco IOS: Error Handling — Reporting for School Lab](Project_007704/README.md) |
+| 007705 | [Cisco IOS: Error Handling — Usability Improvement for School Lab](Project_007705/README.md) |
+| 007706 | [Cisco IOS: Error Handling — Baseline Setup for Small Business](Project_007706/README.md) |
+| 007707 | [Cisco IOS: Error Handling — Automation for Small Business](Project_007707/README.md) |
+| 007708 | [Cisco IOS: Error Handling — Recovery for Small Business](Project_007708/README.md) |
+| 007709 | [Cisco IOS: Error Handling — Reporting for Small Business](Project_007709/README.md) |
+| 007710 | [Cisco IOS: Error Handling — Usability Improvement for Small Business](Project_007710/README.md) |
+| 007711 | [Cisco IOS: Error Handling — Baseline Setup for Home Development](Project_007711/README.md) |
+| 007712 | [Cisco IOS: Error Handling — Automation for Home Development](Project_007712/README.md) |
+| 007713 | [Cisco IOS: Error Handling — Recovery for Home Development](Project_007713/README.md) |
+| 007714 | [Cisco IOS: Error Handling — Reporting for Home Development](Project_007714/README.md) |
+| 007715 | [Cisco IOS: Error Handling — Usability Improvement for Home Development](Project_007715/README.md) |
+| 007716 | [Cisco IOS: Error Handling — Baseline Setup for Public Dataset](Project_007716/README.md) |
+| 007717 | [Cisco IOS: Error Handling — Automation for Public Dataset](Project_007717/README.md) |
+| 007718 | [Cisco IOS: Error Handling — Recovery for Public Dataset](Project_007718/README.md) |
+| 007719 | [Cisco IOS: Error Handling — Reporting for Public Dataset](Project_007719/README.md) |
+| 007720 | [Cisco IOS: Error Handling — Usability Improvement for Public Dataset](Project_007720/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
