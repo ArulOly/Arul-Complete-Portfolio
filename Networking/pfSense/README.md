@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011218 | [pfSense: Backup Verification — Recovery for Public Dataset](Project_011218/README.md) |
 | 011219 | [pfSense: Backup Verification — Reporting for Public Dataset](Project_011219/README.md) |
 | 011220 | [pfSense: Backup Verification — Usability Improvement for Public Dataset](Project_011220/README.md) |
+| 011221 | [pfSense: Backup Verification — Baseline Setup for Branch Office Simulator](Project_011221/README.md) |
+| 011222 | [pfSense: Backup Verification — Automation for Branch Office Simulator](Project_011222/README.md) |
+| 011223 | [pfSense: Backup Verification — Recovery for Branch Office Simulator](Project_011223/README.md) |
+| 011224 | [pfSense: Backup Verification — Reporting for Branch Office Simulator](Project_011224/README.md) |
+| 011225 | [pfSense: Backup Verification — Usability Improvement for Branch Office Simulator](Project_011225/README.md) |
+| 011226 | [pfSense: Backup Verification — Baseline Setup for Offline Classroom](Project_011226/README.md) |
+| 011227 | [pfSense: Backup Verification — Automation for Offline Classroom](Project_011227/README.md) |
+| 011228 | [pfSense: Backup Verification — Recovery for Offline Classroom](Project_011228/README.md) |
+| 011229 | [pfSense: Backup Verification — Reporting for Offline Classroom](Project_011229/README.md) |
+| 011230 | [pfSense: Backup Verification — Usability Improvement for Offline Classroom](Project_011230/README.md) |
+| 011231 | [pfSense: Backup Verification — Baseline Setup for Single-Host Lab](Project_011231/README.md) |
+| 011232 | [pfSense: Backup Verification — Automation for Single-Host Lab](Project_011232/README.md) |
+| 011233 | [pfSense: Backup Verification — Recovery for Single-Host Lab](Project_011233/README.md) |
+| 011234 | [pfSense: Backup Verification — Reporting for Single-Host Lab](Project_011234/README.md) |
+| 011235 | [pfSense: Backup Verification — Usability Improvement for Single-Host Lab](Project_011235/README.md) |
+| 011236 | [pfSense: Backup Verification — Baseline Setup for Two-Node Lab](Project_011236/README.md) |
+| 011237 | [pfSense: Backup Verification — Automation for Two-Node Lab](Project_011237/README.md) |
+| 011238 | [pfSense: Backup Verification — Recovery for Two-Node Lab](Project_011238/README.md) |
+| 011239 | [pfSense: Backup Verification — Reporting for Two-Node Lab](Project_011239/README.md) |
+| 011240 | [pfSense: Backup Verification — Usability Improvement for Two-Node Lab](Project_011240/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
