@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 200 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -208,5 +208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 090198 | [Design A Rules-Based Recommender — Conference Schedule](Project_090198/README.md) |
 | 090199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_090199/README.md) |
 | 090200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_090200/README.md) |
+| 090201 | [Implement A Comparison Tool — School Library](Project_090201/README.md) |
+| 090202 | [Implement A Comparison Tool — Community Garden](Project_090202/README.md) |
+| 090203 | [Implement A Comparison Tool — Public Transport Timetable](Project_090203/README.md) |
+| 090204 | [Implement A Comparison Tool — Museum Exhibit](Project_090204/README.md) |
+| 090205 | [Implement A Comparison Tool — Local Weather Archive](Project_090205/README.md) |
+| 090206 | [Implement A Comparison Tool — Student Club](Project_090206/README.md) |
+| 090207 | [Implement A Comparison Tool — Sports Tournament](Project_090207/README.md) |
+| 090208 | [Implement A Comparison Tool — Recycling Program](Project_090208/README.md) |
+| 090209 | [Implement A Comparison Tool — City Tree Inventory](Project_090209/README.md) |
+| 090210 | [Implement A Comparison Tool — Classroom Attendance](Project_090210/README.md) |
+| 090211 | [Implement A Comparison Tool — Volunteer Roster](Project_090211/README.md) |
+| 090212 | [Implement A Comparison Tool — Small Bookstore](Project_090212/README.md) |
+| 090213 | [Implement A Comparison Tool — Campus Cafeteria](Project_090213/README.md) |
+| 090214 | [Implement A Comparison Tool — Science Fair](Project_090214/README.md) |
+| 090215 | [Implement A Comparison Tool — Animal Shelter](Project_090215/README.md) |
+| 090216 | [Implement A Comparison Tool — Local History Archive](Project_090216/README.md) |
+| 090217 | [Implement A Comparison Tool — Neighborhood Events](Project_090217/README.md) |
+| 090218 | [Implement A Comparison Tool — Bike Share Station](Project_090218/README.md) |
+| 090219 | [Implement A Comparison Tool — School Timetable](Project_090219/README.md) |
+| 090220 | [Implement A Comparison Tool — Art Gallery](Project_090220/README.md) |
+| 090221 | [Implement A Comparison Tool — Community Health Education](Project_090221/README.md) |
+| 090222 | [Implement A Comparison Tool — Food Donation Inventory](Project_090222/README.md) |
+| 090223 | [Implement A Comparison Tool — Language Learning Group](Project_090223/README.md) |
+| 090224 | [Implement A Comparison Tool — Public Park Maintenance](Project_090224/README.md) |
+| 090225 | [Implement A Comparison Tool — Energy Usage Sample](Project_090225/README.md) |
+| 090226 | [Implement A Comparison Tool — Water Consumption Sample](Project_090226/README.md) |
+| 090227 | [Implement A Comparison Tool — School Equipment Checkout](Project_090227/README.md) |
+| 090228 | [Implement A Comparison Tool — Charity Fundraiser](Project_090228/README.md) |
+| 090229 | [Implement A Comparison Tool — Music Practice Log](Project_090229/README.md) |
+| 090230 | [Implement A Comparison Tool — Reading Challenge](Project_090230/README.md) |
+| 090231 | [Implement A Comparison Tool — Online Course Catalog](Project_090231/README.md) |
+| 090232 | [Implement A Comparison Tool — Farmers Market](Project_090232/README.md) |
+| 090233 | [Implement A Comparison Tool — Accessible Travel Guide](Project_090233/README.md) |
+| 090234 | [Implement A Comparison Tool — Wildlife Observation](Project_090234/README.md) |
+| 090235 | [Implement A Comparison Tool — Campus Room Booking](Project_090235/README.md) |
+| 090236 | [Implement A Comparison Tool — Photography Collection](Project_090236/README.md) |
+| 090237 | [Implement A Comparison Tool — Study Planner](Project_090237/README.md) |
+| 090238 | [Implement A Comparison Tool — Plant Nursery](Project_090238/README.md) |
+| 090239 | [Implement A Comparison Tool — Makerspace Equipment](Project_090239/README.md) |
+| 090240 | [Implement A Comparison Tool — Heritage Trail](Project_090240/README.md) |
+| 090241 | [Implement A Comparison Tool — Community Workshop](Project_090241/README.md) |
+| 090242 | [Implement A Comparison Tool — Movie Review Collection](Project_090242/README.md) |
+| 090243 | [Implement A Comparison Tool — Digital Recipe Book](Project_090243/README.md) |
+| 090244 | [Implement A Comparison Tool — School Newsletter](Project_090244/README.md) |
+| 090245 | [Implement A Comparison Tool — Science Experiment Log](Project_090245/README.md) |
+| 090246 | [Implement A Comparison Tool — Fictional Retail Store](Project_090246/README.md) |
+| 090247 | [Implement A Comparison Tool — Board Game Collection](Project_090247/README.md) |
+| 090248 | [Implement A Comparison Tool — Conference Schedule](Project_090248/README.md) |
+| 090249 | [Implement A Comparison Tool — Public Datasets Catalog](Project_090249/README.md) |
+| 090250 | [Implement A Comparison Tool — Personal Knowledge Base](Project_090250/README.md) |
+| 090251 | [Build A Data-Cleaning Utility — School Library](Project_090251/README.md) |
+| 090252 | [Build A Data-Cleaning Utility — Community Garden](Project_090252/README.md) |
+| 090253 | [Build A Data-Cleaning Utility — Public Transport Timetable](Project_090253/README.md) |
+| 090254 | [Build A Data-Cleaning Utility — Museum Exhibit](Project_090254/README.md) |
+| 090255 | [Build A Data-Cleaning Utility — Local Weather Archive](Project_090255/README.md) |
+| 090256 | [Build A Data-Cleaning Utility — Student Club](Project_090256/README.md) |
+| 090257 | [Build A Data-Cleaning Utility — Sports Tournament](Project_090257/README.md) |
+| 090258 | [Build A Data-Cleaning Utility — Recycling Program](Project_090258/README.md) |
+| 090259 | [Build A Data-Cleaning Utility — City Tree Inventory](Project_090259/README.md) |
+| 090260 | [Build A Data-Cleaning Utility — Classroom Attendance](Project_090260/README.md) |
+| 090261 | [Build A Data-Cleaning Utility — Volunteer Roster](Project_090261/README.md) |
+| 090262 | [Build A Data-Cleaning Utility — Small Bookstore](Project_090262/README.md) |
+| 090263 | [Build A Data-Cleaning Utility — Campus Cafeteria](Project_090263/README.md) |
+| 090264 | [Build A Data-Cleaning Utility — Science Fair](Project_090264/README.md) |
+| 090265 | [Build A Data-Cleaning Utility — Animal Shelter](Project_090265/README.md) |
+| 090266 | [Build A Data-Cleaning Utility — Local History Archive](Project_090266/README.md) |
+| 090267 | [Build A Data-Cleaning Utility — Neighborhood Events](Project_090267/README.md) |
+| 090268 | [Build A Data-Cleaning Utility — Bike Share Station](Project_090268/README.md) |
+| 090269 | [Build A Data-Cleaning Utility — School Timetable](Project_090269/README.md) |
+| 090270 | [Build A Data-Cleaning Utility — Art Gallery](Project_090270/README.md) |
+| 090271 | [Build A Data-Cleaning Utility — Community Health Education](Project_090271/README.md) |
+| 090272 | [Build A Data-Cleaning Utility — Food Donation Inventory](Project_090272/README.md) |
+| 090273 | [Build A Data-Cleaning Utility — Language Learning Group](Project_090273/README.md) |
+| 090274 | [Build A Data-Cleaning Utility — Public Park Maintenance](Project_090274/README.md) |
+| 090275 | [Build A Data-Cleaning Utility — Energy Usage Sample](Project_090275/README.md) |
+| 090276 | [Build A Data-Cleaning Utility — Water Consumption Sample](Project_090276/README.md) |
+| 090277 | [Build A Data-Cleaning Utility — School Equipment Checkout](Project_090277/README.md) |
+| 090278 | [Build A Data-Cleaning Utility — Charity Fundraiser](Project_090278/README.md) |
+| 090279 | [Build A Data-Cleaning Utility — Music Practice Log](Project_090279/README.md) |
+| 090280 | [Build A Data-Cleaning Utility — Reading Challenge](Project_090280/README.md) |
+| 090281 | [Build A Data-Cleaning Utility — Online Course Catalog](Project_090281/README.md) |
+| 090282 | [Build A Data-Cleaning Utility — Farmers Market](Project_090282/README.md) |
+| 090283 | [Build A Data-Cleaning Utility — Accessible Travel Guide](Project_090283/README.md) |
+| 090284 | [Build A Data-Cleaning Utility — Wildlife Observation](Project_090284/README.md) |
+| 090285 | [Build A Data-Cleaning Utility — Campus Room Booking](Project_090285/README.md) |
+| 090286 | [Build A Data-Cleaning Utility — Photography Collection](Project_090286/README.md) |
+| 090287 | [Build A Data-Cleaning Utility — Study Planner](Project_090287/README.md) |
+| 090288 | [Build A Data-Cleaning Utility — Plant Nursery](Project_090288/README.md) |
+| 090289 | [Build A Data-Cleaning Utility — Makerspace Equipment](Project_090289/README.md) |
+| 090290 | [Build A Data-Cleaning Utility — Heritage Trail](Project_090290/README.md) |
+| 090291 | [Build A Data-Cleaning Utility — Community Workshop](Project_090291/README.md) |
+| 090292 | [Build A Data-Cleaning Utility — Movie Review Collection](Project_090292/README.md) |
+| 090293 | [Build A Data-Cleaning Utility — Digital Recipe Book](Project_090293/README.md) |
+| 090294 | [Build A Data-Cleaning Utility — School Newsletter](Project_090294/README.md) |
+| 090295 | [Build A Data-Cleaning Utility — Science Experiment Log](Project_090295/README.md) |
+| 090296 | [Build A Data-Cleaning Utility — Fictional Retail Store](Project_090296/README.md) |
+| 090297 | [Build A Data-Cleaning Utility — Board Game Collection](Project_090297/README.md) |
+| 090298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_090298/README.md) |
+| 090299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_090299/README.md) |
+| 090300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_090300/README.md) |
+| 090301 | [Create An Anomaly Report — School Library](Project_090301/README.md) |
+| 090302 | [Create An Anomaly Report — Community Garden](Project_090302/README.md) |
+| 090303 | [Create An Anomaly Report — Public Transport Timetable](Project_090303/README.md) |
+| 090304 | [Create An Anomaly Report — Museum Exhibit](Project_090304/README.md) |
+| 090305 | [Create An Anomaly Report — Local Weather Archive](Project_090305/README.md) |
+| 090306 | [Create An Anomaly Report — Student Club](Project_090306/README.md) |
+| 090307 | [Create An Anomaly Report — Sports Tournament](Project_090307/README.md) |
+| 090308 | [Create An Anomaly Report — Recycling Program](Project_090308/README.md) |
+| 090309 | [Create An Anomaly Report — City Tree Inventory](Project_090309/README.md) |
+| 090310 | [Create An Anomaly Report — Classroom Attendance](Project_090310/README.md) |
+| 090311 | [Create An Anomaly Report — Volunteer Roster](Project_090311/README.md) |
+| 090312 | [Create An Anomaly Report — Small Bookstore](Project_090312/README.md) |
+| 090313 | [Create An Anomaly Report — Campus Cafeteria](Project_090313/README.md) |
+| 090314 | [Create An Anomaly Report — Science Fair](Project_090314/README.md) |
+| 090315 | [Create An Anomaly Report — Animal Shelter](Project_090315/README.md) |
+| 090316 | [Create An Anomaly Report — Local History Archive](Project_090316/README.md) |
+| 090317 | [Create An Anomaly Report — Neighborhood Events](Project_090317/README.md) |
+| 090318 | [Create An Anomaly Report — Bike Share Station](Project_090318/README.md) |
+| 090319 | [Create An Anomaly Report — School Timetable](Project_090319/README.md) |
+| 090320 | [Create An Anomaly Report — Art Gallery](Project_090320/README.md) |
+| 090321 | [Create An Anomaly Report — Community Health Education](Project_090321/README.md) |
+| 090322 | [Create An Anomaly Report — Food Donation Inventory](Project_090322/README.md) |
+| 090323 | [Create An Anomaly Report — Language Learning Group](Project_090323/README.md) |
+| 090324 | [Create An Anomaly Report — Public Park Maintenance](Project_090324/README.md) |
+| 090325 | [Create An Anomaly Report — Energy Usage Sample](Project_090325/README.md) |
+| 090326 | [Create An Anomaly Report — Water Consumption Sample](Project_090326/README.md) |
+| 090327 | [Create An Anomaly Report — School Equipment Checkout](Project_090327/README.md) |
+| 090328 | [Create An Anomaly Report — Charity Fundraiser](Project_090328/README.md) |
+| 090329 | [Create An Anomaly Report — Music Practice Log](Project_090329/README.md) |
+| 090330 | [Create An Anomaly Report — Reading Challenge](Project_090330/README.md) |
+| 090331 | [Create An Anomaly Report — Online Course Catalog](Project_090331/README.md) |
+| 090332 | [Create An Anomaly Report — Farmers Market](Project_090332/README.md) |
+| 090333 | [Create An Anomaly Report — Accessible Travel Guide](Project_090333/README.md) |
+| 090334 | [Create An Anomaly Report — Wildlife Observation](Project_090334/README.md) |
+| 090335 | [Create An Anomaly Report — Campus Room Booking](Project_090335/README.md) |
+| 090336 | [Create An Anomaly Report — Photography Collection](Project_090336/README.md) |
+| 090337 | [Create An Anomaly Report — Study Planner](Project_090337/README.md) |
+| 090338 | [Create An Anomaly Report — Plant Nursery](Project_090338/README.md) |
+| 090339 | [Create An Anomaly Report — Makerspace Equipment](Project_090339/README.md) |
+| 090340 | [Create An Anomaly Report — Heritage Trail](Project_090340/README.md) |
+| 090341 | [Create An Anomaly Report — Community Workshop](Project_090341/README.md) |
+| 090342 | [Create An Anomaly Report — Movie Review Collection](Project_090342/README.md) |
+| 090343 | [Create An Anomaly Report — Digital Recipe Book](Project_090343/README.md) |
+| 090344 | [Create An Anomaly Report — School Newsletter](Project_090344/README.md) |
+| 090345 | [Create An Anomaly Report — Science Experiment Log](Project_090345/README.md) |
+| 090346 | [Create An Anomaly Report — Fictional Retail Store](Project_090346/README.md) |
+| 090347 | [Create An Anomaly Report — Board Game Collection](Project_090347/README.md) |
+| 090348 | [Create An Anomaly Report — Conference Schedule](Project_090348/README.md) |
+| 090349 | [Create An Anomaly Report — Public Datasets Catalog](Project_090349/README.md) |
+| 090350 | [Create An Anomaly Report — Personal Knowledge Base](Project_090350/README.md) |
+| 090351 | [Design A Configurable Alert System — School Library](Project_090351/README.md) |
+| 090352 | [Design A Configurable Alert System — Community Garden](Project_090352/README.md) |
+| 090353 | [Design A Configurable Alert System — Public Transport Timetable](Project_090353/README.md) |
+| 090354 | [Design A Configurable Alert System — Museum Exhibit](Project_090354/README.md) |
+| 090355 | [Design A Configurable Alert System — Local Weather Archive](Project_090355/README.md) |
+| 090356 | [Design A Configurable Alert System — Student Club](Project_090356/README.md) |
+| 090357 | [Design A Configurable Alert System — Sports Tournament](Project_090357/README.md) |
+| 090358 | [Design A Configurable Alert System — Recycling Program](Project_090358/README.md) |
+| 090359 | [Design A Configurable Alert System — City Tree Inventory](Project_090359/README.md) |
+| 090360 | [Design A Configurable Alert System — Classroom Attendance](Project_090360/README.md) |
+| 090361 | [Design A Configurable Alert System — Volunteer Roster](Project_090361/README.md) |
+| 090362 | [Design A Configurable Alert System — Small Bookstore](Project_090362/README.md) |
+| 090363 | [Design A Configurable Alert System — Campus Cafeteria](Project_090363/README.md) |
+| 090364 | [Design A Configurable Alert System — Science Fair](Project_090364/README.md) |
+| 090365 | [Design A Configurable Alert System — Animal Shelter](Project_090365/README.md) |
+| 090366 | [Design A Configurable Alert System — Local History Archive](Project_090366/README.md) |
+| 090367 | [Design A Configurable Alert System — Neighborhood Events](Project_090367/README.md) |
+| 090368 | [Design A Configurable Alert System — Bike Share Station](Project_090368/README.md) |
+| 090369 | [Design A Configurable Alert System — School Timetable](Project_090369/README.md) |
+| 090370 | [Design A Configurable Alert System — Art Gallery](Project_090370/README.md) |
+| 090371 | [Design A Configurable Alert System — Community Health Education](Project_090371/README.md) |
+| 090372 | [Design A Configurable Alert System — Food Donation Inventory](Project_090372/README.md) |
+| 090373 | [Design A Configurable Alert System — Language Learning Group](Project_090373/README.md) |
+| 090374 | [Design A Configurable Alert System — Public Park Maintenance](Project_090374/README.md) |
+| 090375 | [Design A Configurable Alert System — Energy Usage Sample](Project_090375/README.md) |
+| 090376 | [Design A Configurable Alert System — Water Consumption Sample](Project_090376/README.md) |
+| 090377 | [Design A Configurable Alert System — School Equipment Checkout](Project_090377/README.md) |
+| 090378 | [Design A Configurable Alert System — Charity Fundraiser](Project_090378/README.md) |
+| 090379 | [Design A Configurable Alert System — Music Practice Log](Project_090379/README.md) |
+| 090380 | [Design A Configurable Alert System — Reading Challenge](Project_090380/README.md) |
+| 090381 | [Design A Configurable Alert System — Online Course Catalog](Project_090381/README.md) |
+| 090382 | [Design A Configurable Alert System — Farmers Market](Project_090382/README.md) |
+| 090383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_090383/README.md) |
+| 090384 | [Design A Configurable Alert System — Wildlife Observation](Project_090384/README.md) |
+| 090385 | [Design A Configurable Alert System — Campus Room Booking](Project_090385/README.md) |
+| 090386 | [Design A Configurable Alert System — Photography Collection](Project_090386/README.md) |
+| 090387 | [Design A Configurable Alert System — Study Planner](Project_090387/README.md) |
+| 090388 | [Design A Configurable Alert System — Plant Nursery](Project_090388/README.md) |
+| 090389 | [Design A Configurable Alert System — Makerspace Equipment](Project_090389/README.md) |
+| 090390 | [Design A Configurable Alert System — Heritage Trail](Project_090390/README.md) |
+| 090391 | [Design A Configurable Alert System — Community Workshop](Project_090391/README.md) |
+| 090392 | [Design A Configurable Alert System — Movie Review Collection](Project_090392/README.md) |
+| 090393 | [Design A Configurable Alert System — Digital Recipe Book](Project_090393/README.md) |
+| 090394 | [Design A Configurable Alert System — School Newsletter](Project_090394/README.md) |
+| 090395 | [Design A Configurable Alert System — Science Experiment Log](Project_090395/README.md) |
+| 090396 | [Design A Configurable Alert System — Fictional Retail Store](Project_090396/README.md) |
+| 090397 | [Design A Configurable Alert System — Board Game Collection](Project_090397/README.md) |
+| 090398 | [Design A Configurable Alert System — Conference Schedule](Project_090398/README.md) |
+| 090399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_090399/README.md) |
+| 090400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_090400/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
