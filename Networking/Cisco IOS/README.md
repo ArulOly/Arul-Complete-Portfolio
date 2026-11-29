@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007278 | [Cisco IOS: Data Import — Recovery for Offline Classroom](Project_007278/README.md) |
 | 007279 | [Cisco IOS: Data Import — Reporting for Offline Classroom](Project_007279/README.md) |
 | 007280 | [Cisco IOS: Data Import — Usability Improvement for Offline Classroom](Project_007280/README.md) |
+| 007281 | [Cisco IOS: Data Import — Baseline Setup for Single-Host Lab](Project_007281/README.md) |
+| 007282 | [Cisco IOS: Data Import — Automation for Single-Host Lab](Project_007282/README.md) |
+| 007283 | [Cisco IOS: Data Import — Recovery for Single-Host Lab](Project_007283/README.md) |
+| 007284 | [Cisco IOS: Data Import — Reporting for Single-Host Lab](Project_007284/README.md) |
+| 007285 | [Cisco IOS: Data Import — Usability Improvement for Single-Host Lab](Project_007285/README.md) |
+| 007286 | [Cisco IOS: Data Import — Baseline Setup for Two-Node Lab](Project_007286/README.md) |
+| 007287 | [Cisco IOS: Data Import — Automation for Two-Node Lab](Project_007287/README.md) |
+| 007288 | [Cisco IOS: Data Import — Recovery for Two-Node Lab](Project_007288/README.md) |
+| 007289 | [Cisco IOS: Data Import — Reporting for Two-Node Lab](Project_007289/README.md) |
+| 007290 | [Cisco IOS: Data Import — Usability Improvement for Two-Node Lab](Project_007290/README.md) |
+| 007291 | [Cisco IOS: Data Import — Baseline Setup for Help Desk](Project_007291/README.md) |
+| 007292 | [Cisco IOS: Data Import — Automation for Help Desk](Project_007292/README.md) |
+| 007293 | [Cisco IOS: Data Import — Recovery for Help Desk](Project_007293/README.md) |
+| 007294 | [Cisco IOS: Data Import — Reporting for Help Desk](Project_007294/README.md) |
+| 007295 | [Cisco IOS: Data Import — Usability Improvement for Help Desk](Project_007295/README.md) |
+| 007296 | [Cisco IOS: Data Import — Baseline Setup for Portfolio Demo](Project_007296/README.md) |
+| 007297 | [Cisco IOS: Data Import — Automation for Portfolio Demo](Project_007297/README.md) |
+| 007298 | [Cisco IOS: Data Import — Recovery for Portfolio Demo](Project_007298/README.md) |
+| 007299 | [Cisco IOS: Data Import — Reporting for Portfolio Demo](Project_007299/README.md) |
+| 007300 | [Cisco IOS: Data Import — Usability Improvement for Portfolio Demo](Project_007300/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
