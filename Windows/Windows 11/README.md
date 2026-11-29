@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000978 | [Windows 11: Recovery Test — Recovery for Offline Classroom](Project_000978/README.md) |
 | 000979 | [Windows 11: Recovery Test — Reporting for Offline Classroom](Project_000979/README.md) |
 | 000980 | [Windows 11: Recovery Test — Usability Improvement for Offline Classroom](Project_000980/README.md) |
+| 000981 | [Windows 11: Recovery Test — Baseline Setup for Single-Host Lab](Project_000981/README.md) |
+| 000982 | [Windows 11: Recovery Test — Automation for Single-Host Lab](Project_000982/README.md) |
+| 000983 | [Windows 11: Recovery Test — Recovery for Single-Host Lab](Project_000983/README.md) |
+| 000984 | [Windows 11: Recovery Test — Reporting for Single-Host Lab](Project_000984/README.md) |
+| 000985 | [Windows 11: Recovery Test — Usability Improvement for Single-Host Lab](Project_000985/README.md) |
+| 000986 | [Windows 11: Recovery Test — Baseline Setup for Two-Node Lab](Project_000986/README.md) |
+| 000987 | [Windows 11: Recovery Test — Automation for Two-Node Lab](Project_000987/README.md) |
+| 000988 | [Windows 11: Recovery Test — Recovery for Two-Node Lab](Project_000988/README.md) |
+| 000989 | [Windows 11: Recovery Test — Reporting for Two-Node Lab](Project_000989/README.md) |
+| 000990 | [Windows 11: Recovery Test — Usability Improvement for Two-Node Lab](Project_000990/README.md) |
+| 000991 | [Windows 11: Recovery Test — Baseline Setup for Help Desk](Project_000991/README.md) |
+| 000992 | [Windows 11: Recovery Test — Automation for Help Desk](Project_000992/README.md) |
+| 000993 | [Windows 11: Recovery Test — Recovery for Help Desk](Project_000993/README.md) |
+| 000994 | [Windows 11: Recovery Test — Reporting for Help Desk](Project_000994/README.md) |
+| 000995 | [Windows 11: Recovery Test — Usability Improvement for Help Desk](Project_000995/README.md) |
+| 000996 | [Windows 11: Recovery Test — Baseline Setup for Portfolio Demo](Project_000996/README.md) |
+| 000997 | [Windows 11: Recovery Test — Automation for Portfolio Demo](Project_000997/README.md) |
+| 000998 | [Windows 11: Recovery Test — Recovery for Portfolio Demo](Project_000998/README.md) |
+| 000999 | [Windows 11: Recovery Test — Reporting for Portfolio Demo](Project_000999/README.md) |
+| 001000 | [Windows 11: Recovery Test — Usability Improvement for Portfolio Demo](Project_001000/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
