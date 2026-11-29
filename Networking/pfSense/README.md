@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011578 | [pfSense: Performance Baseline — Recovery for Offline Classroom](Project_011578/README.md) |
 | 011579 | [pfSense: Performance Baseline — Reporting for Offline Classroom](Project_011579/README.md) |
 | 011580 | [pfSense: Performance Baseline — Usability Improvement for Offline Classroom](Project_011580/README.md) |
+| 011581 | [pfSense: Performance Baseline — Baseline Setup for Single-Host Lab](Project_011581/README.md) |
+| 011582 | [pfSense: Performance Baseline — Automation for Single-Host Lab](Project_011582/README.md) |
+| 011583 | [pfSense: Performance Baseline — Recovery for Single-Host Lab](Project_011583/README.md) |
+| 011584 | [pfSense: Performance Baseline — Reporting for Single-Host Lab](Project_011584/README.md) |
+| 011585 | [pfSense: Performance Baseline — Usability Improvement for Single-Host Lab](Project_011585/README.md) |
+| 011586 | [pfSense: Performance Baseline — Baseline Setup for Two-Node Lab](Project_011586/README.md) |
+| 011587 | [pfSense: Performance Baseline — Automation for Two-Node Lab](Project_011587/README.md) |
+| 011588 | [pfSense: Performance Baseline — Recovery for Two-Node Lab](Project_011588/README.md) |
+| 011589 | [pfSense: Performance Baseline — Reporting for Two-Node Lab](Project_011589/README.md) |
+| 011590 | [pfSense: Performance Baseline — Usability Improvement for Two-Node Lab](Project_011590/README.md) |
+| 011591 | [pfSense: Performance Baseline — Baseline Setup for Help Desk](Project_011591/README.md) |
+| 011592 | [pfSense: Performance Baseline — Automation for Help Desk](Project_011592/README.md) |
+| 011593 | [pfSense: Performance Baseline — Recovery for Help Desk](Project_011593/README.md) |
+| 011594 | [pfSense: Performance Baseline — Reporting for Help Desk](Project_011594/README.md) |
+| 011595 | [pfSense: Performance Baseline — Usability Improvement for Help Desk](Project_011595/README.md) |
+| 011596 | [pfSense: Performance Baseline — Baseline Setup for Portfolio Demo](Project_011596/README.md) |
+| 011597 | [pfSense: Performance Baseline — Automation for Portfolio Demo](Project_011597/README.md) |
+| 011598 | [pfSense: Performance Baseline — Recovery for Portfolio Demo](Project_011598/README.md) |
+| 011599 | [pfSense: Performance Baseline — Reporting for Portfolio Demo](Project_011599/README.md) |
+| 011600 | [pfSense: Performance Baseline — Usability Improvement for Portfolio Demo](Project_011600/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
