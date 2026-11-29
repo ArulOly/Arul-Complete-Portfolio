@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010198 | [Proxmox: Log Analysis — Recovery for Portfolio Demo](Project_010198/README.md) |
 | 010199 | [Proxmox: Log Analysis — Reporting for Portfolio Demo](Project_010199/README.md) |
 | 010200 | [Proxmox: Log Analysis — Usability Improvement for Portfolio Demo](Project_010200/README.md) |
+| 010201 | [Proxmox: Backup Verification — Baseline Setup for School Lab](Project_010201/README.md) |
+| 010202 | [Proxmox: Backup Verification — Automation for School Lab](Project_010202/README.md) |
+| 010203 | [Proxmox: Backup Verification — Recovery for School Lab](Project_010203/README.md) |
+| 010204 | [Proxmox: Backup Verification — Reporting for School Lab](Project_010204/README.md) |
+| 010205 | [Proxmox: Backup Verification — Usability Improvement for School Lab](Project_010205/README.md) |
+| 010206 | [Proxmox: Backup Verification — Baseline Setup for Small Business](Project_010206/README.md) |
+| 010207 | [Proxmox: Backup Verification — Automation for Small Business](Project_010207/README.md) |
+| 010208 | [Proxmox: Backup Verification — Recovery for Small Business](Project_010208/README.md) |
+| 010209 | [Proxmox: Backup Verification — Reporting for Small Business](Project_010209/README.md) |
+| 010210 | [Proxmox: Backup Verification — Usability Improvement for Small Business](Project_010210/README.md) |
+| 010211 | [Proxmox: Backup Verification — Baseline Setup for Home Development](Project_010211/README.md) |
+| 010212 | [Proxmox: Backup Verification — Automation for Home Development](Project_010212/README.md) |
+| 010213 | [Proxmox: Backup Verification — Recovery for Home Development](Project_010213/README.md) |
+| 010214 | [Proxmox: Backup Verification — Reporting for Home Development](Project_010214/README.md) |
+| 010215 | [Proxmox: Backup Verification — Usability Improvement for Home Development](Project_010215/README.md) |
+| 010216 | [Proxmox: Backup Verification — Baseline Setup for Public Dataset](Project_010216/README.md) |
+| 010217 | [Proxmox: Backup Verification — Automation for Public Dataset](Project_010217/README.md) |
+| 010218 | [Proxmox: Backup Verification — Recovery for Public Dataset](Project_010218/README.md) |
+| 010219 | [Proxmox: Backup Verification — Reporting for Public Dataset](Project_010219/README.md) |
+| 010220 | [Proxmox: Backup Verification — Usability Improvement for Public Dataset](Project_010220/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
