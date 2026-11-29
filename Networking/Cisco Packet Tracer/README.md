@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006598 | [Cisco Packet Tracer: Performance Baseline — Recovery for Portfolio Demo](Project_006598/README.md) |
 | 006599 | [Cisco Packet Tracer: Performance Baseline — Reporting for Portfolio Demo](Project_006599/README.md) |
 | 006600 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Portfolio Demo](Project_006600/README.md) |
+| 006601 | [Cisco Packet Tracer: Service Check — Baseline Setup for School Lab](Project_006601/README.md) |
+| 006602 | [Cisco Packet Tracer: Service Check — Automation for School Lab](Project_006602/README.md) |
+| 006603 | [Cisco Packet Tracer: Service Check — Recovery for School Lab](Project_006603/README.md) |
+| 006604 | [Cisco Packet Tracer: Service Check — Reporting for School Lab](Project_006604/README.md) |
+| 006605 | [Cisco Packet Tracer: Service Check — Usability Improvement for School Lab](Project_006605/README.md) |
+| 006606 | [Cisco Packet Tracer: Service Check — Baseline Setup for Small Business](Project_006606/README.md) |
+| 006607 | [Cisco Packet Tracer: Service Check — Automation for Small Business](Project_006607/README.md) |
+| 006608 | [Cisco Packet Tracer: Service Check — Recovery for Small Business](Project_006608/README.md) |
+| 006609 | [Cisco Packet Tracer: Service Check — Reporting for Small Business](Project_006609/README.md) |
+| 006610 | [Cisco Packet Tracer: Service Check — Usability Improvement for Small Business](Project_006610/README.md) |
+| 006611 | [Cisco Packet Tracer: Service Check — Baseline Setup for Home Development](Project_006611/README.md) |
+| 006612 | [Cisco Packet Tracer: Service Check — Automation for Home Development](Project_006612/README.md) |
+| 006613 | [Cisco Packet Tracer: Service Check — Recovery for Home Development](Project_006613/README.md) |
+| 006614 | [Cisco Packet Tracer: Service Check — Reporting for Home Development](Project_006614/README.md) |
+| 006615 | [Cisco Packet Tracer: Service Check — Usability Improvement for Home Development](Project_006615/README.md) |
+| 006616 | [Cisco Packet Tracer: Service Check — Baseline Setup for Public Dataset](Project_006616/README.md) |
+| 006617 | [Cisco Packet Tracer: Service Check — Automation for Public Dataset](Project_006617/README.md) |
+| 006618 | [Cisco Packet Tracer: Service Check — Recovery for Public Dataset](Project_006618/README.md) |
+| 006619 | [Cisco Packet Tracer: Service Check — Reporting for Public Dataset](Project_006619/README.md) |
+| 006620 | [Cisco Packet Tracer: Service Check — Usability Improvement for Public Dataset](Project_006620/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
