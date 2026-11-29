@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000378 | [Windows 11: Dashboard — Recovery for Offline Classroom](Project_000378/README.md) |
 | 000379 | [Windows 11: Dashboard — Reporting for Offline Classroom](Project_000379/README.md) |
 | 000380 | [Windows 11: Dashboard — Usability Improvement for Offline Classroom](Project_000380/README.md) |
+| 000381 | [Windows 11: Dashboard — Baseline Setup for Single-Host Lab](Project_000381/README.md) |
+| 000382 | [Windows 11: Dashboard — Automation for Single-Host Lab](Project_000382/README.md) |
+| 000383 | [Windows 11: Dashboard — Recovery for Single-Host Lab](Project_000383/README.md) |
+| 000384 | [Windows 11: Dashboard — Reporting for Single-Host Lab](Project_000384/README.md) |
+| 000385 | [Windows 11: Dashboard — Usability Improvement for Single-Host Lab](Project_000385/README.md) |
+| 000386 | [Windows 11: Dashboard — Baseline Setup for Two-Node Lab](Project_000386/README.md) |
+| 000387 | [Windows 11: Dashboard — Automation for Two-Node Lab](Project_000387/README.md) |
+| 000388 | [Windows 11: Dashboard — Recovery for Two-Node Lab](Project_000388/README.md) |
+| 000389 | [Windows 11: Dashboard — Reporting for Two-Node Lab](Project_000389/README.md) |
+| 000390 | [Windows 11: Dashboard — Usability Improvement for Two-Node Lab](Project_000390/README.md) |
+| 000391 | [Windows 11: Dashboard — Baseline Setup for Help Desk](Project_000391/README.md) |
+| 000392 | [Windows 11: Dashboard — Automation for Help Desk](Project_000392/README.md) |
+| 000393 | [Windows 11: Dashboard — Recovery for Help Desk](Project_000393/README.md) |
+| 000394 | [Windows 11: Dashboard — Reporting for Help Desk](Project_000394/README.md) |
+| 000395 | [Windows 11: Dashboard — Usability Improvement for Help Desk](Project_000395/README.md) |
+| 000396 | [Windows 11: Dashboard — Baseline Setup for Portfolio Demo](Project_000396/README.md) |
+| 000397 | [Windows 11: Dashboard — Automation for Portfolio Demo](Project_000397/README.md) |
+| 000398 | [Windows 11: Dashboard — Recovery for Portfolio Demo](Project_000398/README.md) |
+| 000399 | [Windows 11: Dashboard — Reporting for Portfolio Demo](Project_000399/README.md) |
+| 000400 | [Windows 11: Dashboard — Usability Improvement for Portfolio Demo](Project_000400/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
