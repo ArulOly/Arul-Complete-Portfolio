@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007818 | [Cisco IOS: Documentation Generation — Recovery for Public Dataset](Project_007818/README.md) |
 | 007819 | [Cisco IOS: Documentation Generation — Reporting for Public Dataset](Project_007819/README.md) |
 | 007820 | [Cisco IOS: Documentation Generation — Usability Improvement for Public Dataset](Project_007820/README.md) |
+| 007821 | [Cisco IOS: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_007821/README.md) |
+| 007822 | [Cisco IOS: Documentation Generation — Automation for Branch Office Simulator](Project_007822/README.md) |
+| 007823 | [Cisco IOS: Documentation Generation — Recovery for Branch Office Simulator](Project_007823/README.md) |
+| 007824 | [Cisco IOS: Documentation Generation — Reporting for Branch Office Simulator](Project_007824/README.md) |
+| 007825 | [Cisco IOS: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_007825/README.md) |
+| 007826 | [Cisco IOS: Documentation Generation — Baseline Setup for Offline Classroom](Project_007826/README.md) |
+| 007827 | [Cisco IOS: Documentation Generation — Automation for Offline Classroom](Project_007827/README.md) |
+| 007828 | [Cisco IOS: Documentation Generation — Recovery for Offline Classroom](Project_007828/README.md) |
+| 007829 | [Cisco IOS: Documentation Generation — Reporting for Offline Classroom](Project_007829/README.md) |
+| 007830 | [Cisco IOS: Documentation Generation — Usability Improvement for Offline Classroom](Project_007830/README.md) |
+| 007831 | [Cisco IOS: Documentation Generation — Baseline Setup for Single-Host Lab](Project_007831/README.md) |
+| 007832 | [Cisco IOS: Documentation Generation — Automation for Single-Host Lab](Project_007832/README.md) |
+| 007833 | [Cisco IOS: Documentation Generation — Recovery for Single-Host Lab](Project_007833/README.md) |
+| 007834 | [Cisco IOS: Documentation Generation — Reporting for Single-Host Lab](Project_007834/README.md) |
+| 007835 | [Cisco IOS: Documentation Generation — Usability Improvement for Single-Host Lab](Project_007835/README.md) |
+| 007836 | [Cisco IOS: Documentation Generation — Baseline Setup for Two-Node Lab](Project_007836/README.md) |
+| 007837 | [Cisco IOS: Documentation Generation — Automation for Two-Node Lab](Project_007837/README.md) |
+| 007838 | [Cisco IOS: Documentation Generation — Recovery for Two-Node Lab](Project_007838/README.md) |
+| 007839 | [Cisco IOS: Documentation Generation — Reporting for Two-Node Lab](Project_007839/README.md) |
+| 007840 | [Cisco IOS: Documentation Generation — Usability Improvement for Two-Node Lab](Project_007840/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
