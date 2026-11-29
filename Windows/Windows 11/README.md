@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000798 | [Windows 11: Data Validation — Recovery for Portfolio Demo](Project_000798/README.md) |
 | 000799 | [Windows 11: Data Validation — Reporting for Portfolio Demo](Project_000799/README.md) |
 | 000800 | [Windows 11: Data Validation — Usability Improvement for Portfolio Demo](Project_000800/README.md) |
+| 000801 | [Windows 11: Documentation Generation — Baseline Setup for School Lab](Project_000801/README.md) |
+| 000802 | [Windows 11: Documentation Generation — Automation for School Lab](Project_000802/README.md) |
+| 000803 | [Windows 11: Documentation Generation — Recovery for School Lab](Project_000803/README.md) |
+| 000804 | [Windows 11: Documentation Generation — Reporting for School Lab](Project_000804/README.md) |
+| 000805 | [Windows 11: Documentation Generation — Usability Improvement for School Lab](Project_000805/README.md) |
+| 000806 | [Windows 11: Documentation Generation — Baseline Setup for Small Business](Project_000806/README.md) |
+| 000807 | [Windows 11: Documentation Generation — Automation for Small Business](Project_000807/README.md) |
+| 000808 | [Windows 11: Documentation Generation — Recovery for Small Business](Project_000808/README.md) |
+| 000809 | [Windows 11: Documentation Generation — Reporting for Small Business](Project_000809/README.md) |
+| 000810 | [Windows 11: Documentation Generation — Usability Improvement for Small Business](Project_000810/README.md) |
+| 000811 | [Windows 11: Documentation Generation — Baseline Setup for Home Development](Project_000811/README.md) |
+| 000812 | [Windows 11: Documentation Generation — Automation for Home Development](Project_000812/README.md) |
+| 000813 | [Windows 11: Documentation Generation — Recovery for Home Development](Project_000813/README.md) |
+| 000814 | [Windows 11: Documentation Generation — Reporting for Home Development](Project_000814/README.md) |
+| 000815 | [Windows 11: Documentation Generation — Usability Improvement for Home Development](Project_000815/README.md) |
+| 000816 | [Windows 11: Documentation Generation — Baseline Setup for Public Dataset](Project_000816/README.md) |
+| 000817 | [Windows 11: Documentation Generation — Automation for Public Dataset](Project_000817/README.md) |
+| 000818 | [Windows 11: Documentation Generation — Recovery for Public Dataset](Project_000818/README.md) |
+| 000819 | [Windows 11: Documentation Generation — Reporting for Public Dataset](Project_000819/README.md) |
+| 000820 | [Windows 11: Documentation Generation — Usability Improvement for Public Dataset](Project_000820/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
