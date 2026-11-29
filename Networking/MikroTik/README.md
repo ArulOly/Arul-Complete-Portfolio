@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013818 | [MikroTik: Documentation Generation — Recovery for Public Dataset](Project_013818/README.md) |
 | 013819 | [MikroTik: Documentation Generation — Reporting for Public Dataset](Project_013819/README.md) |
 | 013820 | [MikroTik: Documentation Generation — Usability Improvement for Public Dataset](Project_013820/README.md) |
+| 013821 | [MikroTik: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_013821/README.md) |
+| 013822 | [MikroTik: Documentation Generation — Automation for Branch Office Simulator](Project_013822/README.md) |
+| 013823 | [MikroTik: Documentation Generation — Recovery for Branch Office Simulator](Project_013823/README.md) |
+| 013824 | [MikroTik: Documentation Generation — Reporting for Branch Office Simulator](Project_013824/README.md) |
+| 013825 | [MikroTik: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_013825/README.md) |
+| 013826 | [MikroTik: Documentation Generation — Baseline Setup for Offline Classroom](Project_013826/README.md) |
+| 013827 | [MikroTik: Documentation Generation — Automation for Offline Classroom](Project_013827/README.md) |
+| 013828 | [MikroTik: Documentation Generation — Recovery for Offline Classroom](Project_013828/README.md) |
+| 013829 | [MikroTik: Documentation Generation — Reporting for Offline Classroom](Project_013829/README.md) |
+| 013830 | [MikroTik: Documentation Generation — Usability Improvement for Offline Classroom](Project_013830/README.md) |
+| 013831 | [MikroTik: Documentation Generation — Baseline Setup for Single-Host Lab](Project_013831/README.md) |
+| 013832 | [MikroTik: Documentation Generation — Automation for Single-Host Lab](Project_013832/README.md) |
+| 013833 | [MikroTik: Documentation Generation — Recovery for Single-Host Lab](Project_013833/README.md) |
+| 013834 | [MikroTik: Documentation Generation — Reporting for Single-Host Lab](Project_013834/README.md) |
+| 013835 | [MikroTik: Documentation Generation — Usability Improvement for Single-Host Lab](Project_013835/README.md) |
+| 013836 | [MikroTik: Documentation Generation — Baseline Setup for Two-Node Lab](Project_013836/README.md) |
+| 013837 | [MikroTik: Documentation Generation — Automation for Two-Node Lab](Project_013837/README.md) |
+| 013838 | [MikroTik: Documentation Generation — Recovery for Two-Node Lab](Project_013838/README.md) |
+| 013839 | [MikroTik: Documentation Generation — Reporting for Two-Node Lab](Project_013839/README.md) |
+| 013840 | [MikroTik: Documentation Generation — Usability Improvement for Two-Node Lab](Project_013840/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
