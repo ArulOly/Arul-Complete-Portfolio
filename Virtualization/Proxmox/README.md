@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010558 | [Proxmox: Performance Baseline — Recovery for Small Business](Project_010558/README.md) |
 | 010559 | [Proxmox: Performance Baseline — Reporting for Small Business](Project_010559/README.md) |
 | 010560 | [Proxmox: Performance Baseline — Usability Improvement for Small Business](Project_010560/README.md) |
+| 010561 | [Proxmox: Performance Baseline — Baseline Setup for Home Development](Project_010561/README.md) |
+| 010562 | [Proxmox: Performance Baseline — Automation for Home Development](Project_010562/README.md) |
+| 010563 | [Proxmox: Performance Baseline — Recovery for Home Development](Project_010563/README.md) |
+| 010564 | [Proxmox: Performance Baseline — Reporting for Home Development](Project_010564/README.md) |
+| 010565 | [Proxmox: Performance Baseline — Usability Improvement for Home Development](Project_010565/README.md) |
+| 010566 | [Proxmox: Performance Baseline — Baseline Setup for Public Dataset](Project_010566/README.md) |
+| 010567 | [Proxmox: Performance Baseline — Automation for Public Dataset](Project_010567/README.md) |
+| 010568 | [Proxmox: Performance Baseline — Recovery for Public Dataset](Project_010568/README.md) |
+| 010569 | [Proxmox: Performance Baseline — Reporting for Public Dataset](Project_010569/README.md) |
+| 010570 | [Proxmox: Performance Baseline — Usability Improvement for Public Dataset](Project_010570/README.md) |
+| 010571 | [Proxmox: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_010571/README.md) |
+| 010572 | [Proxmox: Performance Baseline — Automation for Branch Office Simulator](Project_010572/README.md) |
+| 010573 | [Proxmox: Performance Baseline — Recovery for Branch Office Simulator](Project_010573/README.md) |
+| 010574 | [Proxmox: Performance Baseline — Reporting for Branch Office Simulator](Project_010574/README.md) |
+| 010575 | [Proxmox: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_010575/README.md) |
+| 010576 | [Proxmox: Performance Baseline — Baseline Setup for Offline Classroom](Project_010576/README.md) |
+| 010577 | [Proxmox: Performance Baseline — Automation for Offline Classroom](Project_010577/README.md) |
+| 010578 | [Proxmox: Performance Baseline — Recovery for Offline Classroom](Project_010578/README.md) |
+| 010579 | [Proxmox: Performance Baseline — Reporting for Offline Classroom](Project_010579/README.md) |
+| 010580 | [Proxmox: Performance Baseline — Usability Improvement for Offline Classroom](Project_010580/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
