@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012558 | [OPNsense: Performance Baseline — Recovery for Small Business](Project_012558/README.md) |
 | 012559 | [OPNsense: Performance Baseline — Reporting for Small Business](Project_012559/README.md) |
 | 012560 | [OPNsense: Performance Baseline — Usability Improvement for Small Business](Project_012560/README.md) |
+| 012561 | [OPNsense: Performance Baseline — Baseline Setup for Home Development](Project_012561/README.md) |
+| 012562 | [OPNsense: Performance Baseline — Automation for Home Development](Project_012562/README.md) |
+| 012563 | [OPNsense: Performance Baseline — Recovery for Home Development](Project_012563/README.md) |
+| 012564 | [OPNsense: Performance Baseline — Reporting for Home Development](Project_012564/README.md) |
+| 012565 | [OPNsense: Performance Baseline — Usability Improvement for Home Development](Project_012565/README.md) |
+| 012566 | [OPNsense: Performance Baseline — Baseline Setup for Public Dataset](Project_012566/README.md) |
+| 012567 | [OPNsense: Performance Baseline — Automation for Public Dataset](Project_012567/README.md) |
+| 012568 | [OPNsense: Performance Baseline — Recovery for Public Dataset](Project_012568/README.md) |
+| 012569 | [OPNsense: Performance Baseline — Reporting for Public Dataset](Project_012569/README.md) |
+| 012570 | [OPNsense: Performance Baseline — Usability Improvement for Public Dataset](Project_012570/README.md) |
+| 012571 | [OPNsense: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_012571/README.md) |
+| 012572 | [OPNsense: Performance Baseline — Automation for Branch Office Simulator](Project_012572/README.md) |
+| 012573 | [OPNsense: Performance Baseline — Recovery for Branch Office Simulator](Project_012573/README.md) |
+| 012574 | [OPNsense: Performance Baseline — Reporting for Branch Office Simulator](Project_012574/README.md) |
+| 012575 | [OPNsense: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_012575/README.md) |
+| 012576 | [OPNsense: Performance Baseline — Baseline Setup for Offline Classroom](Project_012576/README.md) |
+| 012577 | [OPNsense: Performance Baseline — Automation for Offline Classroom](Project_012577/README.md) |
+| 012578 | [OPNsense: Performance Baseline — Recovery for Offline Classroom](Project_012578/README.md) |
+| 012579 | [OPNsense: Performance Baseline — Reporting for Offline Classroom](Project_012579/README.md) |
+| 012580 | [OPNsense: Performance Baseline — Usability Improvement for Offline Classroom](Project_012580/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
