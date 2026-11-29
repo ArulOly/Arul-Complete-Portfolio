@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009218 | [VMware: Backup Verification — Recovery for Public Dataset](Project_009218/README.md) |
 | 009219 | [VMware: Backup Verification — Reporting for Public Dataset](Project_009219/README.md) |
 | 009220 | [VMware: Backup Verification — Usability Improvement for Public Dataset](Project_009220/README.md) |
+| 009221 | [VMware: Backup Verification — Baseline Setup for Branch Office Simulator](Project_009221/README.md) |
+| 009222 | [VMware: Backup Verification — Automation for Branch Office Simulator](Project_009222/README.md) |
+| 009223 | [VMware: Backup Verification — Recovery for Branch Office Simulator](Project_009223/README.md) |
+| 009224 | [VMware: Backup Verification — Reporting for Branch Office Simulator](Project_009224/README.md) |
+| 009225 | [VMware: Backup Verification — Usability Improvement for Branch Office Simulator](Project_009225/README.md) |
+| 009226 | [VMware: Backup Verification — Baseline Setup for Offline Classroom](Project_009226/README.md) |
+| 009227 | [VMware: Backup Verification — Automation for Offline Classroom](Project_009227/README.md) |
+| 009228 | [VMware: Backup Verification — Recovery for Offline Classroom](Project_009228/README.md) |
+| 009229 | [VMware: Backup Verification — Reporting for Offline Classroom](Project_009229/README.md) |
+| 009230 | [VMware: Backup Verification — Usability Improvement for Offline Classroom](Project_009230/README.md) |
+| 009231 | [VMware: Backup Verification — Baseline Setup for Single-Host Lab](Project_009231/README.md) |
+| 009232 | [VMware: Backup Verification — Automation for Single-Host Lab](Project_009232/README.md) |
+| 009233 | [VMware: Backup Verification — Recovery for Single-Host Lab](Project_009233/README.md) |
+| 009234 | [VMware: Backup Verification — Reporting for Single-Host Lab](Project_009234/README.md) |
+| 009235 | [VMware: Backup Verification — Usability Improvement for Single-Host Lab](Project_009235/README.md) |
+| 009236 | [VMware: Backup Verification — Baseline Setup for Two-Node Lab](Project_009236/README.md) |
+| 009237 | [VMware: Backup Verification — Automation for Two-Node Lab](Project_009237/README.md) |
+| 009238 | [VMware: Backup Verification — Recovery for Two-Node Lab](Project_009238/README.md) |
+| 009239 | [VMware: Backup Verification — Reporting for Two-Node Lab](Project_009239/README.md) |
+| 009240 | [VMware: Backup Verification — Usability Improvement for Two-Node Lab](Project_009240/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
