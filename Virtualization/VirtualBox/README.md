@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008278 | [VirtualBox: Data Import — Recovery for Offline Classroom](Project_008278/README.md) |
 | 008279 | [VirtualBox: Data Import — Reporting for Offline Classroom](Project_008279/README.md) |
 | 008280 | [VirtualBox: Data Import — Usability Improvement for Offline Classroom](Project_008280/README.md) |
+| 008281 | [VirtualBox: Data Import — Baseline Setup for Single-Host Lab](Project_008281/README.md) |
+| 008282 | [VirtualBox: Data Import — Automation for Single-Host Lab](Project_008282/README.md) |
+| 008283 | [VirtualBox: Data Import — Recovery for Single-Host Lab](Project_008283/README.md) |
+| 008284 | [VirtualBox: Data Import — Reporting for Single-Host Lab](Project_008284/README.md) |
+| 008285 | [VirtualBox: Data Import — Usability Improvement for Single-Host Lab](Project_008285/README.md) |
+| 008286 | [VirtualBox: Data Import — Baseline Setup for Two-Node Lab](Project_008286/README.md) |
+| 008287 | [VirtualBox: Data Import — Automation for Two-Node Lab](Project_008287/README.md) |
+| 008288 | [VirtualBox: Data Import — Recovery for Two-Node Lab](Project_008288/README.md) |
+| 008289 | [VirtualBox: Data Import — Reporting for Two-Node Lab](Project_008289/README.md) |
+| 008290 | [VirtualBox: Data Import — Usability Improvement for Two-Node Lab](Project_008290/README.md) |
+| 008291 | [VirtualBox: Data Import — Baseline Setup for Help Desk](Project_008291/README.md) |
+| 008292 | [VirtualBox: Data Import — Automation for Help Desk](Project_008292/README.md) |
+| 008293 | [VirtualBox: Data Import — Recovery for Help Desk](Project_008293/README.md) |
+| 008294 | [VirtualBox: Data Import — Reporting for Help Desk](Project_008294/README.md) |
+| 008295 | [VirtualBox: Data Import — Usability Improvement for Help Desk](Project_008295/README.md) |
+| 008296 | [VirtualBox: Data Import — Baseline Setup for Portfolio Demo](Project_008296/README.md) |
+| 008297 | [VirtualBox: Data Import — Automation for Portfolio Demo](Project_008297/README.md) |
+| 008298 | [VirtualBox: Data Import — Recovery for Portfolio Demo](Project_008298/README.md) |
+| 008299 | [VirtualBox: Data Import — Reporting for Portfolio Demo](Project_008299/README.md) |
+| 008300 | [VirtualBox: Data Import — Usability Improvement for Portfolio Demo](Project_008300/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
