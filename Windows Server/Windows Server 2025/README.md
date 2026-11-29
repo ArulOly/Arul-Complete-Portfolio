@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001278 | [Windows Server 2025: Data Import — Recovery for Offline Classroom](Project_001278/README.md) |
 | 001279 | [Windows Server 2025: Data Import — Reporting for Offline Classroom](Project_001279/README.md) |
 | 001280 | [Windows Server 2025: Data Import — Usability Improvement for Offline Classroom](Project_001280/README.md) |
+| 001281 | [Windows Server 2025: Data Import — Baseline Setup for Single-Host Lab](Project_001281/README.md) |
+| 001282 | [Windows Server 2025: Data Import — Automation for Single-Host Lab](Project_001282/README.md) |
+| 001283 | [Windows Server 2025: Data Import — Recovery for Single-Host Lab](Project_001283/README.md) |
+| 001284 | [Windows Server 2025: Data Import — Reporting for Single-Host Lab](Project_001284/README.md) |
+| 001285 | [Windows Server 2025: Data Import — Usability Improvement for Single-Host Lab](Project_001285/README.md) |
+| 001286 | [Windows Server 2025: Data Import — Baseline Setup for Two-Node Lab](Project_001286/README.md) |
+| 001287 | [Windows Server 2025: Data Import — Automation for Two-Node Lab](Project_001287/README.md) |
+| 001288 | [Windows Server 2025: Data Import — Recovery for Two-Node Lab](Project_001288/README.md) |
+| 001289 | [Windows Server 2025: Data Import — Reporting for Two-Node Lab](Project_001289/README.md) |
+| 001290 | [Windows Server 2025: Data Import — Usability Improvement for Two-Node Lab](Project_001290/README.md) |
+| 001291 | [Windows Server 2025: Data Import — Baseline Setup for Help Desk](Project_001291/README.md) |
+| 001292 | [Windows Server 2025: Data Import — Automation for Help Desk](Project_001292/README.md) |
+| 001293 | [Windows Server 2025: Data Import — Recovery for Help Desk](Project_001293/README.md) |
+| 001294 | [Windows Server 2025: Data Import — Reporting for Help Desk](Project_001294/README.md) |
+| 001295 | [Windows Server 2025: Data Import — Usability Improvement for Help Desk](Project_001295/README.md) |
+| 001296 | [Windows Server 2025: Data Import — Baseline Setup for Portfolio Demo](Project_001296/README.md) |
+| 001297 | [Windows Server 2025: Data Import — Automation for Portfolio Demo](Project_001297/README.md) |
+| 001298 | [Windows Server 2025: Data Import — Recovery for Portfolio Demo](Project_001298/README.md) |
+| 001299 | [Windows Server 2025: Data Import — Reporting for Portfolio Demo](Project_001299/README.md) |
+| 001300 | [Windows Server 2025: Data Import — Usability Improvement for Portfolio Demo](Project_001300/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
