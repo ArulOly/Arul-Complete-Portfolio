@@ -1,0 +1,155 @@
+# Proxmox: Inventory — Reporting for Branch Office Simulator (Project 010024)
+
+## Project overview
+
+A simulated branch office provides the setting for this inventory exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The branch office simulator setting needs a repeatable check for inventory using a documented sample.
+
+## Project objectives
+
+- Check units in stock with a local sample and a documented threshold.
+- Return the detailed readings and flag count for review.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+Proxmox practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check units in stock with a local sample and a documented threshold.
+- Return the detailed readings and flag count for review.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated Proxmox practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete Proxmox source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=report
+threshold=4
+operator=lt
+primary=(2 5)
+fallback=()
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 4 with comparison lt. A flagged observation means reorder required.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "010024",
+  "asset": "BRANCH-08",
+  "metric": "units in stock",
+  "limit": 4,
+  "comparison": "lt",
+  "finding": "reorder required",
+  "mode": "report",
+  "primary": [
+    2,
+    5
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+The command reads configuration for the sample VM ID. On your authorized practice node, replace the number with an existing practice VM ID.
+
+```sh
+qm config 924
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate Proxmox example has not been executed on the target platform.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice inventory using Proxmox and check a repeatable reporting workflow in the branch office simulator scenario.
+
+## Conclusion
+
+The project records an observable inventory result for training case `BRANCH-08`.
+
+[Back to the Proxmox project index](../README.md)
