@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 200 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -208,5 +208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 078198 | [Design A Rules-Based Recommender — Conference Schedule](Project_078198/README.md) |
 | 078199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_078199/README.md) |
 | 078200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_078200/README.md) |
+| 078201 | [Implement A Comparison Tool — School Library](Project_078201/README.md) |
+| 078202 | [Implement A Comparison Tool — Community Garden](Project_078202/README.md) |
+| 078203 | [Implement A Comparison Tool — Public Transport Timetable](Project_078203/README.md) |
+| 078204 | [Implement A Comparison Tool — Museum Exhibit](Project_078204/README.md) |
+| 078205 | [Implement A Comparison Tool — Local Weather Archive](Project_078205/README.md) |
+| 078206 | [Implement A Comparison Tool — Student Club](Project_078206/README.md) |
+| 078207 | [Implement A Comparison Tool — Sports Tournament](Project_078207/README.md) |
+| 078208 | [Implement A Comparison Tool — Recycling Program](Project_078208/README.md) |
+| 078209 | [Implement A Comparison Tool — City Tree Inventory](Project_078209/README.md) |
+| 078210 | [Implement A Comparison Tool — Classroom Attendance](Project_078210/README.md) |
+| 078211 | [Implement A Comparison Tool — Volunteer Roster](Project_078211/README.md) |
+| 078212 | [Implement A Comparison Tool — Small Bookstore](Project_078212/README.md) |
+| 078213 | [Implement A Comparison Tool — Campus Cafeteria](Project_078213/README.md) |
+| 078214 | [Implement A Comparison Tool — Science Fair](Project_078214/README.md) |
+| 078215 | [Implement A Comparison Tool — Animal Shelter](Project_078215/README.md) |
+| 078216 | [Implement A Comparison Tool — Local History Archive](Project_078216/README.md) |
+| 078217 | [Implement A Comparison Tool — Neighborhood Events](Project_078217/README.md) |
+| 078218 | [Implement A Comparison Tool — Bike Share Station](Project_078218/README.md) |
+| 078219 | [Implement A Comparison Tool — School Timetable](Project_078219/README.md) |
+| 078220 | [Implement A Comparison Tool — Art Gallery](Project_078220/README.md) |
+| 078221 | [Implement A Comparison Tool — Community Health Education](Project_078221/README.md) |
+| 078222 | [Implement A Comparison Tool — Food Donation Inventory](Project_078222/README.md) |
+| 078223 | [Implement A Comparison Tool — Language Learning Group](Project_078223/README.md) |
+| 078224 | [Implement A Comparison Tool — Public Park Maintenance](Project_078224/README.md) |
+| 078225 | [Implement A Comparison Tool — Energy Usage Sample](Project_078225/README.md) |
+| 078226 | [Implement A Comparison Tool — Water Consumption Sample](Project_078226/README.md) |
+| 078227 | [Implement A Comparison Tool — School Equipment Checkout](Project_078227/README.md) |
+| 078228 | [Implement A Comparison Tool — Charity Fundraiser](Project_078228/README.md) |
+| 078229 | [Implement A Comparison Tool — Music Practice Log](Project_078229/README.md) |
+| 078230 | [Implement A Comparison Tool — Reading Challenge](Project_078230/README.md) |
+| 078231 | [Implement A Comparison Tool — Online Course Catalog](Project_078231/README.md) |
+| 078232 | [Implement A Comparison Tool — Farmers Market](Project_078232/README.md) |
+| 078233 | [Implement A Comparison Tool — Accessible Travel Guide](Project_078233/README.md) |
+| 078234 | [Implement A Comparison Tool — Wildlife Observation](Project_078234/README.md) |
+| 078235 | [Implement A Comparison Tool — Campus Room Booking](Project_078235/README.md) |
+| 078236 | [Implement A Comparison Tool — Photography Collection](Project_078236/README.md) |
+| 078237 | [Implement A Comparison Tool — Study Planner](Project_078237/README.md) |
+| 078238 | [Implement A Comparison Tool — Plant Nursery](Project_078238/README.md) |
+| 078239 | [Implement A Comparison Tool — Makerspace Equipment](Project_078239/README.md) |
+| 078240 | [Implement A Comparison Tool — Heritage Trail](Project_078240/README.md) |
+| 078241 | [Implement A Comparison Tool — Community Workshop](Project_078241/README.md) |
+| 078242 | [Implement A Comparison Tool — Movie Review Collection](Project_078242/README.md) |
+| 078243 | [Implement A Comparison Tool — Digital Recipe Book](Project_078243/README.md) |
+| 078244 | [Implement A Comparison Tool — School Newsletter](Project_078244/README.md) |
+| 078245 | [Implement A Comparison Tool — Science Experiment Log](Project_078245/README.md) |
+| 078246 | [Implement A Comparison Tool — Fictional Retail Store](Project_078246/README.md) |
+| 078247 | [Implement A Comparison Tool — Board Game Collection](Project_078247/README.md) |
+| 078248 | [Implement A Comparison Tool — Conference Schedule](Project_078248/README.md) |
+| 078249 | [Implement A Comparison Tool — Public Datasets Catalog](Project_078249/README.md) |
+| 078250 | [Implement A Comparison Tool — Personal Knowledge Base](Project_078250/README.md) |
+| 078251 | [Build A Data-Cleaning Utility — School Library](Project_078251/README.md) |
+| 078252 | [Build A Data-Cleaning Utility — Community Garden](Project_078252/README.md) |
+| 078253 | [Build A Data-Cleaning Utility — Public Transport Timetable](Project_078253/README.md) |
+| 078254 | [Build A Data-Cleaning Utility — Museum Exhibit](Project_078254/README.md) |
+| 078255 | [Build A Data-Cleaning Utility — Local Weather Archive](Project_078255/README.md) |
+| 078256 | [Build A Data-Cleaning Utility — Student Club](Project_078256/README.md) |
+| 078257 | [Build A Data-Cleaning Utility — Sports Tournament](Project_078257/README.md) |
+| 078258 | [Build A Data-Cleaning Utility — Recycling Program](Project_078258/README.md) |
+| 078259 | [Build A Data-Cleaning Utility — City Tree Inventory](Project_078259/README.md) |
+| 078260 | [Build A Data-Cleaning Utility — Classroom Attendance](Project_078260/README.md) |
+| 078261 | [Build A Data-Cleaning Utility — Volunteer Roster](Project_078261/README.md) |
+| 078262 | [Build A Data-Cleaning Utility — Small Bookstore](Project_078262/README.md) |
+| 078263 | [Build A Data-Cleaning Utility — Campus Cafeteria](Project_078263/README.md) |
+| 078264 | [Build A Data-Cleaning Utility — Science Fair](Project_078264/README.md) |
+| 078265 | [Build A Data-Cleaning Utility — Animal Shelter](Project_078265/README.md) |
+| 078266 | [Build A Data-Cleaning Utility — Local History Archive](Project_078266/README.md) |
+| 078267 | [Build A Data-Cleaning Utility — Neighborhood Events](Project_078267/README.md) |
+| 078268 | [Build A Data-Cleaning Utility — Bike Share Station](Project_078268/README.md) |
+| 078269 | [Build A Data-Cleaning Utility — School Timetable](Project_078269/README.md) |
+| 078270 | [Build A Data-Cleaning Utility — Art Gallery](Project_078270/README.md) |
+| 078271 | [Build A Data-Cleaning Utility — Community Health Education](Project_078271/README.md) |
+| 078272 | [Build A Data-Cleaning Utility — Food Donation Inventory](Project_078272/README.md) |
+| 078273 | [Build A Data-Cleaning Utility — Language Learning Group](Project_078273/README.md) |
+| 078274 | [Build A Data-Cleaning Utility — Public Park Maintenance](Project_078274/README.md) |
+| 078275 | [Build A Data-Cleaning Utility — Energy Usage Sample](Project_078275/README.md) |
+| 078276 | [Build A Data-Cleaning Utility — Water Consumption Sample](Project_078276/README.md) |
+| 078277 | [Build A Data-Cleaning Utility — School Equipment Checkout](Project_078277/README.md) |
+| 078278 | [Build A Data-Cleaning Utility — Charity Fundraiser](Project_078278/README.md) |
+| 078279 | [Build A Data-Cleaning Utility — Music Practice Log](Project_078279/README.md) |
+| 078280 | [Build A Data-Cleaning Utility — Reading Challenge](Project_078280/README.md) |
+| 078281 | [Build A Data-Cleaning Utility — Online Course Catalog](Project_078281/README.md) |
+| 078282 | [Build A Data-Cleaning Utility — Farmers Market](Project_078282/README.md) |
+| 078283 | [Build A Data-Cleaning Utility — Accessible Travel Guide](Project_078283/README.md) |
+| 078284 | [Build A Data-Cleaning Utility — Wildlife Observation](Project_078284/README.md) |
+| 078285 | [Build A Data-Cleaning Utility — Campus Room Booking](Project_078285/README.md) |
+| 078286 | [Build A Data-Cleaning Utility — Photography Collection](Project_078286/README.md) |
+| 078287 | [Build A Data-Cleaning Utility — Study Planner](Project_078287/README.md) |
+| 078288 | [Build A Data-Cleaning Utility — Plant Nursery](Project_078288/README.md) |
+| 078289 | [Build A Data-Cleaning Utility — Makerspace Equipment](Project_078289/README.md) |
+| 078290 | [Build A Data-Cleaning Utility — Heritage Trail](Project_078290/README.md) |
+| 078291 | [Build A Data-Cleaning Utility — Community Workshop](Project_078291/README.md) |
+| 078292 | [Build A Data-Cleaning Utility — Movie Review Collection](Project_078292/README.md) |
+| 078293 | [Build A Data-Cleaning Utility — Digital Recipe Book](Project_078293/README.md) |
+| 078294 | [Build A Data-Cleaning Utility — School Newsletter](Project_078294/README.md) |
+| 078295 | [Build A Data-Cleaning Utility — Science Experiment Log](Project_078295/README.md) |
+| 078296 | [Build A Data-Cleaning Utility — Fictional Retail Store](Project_078296/README.md) |
+| 078297 | [Build A Data-Cleaning Utility — Board Game Collection](Project_078297/README.md) |
+| 078298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_078298/README.md) |
+| 078299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_078299/README.md) |
+| 078300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_078300/README.md) |
+| 078301 | [Create An Anomaly Report — School Library](Project_078301/README.md) |
+| 078302 | [Create An Anomaly Report — Community Garden](Project_078302/README.md) |
+| 078303 | [Create An Anomaly Report — Public Transport Timetable](Project_078303/README.md) |
+| 078304 | [Create An Anomaly Report — Museum Exhibit](Project_078304/README.md) |
+| 078305 | [Create An Anomaly Report — Local Weather Archive](Project_078305/README.md) |
+| 078306 | [Create An Anomaly Report — Student Club](Project_078306/README.md) |
+| 078307 | [Create An Anomaly Report — Sports Tournament](Project_078307/README.md) |
+| 078308 | [Create An Anomaly Report — Recycling Program](Project_078308/README.md) |
+| 078309 | [Create An Anomaly Report — City Tree Inventory](Project_078309/README.md) |
+| 078310 | [Create An Anomaly Report — Classroom Attendance](Project_078310/README.md) |
+| 078311 | [Create An Anomaly Report — Volunteer Roster](Project_078311/README.md) |
+| 078312 | [Create An Anomaly Report — Small Bookstore](Project_078312/README.md) |
+| 078313 | [Create An Anomaly Report — Campus Cafeteria](Project_078313/README.md) |
+| 078314 | [Create An Anomaly Report — Science Fair](Project_078314/README.md) |
+| 078315 | [Create An Anomaly Report — Animal Shelter](Project_078315/README.md) |
+| 078316 | [Create An Anomaly Report — Local History Archive](Project_078316/README.md) |
+| 078317 | [Create An Anomaly Report — Neighborhood Events](Project_078317/README.md) |
+| 078318 | [Create An Anomaly Report — Bike Share Station](Project_078318/README.md) |
+| 078319 | [Create An Anomaly Report — School Timetable](Project_078319/README.md) |
+| 078320 | [Create An Anomaly Report — Art Gallery](Project_078320/README.md) |
+| 078321 | [Create An Anomaly Report — Community Health Education](Project_078321/README.md) |
+| 078322 | [Create An Anomaly Report — Food Donation Inventory](Project_078322/README.md) |
+| 078323 | [Create An Anomaly Report — Language Learning Group](Project_078323/README.md) |
+| 078324 | [Create An Anomaly Report — Public Park Maintenance](Project_078324/README.md) |
+| 078325 | [Create An Anomaly Report — Energy Usage Sample](Project_078325/README.md) |
+| 078326 | [Create An Anomaly Report — Water Consumption Sample](Project_078326/README.md) |
+| 078327 | [Create An Anomaly Report — School Equipment Checkout](Project_078327/README.md) |
+| 078328 | [Create An Anomaly Report — Charity Fundraiser](Project_078328/README.md) |
+| 078329 | [Create An Anomaly Report — Music Practice Log](Project_078329/README.md) |
+| 078330 | [Create An Anomaly Report — Reading Challenge](Project_078330/README.md) |
+| 078331 | [Create An Anomaly Report — Online Course Catalog](Project_078331/README.md) |
+| 078332 | [Create An Anomaly Report — Farmers Market](Project_078332/README.md) |
+| 078333 | [Create An Anomaly Report — Accessible Travel Guide](Project_078333/README.md) |
+| 078334 | [Create An Anomaly Report — Wildlife Observation](Project_078334/README.md) |
+| 078335 | [Create An Anomaly Report — Campus Room Booking](Project_078335/README.md) |
+| 078336 | [Create An Anomaly Report — Photography Collection](Project_078336/README.md) |
+| 078337 | [Create An Anomaly Report — Study Planner](Project_078337/README.md) |
+| 078338 | [Create An Anomaly Report — Plant Nursery](Project_078338/README.md) |
+| 078339 | [Create An Anomaly Report — Makerspace Equipment](Project_078339/README.md) |
+| 078340 | [Create An Anomaly Report — Heritage Trail](Project_078340/README.md) |
+| 078341 | [Create An Anomaly Report — Community Workshop](Project_078341/README.md) |
+| 078342 | [Create An Anomaly Report — Movie Review Collection](Project_078342/README.md) |
+| 078343 | [Create An Anomaly Report — Digital Recipe Book](Project_078343/README.md) |
+| 078344 | [Create An Anomaly Report — School Newsletter](Project_078344/README.md) |
+| 078345 | [Create An Anomaly Report — Science Experiment Log](Project_078345/README.md) |
+| 078346 | [Create An Anomaly Report — Fictional Retail Store](Project_078346/README.md) |
+| 078347 | [Create An Anomaly Report — Board Game Collection](Project_078347/README.md) |
+| 078348 | [Create An Anomaly Report — Conference Schedule](Project_078348/README.md) |
+| 078349 | [Create An Anomaly Report — Public Datasets Catalog](Project_078349/README.md) |
+| 078350 | [Create An Anomaly Report — Personal Knowledge Base](Project_078350/README.md) |
+| 078351 | [Design A Configurable Alert System — School Library](Project_078351/README.md) |
+| 078352 | [Design A Configurable Alert System — Community Garden](Project_078352/README.md) |
+| 078353 | [Design A Configurable Alert System — Public Transport Timetable](Project_078353/README.md) |
+| 078354 | [Design A Configurable Alert System — Museum Exhibit](Project_078354/README.md) |
+| 078355 | [Design A Configurable Alert System — Local Weather Archive](Project_078355/README.md) |
+| 078356 | [Design A Configurable Alert System — Student Club](Project_078356/README.md) |
+| 078357 | [Design A Configurable Alert System — Sports Tournament](Project_078357/README.md) |
+| 078358 | [Design A Configurable Alert System — Recycling Program](Project_078358/README.md) |
+| 078359 | [Design A Configurable Alert System — City Tree Inventory](Project_078359/README.md) |
+| 078360 | [Design A Configurable Alert System — Classroom Attendance](Project_078360/README.md) |
+| 078361 | [Design A Configurable Alert System — Volunteer Roster](Project_078361/README.md) |
+| 078362 | [Design A Configurable Alert System — Small Bookstore](Project_078362/README.md) |
+| 078363 | [Design A Configurable Alert System — Campus Cafeteria](Project_078363/README.md) |
+| 078364 | [Design A Configurable Alert System — Science Fair](Project_078364/README.md) |
+| 078365 | [Design A Configurable Alert System — Animal Shelter](Project_078365/README.md) |
+| 078366 | [Design A Configurable Alert System — Local History Archive](Project_078366/README.md) |
+| 078367 | [Design A Configurable Alert System — Neighborhood Events](Project_078367/README.md) |
+| 078368 | [Design A Configurable Alert System — Bike Share Station](Project_078368/README.md) |
+| 078369 | [Design A Configurable Alert System — School Timetable](Project_078369/README.md) |
+| 078370 | [Design A Configurable Alert System — Art Gallery](Project_078370/README.md) |
+| 078371 | [Design A Configurable Alert System — Community Health Education](Project_078371/README.md) |
+| 078372 | [Design A Configurable Alert System — Food Donation Inventory](Project_078372/README.md) |
+| 078373 | [Design A Configurable Alert System — Language Learning Group](Project_078373/README.md) |
+| 078374 | [Design A Configurable Alert System — Public Park Maintenance](Project_078374/README.md) |
+| 078375 | [Design A Configurable Alert System — Energy Usage Sample](Project_078375/README.md) |
+| 078376 | [Design A Configurable Alert System — Water Consumption Sample](Project_078376/README.md) |
+| 078377 | [Design A Configurable Alert System — School Equipment Checkout](Project_078377/README.md) |
+| 078378 | [Design A Configurable Alert System — Charity Fundraiser](Project_078378/README.md) |
+| 078379 | [Design A Configurable Alert System — Music Practice Log](Project_078379/README.md) |
+| 078380 | [Design A Configurable Alert System — Reading Challenge](Project_078380/README.md) |
+| 078381 | [Design A Configurable Alert System — Online Course Catalog](Project_078381/README.md) |
+| 078382 | [Design A Configurable Alert System — Farmers Market](Project_078382/README.md) |
+| 078383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_078383/README.md) |
+| 078384 | [Design A Configurable Alert System — Wildlife Observation](Project_078384/README.md) |
+| 078385 | [Design A Configurable Alert System — Campus Room Booking](Project_078385/README.md) |
+| 078386 | [Design A Configurable Alert System — Photography Collection](Project_078386/README.md) |
+| 078387 | [Design A Configurable Alert System — Study Planner](Project_078387/README.md) |
+| 078388 | [Design A Configurable Alert System — Plant Nursery](Project_078388/README.md) |
+| 078389 | [Design A Configurable Alert System — Makerspace Equipment](Project_078389/README.md) |
+| 078390 | [Design A Configurable Alert System — Heritage Trail](Project_078390/README.md) |
+| 078391 | [Design A Configurable Alert System — Community Workshop](Project_078391/README.md) |
+| 078392 | [Design A Configurable Alert System — Movie Review Collection](Project_078392/README.md) |
+| 078393 | [Design A Configurable Alert System — Digital Recipe Book](Project_078393/README.md) |
+| 078394 | [Design A Configurable Alert System — School Newsletter](Project_078394/README.md) |
+| 078395 | [Design A Configurable Alert System — Science Experiment Log](Project_078395/README.md) |
+| 078396 | [Design A Configurable Alert System — Fictional Retail Store](Project_078396/README.md) |
+| 078397 | [Design A Configurable Alert System — Board Game Collection](Project_078397/README.md) |
+| 078398 | [Design A Configurable Alert System — Conference Schedule](Project_078398/README.md) |
+| 078399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_078399/README.md) |
+| 078400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_078400/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
