@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000498 | [Windows 11: Scheduled Reporting — Recovery for Portfolio Demo](Project_000498/README.md) |
 | 000499 | [Windows 11: Scheduled Reporting — Reporting for Portfolio Demo](Project_000499/README.md) |
 | 000500 | [Windows 11: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_000500/README.md) |
+| 000501 | [Windows 11: Access Review — Baseline Setup for School Lab](Project_000501/README.md) |
+| 000502 | [Windows 11: Access Review — Automation for School Lab](Project_000502/README.md) |
+| 000503 | [Windows 11: Access Review — Recovery for School Lab](Project_000503/README.md) |
+| 000504 | [Windows 11: Access Review — Reporting for School Lab](Project_000504/README.md) |
+| 000505 | [Windows 11: Access Review — Usability Improvement for School Lab](Project_000505/README.md) |
+| 000506 | [Windows 11: Access Review — Baseline Setup for Small Business](Project_000506/README.md) |
+| 000507 | [Windows 11: Access Review — Automation for Small Business](Project_000507/README.md) |
+| 000508 | [Windows 11: Access Review — Recovery for Small Business](Project_000508/README.md) |
+| 000509 | [Windows 11: Access Review — Reporting for Small Business](Project_000509/README.md) |
+| 000510 | [Windows 11: Access Review — Usability Improvement for Small Business](Project_000510/README.md) |
+| 000511 | [Windows 11: Access Review — Baseline Setup for Home Development](Project_000511/README.md) |
+| 000512 | [Windows 11: Access Review — Automation for Home Development](Project_000512/README.md) |
+| 000513 | [Windows 11: Access Review — Recovery for Home Development](Project_000513/README.md) |
+| 000514 | [Windows 11: Access Review — Reporting for Home Development](Project_000514/README.md) |
+| 000515 | [Windows 11: Access Review — Usability Improvement for Home Development](Project_000515/README.md) |
+| 000516 | [Windows 11: Access Review — Baseline Setup for Public Dataset](Project_000516/README.md) |
+| 000517 | [Windows 11: Access Review — Automation for Public Dataset](Project_000517/README.md) |
+| 000518 | [Windows 11: Access Review — Recovery for Public Dataset](Project_000518/README.md) |
+| 000519 | [Windows 11: Access Review — Reporting for Public Dataset](Project_000519/README.md) |
+| 000520 | [Windows 11: Access Review — Usability Improvement for Public Dataset](Project_000520/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
