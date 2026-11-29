@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 500 of 2,000
+**Documented** 600 of 2,000
 
 ## Projects
 
@@ -508,5 +508,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 058498 | [Create A Visual Trend Analyzer — Conference Schedule](Project_058498/README.md) |
 | 058499 | [Create A Visual Trend Analyzer — Public Datasets Catalog](Project_058499/README.md) |
 | 058500 | [Create A Visual Trend Analyzer — Personal Knowledge Base](Project_058500/README.md) |
+| 058501 | [Develop A Quality Checklist Tool — School Library](Project_058501/README.md) |
+| 058502 | [Develop A Quality Checklist Tool — Community Garden](Project_058502/README.md) |
+| 058503 | [Develop A Quality Checklist Tool — Public Transport Timetable](Project_058503/README.md) |
+| 058504 | [Develop A Quality Checklist Tool — Museum Exhibit](Project_058504/README.md) |
+| 058505 | [Develop A Quality Checklist Tool — Local Weather Archive](Project_058505/README.md) |
+| 058506 | [Develop A Quality Checklist Tool — Student Club](Project_058506/README.md) |
+| 058507 | [Develop A Quality Checklist Tool — Sports Tournament](Project_058507/README.md) |
+| 058508 | [Develop A Quality Checklist Tool — Recycling Program](Project_058508/README.md) |
+| 058509 | [Develop A Quality Checklist Tool — City Tree Inventory](Project_058509/README.md) |
+| 058510 | [Develop A Quality Checklist Tool — Classroom Attendance](Project_058510/README.md) |
+| 058511 | [Develop A Quality Checklist Tool — Volunteer Roster](Project_058511/README.md) |
+| 058512 | [Develop A Quality Checklist Tool — Small Bookstore](Project_058512/README.md) |
+| 058513 | [Develop A Quality Checklist Tool — Campus Cafeteria](Project_058513/README.md) |
+| 058514 | [Develop A Quality Checklist Tool — Science Fair](Project_058514/README.md) |
+| 058515 | [Develop A Quality Checklist Tool — Animal Shelter](Project_058515/README.md) |
+| 058516 | [Develop A Quality Checklist Tool — Local History Archive](Project_058516/README.md) |
+| 058517 | [Develop A Quality Checklist Tool — Neighborhood Events](Project_058517/README.md) |
+| 058518 | [Develop A Quality Checklist Tool — Bike Share Station](Project_058518/README.md) |
+| 058519 | [Develop A Quality Checklist Tool — School Timetable](Project_058519/README.md) |
+| 058520 | [Develop A Quality Checklist Tool — Art Gallery](Project_058520/README.md) |
+| 058521 | [Develop A Quality Checklist Tool — Community Health Education](Project_058521/README.md) |
+| 058522 | [Develop A Quality Checklist Tool — Food Donation Inventory](Project_058522/README.md) |
+| 058523 | [Develop A Quality Checklist Tool — Language Learning Group](Project_058523/README.md) |
+| 058524 | [Develop A Quality Checklist Tool — Public Park Maintenance](Project_058524/README.md) |
+| 058525 | [Develop A Quality Checklist Tool — Energy Usage Sample](Project_058525/README.md) |
+| 058526 | [Develop A Quality Checklist Tool — Water Consumption Sample](Project_058526/README.md) |
+| 058527 | [Develop A Quality Checklist Tool — School Equipment Checkout](Project_058527/README.md) |
+| 058528 | [Develop A Quality Checklist Tool — Charity Fundraiser](Project_058528/README.md) |
+| 058529 | [Develop A Quality Checklist Tool — Music Practice Log](Project_058529/README.md) |
+| 058530 | [Develop A Quality Checklist Tool — Reading Challenge](Project_058530/README.md) |
+| 058531 | [Develop A Quality Checklist Tool — Online Course Catalog](Project_058531/README.md) |
+| 058532 | [Develop A Quality Checklist Tool — Farmers Market](Project_058532/README.md) |
+| 058533 | [Develop A Quality Checklist Tool — Accessible Travel Guide](Project_058533/README.md) |
+| 058534 | [Develop A Quality Checklist Tool — Wildlife Observation](Project_058534/README.md) |
+| 058535 | [Develop A Quality Checklist Tool — Campus Room Booking](Project_058535/README.md) |
+| 058536 | [Develop A Quality Checklist Tool — Photography Collection](Project_058536/README.md) |
+| 058537 | [Develop A Quality Checklist Tool — Study Planner](Project_058537/README.md) |
+| 058538 | [Develop A Quality Checklist Tool — Plant Nursery](Project_058538/README.md) |
+| 058539 | [Develop A Quality Checklist Tool — Makerspace Equipment](Project_058539/README.md) |
+| 058540 | [Develop A Quality Checklist Tool — Heritage Trail](Project_058540/README.md) |
+| 058541 | [Develop A Quality Checklist Tool — Community Workshop](Project_058541/README.md) |
+| 058542 | [Develop A Quality Checklist Tool — Movie Review Collection](Project_058542/README.md) |
+| 058543 | [Develop A Quality Checklist Tool — Digital Recipe Book](Project_058543/README.md) |
+| 058544 | [Develop A Quality Checklist Tool — School Newsletter](Project_058544/README.md) |
+| 058545 | [Develop A Quality Checklist Tool — Science Experiment Log](Project_058545/README.md) |
+| 058546 | [Develop A Quality Checklist Tool — Fictional Retail Store](Project_058546/README.md) |
+| 058547 | [Develop A Quality Checklist Tool — Board Game Collection](Project_058547/README.md) |
+| 058548 | [Develop A Quality Checklist Tool — Conference Schedule](Project_058548/README.md) |
+| 058549 | [Develop A Quality Checklist Tool — Public Datasets Catalog](Project_058549/README.md) |
+| 058550 | [Develop A Quality Checklist Tool — Personal Knowledge Base](Project_058550/README.md) |
+| 058551 | [Implement An Import-Export Utility — School Library](Project_058551/README.md) |
+| 058552 | [Implement An Import-Export Utility — Community Garden](Project_058552/README.md) |
+| 058553 | [Implement An Import-Export Utility — Public Transport Timetable](Project_058553/README.md) |
+| 058554 | [Implement An Import-Export Utility — Museum Exhibit](Project_058554/README.md) |
+| 058555 | [Implement An Import-Export Utility — Local Weather Archive](Project_058555/README.md) |
+| 058556 | [Implement An Import-Export Utility — Student Club](Project_058556/README.md) |
+| 058557 | [Implement An Import-Export Utility — Sports Tournament](Project_058557/README.md) |
+| 058558 | [Implement An Import-Export Utility — Recycling Program](Project_058558/README.md) |
+| 058559 | [Implement An Import-Export Utility — City Tree Inventory](Project_058559/README.md) |
+| 058560 | [Implement An Import-Export Utility — Classroom Attendance](Project_058560/README.md) |
+| 058561 | [Implement An Import-Export Utility — Volunteer Roster](Project_058561/README.md) |
+| 058562 | [Implement An Import-Export Utility — Small Bookstore](Project_058562/README.md) |
+| 058563 | [Implement An Import-Export Utility — Campus Cafeteria](Project_058563/README.md) |
+| 058564 | [Implement An Import-Export Utility — Science Fair](Project_058564/README.md) |
+| 058565 | [Implement An Import-Export Utility — Animal Shelter](Project_058565/README.md) |
+| 058566 | [Implement An Import-Export Utility — Local History Archive](Project_058566/README.md) |
+| 058567 | [Implement An Import-Export Utility — Neighborhood Events](Project_058567/README.md) |
+| 058568 | [Implement An Import-Export Utility — Bike Share Station](Project_058568/README.md) |
+| 058569 | [Implement An Import-Export Utility — School Timetable](Project_058569/README.md) |
+| 058570 | [Implement An Import-Export Utility — Art Gallery](Project_058570/README.md) |
+| 058571 | [Implement An Import-Export Utility — Community Health Education](Project_058571/README.md) |
+| 058572 | [Implement An Import-Export Utility — Food Donation Inventory](Project_058572/README.md) |
+| 058573 | [Implement An Import-Export Utility — Language Learning Group](Project_058573/README.md) |
+| 058574 | [Implement An Import-Export Utility — Public Park Maintenance](Project_058574/README.md) |
+| 058575 | [Implement An Import-Export Utility — Energy Usage Sample](Project_058575/README.md) |
+| 058576 | [Implement An Import-Export Utility — Water Consumption Sample](Project_058576/README.md) |
+| 058577 | [Implement An Import-Export Utility — School Equipment Checkout](Project_058577/README.md) |
+| 058578 | [Implement An Import-Export Utility — Charity Fundraiser](Project_058578/README.md) |
+| 058579 | [Implement An Import-Export Utility — Music Practice Log](Project_058579/README.md) |
+| 058580 | [Implement An Import-Export Utility — Reading Challenge](Project_058580/README.md) |
+| 058581 | [Implement An Import-Export Utility — Online Course Catalog](Project_058581/README.md) |
+| 058582 | [Implement An Import-Export Utility — Farmers Market](Project_058582/README.md) |
+| 058583 | [Implement An Import-Export Utility — Accessible Travel Guide](Project_058583/README.md) |
+| 058584 | [Implement An Import-Export Utility — Wildlife Observation](Project_058584/README.md) |
+| 058585 | [Implement An Import-Export Utility — Campus Room Booking](Project_058585/README.md) |
+| 058586 | [Implement An Import-Export Utility — Photography Collection](Project_058586/README.md) |
+| 058587 | [Implement An Import-Export Utility — Study Planner](Project_058587/README.md) |
+| 058588 | [Implement An Import-Export Utility — Plant Nursery](Project_058588/README.md) |
+| 058589 | [Implement An Import-Export Utility — Makerspace Equipment](Project_058589/README.md) |
+| 058590 | [Implement An Import-Export Utility — Heritage Trail](Project_058590/README.md) |
+| 058591 | [Implement An Import-Export Utility — Community Workshop](Project_058591/README.md) |
+| 058592 | [Implement An Import-Export Utility — Movie Review Collection](Project_058592/README.md) |
+| 058593 | [Implement An Import-Export Utility — Digital Recipe Book](Project_058593/README.md) |
+| 058594 | [Implement An Import-Export Utility — School Newsletter](Project_058594/README.md) |
+| 058595 | [Implement An Import-Export Utility — Science Experiment Log](Project_058595/README.md) |
+| 058596 | [Implement An Import-Export Utility — Fictional Retail Store](Project_058596/README.md) |
+| 058597 | [Implement An Import-Export Utility — Board Game Collection](Project_058597/README.md) |
+| 058598 | [Implement An Import-Export Utility — Conference Schedule](Project_058598/README.md) |
+| 058599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_058599/README.md) |
+| 058600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_058600/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
