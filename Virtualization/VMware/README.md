@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009698 | [VMware: Configuration Comparison — Recovery for Portfolio Demo](Project_009698/README.md) |
 | 009699 | [VMware: Configuration Comparison — Reporting for Portfolio Demo](Project_009699/README.md) |
 | 009700 | [VMware: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_009700/README.md) |
+| 009701 | [VMware: Error Handling — Baseline Setup for School Lab](Project_009701/README.md) |
+| 009702 | [VMware: Error Handling — Automation for School Lab](Project_009702/README.md) |
+| 009703 | [VMware: Error Handling — Recovery for School Lab](Project_009703/README.md) |
+| 009704 | [VMware: Error Handling — Reporting for School Lab](Project_009704/README.md) |
+| 009705 | [VMware: Error Handling — Usability Improvement for School Lab](Project_009705/README.md) |
+| 009706 | [VMware: Error Handling — Baseline Setup for Small Business](Project_009706/README.md) |
+| 009707 | [VMware: Error Handling — Automation for Small Business](Project_009707/README.md) |
+| 009708 | [VMware: Error Handling — Recovery for Small Business](Project_009708/README.md) |
+| 009709 | [VMware: Error Handling — Reporting for Small Business](Project_009709/README.md) |
+| 009710 | [VMware: Error Handling — Usability Improvement for Small Business](Project_009710/README.md) |
+| 009711 | [VMware: Error Handling — Baseline Setup for Home Development](Project_009711/README.md) |
+| 009712 | [VMware: Error Handling — Automation for Home Development](Project_009712/README.md) |
+| 009713 | [VMware: Error Handling — Recovery for Home Development](Project_009713/README.md) |
+| 009714 | [VMware: Error Handling — Reporting for Home Development](Project_009714/README.md) |
+| 009715 | [VMware: Error Handling — Usability Improvement for Home Development](Project_009715/README.md) |
+| 009716 | [VMware: Error Handling — Baseline Setup for Public Dataset](Project_009716/README.md) |
+| 009717 | [VMware: Error Handling — Automation for Public Dataset](Project_009717/README.md) |
+| 009718 | [VMware: Error Handling — Recovery for Public Dataset](Project_009718/README.md) |
+| 009719 | [VMware: Error Handling — Reporting for Public Dataset](Project_009719/README.md) |
+| 009720 | [VMware: Error Handling — Usability Improvement for Public Dataset](Project_009720/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
