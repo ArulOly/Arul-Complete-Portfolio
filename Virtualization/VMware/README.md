@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009258 | [VMware: Data Import — Recovery for Small Business](Project_009258/README.md) |
 | 009259 | [VMware: Data Import — Reporting for Small Business](Project_009259/README.md) |
 | 009260 | [VMware: Data Import — Usability Improvement for Small Business](Project_009260/README.md) |
+| 009261 | [VMware: Data Import — Baseline Setup for Home Development](Project_009261/README.md) |
+| 009262 | [VMware: Data Import — Automation for Home Development](Project_009262/README.md) |
+| 009263 | [VMware: Data Import — Recovery for Home Development](Project_009263/README.md) |
+| 009264 | [VMware: Data Import — Reporting for Home Development](Project_009264/README.md) |
+| 009265 | [VMware: Data Import — Usability Improvement for Home Development](Project_009265/README.md) |
+| 009266 | [VMware: Data Import — Baseline Setup for Public Dataset](Project_009266/README.md) |
+| 009267 | [VMware: Data Import — Automation for Public Dataset](Project_009267/README.md) |
+| 009268 | [VMware: Data Import — Recovery for Public Dataset](Project_009268/README.md) |
+| 009269 | [VMware: Data Import — Reporting for Public Dataset](Project_009269/README.md) |
+| 009270 | [VMware: Data Import — Usability Improvement for Public Dataset](Project_009270/README.md) |
+| 009271 | [VMware: Data Import — Baseline Setup for Branch Office Simulator](Project_009271/README.md) |
+| 009272 | [VMware: Data Import — Automation for Branch Office Simulator](Project_009272/README.md) |
+| 009273 | [VMware: Data Import — Recovery for Branch Office Simulator](Project_009273/README.md) |
+| 009274 | [VMware: Data Import — Reporting for Branch Office Simulator](Project_009274/README.md) |
+| 009275 | [VMware: Data Import — Usability Improvement for Branch Office Simulator](Project_009275/README.md) |
+| 009276 | [VMware: Data Import — Baseline Setup for Offline Classroom](Project_009276/README.md) |
+| 009277 | [VMware: Data Import — Automation for Offline Classroom](Project_009277/README.md) |
+| 009278 | [VMware: Data Import — Recovery for Offline Classroom](Project_009278/README.md) |
+| 009279 | [VMware: Data Import — Reporting for Offline Classroom](Project_009279/README.md) |
+| 009280 | [VMware: Data Import — Usability Improvement for Offline Classroom](Project_009280/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
