@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 400 of 2,000
+**Documented** 600 of 2,000
 
 ## Projects
 
@@ -408,5 +408,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 084398 | [Design A Configurable Alert System — Conference Schedule](Project_084398/README.md) |
 | 084399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_084399/README.md) |
 | 084400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_084400/README.md) |
+| 084401 | [Build An Interactive Explainer — School Library](Project_084401/README.md) |
+| 084402 | [Build An Interactive Explainer — Community Garden](Project_084402/README.md) |
+| 084403 | [Build An Interactive Explainer — Public Transport Timetable](Project_084403/README.md) |
+| 084404 | [Build An Interactive Explainer — Museum Exhibit](Project_084404/README.md) |
+| 084405 | [Build An Interactive Explainer — Local Weather Archive](Project_084405/README.md) |
+| 084406 | [Build An Interactive Explainer — Student Club](Project_084406/README.md) |
+| 084407 | [Build An Interactive Explainer — Sports Tournament](Project_084407/README.md) |
+| 084408 | [Build An Interactive Explainer — Recycling Program](Project_084408/README.md) |
+| 084409 | [Build An Interactive Explainer — City Tree Inventory](Project_084409/README.md) |
+| 084410 | [Build An Interactive Explainer — Classroom Attendance](Project_084410/README.md) |
+| 084411 | [Build An Interactive Explainer — Volunteer Roster](Project_084411/README.md) |
+| 084412 | [Build An Interactive Explainer — Small Bookstore](Project_084412/README.md) |
+| 084413 | [Build An Interactive Explainer — Campus Cafeteria](Project_084413/README.md) |
+| 084414 | [Build An Interactive Explainer — Science Fair](Project_084414/README.md) |
+| 084415 | [Build An Interactive Explainer — Animal Shelter](Project_084415/README.md) |
+| 084416 | [Build An Interactive Explainer — Local History Archive](Project_084416/README.md) |
+| 084417 | [Build An Interactive Explainer — Neighborhood Events](Project_084417/README.md) |
+| 084418 | [Build An Interactive Explainer — Bike Share Station](Project_084418/README.md) |
+| 084419 | [Build An Interactive Explainer — School Timetable](Project_084419/README.md) |
+| 084420 | [Build An Interactive Explainer — Art Gallery](Project_084420/README.md) |
+| 084421 | [Build An Interactive Explainer — Community Health Education](Project_084421/README.md) |
+| 084422 | [Build An Interactive Explainer — Food Donation Inventory](Project_084422/README.md) |
+| 084423 | [Build An Interactive Explainer — Language Learning Group](Project_084423/README.md) |
+| 084424 | [Build An Interactive Explainer — Public Park Maintenance](Project_084424/README.md) |
+| 084425 | [Build An Interactive Explainer — Energy Usage Sample](Project_084425/README.md) |
+| 084426 | [Build An Interactive Explainer — Water Consumption Sample](Project_084426/README.md) |
+| 084427 | [Build An Interactive Explainer — School Equipment Checkout](Project_084427/README.md) |
+| 084428 | [Build An Interactive Explainer — Charity Fundraiser](Project_084428/README.md) |
+| 084429 | [Build An Interactive Explainer — Music Practice Log](Project_084429/README.md) |
+| 084430 | [Build An Interactive Explainer — Reading Challenge](Project_084430/README.md) |
+| 084431 | [Build An Interactive Explainer — Online Course Catalog](Project_084431/README.md) |
+| 084432 | [Build An Interactive Explainer — Farmers Market](Project_084432/README.md) |
+| 084433 | [Build An Interactive Explainer — Accessible Travel Guide](Project_084433/README.md) |
+| 084434 | [Build An Interactive Explainer — Wildlife Observation](Project_084434/README.md) |
+| 084435 | [Build An Interactive Explainer — Campus Room Booking](Project_084435/README.md) |
+| 084436 | [Build An Interactive Explainer — Photography Collection](Project_084436/README.md) |
+| 084437 | [Build An Interactive Explainer — Study Planner](Project_084437/README.md) |
+| 084438 | [Build An Interactive Explainer — Plant Nursery](Project_084438/README.md) |
+| 084439 | [Build An Interactive Explainer — Makerspace Equipment](Project_084439/README.md) |
+| 084440 | [Build An Interactive Explainer — Heritage Trail](Project_084440/README.md) |
+| 084441 | [Build An Interactive Explainer — Community Workshop](Project_084441/README.md) |
+| 084442 | [Build An Interactive Explainer — Movie Review Collection](Project_084442/README.md) |
+| 084443 | [Build An Interactive Explainer — Digital Recipe Book](Project_084443/README.md) |
+| 084444 | [Build An Interactive Explainer — School Newsletter](Project_084444/README.md) |
+| 084445 | [Build An Interactive Explainer — Science Experiment Log](Project_084445/README.md) |
+| 084446 | [Build An Interactive Explainer — Fictional Retail Store](Project_084446/README.md) |
+| 084447 | [Build An Interactive Explainer — Board Game Collection](Project_084447/README.md) |
+| 084448 | [Build An Interactive Explainer — Conference Schedule](Project_084448/README.md) |
+| 084449 | [Build An Interactive Explainer — Public Datasets Catalog](Project_084449/README.md) |
+| 084450 | [Build An Interactive Explainer — Personal Knowledge Base](Project_084450/README.md) |
+| 084451 | [Create A Visual Trend Analyzer — School Library](Project_084451/README.md) |
+| 084452 | [Create A Visual Trend Analyzer — Community Garden](Project_084452/README.md) |
+| 084453 | [Create A Visual Trend Analyzer — Public Transport Timetable](Project_084453/README.md) |
+| 084454 | [Create A Visual Trend Analyzer — Museum Exhibit](Project_084454/README.md) |
+| 084455 | [Create A Visual Trend Analyzer — Local Weather Archive](Project_084455/README.md) |
+| 084456 | [Create A Visual Trend Analyzer — Student Club](Project_084456/README.md) |
+| 084457 | [Create A Visual Trend Analyzer — Sports Tournament](Project_084457/README.md) |
+| 084458 | [Create A Visual Trend Analyzer — Recycling Program](Project_084458/README.md) |
+| 084459 | [Create A Visual Trend Analyzer — City Tree Inventory](Project_084459/README.md) |
+| 084460 | [Create A Visual Trend Analyzer — Classroom Attendance](Project_084460/README.md) |
+| 084461 | [Create A Visual Trend Analyzer — Volunteer Roster](Project_084461/README.md) |
+| 084462 | [Create A Visual Trend Analyzer — Small Bookstore](Project_084462/README.md) |
+| 084463 | [Create A Visual Trend Analyzer — Campus Cafeteria](Project_084463/README.md) |
+| 084464 | [Create A Visual Trend Analyzer — Science Fair](Project_084464/README.md) |
+| 084465 | [Create A Visual Trend Analyzer — Animal Shelter](Project_084465/README.md) |
+| 084466 | [Create A Visual Trend Analyzer — Local History Archive](Project_084466/README.md) |
+| 084467 | [Create A Visual Trend Analyzer — Neighborhood Events](Project_084467/README.md) |
+| 084468 | [Create A Visual Trend Analyzer — Bike Share Station](Project_084468/README.md) |
+| 084469 | [Create A Visual Trend Analyzer — School Timetable](Project_084469/README.md) |
+| 084470 | [Create A Visual Trend Analyzer — Art Gallery](Project_084470/README.md) |
+| 084471 | [Create A Visual Trend Analyzer — Community Health Education](Project_084471/README.md) |
+| 084472 | [Create A Visual Trend Analyzer — Food Donation Inventory](Project_084472/README.md) |
+| 084473 | [Create A Visual Trend Analyzer — Language Learning Group](Project_084473/README.md) |
+| 084474 | [Create A Visual Trend Analyzer — Public Park Maintenance](Project_084474/README.md) |
+| 084475 | [Create A Visual Trend Analyzer — Energy Usage Sample](Project_084475/README.md) |
+| 084476 | [Create A Visual Trend Analyzer — Water Consumption Sample](Project_084476/README.md) |
+| 084477 | [Create A Visual Trend Analyzer — School Equipment Checkout](Project_084477/README.md) |
+| 084478 | [Create A Visual Trend Analyzer — Charity Fundraiser](Project_084478/README.md) |
+| 084479 | [Create A Visual Trend Analyzer — Music Practice Log](Project_084479/README.md) |
+| 084480 | [Create A Visual Trend Analyzer — Reading Challenge](Project_084480/README.md) |
+| 084481 | [Create A Visual Trend Analyzer — Online Course Catalog](Project_084481/README.md) |
+| 084482 | [Create A Visual Trend Analyzer — Farmers Market](Project_084482/README.md) |
+| 084483 | [Create A Visual Trend Analyzer — Accessible Travel Guide](Project_084483/README.md) |
+| 084484 | [Create A Visual Trend Analyzer — Wildlife Observation](Project_084484/README.md) |
+| 084485 | [Create A Visual Trend Analyzer — Campus Room Booking](Project_084485/README.md) |
+| 084486 | [Create A Visual Trend Analyzer — Photography Collection](Project_084486/README.md) |
+| 084487 | [Create A Visual Trend Analyzer — Study Planner](Project_084487/README.md) |
+| 084488 | [Create A Visual Trend Analyzer — Plant Nursery](Project_084488/README.md) |
+| 084489 | [Create A Visual Trend Analyzer — Makerspace Equipment](Project_084489/README.md) |
+| 084490 | [Create A Visual Trend Analyzer — Heritage Trail](Project_084490/README.md) |
+| 084491 | [Create A Visual Trend Analyzer — Community Workshop](Project_084491/README.md) |
+| 084492 | [Create A Visual Trend Analyzer — Movie Review Collection](Project_084492/README.md) |
+| 084493 | [Create A Visual Trend Analyzer — Digital Recipe Book](Project_084493/README.md) |
+| 084494 | [Create A Visual Trend Analyzer — School Newsletter](Project_084494/README.md) |
+| 084495 | [Create A Visual Trend Analyzer — Science Experiment Log](Project_084495/README.md) |
+| 084496 | [Create A Visual Trend Analyzer — Fictional Retail Store](Project_084496/README.md) |
+| 084497 | [Create A Visual Trend Analyzer — Board Game Collection](Project_084497/README.md) |
+| 084498 | [Create A Visual Trend Analyzer — Conference Schedule](Project_084498/README.md) |
+| 084499 | [Create A Visual Trend Analyzer — Public Datasets Catalog](Project_084499/README.md) |
+| 084500 | [Create A Visual Trend Analyzer — Personal Knowledge Base](Project_084500/README.md) |
+| 084501 | [Develop A Quality Checklist Tool — School Library](Project_084501/README.md) |
+| 084502 | [Develop A Quality Checklist Tool — Community Garden](Project_084502/README.md) |
+| 084503 | [Develop A Quality Checklist Tool — Public Transport Timetable](Project_084503/README.md) |
+| 084504 | [Develop A Quality Checklist Tool — Museum Exhibit](Project_084504/README.md) |
+| 084505 | [Develop A Quality Checklist Tool — Local Weather Archive](Project_084505/README.md) |
+| 084506 | [Develop A Quality Checklist Tool — Student Club](Project_084506/README.md) |
+| 084507 | [Develop A Quality Checklist Tool — Sports Tournament](Project_084507/README.md) |
+| 084508 | [Develop A Quality Checklist Tool — Recycling Program](Project_084508/README.md) |
+| 084509 | [Develop A Quality Checklist Tool — City Tree Inventory](Project_084509/README.md) |
+| 084510 | [Develop A Quality Checklist Tool — Classroom Attendance](Project_084510/README.md) |
+| 084511 | [Develop A Quality Checklist Tool — Volunteer Roster](Project_084511/README.md) |
+| 084512 | [Develop A Quality Checklist Tool — Small Bookstore](Project_084512/README.md) |
+| 084513 | [Develop A Quality Checklist Tool — Campus Cafeteria](Project_084513/README.md) |
+| 084514 | [Develop A Quality Checklist Tool — Science Fair](Project_084514/README.md) |
+| 084515 | [Develop A Quality Checklist Tool — Animal Shelter](Project_084515/README.md) |
+| 084516 | [Develop A Quality Checklist Tool — Local History Archive](Project_084516/README.md) |
+| 084517 | [Develop A Quality Checklist Tool — Neighborhood Events](Project_084517/README.md) |
+| 084518 | [Develop A Quality Checklist Tool — Bike Share Station](Project_084518/README.md) |
+| 084519 | [Develop A Quality Checklist Tool — School Timetable](Project_084519/README.md) |
+| 084520 | [Develop A Quality Checklist Tool — Art Gallery](Project_084520/README.md) |
+| 084521 | [Develop A Quality Checklist Tool — Community Health Education](Project_084521/README.md) |
+| 084522 | [Develop A Quality Checklist Tool — Food Donation Inventory](Project_084522/README.md) |
+| 084523 | [Develop A Quality Checklist Tool — Language Learning Group](Project_084523/README.md) |
+| 084524 | [Develop A Quality Checklist Tool — Public Park Maintenance](Project_084524/README.md) |
+| 084525 | [Develop A Quality Checklist Tool — Energy Usage Sample](Project_084525/README.md) |
+| 084526 | [Develop A Quality Checklist Tool — Water Consumption Sample](Project_084526/README.md) |
+| 084527 | [Develop A Quality Checklist Tool — School Equipment Checkout](Project_084527/README.md) |
+| 084528 | [Develop A Quality Checklist Tool — Charity Fundraiser](Project_084528/README.md) |
+| 084529 | [Develop A Quality Checklist Tool — Music Practice Log](Project_084529/README.md) |
+| 084530 | [Develop A Quality Checklist Tool — Reading Challenge](Project_084530/README.md) |
+| 084531 | [Develop A Quality Checklist Tool — Online Course Catalog](Project_084531/README.md) |
+| 084532 | [Develop A Quality Checklist Tool — Farmers Market](Project_084532/README.md) |
+| 084533 | [Develop A Quality Checklist Tool — Accessible Travel Guide](Project_084533/README.md) |
+| 084534 | [Develop A Quality Checklist Tool — Wildlife Observation](Project_084534/README.md) |
+| 084535 | [Develop A Quality Checklist Tool — Campus Room Booking](Project_084535/README.md) |
+| 084536 | [Develop A Quality Checklist Tool — Photography Collection](Project_084536/README.md) |
+| 084537 | [Develop A Quality Checklist Tool — Study Planner](Project_084537/README.md) |
+| 084538 | [Develop A Quality Checklist Tool — Plant Nursery](Project_084538/README.md) |
+| 084539 | [Develop A Quality Checklist Tool — Makerspace Equipment](Project_084539/README.md) |
+| 084540 | [Develop A Quality Checklist Tool — Heritage Trail](Project_084540/README.md) |
+| 084541 | [Develop A Quality Checklist Tool — Community Workshop](Project_084541/README.md) |
+| 084542 | [Develop A Quality Checklist Tool — Movie Review Collection](Project_084542/README.md) |
+| 084543 | [Develop A Quality Checklist Tool — Digital Recipe Book](Project_084543/README.md) |
+| 084544 | [Develop A Quality Checklist Tool — School Newsletter](Project_084544/README.md) |
+| 084545 | [Develop A Quality Checklist Tool — Science Experiment Log](Project_084545/README.md) |
+| 084546 | [Develop A Quality Checklist Tool — Fictional Retail Store](Project_084546/README.md) |
+| 084547 | [Develop A Quality Checklist Tool — Board Game Collection](Project_084547/README.md) |
+| 084548 | [Develop A Quality Checklist Tool — Conference Schedule](Project_084548/README.md) |
+| 084549 | [Develop A Quality Checklist Tool — Public Datasets Catalog](Project_084549/README.md) |
+| 084550 | [Develop A Quality Checklist Tool — Personal Knowledge Base](Project_084550/README.md) |
+| 084551 | [Implement An Import-Export Utility — School Library](Project_084551/README.md) |
+| 084552 | [Implement An Import-Export Utility — Community Garden](Project_084552/README.md) |
+| 084553 | [Implement An Import-Export Utility — Public Transport Timetable](Project_084553/README.md) |
+| 084554 | [Implement An Import-Export Utility — Museum Exhibit](Project_084554/README.md) |
+| 084555 | [Implement An Import-Export Utility — Local Weather Archive](Project_084555/README.md) |
+| 084556 | [Implement An Import-Export Utility — Student Club](Project_084556/README.md) |
+| 084557 | [Implement An Import-Export Utility — Sports Tournament](Project_084557/README.md) |
+| 084558 | [Implement An Import-Export Utility — Recycling Program](Project_084558/README.md) |
+| 084559 | [Implement An Import-Export Utility — City Tree Inventory](Project_084559/README.md) |
+| 084560 | [Implement An Import-Export Utility — Classroom Attendance](Project_084560/README.md) |
+| 084561 | [Implement An Import-Export Utility — Volunteer Roster](Project_084561/README.md) |
+| 084562 | [Implement An Import-Export Utility — Small Bookstore](Project_084562/README.md) |
+| 084563 | [Implement An Import-Export Utility — Campus Cafeteria](Project_084563/README.md) |
+| 084564 | [Implement An Import-Export Utility — Science Fair](Project_084564/README.md) |
+| 084565 | [Implement An Import-Export Utility — Animal Shelter](Project_084565/README.md) |
+| 084566 | [Implement An Import-Export Utility — Local History Archive](Project_084566/README.md) |
+| 084567 | [Implement An Import-Export Utility — Neighborhood Events](Project_084567/README.md) |
+| 084568 | [Implement An Import-Export Utility — Bike Share Station](Project_084568/README.md) |
+| 084569 | [Implement An Import-Export Utility — School Timetable](Project_084569/README.md) |
+| 084570 | [Implement An Import-Export Utility — Art Gallery](Project_084570/README.md) |
+| 084571 | [Implement An Import-Export Utility — Community Health Education](Project_084571/README.md) |
+| 084572 | [Implement An Import-Export Utility — Food Donation Inventory](Project_084572/README.md) |
+| 084573 | [Implement An Import-Export Utility — Language Learning Group](Project_084573/README.md) |
+| 084574 | [Implement An Import-Export Utility — Public Park Maintenance](Project_084574/README.md) |
+| 084575 | [Implement An Import-Export Utility — Energy Usage Sample](Project_084575/README.md) |
+| 084576 | [Implement An Import-Export Utility — Water Consumption Sample](Project_084576/README.md) |
+| 084577 | [Implement An Import-Export Utility — School Equipment Checkout](Project_084577/README.md) |
+| 084578 | [Implement An Import-Export Utility — Charity Fundraiser](Project_084578/README.md) |
+| 084579 | [Implement An Import-Export Utility — Music Practice Log](Project_084579/README.md) |
+| 084580 | [Implement An Import-Export Utility — Reading Challenge](Project_084580/README.md) |
+| 084581 | [Implement An Import-Export Utility — Online Course Catalog](Project_084581/README.md) |
+| 084582 | [Implement An Import-Export Utility — Farmers Market](Project_084582/README.md) |
+| 084583 | [Implement An Import-Export Utility — Accessible Travel Guide](Project_084583/README.md) |
+| 084584 | [Implement An Import-Export Utility — Wildlife Observation](Project_084584/README.md) |
+| 084585 | [Implement An Import-Export Utility — Campus Room Booking](Project_084585/README.md) |
+| 084586 | [Implement An Import-Export Utility — Photography Collection](Project_084586/README.md) |
+| 084587 | [Implement An Import-Export Utility — Study Planner](Project_084587/README.md) |
+| 084588 | [Implement An Import-Export Utility — Plant Nursery](Project_084588/README.md) |
+| 084589 | [Implement An Import-Export Utility — Makerspace Equipment](Project_084589/README.md) |
+| 084590 | [Implement An Import-Export Utility — Heritage Trail](Project_084590/README.md) |
+| 084591 | [Implement An Import-Export Utility — Community Workshop](Project_084591/README.md) |
+| 084592 | [Implement An Import-Export Utility — Movie Review Collection](Project_084592/README.md) |
+| 084593 | [Implement An Import-Export Utility — Digital Recipe Book](Project_084593/README.md) |
+| 084594 | [Implement An Import-Export Utility — School Newsletter](Project_084594/README.md) |
+| 084595 | [Implement An Import-Export Utility — Science Experiment Log](Project_084595/README.md) |
+| 084596 | [Implement An Import-Export Utility — Fictional Retail Store](Project_084596/README.md) |
+| 084597 | [Implement An Import-Export Utility — Board Game Collection](Project_084597/README.md) |
+| 084598 | [Implement An Import-Export Utility — Conference Schedule](Project_084598/README.md) |
+| 084599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_084599/README.md) |
+| 084600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_084600/README.md) |
 
 [Browse Cybersecurity and Monitoring](../README.md) · [Portfolio home](../../README.md)
