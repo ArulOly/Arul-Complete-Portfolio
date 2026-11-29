@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 800 of 2,000
+**Documented** 1,000 of 2,000
 
 ## Projects
 
@@ -808,5 +808,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 066798 | [Build A Synthetic Dataset Generator — Conference Schedule](Project_066798/README.md) |
 | 066799 | [Build A Synthetic Dataset Generator — Public Datasets Catalog](Project_066799/README.md) |
 | 066800 | [Build A Synthetic Dataset Generator — Personal Knowledge Base](Project_066800/README.md) |
+| 066801 | [Implement A Version Comparison Report — School Library](Project_066801/README.md) |
+| 066802 | [Implement A Version Comparison Report — Community Garden](Project_066802/README.md) |
+| 066803 | [Implement A Version Comparison Report — Public Transport Timetable](Project_066803/README.md) |
+| 066804 | [Implement A Version Comparison Report — Museum Exhibit](Project_066804/README.md) |
+| 066805 | [Implement A Version Comparison Report — Local Weather Archive](Project_066805/README.md) |
+| 066806 | [Implement A Version Comparison Report — Student Club](Project_066806/README.md) |
+| 066807 | [Implement A Version Comparison Report — Sports Tournament](Project_066807/README.md) |
+| 066808 | [Implement A Version Comparison Report — Recycling Program](Project_066808/README.md) |
+| 066809 | [Implement A Version Comparison Report — City Tree Inventory](Project_066809/README.md) |
+| 066810 | [Implement A Version Comparison Report — Classroom Attendance](Project_066810/README.md) |
+| 066811 | [Implement A Version Comparison Report — Volunteer Roster](Project_066811/README.md) |
+| 066812 | [Implement A Version Comparison Report — Small Bookstore](Project_066812/README.md) |
+| 066813 | [Implement A Version Comparison Report — Campus Cafeteria](Project_066813/README.md) |
+| 066814 | [Implement A Version Comparison Report — Science Fair](Project_066814/README.md) |
+| 066815 | [Implement A Version Comparison Report — Animal Shelter](Project_066815/README.md) |
+| 066816 | [Implement A Version Comparison Report — Local History Archive](Project_066816/README.md) |
+| 066817 | [Implement A Version Comparison Report — Neighborhood Events](Project_066817/README.md) |
+| 066818 | [Implement A Version Comparison Report — Bike Share Station](Project_066818/README.md) |
+| 066819 | [Implement A Version Comparison Report — School Timetable](Project_066819/README.md) |
+| 066820 | [Implement A Version Comparison Report — Art Gallery](Project_066820/README.md) |
+| 066821 | [Implement A Version Comparison Report — Community Health Education](Project_066821/README.md) |
+| 066822 | [Implement A Version Comparison Report — Food Donation Inventory](Project_066822/README.md) |
+| 066823 | [Implement A Version Comparison Report — Language Learning Group](Project_066823/README.md) |
+| 066824 | [Implement A Version Comparison Report — Public Park Maintenance](Project_066824/README.md) |
+| 066825 | [Implement A Version Comparison Report — Energy Usage Sample](Project_066825/README.md) |
+| 066826 | [Implement A Version Comparison Report — Water Consumption Sample](Project_066826/README.md) |
+| 066827 | [Implement A Version Comparison Report — School Equipment Checkout](Project_066827/README.md) |
+| 066828 | [Implement A Version Comparison Report — Charity Fundraiser](Project_066828/README.md) |
+| 066829 | [Implement A Version Comparison Report — Music Practice Log](Project_066829/README.md) |
+| 066830 | [Implement A Version Comparison Report — Reading Challenge](Project_066830/README.md) |
+| 066831 | [Implement A Version Comparison Report — Online Course Catalog](Project_066831/README.md) |
+| 066832 | [Implement A Version Comparison Report — Farmers Market](Project_066832/README.md) |
+| 066833 | [Implement A Version Comparison Report — Accessible Travel Guide](Project_066833/README.md) |
+| 066834 | [Implement A Version Comparison Report — Wildlife Observation](Project_066834/README.md) |
+| 066835 | [Implement A Version Comparison Report — Campus Room Booking](Project_066835/README.md) |
+| 066836 | [Implement A Version Comparison Report — Photography Collection](Project_066836/README.md) |
+| 066837 | [Implement A Version Comparison Report — Study Planner](Project_066837/README.md) |
+| 066838 | [Implement A Version Comparison Report — Plant Nursery](Project_066838/README.md) |
+| 066839 | [Implement A Version Comparison Report — Makerspace Equipment](Project_066839/README.md) |
+| 066840 | [Implement A Version Comparison Report — Heritage Trail](Project_066840/README.md) |
+| 066841 | [Implement A Version Comparison Report — Community Workshop](Project_066841/README.md) |
+| 066842 | [Implement A Version Comparison Report — Movie Review Collection](Project_066842/README.md) |
+| 066843 | [Implement A Version Comparison Report — Digital Recipe Book](Project_066843/README.md) |
+| 066844 | [Implement A Version Comparison Report — School Newsletter](Project_066844/README.md) |
+| 066845 | [Implement A Version Comparison Report — Science Experiment Log](Project_066845/README.md) |
+| 066846 | [Implement A Version Comparison Report — Fictional Retail Store](Project_066846/README.md) |
+| 066847 | [Implement A Version Comparison Report — Board Game Collection](Project_066847/README.md) |
+| 066848 | [Implement A Version Comparison Report — Conference Schedule](Project_066848/README.md) |
+| 066849 | [Implement A Version Comparison Report — Public Datasets Catalog](Project_066849/README.md) |
+| 066850 | [Implement A Version Comparison Report — Personal Knowledge Base](Project_066850/README.md) |
+| 066851 | [Create A Performance Benchmark — School Library](Project_066851/README.md) |
+| 066852 | [Create A Performance Benchmark — Community Garden](Project_066852/README.md) |
+| 066853 | [Create A Performance Benchmark — Public Transport Timetable](Project_066853/README.md) |
+| 066854 | [Create A Performance Benchmark — Museum Exhibit](Project_066854/README.md) |
+| 066855 | [Create A Performance Benchmark — Local Weather Archive](Project_066855/README.md) |
+| 066856 | [Create A Performance Benchmark — Student Club](Project_066856/README.md) |
+| 066857 | [Create A Performance Benchmark — Sports Tournament](Project_066857/README.md) |
+| 066858 | [Create A Performance Benchmark — Recycling Program](Project_066858/README.md) |
+| 066859 | [Create A Performance Benchmark — City Tree Inventory](Project_066859/README.md) |
+| 066860 | [Create A Performance Benchmark — Classroom Attendance](Project_066860/README.md) |
+| 066861 | [Create A Performance Benchmark — Volunteer Roster](Project_066861/README.md) |
+| 066862 | [Create A Performance Benchmark — Small Bookstore](Project_066862/README.md) |
+| 066863 | [Create A Performance Benchmark — Campus Cafeteria](Project_066863/README.md) |
+| 066864 | [Create A Performance Benchmark — Science Fair](Project_066864/README.md) |
+| 066865 | [Create A Performance Benchmark — Animal Shelter](Project_066865/README.md) |
+| 066866 | [Create A Performance Benchmark — Local History Archive](Project_066866/README.md) |
+| 066867 | [Create A Performance Benchmark — Neighborhood Events](Project_066867/README.md) |
+| 066868 | [Create A Performance Benchmark — Bike Share Station](Project_066868/README.md) |
+| 066869 | [Create A Performance Benchmark — School Timetable](Project_066869/README.md) |
+| 066870 | [Create A Performance Benchmark — Art Gallery](Project_066870/README.md) |
+| 066871 | [Create A Performance Benchmark — Community Health Education](Project_066871/README.md) |
+| 066872 | [Create A Performance Benchmark — Food Donation Inventory](Project_066872/README.md) |
+| 066873 | [Create A Performance Benchmark — Language Learning Group](Project_066873/README.md) |
+| 066874 | [Create A Performance Benchmark — Public Park Maintenance](Project_066874/README.md) |
+| 066875 | [Create A Performance Benchmark — Energy Usage Sample](Project_066875/README.md) |
+| 066876 | [Create A Performance Benchmark — Water Consumption Sample](Project_066876/README.md) |
+| 066877 | [Create A Performance Benchmark — School Equipment Checkout](Project_066877/README.md) |
+| 066878 | [Create A Performance Benchmark — Charity Fundraiser](Project_066878/README.md) |
+| 066879 | [Create A Performance Benchmark — Music Practice Log](Project_066879/README.md) |
+| 066880 | [Create A Performance Benchmark — Reading Challenge](Project_066880/README.md) |
+| 066881 | [Create A Performance Benchmark — Online Course Catalog](Project_066881/README.md) |
+| 066882 | [Create A Performance Benchmark — Farmers Market](Project_066882/README.md) |
+| 066883 | [Create A Performance Benchmark — Accessible Travel Guide](Project_066883/README.md) |
+| 066884 | [Create A Performance Benchmark — Wildlife Observation](Project_066884/README.md) |
+| 066885 | [Create A Performance Benchmark — Campus Room Booking](Project_066885/README.md) |
+| 066886 | [Create A Performance Benchmark — Photography Collection](Project_066886/README.md) |
+| 066887 | [Create A Performance Benchmark — Study Planner](Project_066887/README.md) |
+| 066888 | [Create A Performance Benchmark — Plant Nursery](Project_066888/README.md) |
+| 066889 | [Create A Performance Benchmark — Makerspace Equipment](Project_066889/README.md) |
+| 066890 | [Create A Performance Benchmark — Heritage Trail](Project_066890/README.md) |
+| 066891 | [Create A Performance Benchmark — Community Workshop](Project_066891/README.md) |
+| 066892 | [Create A Performance Benchmark — Movie Review Collection](Project_066892/README.md) |
+| 066893 | [Create A Performance Benchmark — Digital Recipe Book](Project_066893/README.md) |
+| 066894 | [Create A Performance Benchmark — School Newsletter](Project_066894/README.md) |
+| 066895 | [Create A Performance Benchmark — Science Experiment Log](Project_066895/README.md) |
+| 066896 | [Create A Performance Benchmark — Fictional Retail Store](Project_066896/README.md) |
+| 066897 | [Create A Performance Benchmark — Board Game Collection](Project_066897/README.md) |
+| 066898 | [Create A Performance Benchmark — Conference Schedule](Project_066898/README.md) |
+| 066899 | [Create A Performance Benchmark — Public Datasets Catalog](Project_066899/README.md) |
+| 066900 | [Create A Performance Benchmark — Personal Knowledge Base](Project_066900/README.md) |
+| 066901 | [Develop A User Preferences Manager — School Library](Project_066901/README.md) |
+| 066902 | [Develop A User Preferences Manager — Community Garden](Project_066902/README.md) |
+| 066903 | [Develop A User Preferences Manager — Public Transport Timetable](Project_066903/README.md) |
+| 066904 | [Develop A User Preferences Manager — Museum Exhibit](Project_066904/README.md) |
+| 066905 | [Develop A User Preferences Manager — Local Weather Archive](Project_066905/README.md) |
+| 066906 | [Develop A User Preferences Manager — Student Club](Project_066906/README.md) |
+| 066907 | [Develop A User Preferences Manager — Sports Tournament](Project_066907/README.md) |
+| 066908 | [Develop A User Preferences Manager — Recycling Program](Project_066908/README.md) |
+| 066909 | [Develop A User Preferences Manager — City Tree Inventory](Project_066909/README.md) |
+| 066910 | [Develop A User Preferences Manager — Classroom Attendance](Project_066910/README.md) |
+| 066911 | [Develop A User Preferences Manager — Volunteer Roster](Project_066911/README.md) |
+| 066912 | [Develop A User Preferences Manager — Small Bookstore](Project_066912/README.md) |
+| 066913 | [Develop A User Preferences Manager — Campus Cafeteria](Project_066913/README.md) |
+| 066914 | [Develop A User Preferences Manager — Science Fair](Project_066914/README.md) |
+| 066915 | [Develop A User Preferences Manager — Animal Shelter](Project_066915/README.md) |
+| 066916 | [Develop A User Preferences Manager — Local History Archive](Project_066916/README.md) |
+| 066917 | [Develop A User Preferences Manager — Neighborhood Events](Project_066917/README.md) |
+| 066918 | [Develop A User Preferences Manager — Bike Share Station](Project_066918/README.md) |
+| 066919 | [Develop A User Preferences Manager — School Timetable](Project_066919/README.md) |
+| 066920 | [Develop A User Preferences Manager — Art Gallery](Project_066920/README.md) |
+| 066921 | [Develop A User Preferences Manager — Community Health Education](Project_066921/README.md) |
+| 066922 | [Develop A User Preferences Manager — Food Donation Inventory](Project_066922/README.md) |
+| 066923 | [Develop A User Preferences Manager — Language Learning Group](Project_066923/README.md) |
+| 066924 | [Develop A User Preferences Manager — Public Park Maintenance](Project_066924/README.md) |
+| 066925 | [Develop A User Preferences Manager — Energy Usage Sample](Project_066925/README.md) |
+| 066926 | [Develop A User Preferences Manager — Water Consumption Sample](Project_066926/README.md) |
+| 066927 | [Develop A User Preferences Manager — School Equipment Checkout](Project_066927/README.md) |
+| 066928 | [Develop A User Preferences Manager — Charity Fundraiser](Project_066928/README.md) |
+| 066929 | [Develop A User Preferences Manager — Music Practice Log](Project_066929/README.md) |
+| 066930 | [Develop A User Preferences Manager — Reading Challenge](Project_066930/README.md) |
+| 066931 | [Develop A User Preferences Manager — Online Course Catalog](Project_066931/README.md) |
+| 066932 | [Develop A User Preferences Manager — Farmers Market](Project_066932/README.md) |
+| 066933 | [Develop A User Preferences Manager — Accessible Travel Guide](Project_066933/README.md) |
+| 066934 | [Develop A User Preferences Manager — Wildlife Observation](Project_066934/README.md) |
+| 066935 | [Develop A User Preferences Manager — Campus Room Booking](Project_066935/README.md) |
+| 066936 | [Develop A User Preferences Manager — Photography Collection](Project_066936/README.md) |
+| 066937 | [Develop A User Preferences Manager — Study Planner](Project_066937/README.md) |
+| 066938 | [Develop A User Preferences Manager — Plant Nursery](Project_066938/README.md) |
+| 066939 | [Develop A User Preferences Manager — Makerspace Equipment](Project_066939/README.md) |
+| 066940 | [Develop A User Preferences Manager — Heritage Trail](Project_066940/README.md) |
+| 066941 | [Develop A User Preferences Manager — Community Workshop](Project_066941/README.md) |
+| 066942 | [Develop A User Preferences Manager — Movie Review Collection](Project_066942/README.md) |
+| 066943 | [Develop A User Preferences Manager — Digital Recipe Book](Project_066943/README.md) |
+| 066944 | [Develop A User Preferences Manager — School Newsletter](Project_066944/README.md) |
+| 066945 | [Develop A User Preferences Manager — Science Experiment Log](Project_066945/README.md) |
+| 066946 | [Develop A User Preferences Manager — Fictional Retail Store](Project_066946/README.md) |
+| 066947 | [Develop A User Preferences Manager — Board Game Collection](Project_066947/README.md) |
+| 066948 | [Develop A User Preferences Manager — Conference Schedule](Project_066948/README.md) |
+| 066949 | [Develop A User Preferences Manager — Public Datasets Catalog](Project_066949/README.md) |
+| 066950 | [Develop A User Preferences Manager — Personal Knowledge Base](Project_066950/README.md) |
+| 066951 | [Build A Simple Forecasting Baseline — School Library](Project_066951/README.md) |
+| 066952 | [Build A Simple Forecasting Baseline — Community Garden](Project_066952/README.md) |
+| 066953 | [Build A Simple Forecasting Baseline — Public Transport Timetable](Project_066953/README.md) |
+| 066954 | [Build A Simple Forecasting Baseline — Museum Exhibit](Project_066954/README.md) |
+| 066955 | [Build A Simple Forecasting Baseline — Local Weather Archive](Project_066955/README.md) |
+| 066956 | [Build A Simple Forecasting Baseline — Student Club](Project_066956/README.md) |
+| 066957 | [Build A Simple Forecasting Baseline — Sports Tournament](Project_066957/README.md) |
+| 066958 | [Build A Simple Forecasting Baseline — Recycling Program](Project_066958/README.md) |
+| 066959 | [Build A Simple Forecasting Baseline — City Tree Inventory](Project_066959/README.md) |
+| 066960 | [Build A Simple Forecasting Baseline — Classroom Attendance](Project_066960/README.md) |
+| 066961 | [Build A Simple Forecasting Baseline — Volunteer Roster](Project_066961/README.md) |
+| 066962 | [Build A Simple Forecasting Baseline — Small Bookstore](Project_066962/README.md) |
+| 066963 | [Build A Simple Forecasting Baseline — Campus Cafeteria](Project_066963/README.md) |
+| 066964 | [Build A Simple Forecasting Baseline — Science Fair](Project_066964/README.md) |
+| 066965 | [Build A Simple Forecasting Baseline — Animal Shelter](Project_066965/README.md) |
+| 066966 | [Build A Simple Forecasting Baseline — Local History Archive](Project_066966/README.md) |
+| 066967 | [Build A Simple Forecasting Baseline — Neighborhood Events](Project_066967/README.md) |
+| 066968 | [Build A Simple Forecasting Baseline — Bike Share Station](Project_066968/README.md) |
+| 066969 | [Build A Simple Forecasting Baseline — School Timetable](Project_066969/README.md) |
+| 066970 | [Build A Simple Forecasting Baseline — Art Gallery](Project_066970/README.md) |
+| 066971 | [Build A Simple Forecasting Baseline — Community Health Education](Project_066971/README.md) |
+| 066972 | [Build A Simple Forecasting Baseline — Food Donation Inventory](Project_066972/README.md) |
+| 066973 | [Build A Simple Forecasting Baseline — Language Learning Group](Project_066973/README.md) |
+| 066974 | [Build A Simple Forecasting Baseline — Public Park Maintenance](Project_066974/README.md) |
+| 066975 | [Build A Simple Forecasting Baseline — Energy Usage Sample](Project_066975/README.md) |
+| 066976 | [Build A Simple Forecasting Baseline — Water Consumption Sample](Project_066976/README.md) |
+| 066977 | [Build A Simple Forecasting Baseline — School Equipment Checkout](Project_066977/README.md) |
+| 066978 | [Build A Simple Forecasting Baseline — Charity Fundraiser](Project_066978/README.md) |
+| 066979 | [Build A Simple Forecasting Baseline — Music Practice Log](Project_066979/README.md) |
+| 066980 | [Build A Simple Forecasting Baseline — Reading Challenge](Project_066980/README.md) |
+| 066981 | [Build A Simple Forecasting Baseline — Online Course Catalog](Project_066981/README.md) |
+| 066982 | [Build A Simple Forecasting Baseline — Farmers Market](Project_066982/README.md) |
+| 066983 | [Build A Simple Forecasting Baseline — Accessible Travel Guide](Project_066983/README.md) |
+| 066984 | [Build A Simple Forecasting Baseline — Wildlife Observation](Project_066984/README.md) |
+| 066985 | [Build A Simple Forecasting Baseline — Campus Room Booking](Project_066985/README.md) |
+| 066986 | [Build A Simple Forecasting Baseline — Photography Collection](Project_066986/README.md) |
+| 066987 | [Build A Simple Forecasting Baseline — Study Planner](Project_066987/README.md) |
+| 066988 | [Build A Simple Forecasting Baseline — Plant Nursery](Project_066988/README.md) |
+| 066989 | [Build A Simple Forecasting Baseline — Makerspace Equipment](Project_066989/README.md) |
+| 066990 | [Build A Simple Forecasting Baseline — Heritage Trail](Project_066990/README.md) |
+| 066991 | [Build A Simple Forecasting Baseline — Community Workshop](Project_066991/README.md) |
+| 066992 | [Build A Simple Forecasting Baseline — Movie Review Collection](Project_066992/README.md) |
+| 066993 | [Build A Simple Forecasting Baseline — Digital Recipe Book](Project_066993/README.md) |
+| 066994 | [Build A Simple Forecasting Baseline — School Newsletter](Project_066994/README.md) |
+| 066995 | [Build A Simple Forecasting Baseline — Science Experiment Log](Project_066995/README.md) |
+| 066996 | [Build A Simple Forecasting Baseline — Fictional Retail Store](Project_066996/README.md) |
+| 066997 | [Build A Simple Forecasting Baseline — Board Game Collection](Project_066997/README.md) |
+| 066998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_066998/README.md) |
+| 066999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_066999/README.md) |
+| 067000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_067000/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
