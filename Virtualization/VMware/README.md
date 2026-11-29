@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009198 | [VMware: Log Analysis — Recovery for Portfolio Demo](Project_009198/README.md) |
 | 009199 | [VMware: Log Analysis — Reporting for Portfolio Demo](Project_009199/README.md) |
 | 009200 | [VMware: Log Analysis — Usability Improvement for Portfolio Demo](Project_009200/README.md) |
+| 009201 | [VMware: Backup Verification — Baseline Setup for School Lab](Project_009201/README.md) |
+| 009202 | [VMware: Backup Verification — Automation for School Lab](Project_009202/README.md) |
+| 009203 | [VMware: Backup Verification — Recovery for School Lab](Project_009203/README.md) |
+| 009204 | [VMware: Backup Verification — Reporting for School Lab](Project_009204/README.md) |
+| 009205 | [VMware: Backup Verification — Usability Improvement for School Lab](Project_009205/README.md) |
+| 009206 | [VMware: Backup Verification — Baseline Setup for Small Business](Project_009206/README.md) |
+| 009207 | [VMware: Backup Verification — Automation for Small Business](Project_009207/README.md) |
+| 009208 | [VMware: Backup Verification — Recovery for Small Business](Project_009208/README.md) |
+| 009209 | [VMware: Backup Verification — Reporting for Small Business](Project_009209/README.md) |
+| 009210 | [VMware: Backup Verification — Usability Improvement for Small Business](Project_009210/README.md) |
+| 009211 | [VMware: Backup Verification — Baseline Setup for Home Development](Project_009211/README.md) |
+| 009212 | [VMware: Backup Verification — Automation for Home Development](Project_009212/README.md) |
+| 009213 | [VMware: Backup Verification — Recovery for Home Development](Project_009213/README.md) |
+| 009214 | [VMware: Backup Verification — Reporting for Home Development](Project_009214/README.md) |
+| 009215 | [VMware: Backup Verification — Usability Improvement for Home Development](Project_009215/README.md) |
+| 009216 | [VMware: Backup Verification — Baseline Setup for Public Dataset](Project_009216/README.md) |
+| 009217 | [VMware: Backup Verification — Automation for Public Dataset](Project_009217/README.md) |
+| 009218 | [VMware: Backup Verification — Recovery for Public Dataset](Project_009218/README.md) |
+| 009219 | [VMware: Backup Verification — Reporting for Public Dataset](Project_009219/README.md) |
+| 009220 | [VMware: Backup Verification — Usability Improvement for Public Dataset](Project_009220/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
