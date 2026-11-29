@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010718 | [Proxmox: Error Handling — Recovery for Public Dataset](Project_010718/README.md) |
 | 010719 | [Proxmox: Error Handling — Reporting for Public Dataset](Project_010719/README.md) |
 | 010720 | [Proxmox: Error Handling — Usability Improvement for Public Dataset](Project_010720/README.md) |
+| 010721 | [Proxmox: Error Handling — Baseline Setup for Branch Office Simulator](Project_010721/README.md) |
+| 010722 | [Proxmox: Error Handling — Automation for Branch Office Simulator](Project_010722/README.md) |
+| 010723 | [Proxmox: Error Handling — Recovery for Branch Office Simulator](Project_010723/README.md) |
+| 010724 | [Proxmox: Error Handling — Reporting for Branch Office Simulator](Project_010724/README.md) |
+| 010725 | [Proxmox: Error Handling — Usability Improvement for Branch Office Simulator](Project_010725/README.md) |
+| 010726 | [Proxmox: Error Handling — Baseline Setup for Offline Classroom](Project_010726/README.md) |
+| 010727 | [Proxmox: Error Handling — Automation for Offline Classroom](Project_010727/README.md) |
+| 010728 | [Proxmox: Error Handling — Recovery for Offline Classroom](Project_010728/README.md) |
+| 010729 | [Proxmox: Error Handling — Reporting for Offline Classroom](Project_010729/README.md) |
+| 010730 | [Proxmox: Error Handling — Usability Improvement for Offline Classroom](Project_010730/README.md) |
+| 010731 | [Proxmox: Error Handling — Baseline Setup for Single-Host Lab](Project_010731/README.md) |
+| 010732 | [Proxmox: Error Handling — Automation for Single-Host Lab](Project_010732/README.md) |
+| 010733 | [Proxmox: Error Handling — Recovery for Single-Host Lab](Project_010733/README.md) |
+| 010734 | [Proxmox: Error Handling — Reporting for Single-Host Lab](Project_010734/README.md) |
+| 010735 | [Proxmox: Error Handling — Usability Improvement for Single-Host Lab](Project_010735/README.md) |
+| 010736 | [Proxmox: Error Handling — Baseline Setup for Two-Node Lab](Project_010736/README.md) |
+| 010737 | [Proxmox: Error Handling — Automation for Two-Node Lab](Project_010737/README.md) |
+| 010738 | [Proxmox: Error Handling — Recovery for Two-Node Lab](Project_010738/README.md) |
+| 010739 | [Proxmox: Error Handling — Reporting for Two-Node Lab](Project_010739/README.md) |
+| 010740 | [Proxmox: Error Handling — Usability Improvement for Two-Node Lab](Project_010740/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
