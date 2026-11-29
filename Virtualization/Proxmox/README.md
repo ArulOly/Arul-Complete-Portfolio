@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010858 | [Proxmox: Automation — Recovery for Small Business](Project_010858/README.md) |
 | 010859 | [Proxmox: Automation — Reporting for Small Business](Project_010859/README.md) |
 | 010860 | [Proxmox: Automation — Usability Improvement for Small Business](Project_010860/README.md) |
+| 010861 | [Proxmox: Automation — Baseline Setup for Home Development](Project_010861/README.md) |
+| 010862 | [Proxmox: Automation — Automation for Home Development](Project_010862/README.md) |
+| 010863 | [Proxmox: Automation — Recovery for Home Development](Project_010863/README.md) |
+| 010864 | [Proxmox: Automation — Reporting for Home Development](Project_010864/README.md) |
+| 010865 | [Proxmox: Automation — Usability Improvement for Home Development](Project_010865/README.md) |
+| 010866 | [Proxmox: Automation — Baseline Setup for Public Dataset](Project_010866/README.md) |
+| 010867 | [Proxmox: Automation — Automation for Public Dataset](Project_010867/README.md) |
+| 010868 | [Proxmox: Automation — Recovery for Public Dataset](Project_010868/README.md) |
+| 010869 | [Proxmox: Automation — Reporting for Public Dataset](Project_010869/README.md) |
+| 010870 | [Proxmox: Automation — Usability Improvement for Public Dataset](Project_010870/README.md) |
+| 010871 | [Proxmox: Automation — Baseline Setup for Branch Office Simulator](Project_010871/README.md) |
+| 010872 | [Proxmox: Automation — Automation for Branch Office Simulator](Project_010872/README.md) |
+| 010873 | [Proxmox: Automation — Recovery for Branch Office Simulator](Project_010873/README.md) |
+| 010874 | [Proxmox: Automation — Reporting for Branch Office Simulator](Project_010874/README.md) |
+| 010875 | [Proxmox: Automation — Usability Improvement for Branch Office Simulator](Project_010875/README.md) |
+| 010876 | [Proxmox: Automation — Baseline Setup for Offline Classroom](Project_010876/README.md) |
+| 010877 | [Proxmox: Automation — Automation for Offline Classroom](Project_010877/README.md) |
+| 010878 | [Proxmox: Automation — Recovery for Offline Classroom](Project_010878/README.md) |
+| 010879 | [Proxmox: Automation — Reporting for Offline Classroom](Project_010879/README.md) |
+| 010880 | [Proxmox: Automation — Usability Improvement for Offline Classroom](Project_010880/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
