@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000878 | [Windows 11: Automation — Recovery for Offline Classroom](Project_000878/README.md) |
 | 000879 | [Windows 11: Automation — Reporting for Offline Classroom](Project_000879/README.md) |
 | 000880 | [Windows 11: Automation — Usability Improvement for Offline Classroom](Project_000880/README.md) |
+| 000881 | [Windows 11: Automation — Baseline Setup for Single-Host Lab](Project_000881/README.md) |
+| 000882 | [Windows 11: Automation — Automation for Single-Host Lab](Project_000882/README.md) |
+| 000883 | [Windows 11: Automation — Recovery for Single-Host Lab](Project_000883/README.md) |
+| 000884 | [Windows 11: Automation — Reporting for Single-Host Lab](Project_000884/README.md) |
+| 000885 | [Windows 11: Automation — Usability Improvement for Single-Host Lab](Project_000885/README.md) |
+| 000886 | [Windows 11: Automation — Baseline Setup for Two-Node Lab](Project_000886/README.md) |
+| 000887 | [Windows 11: Automation — Automation for Two-Node Lab](Project_000887/README.md) |
+| 000888 | [Windows 11: Automation — Recovery for Two-Node Lab](Project_000888/README.md) |
+| 000889 | [Windows 11: Automation — Reporting for Two-Node Lab](Project_000889/README.md) |
+| 000890 | [Windows 11: Automation — Usability Improvement for Two-Node Lab](Project_000890/README.md) |
+| 000891 | [Windows 11: Automation — Baseline Setup for Help Desk](Project_000891/README.md) |
+| 000892 | [Windows 11: Automation — Automation for Help Desk](Project_000892/README.md) |
+| 000893 | [Windows 11: Automation — Recovery for Help Desk](Project_000893/README.md) |
+| 000894 | [Windows 11: Automation — Reporting for Help Desk](Project_000894/README.md) |
+| 000895 | [Windows 11: Automation — Usability Improvement for Help Desk](Project_000895/README.md) |
+| 000896 | [Windows 11: Automation — Baseline Setup for Portfolio Demo](Project_000896/README.md) |
+| 000897 | [Windows 11: Automation — Automation for Portfolio Demo](Project_000897/README.md) |
+| 000898 | [Windows 11: Automation — Recovery for Portfolio Demo](Project_000898/README.md) |
+| 000899 | [Windows 11: Automation — Reporting for Portfolio Demo](Project_000899/README.md) |
+| 000900 | [Windows 11: Automation — Usability Improvement for Portfolio Demo](Project_000900/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
