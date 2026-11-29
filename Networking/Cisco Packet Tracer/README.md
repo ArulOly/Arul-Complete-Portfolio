@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006618 | [Cisco Packet Tracer: Service Check — Recovery for Public Dataset](Project_006618/README.md) |
 | 006619 | [Cisco Packet Tracer: Service Check — Reporting for Public Dataset](Project_006619/README.md) |
 | 006620 | [Cisco Packet Tracer: Service Check — Usability Improvement for Public Dataset](Project_006620/README.md) |
+| 006621 | [Cisco Packet Tracer: Service Check — Baseline Setup for Branch Office Simulator](Project_006621/README.md) |
+| 006622 | [Cisco Packet Tracer: Service Check — Automation for Branch Office Simulator](Project_006622/README.md) |
+| 006623 | [Cisco Packet Tracer: Service Check — Recovery for Branch Office Simulator](Project_006623/README.md) |
+| 006624 | [Cisco Packet Tracer: Service Check — Reporting for Branch Office Simulator](Project_006624/README.md) |
+| 006625 | [Cisco Packet Tracer: Service Check — Usability Improvement for Branch Office Simulator](Project_006625/README.md) |
+| 006626 | [Cisco Packet Tracer: Service Check — Baseline Setup for Offline Classroom](Project_006626/README.md) |
+| 006627 | [Cisco Packet Tracer: Service Check — Automation for Offline Classroom](Project_006627/README.md) |
+| 006628 | [Cisco Packet Tracer: Service Check — Recovery for Offline Classroom](Project_006628/README.md) |
+| 006629 | [Cisco Packet Tracer: Service Check — Reporting for Offline Classroom](Project_006629/README.md) |
+| 006630 | [Cisco Packet Tracer: Service Check — Usability Improvement for Offline Classroom](Project_006630/README.md) |
+| 006631 | [Cisco Packet Tracer: Service Check — Baseline Setup for Single-Host Lab](Project_006631/README.md) |
+| 006632 | [Cisco Packet Tracer: Service Check — Automation for Single-Host Lab](Project_006632/README.md) |
+| 006633 | [Cisco Packet Tracer: Service Check — Recovery for Single-Host Lab](Project_006633/README.md) |
+| 006634 | [Cisco Packet Tracer: Service Check — Reporting for Single-Host Lab](Project_006634/README.md) |
+| 006635 | [Cisco Packet Tracer: Service Check — Usability Improvement for Single-Host Lab](Project_006635/README.md) |
+| 006636 | [Cisco Packet Tracer: Service Check — Baseline Setup for Two-Node Lab](Project_006636/README.md) |
+| 006637 | [Cisco Packet Tracer: Service Check — Automation for Two-Node Lab](Project_006637/README.md) |
+| 006638 | [Cisco Packet Tracer: Service Check — Recovery for Two-Node Lab](Project_006638/README.md) |
+| 006639 | [Cisco Packet Tracer: Service Check — Reporting for Two-Node Lab](Project_006639/README.md) |
+| 006640 | [Cisco Packet Tracer: Service Check — Usability Improvement for Two-Node Lab](Project_006640/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
