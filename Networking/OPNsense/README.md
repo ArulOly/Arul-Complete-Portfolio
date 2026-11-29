@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012758 | [OPNsense: Data Validation — Recovery for Small Business](Project_012758/README.md) |
 | 012759 | [OPNsense: Data Validation — Reporting for Small Business](Project_012759/README.md) |
 | 012760 | [OPNsense: Data Validation — Usability Improvement for Small Business](Project_012760/README.md) |
+| 012761 | [OPNsense: Data Validation — Baseline Setup for Home Development](Project_012761/README.md) |
+| 012762 | [OPNsense: Data Validation — Automation for Home Development](Project_012762/README.md) |
+| 012763 | [OPNsense: Data Validation — Recovery for Home Development](Project_012763/README.md) |
+| 012764 | [OPNsense: Data Validation — Reporting for Home Development](Project_012764/README.md) |
+| 012765 | [OPNsense: Data Validation — Usability Improvement for Home Development](Project_012765/README.md) |
+| 012766 | [OPNsense: Data Validation — Baseline Setup for Public Dataset](Project_012766/README.md) |
+| 012767 | [OPNsense: Data Validation — Automation for Public Dataset](Project_012767/README.md) |
+| 012768 | [OPNsense: Data Validation — Recovery for Public Dataset](Project_012768/README.md) |
+| 012769 | [OPNsense: Data Validation — Reporting for Public Dataset](Project_012769/README.md) |
+| 012770 | [OPNsense: Data Validation — Usability Improvement for Public Dataset](Project_012770/README.md) |
+| 012771 | [OPNsense: Data Validation — Baseline Setup for Branch Office Simulator](Project_012771/README.md) |
+| 012772 | [OPNsense: Data Validation — Automation for Branch Office Simulator](Project_012772/README.md) |
+| 012773 | [OPNsense: Data Validation — Recovery for Branch Office Simulator](Project_012773/README.md) |
+| 012774 | [OPNsense: Data Validation — Reporting for Branch Office Simulator](Project_012774/README.md) |
+| 012775 | [OPNsense: Data Validation — Usability Improvement for Branch Office Simulator](Project_012775/README.md) |
+| 012776 | [OPNsense: Data Validation — Baseline Setup for Offline Classroom](Project_012776/README.md) |
+| 012777 | [OPNsense: Data Validation — Automation for Offline Classroom](Project_012777/README.md) |
+| 012778 | [OPNsense: Data Validation — Recovery for Offline Classroom](Project_012778/README.md) |
+| 012779 | [OPNsense: Data Validation — Reporting for Offline Classroom](Project_012779/README.md) |
+| 012780 | [OPNsense: Data Validation — Usability Improvement for Offline Classroom](Project_012780/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
