@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009958 | [VMware: Recovery Test — Recovery for Small Business](Project_009958/README.md) |
 | 009959 | [VMware: Recovery Test — Reporting for Small Business](Project_009959/README.md) |
 | 009960 | [VMware: Recovery Test — Usability Improvement for Small Business](Project_009960/README.md) |
+| 009961 | [VMware: Recovery Test — Baseline Setup for Home Development](Project_009961/README.md) |
+| 009962 | [VMware: Recovery Test — Automation for Home Development](Project_009962/README.md) |
+| 009963 | [VMware: Recovery Test — Recovery for Home Development](Project_009963/README.md) |
+| 009964 | [VMware: Recovery Test — Reporting for Home Development](Project_009964/README.md) |
+| 009965 | [VMware: Recovery Test — Usability Improvement for Home Development](Project_009965/README.md) |
+| 009966 | [VMware: Recovery Test — Baseline Setup for Public Dataset](Project_009966/README.md) |
+| 009967 | [VMware: Recovery Test — Automation for Public Dataset](Project_009967/README.md) |
+| 009968 | [VMware: Recovery Test — Recovery for Public Dataset](Project_009968/README.md) |
+| 009969 | [VMware: Recovery Test — Reporting for Public Dataset](Project_009969/README.md) |
+| 009970 | [VMware: Recovery Test — Usability Improvement for Public Dataset](Project_009970/README.md) |
+| 009971 | [VMware: Recovery Test — Baseline Setup for Branch Office Simulator](Project_009971/README.md) |
+| 009972 | [VMware: Recovery Test — Automation for Branch Office Simulator](Project_009972/README.md) |
+| 009973 | [VMware: Recovery Test — Recovery for Branch Office Simulator](Project_009973/README.md) |
+| 009974 | [VMware: Recovery Test — Reporting for Branch Office Simulator](Project_009974/README.md) |
+| 009975 | [VMware: Recovery Test — Usability Improvement for Branch Office Simulator](Project_009975/README.md) |
+| 009976 | [VMware: Recovery Test — Baseline Setup for Offline Classroom](Project_009976/README.md) |
+| 009977 | [VMware: Recovery Test — Automation for Offline Classroom](Project_009977/README.md) |
+| 009978 | [VMware: Recovery Test — Recovery for Offline Classroom](Project_009978/README.md) |
+| 009979 | [VMware: Recovery Test — Reporting for Offline Classroom](Project_009979/README.md) |
+| 009980 | [VMware: Recovery Test — Usability Improvement for Offline Classroom](Project_009980/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
