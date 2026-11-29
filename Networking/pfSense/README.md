@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011478 | [pfSense: Scheduled Reporting — Recovery for Offline Classroom](Project_011478/README.md) |
 | 011479 | [pfSense: Scheduled Reporting — Reporting for Offline Classroom](Project_011479/README.md) |
 | 011480 | [pfSense: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_011480/README.md) |
+| 011481 | [pfSense: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_011481/README.md) |
+| 011482 | [pfSense: Scheduled Reporting — Automation for Single-Host Lab](Project_011482/README.md) |
+| 011483 | [pfSense: Scheduled Reporting — Recovery for Single-Host Lab](Project_011483/README.md) |
+| 011484 | [pfSense: Scheduled Reporting — Reporting for Single-Host Lab](Project_011484/README.md) |
+| 011485 | [pfSense: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_011485/README.md) |
+| 011486 | [pfSense: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_011486/README.md) |
+| 011487 | [pfSense: Scheduled Reporting — Automation for Two-Node Lab](Project_011487/README.md) |
+| 011488 | [pfSense: Scheduled Reporting — Recovery for Two-Node Lab](Project_011488/README.md) |
+| 011489 | [pfSense: Scheduled Reporting — Reporting for Two-Node Lab](Project_011489/README.md) |
+| 011490 | [pfSense: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_011490/README.md) |
+| 011491 | [pfSense: Scheduled Reporting — Baseline Setup for Help Desk](Project_011491/README.md) |
+| 011492 | [pfSense: Scheduled Reporting — Automation for Help Desk](Project_011492/README.md) |
+| 011493 | [pfSense: Scheduled Reporting — Recovery for Help Desk](Project_011493/README.md) |
+| 011494 | [pfSense: Scheduled Reporting — Reporting for Help Desk](Project_011494/README.md) |
+| 011495 | [pfSense: Scheduled Reporting — Usability Improvement for Help Desk](Project_011495/README.md) |
+| 011496 | [pfSense: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_011496/README.md) |
+| 011497 | [pfSense: Scheduled Reporting — Automation for Portfolio Demo](Project_011497/README.md) |
+| 011498 | [pfSense: Scheduled Reporting — Recovery for Portfolio Demo](Project_011498/README.md) |
+| 011499 | [pfSense: Scheduled Reporting — Reporting for Portfolio Demo](Project_011499/README.md) |
+| 011500 | [pfSense: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_011500/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
