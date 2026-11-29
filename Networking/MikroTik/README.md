@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013198 | [MikroTik: Log Analysis — Recovery for Portfolio Demo](Project_013198/README.md) |
 | 013199 | [MikroTik: Log Analysis — Reporting for Portfolio Demo](Project_013199/README.md) |
 | 013200 | [MikroTik: Log Analysis — Usability Improvement for Portfolio Demo](Project_013200/README.md) |
+| 013201 | [MikroTik: Backup Verification — Baseline Setup for School Lab](Project_013201/README.md) |
+| 013202 | [MikroTik: Backup Verification — Automation for School Lab](Project_013202/README.md) |
+| 013203 | [MikroTik: Backup Verification — Recovery for School Lab](Project_013203/README.md) |
+| 013204 | [MikroTik: Backup Verification — Reporting for School Lab](Project_013204/README.md) |
+| 013205 | [MikroTik: Backup Verification — Usability Improvement for School Lab](Project_013205/README.md) |
+| 013206 | [MikroTik: Backup Verification — Baseline Setup for Small Business](Project_013206/README.md) |
+| 013207 | [MikroTik: Backup Verification — Automation for Small Business](Project_013207/README.md) |
+| 013208 | [MikroTik: Backup Verification — Recovery for Small Business](Project_013208/README.md) |
+| 013209 | [MikroTik: Backup Verification — Reporting for Small Business](Project_013209/README.md) |
+| 013210 | [MikroTik: Backup Verification — Usability Improvement for Small Business](Project_013210/README.md) |
+| 013211 | [MikroTik: Backup Verification — Baseline Setup for Home Development](Project_013211/README.md) |
+| 013212 | [MikroTik: Backup Verification — Automation for Home Development](Project_013212/README.md) |
+| 013213 | [MikroTik: Backup Verification — Recovery for Home Development](Project_013213/README.md) |
+| 013214 | [MikroTik: Backup Verification — Reporting for Home Development](Project_013214/README.md) |
+| 013215 | [MikroTik: Backup Verification — Usability Improvement for Home Development](Project_013215/README.md) |
+| 013216 | [MikroTik: Backup Verification — Baseline Setup for Public Dataset](Project_013216/README.md) |
+| 013217 | [MikroTik: Backup Verification — Automation for Public Dataset](Project_013217/README.md) |
+| 013218 | [MikroTik: Backup Verification — Recovery for Public Dataset](Project_013218/README.md) |
+| 013219 | [MikroTik: Backup Verification — Reporting for Public Dataset](Project_013219/README.md) |
+| 013220 | [MikroTik: Backup Verification — Usability Improvement for Public Dataset](Project_013220/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
