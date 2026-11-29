@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010418 | [Proxmox: Alerting — Recovery for Public Dataset](Project_010418/README.md) |
 | 010419 | [Proxmox: Alerting — Reporting for Public Dataset](Project_010419/README.md) |
 | 010420 | [Proxmox: Alerting — Usability Improvement for Public Dataset](Project_010420/README.md) |
+| 010421 | [Proxmox: Alerting — Baseline Setup for Branch Office Simulator](Project_010421/README.md) |
+| 010422 | [Proxmox: Alerting — Automation for Branch Office Simulator](Project_010422/README.md) |
+| 010423 | [Proxmox: Alerting — Recovery for Branch Office Simulator](Project_010423/README.md) |
+| 010424 | [Proxmox: Alerting — Reporting for Branch Office Simulator](Project_010424/README.md) |
+| 010425 | [Proxmox: Alerting — Usability Improvement for Branch Office Simulator](Project_010425/README.md) |
+| 010426 | [Proxmox: Alerting — Baseline Setup for Offline Classroom](Project_010426/README.md) |
+| 010427 | [Proxmox: Alerting — Automation for Offline Classroom](Project_010427/README.md) |
+| 010428 | [Proxmox: Alerting — Recovery for Offline Classroom](Project_010428/README.md) |
+| 010429 | [Proxmox: Alerting — Reporting for Offline Classroom](Project_010429/README.md) |
+| 010430 | [Proxmox: Alerting — Usability Improvement for Offline Classroom](Project_010430/README.md) |
+| 010431 | [Proxmox: Alerting — Baseline Setup for Single-Host Lab](Project_010431/README.md) |
+| 010432 | [Proxmox: Alerting — Automation for Single-Host Lab](Project_010432/README.md) |
+| 010433 | [Proxmox: Alerting — Recovery for Single-Host Lab](Project_010433/README.md) |
+| 010434 | [Proxmox: Alerting — Reporting for Single-Host Lab](Project_010434/README.md) |
+| 010435 | [Proxmox: Alerting — Usability Improvement for Single-Host Lab](Project_010435/README.md) |
+| 010436 | [Proxmox: Alerting — Baseline Setup for Two-Node Lab](Project_010436/README.md) |
+| 010437 | [Proxmox: Alerting — Automation for Two-Node Lab](Project_010437/README.md) |
+| 010438 | [Proxmox: Alerting — Recovery for Two-Node Lab](Project_010438/README.md) |
+| 010439 | [Proxmox: Alerting — Reporting for Two-Node Lab](Project_010439/README.md) |
+| 010440 | [Proxmox: Alerting — Usability Improvement for Two-Node Lab](Project_010440/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
