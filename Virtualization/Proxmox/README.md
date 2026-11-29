@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010098 | [Proxmox: Monitoring — Recovery for Portfolio Demo](Project_010098/README.md) |
 | 010099 | [Proxmox: Monitoring — Reporting for Portfolio Demo](Project_010099/README.md) |
 | 010100 | [Proxmox: Monitoring — Usability Improvement for Portfolio Demo](Project_010100/README.md) |
+| 010101 | [Proxmox: Audit — Baseline Setup for School Lab](Project_010101/README.md) |
+| 010102 | [Proxmox: Audit — Automation for School Lab](Project_010102/README.md) |
+| 010103 | [Proxmox: Audit — Recovery for School Lab](Project_010103/README.md) |
+| 010104 | [Proxmox: Audit — Reporting for School Lab](Project_010104/README.md) |
+| 010105 | [Proxmox: Audit — Usability Improvement for School Lab](Project_010105/README.md) |
+| 010106 | [Proxmox: Audit — Baseline Setup for Small Business](Project_010106/README.md) |
+| 010107 | [Proxmox: Audit — Automation for Small Business](Project_010107/README.md) |
+| 010108 | [Proxmox: Audit — Recovery for Small Business](Project_010108/README.md) |
+| 010109 | [Proxmox: Audit — Reporting for Small Business](Project_010109/README.md) |
+| 010110 | [Proxmox: Audit — Usability Improvement for Small Business](Project_010110/README.md) |
+| 010111 | [Proxmox: Audit — Baseline Setup for Home Development](Project_010111/README.md) |
+| 010112 | [Proxmox: Audit — Automation for Home Development](Project_010112/README.md) |
+| 010113 | [Proxmox: Audit — Recovery for Home Development](Project_010113/README.md) |
+| 010114 | [Proxmox: Audit — Reporting for Home Development](Project_010114/README.md) |
+| 010115 | [Proxmox: Audit — Usability Improvement for Home Development](Project_010115/README.md) |
+| 010116 | [Proxmox: Audit — Baseline Setup for Public Dataset](Project_010116/README.md) |
+| 010117 | [Proxmox: Audit — Automation for Public Dataset](Project_010117/README.md) |
+| 010118 | [Proxmox: Audit — Recovery for Public Dataset](Project_010118/README.md) |
+| 010119 | [Proxmox: Audit — Reporting for Public Dataset](Project_010119/README.md) |
+| 010120 | [Proxmox: Audit — Usability Improvement for Public Dataset](Project_010120/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
