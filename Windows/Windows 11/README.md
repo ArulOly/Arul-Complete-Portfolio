@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000398 | [Windows 11: Dashboard — Recovery for Portfolio Demo](Project_000398/README.md) |
 | 000399 | [Windows 11: Dashboard — Reporting for Portfolio Demo](Project_000399/README.md) |
 | 000400 | [Windows 11: Dashboard — Usability Improvement for Portfolio Demo](Project_000400/README.md) |
+| 000401 | [Windows 11: Alerting — Baseline Setup for School Lab](Project_000401/README.md) |
+| 000402 | [Windows 11: Alerting — Automation for School Lab](Project_000402/README.md) |
+| 000403 | [Windows 11: Alerting — Recovery for School Lab](Project_000403/README.md) |
+| 000404 | [Windows 11: Alerting — Reporting for School Lab](Project_000404/README.md) |
+| 000405 | [Windows 11: Alerting — Usability Improvement for School Lab](Project_000405/README.md) |
+| 000406 | [Windows 11: Alerting — Baseline Setup for Small Business](Project_000406/README.md) |
+| 000407 | [Windows 11: Alerting — Automation for Small Business](Project_000407/README.md) |
+| 000408 | [Windows 11: Alerting — Recovery for Small Business](Project_000408/README.md) |
+| 000409 | [Windows 11: Alerting — Reporting for Small Business](Project_000409/README.md) |
+| 000410 | [Windows 11: Alerting — Usability Improvement for Small Business](Project_000410/README.md) |
+| 000411 | [Windows 11: Alerting — Baseline Setup for Home Development](Project_000411/README.md) |
+| 000412 | [Windows 11: Alerting — Automation for Home Development](Project_000412/README.md) |
+| 000413 | [Windows 11: Alerting — Recovery for Home Development](Project_000413/README.md) |
+| 000414 | [Windows 11: Alerting — Reporting for Home Development](Project_000414/README.md) |
+| 000415 | [Windows 11: Alerting — Usability Improvement for Home Development](Project_000415/README.md) |
+| 000416 | [Windows 11: Alerting — Baseline Setup for Public Dataset](Project_000416/README.md) |
+| 000417 | [Windows 11: Alerting — Automation for Public Dataset](Project_000417/README.md) |
+| 000418 | [Windows 11: Alerting — Recovery for Public Dataset](Project_000418/README.md) |
+| 000419 | [Windows 11: Alerting — Reporting for Public Dataset](Project_000419/README.md) |
+| 000420 | [Windows 11: Alerting — Usability Improvement for Public Dataset](Project_000420/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
