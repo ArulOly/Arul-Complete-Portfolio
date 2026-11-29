@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008758 | [VirtualBox: Data Validation — Recovery for Small Business](Project_008758/README.md) |
 | 008759 | [VirtualBox: Data Validation — Reporting for Small Business](Project_008759/README.md) |
 | 008760 | [VirtualBox: Data Validation — Usability Improvement for Small Business](Project_008760/README.md) |
+| 008761 | [VirtualBox: Data Validation — Baseline Setup for Home Development](Project_008761/README.md) |
+| 008762 | [VirtualBox: Data Validation — Automation for Home Development](Project_008762/README.md) |
+| 008763 | [VirtualBox: Data Validation — Recovery for Home Development](Project_008763/README.md) |
+| 008764 | [VirtualBox: Data Validation — Reporting for Home Development](Project_008764/README.md) |
+| 008765 | [VirtualBox: Data Validation — Usability Improvement for Home Development](Project_008765/README.md) |
+| 008766 | [VirtualBox: Data Validation — Baseline Setup for Public Dataset](Project_008766/README.md) |
+| 008767 | [VirtualBox: Data Validation — Automation for Public Dataset](Project_008767/README.md) |
+| 008768 | [VirtualBox: Data Validation — Recovery for Public Dataset](Project_008768/README.md) |
+| 008769 | [VirtualBox: Data Validation — Reporting for Public Dataset](Project_008769/README.md) |
+| 008770 | [VirtualBox: Data Validation — Usability Improvement for Public Dataset](Project_008770/README.md) |
+| 008771 | [VirtualBox: Data Validation — Baseline Setup for Branch Office Simulator](Project_008771/README.md) |
+| 008772 | [VirtualBox: Data Validation — Automation for Branch Office Simulator](Project_008772/README.md) |
+| 008773 | [VirtualBox: Data Validation — Recovery for Branch Office Simulator](Project_008773/README.md) |
+| 008774 | [VirtualBox: Data Validation — Reporting for Branch Office Simulator](Project_008774/README.md) |
+| 008775 | [VirtualBox: Data Validation — Usability Improvement for Branch Office Simulator](Project_008775/README.md) |
+| 008776 | [VirtualBox: Data Validation — Baseline Setup for Offline Classroom](Project_008776/README.md) |
+| 008777 | [VirtualBox: Data Validation — Automation for Offline Classroom](Project_008777/README.md) |
+| 008778 | [VirtualBox: Data Validation — Recovery for Offline Classroom](Project_008778/README.md) |
+| 008779 | [VirtualBox: Data Validation — Reporting for Offline Classroom](Project_008779/README.md) |
+| 008780 | [VirtualBox: Data Validation — Usability Improvement for Offline Classroom](Project_008780/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
