@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013158 | [MikroTik: Log Analysis — Recovery for Small Business](Project_013158/README.md) |
 | 013159 | [MikroTik: Log Analysis — Reporting for Small Business](Project_013159/README.md) |
 | 013160 | [MikroTik: Log Analysis — Usability Improvement for Small Business](Project_013160/README.md) |
+| 013161 | [MikroTik: Log Analysis — Baseline Setup for Home Development](Project_013161/README.md) |
+| 013162 | [MikroTik: Log Analysis — Automation for Home Development](Project_013162/README.md) |
+| 013163 | [MikroTik: Log Analysis — Recovery for Home Development](Project_013163/README.md) |
+| 013164 | [MikroTik: Log Analysis — Reporting for Home Development](Project_013164/README.md) |
+| 013165 | [MikroTik: Log Analysis — Usability Improvement for Home Development](Project_013165/README.md) |
+| 013166 | [MikroTik: Log Analysis — Baseline Setup for Public Dataset](Project_013166/README.md) |
+| 013167 | [MikroTik: Log Analysis — Automation for Public Dataset](Project_013167/README.md) |
+| 013168 | [MikroTik: Log Analysis — Recovery for Public Dataset](Project_013168/README.md) |
+| 013169 | [MikroTik: Log Analysis — Reporting for Public Dataset](Project_013169/README.md) |
+| 013170 | [MikroTik: Log Analysis — Usability Improvement for Public Dataset](Project_013170/README.md) |
+| 013171 | [MikroTik: Log Analysis — Baseline Setup for Branch Office Simulator](Project_013171/README.md) |
+| 013172 | [MikroTik: Log Analysis — Automation for Branch Office Simulator](Project_013172/README.md) |
+| 013173 | [MikroTik: Log Analysis — Recovery for Branch Office Simulator](Project_013173/README.md) |
+| 013174 | [MikroTik: Log Analysis — Reporting for Branch Office Simulator](Project_013174/README.md) |
+| 013175 | [MikroTik: Log Analysis — Usability Improvement for Branch Office Simulator](Project_013175/README.md) |
+| 013176 | [MikroTik: Log Analysis — Baseline Setup for Offline Classroom](Project_013176/README.md) |
+| 013177 | [MikroTik: Log Analysis — Automation for Offline Classroom](Project_013177/README.md) |
+| 013178 | [MikroTik: Log Analysis — Recovery for Offline Classroom](Project_013178/README.md) |
+| 013179 | [MikroTik: Log Analysis — Reporting for Offline Classroom](Project_013179/README.md) |
+| 013180 | [MikroTik: Log Analysis — Usability Improvement for Offline Classroom](Project_013180/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
