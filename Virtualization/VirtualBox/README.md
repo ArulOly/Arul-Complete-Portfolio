@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008638 | [VirtualBox: Service Check — Recovery for Two-Node Lab](Project_008638/README.md) |
 | 008639 | [VirtualBox: Service Check — Reporting for Two-Node Lab](Project_008639/README.md) |
 | 008640 | [VirtualBox: Service Check — Usability Improvement for Two-Node Lab](Project_008640/README.md) |
+| 008641 | [VirtualBox: Service Check — Baseline Setup for Help Desk](Project_008641/README.md) |
+| 008642 | [VirtualBox: Service Check — Automation for Help Desk](Project_008642/README.md) |
+| 008643 | [VirtualBox: Service Check — Recovery for Help Desk](Project_008643/README.md) |
+| 008644 | [VirtualBox: Service Check — Reporting for Help Desk](Project_008644/README.md) |
+| 008645 | [VirtualBox: Service Check — Usability Improvement for Help Desk](Project_008645/README.md) |
+| 008646 | [VirtualBox: Service Check — Baseline Setup for Portfolio Demo](Project_008646/README.md) |
+| 008647 | [VirtualBox: Service Check — Automation for Portfolio Demo](Project_008647/README.md) |
+| 008648 | [VirtualBox: Service Check — Recovery for Portfolio Demo](Project_008648/README.md) |
+| 008649 | [VirtualBox: Service Check — Reporting for Portfolio Demo](Project_008649/README.md) |
+| 008650 | [VirtualBox: Service Check — Usability Improvement for Portfolio Demo](Project_008650/README.md) |
+| 008651 | [VirtualBox: Configuration Comparison — Baseline Setup for School Lab](Project_008651/README.md) |
+| 008652 | [VirtualBox: Configuration Comparison — Automation for School Lab](Project_008652/README.md) |
+| 008653 | [VirtualBox: Configuration Comparison — Recovery for School Lab](Project_008653/README.md) |
+| 008654 | [VirtualBox: Configuration Comparison — Reporting for School Lab](Project_008654/README.md) |
+| 008655 | [VirtualBox: Configuration Comparison — Usability Improvement for School Lab](Project_008655/README.md) |
+| 008656 | [VirtualBox: Configuration Comparison — Baseline Setup for Small Business](Project_008656/README.md) |
+| 008657 | [VirtualBox: Configuration Comparison — Automation for Small Business](Project_008657/README.md) |
+| 008658 | [VirtualBox: Configuration Comparison — Recovery for Small Business](Project_008658/README.md) |
+| 008659 | [VirtualBox: Configuration Comparison — Reporting for Small Business](Project_008659/README.md) |
+| 008660 | [VirtualBox: Configuration Comparison — Usability Improvement for Small Business](Project_008660/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
