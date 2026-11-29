@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007678 | [Cisco IOS: Configuration Comparison — Recovery for Offline Classroom](Project_007678/README.md) |
 | 007679 | [Cisco IOS: Configuration Comparison — Reporting for Offline Classroom](Project_007679/README.md) |
 | 007680 | [Cisco IOS: Configuration Comparison — Usability Improvement for Offline Classroom](Project_007680/README.md) |
+| 007681 | [Cisco IOS: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_007681/README.md) |
+| 007682 | [Cisco IOS: Configuration Comparison — Automation for Single-Host Lab](Project_007682/README.md) |
+| 007683 | [Cisco IOS: Configuration Comparison — Recovery for Single-Host Lab](Project_007683/README.md) |
+| 007684 | [Cisco IOS: Configuration Comparison — Reporting for Single-Host Lab](Project_007684/README.md) |
+| 007685 | [Cisco IOS: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_007685/README.md) |
+| 007686 | [Cisco IOS: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_007686/README.md) |
+| 007687 | [Cisco IOS: Configuration Comparison — Automation for Two-Node Lab](Project_007687/README.md) |
+| 007688 | [Cisco IOS: Configuration Comparison — Recovery for Two-Node Lab](Project_007688/README.md) |
+| 007689 | [Cisco IOS: Configuration Comparison — Reporting for Two-Node Lab](Project_007689/README.md) |
+| 007690 | [Cisco IOS: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_007690/README.md) |
+| 007691 | [Cisco IOS: Configuration Comparison — Baseline Setup for Help Desk](Project_007691/README.md) |
+| 007692 | [Cisco IOS: Configuration Comparison — Automation for Help Desk](Project_007692/README.md) |
+| 007693 | [Cisco IOS: Configuration Comparison — Recovery for Help Desk](Project_007693/README.md) |
+| 007694 | [Cisco IOS: Configuration Comparison — Reporting for Help Desk](Project_007694/README.md) |
+| 007695 | [Cisco IOS: Configuration Comparison — Usability Improvement for Help Desk](Project_007695/README.md) |
+| 007696 | [Cisco IOS: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_007696/README.md) |
+| 007697 | [Cisco IOS: Configuration Comparison — Automation for Portfolio Demo](Project_007697/README.md) |
+| 007698 | [Cisco IOS: Configuration Comparison — Recovery for Portfolio Demo](Project_007698/README.md) |
+| 007699 | [Cisco IOS: Configuration Comparison — Reporting for Portfolio Demo](Project_007699/README.md) |
+| 007700 | [Cisco IOS: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_007700/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
