@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009078 | [VMware: Monitoring — Recovery for Offline Classroom](Project_009078/README.md) |
 | 009079 | [VMware: Monitoring — Reporting for Offline Classroom](Project_009079/README.md) |
 | 009080 | [VMware: Monitoring — Usability Improvement for Offline Classroom](Project_009080/README.md) |
+| 009081 | [VMware: Monitoring — Baseline Setup for Single-Host Lab](Project_009081/README.md) |
+| 009082 | [VMware: Monitoring — Automation for Single-Host Lab](Project_009082/README.md) |
+| 009083 | [VMware: Monitoring — Recovery for Single-Host Lab](Project_009083/README.md) |
+| 009084 | [VMware: Monitoring — Reporting for Single-Host Lab](Project_009084/README.md) |
+| 009085 | [VMware: Monitoring — Usability Improvement for Single-Host Lab](Project_009085/README.md) |
+| 009086 | [VMware: Monitoring — Baseline Setup for Two-Node Lab](Project_009086/README.md) |
+| 009087 | [VMware: Monitoring — Automation for Two-Node Lab](Project_009087/README.md) |
+| 009088 | [VMware: Monitoring — Recovery for Two-Node Lab](Project_009088/README.md) |
+| 009089 | [VMware: Monitoring — Reporting for Two-Node Lab](Project_009089/README.md) |
+| 009090 | [VMware: Monitoring — Usability Improvement for Two-Node Lab](Project_009090/README.md) |
+| 009091 | [VMware: Monitoring — Baseline Setup for Help Desk](Project_009091/README.md) |
+| 009092 | [VMware: Monitoring — Automation for Help Desk](Project_009092/README.md) |
+| 009093 | [VMware: Monitoring — Recovery for Help Desk](Project_009093/README.md) |
+| 009094 | [VMware: Monitoring — Reporting for Help Desk](Project_009094/README.md) |
+| 009095 | [VMware: Monitoring — Usability Improvement for Help Desk](Project_009095/README.md) |
+| 009096 | [VMware: Monitoring — Baseline Setup for Portfolio Demo](Project_009096/README.md) |
+| 009097 | [VMware: Monitoring — Automation for Portfolio Demo](Project_009097/README.md) |
+| 009098 | [VMware: Monitoring — Recovery for Portfolio Demo](Project_009098/README.md) |
+| 009099 | [VMware: Monitoring — Reporting for Portfolio Demo](Project_009099/README.md) |
+| 009100 | [VMware: Monitoring — Usability Improvement for Portfolio Demo](Project_009100/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
