@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011818 | [pfSense: Documentation Generation — Recovery for Public Dataset](Project_011818/README.md) |
 | 011819 | [pfSense: Documentation Generation — Reporting for Public Dataset](Project_011819/README.md) |
 | 011820 | [pfSense: Documentation Generation — Usability Improvement for Public Dataset](Project_011820/README.md) |
+| 011821 | [pfSense: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_011821/README.md) |
+| 011822 | [pfSense: Documentation Generation — Automation for Branch Office Simulator](Project_011822/README.md) |
+| 011823 | [pfSense: Documentation Generation — Recovery for Branch Office Simulator](Project_011823/README.md) |
+| 011824 | [pfSense: Documentation Generation — Reporting for Branch Office Simulator](Project_011824/README.md) |
+| 011825 | [pfSense: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_011825/README.md) |
+| 011826 | [pfSense: Documentation Generation — Baseline Setup for Offline Classroom](Project_011826/README.md) |
+| 011827 | [pfSense: Documentation Generation — Automation for Offline Classroom](Project_011827/README.md) |
+| 011828 | [pfSense: Documentation Generation — Recovery for Offline Classroom](Project_011828/README.md) |
+| 011829 | [pfSense: Documentation Generation — Reporting for Offline Classroom](Project_011829/README.md) |
+| 011830 | [pfSense: Documentation Generation — Usability Improvement for Offline Classroom](Project_011830/README.md) |
+| 011831 | [pfSense: Documentation Generation — Baseline Setup for Single-Host Lab](Project_011831/README.md) |
+| 011832 | [pfSense: Documentation Generation — Automation for Single-Host Lab](Project_011832/README.md) |
+| 011833 | [pfSense: Documentation Generation — Recovery for Single-Host Lab](Project_011833/README.md) |
+| 011834 | [pfSense: Documentation Generation — Reporting for Single-Host Lab](Project_011834/README.md) |
+| 011835 | [pfSense: Documentation Generation — Usability Improvement for Single-Host Lab](Project_011835/README.md) |
+| 011836 | [pfSense: Documentation Generation — Baseline Setup for Two-Node Lab](Project_011836/README.md) |
+| 011837 | [pfSense: Documentation Generation — Automation for Two-Node Lab](Project_011837/README.md) |
+| 011838 | [pfSense: Documentation Generation — Recovery for Two-Node Lab](Project_011838/README.md) |
+| 011839 | [pfSense: Documentation Generation — Reporting for Two-Node Lab](Project_011839/README.md) |
+| 011840 | [pfSense: Documentation Generation — Usability Improvement for Two-Node Lab](Project_011840/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
