@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006158 | [Cisco Packet Tracer: Log Analysis — Recovery for Small Business](Project_006158/README.md) |
 | 006159 | [Cisco Packet Tracer: Log Analysis — Reporting for Small Business](Project_006159/README.md) |
 | 006160 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Small Business](Project_006160/README.md) |
+| 006161 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Home Development](Project_006161/README.md) |
+| 006162 | [Cisco Packet Tracer: Log Analysis — Automation for Home Development](Project_006162/README.md) |
+| 006163 | [Cisco Packet Tracer: Log Analysis — Recovery for Home Development](Project_006163/README.md) |
+| 006164 | [Cisco Packet Tracer: Log Analysis — Reporting for Home Development](Project_006164/README.md) |
+| 006165 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Home Development](Project_006165/README.md) |
+| 006166 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Public Dataset](Project_006166/README.md) |
+| 006167 | [Cisco Packet Tracer: Log Analysis — Automation for Public Dataset](Project_006167/README.md) |
+| 006168 | [Cisco Packet Tracer: Log Analysis — Recovery for Public Dataset](Project_006168/README.md) |
+| 006169 | [Cisco Packet Tracer: Log Analysis — Reporting for Public Dataset](Project_006169/README.md) |
+| 006170 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Public Dataset](Project_006170/README.md) |
+| 006171 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Branch Office Simulator](Project_006171/README.md) |
+| 006172 | [Cisco Packet Tracer: Log Analysis — Automation for Branch Office Simulator](Project_006172/README.md) |
+| 006173 | [Cisco Packet Tracer: Log Analysis — Recovery for Branch Office Simulator](Project_006173/README.md) |
+| 006174 | [Cisco Packet Tracer: Log Analysis — Reporting for Branch Office Simulator](Project_006174/README.md) |
+| 006175 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Branch Office Simulator](Project_006175/README.md) |
+| 006176 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Offline Classroom](Project_006176/README.md) |
+| 006177 | [Cisco Packet Tracer: Log Analysis — Automation for Offline Classroom](Project_006177/README.md) |
+| 006178 | [Cisco Packet Tracer: Log Analysis — Recovery for Offline Classroom](Project_006178/README.md) |
+| 006179 | [Cisco Packet Tracer: Log Analysis — Reporting for Offline Classroom](Project_006179/README.md) |
+| 006180 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Offline Classroom](Project_006180/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
