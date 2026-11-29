@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011778 | [pfSense: Data Validation — Recovery for Offline Classroom](Project_011778/README.md) |
 | 011779 | [pfSense: Data Validation — Reporting for Offline Classroom](Project_011779/README.md) |
 | 011780 | [pfSense: Data Validation — Usability Improvement for Offline Classroom](Project_011780/README.md) |
+| 011781 | [pfSense: Data Validation — Baseline Setup for Single-Host Lab](Project_011781/README.md) |
+| 011782 | [pfSense: Data Validation — Automation for Single-Host Lab](Project_011782/README.md) |
+| 011783 | [pfSense: Data Validation — Recovery for Single-Host Lab](Project_011783/README.md) |
+| 011784 | [pfSense: Data Validation — Reporting for Single-Host Lab](Project_011784/README.md) |
+| 011785 | [pfSense: Data Validation — Usability Improvement for Single-Host Lab](Project_011785/README.md) |
+| 011786 | [pfSense: Data Validation — Baseline Setup for Two-Node Lab](Project_011786/README.md) |
+| 011787 | [pfSense: Data Validation — Automation for Two-Node Lab](Project_011787/README.md) |
+| 011788 | [pfSense: Data Validation — Recovery for Two-Node Lab](Project_011788/README.md) |
+| 011789 | [pfSense: Data Validation — Reporting for Two-Node Lab](Project_011789/README.md) |
+| 011790 | [pfSense: Data Validation — Usability Improvement for Two-Node Lab](Project_011790/README.md) |
+| 011791 | [pfSense: Data Validation — Baseline Setup for Help Desk](Project_011791/README.md) |
+| 011792 | [pfSense: Data Validation — Automation for Help Desk](Project_011792/README.md) |
+| 011793 | [pfSense: Data Validation — Recovery for Help Desk](Project_011793/README.md) |
+| 011794 | [pfSense: Data Validation — Reporting for Help Desk](Project_011794/README.md) |
+| 011795 | [pfSense: Data Validation — Usability Improvement for Help Desk](Project_011795/README.md) |
+| 011796 | [pfSense: Data Validation — Baseline Setup for Portfolio Demo](Project_011796/README.md) |
+| 011797 | [pfSense: Data Validation — Automation for Portfolio Demo](Project_011797/README.md) |
+| 011798 | [pfSense: Data Validation — Recovery for Portfolio Demo](Project_011798/README.md) |
+| 011799 | [pfSense: Data Validation — Reporting for Portfolio Demo](Project_011799/README.md) |
+| 011800 | [pfSense: Data Validation — Usability Improvement for Portfolio Demo](Project_011800/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
