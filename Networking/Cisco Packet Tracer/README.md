@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006378 | [Cisco Packet Tracer: Dashboard — Recovery for Offline Classroom](Project_006378/README.md) |
 | 006379 | [Cisco Packet Tracer: Dashboard — Reporting for Offline Classroom](Project_006379/README.md) |
 | 006380 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Offline Classroom](Project_006380/README.md) |
+| 006381 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Single-Host Lab](Project_006381/README.md) |
+| 006382 | [Cisco Packet Tracer: Dashboard — Automation for Single-Host Lab](Project_006382/README.md) |
+| 006383 | [Cisco Packet Tracer: Dashboard — Recovery for Single-Host Lab](Project_006383/README.md) |
+| 006384 | [Cisco Packet Tracer: Dashboard — Reporting for Single-Host Lab](Project_006384/README.md) |
+| 006385 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Single-Host Lab](Project_006385/README.md) |
+| 006386 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Two-Node Lab](Project_006386/README.md) |
+| 006387 | [Cisco Packet Tracer: Dashboard — Automation for Two-Node Lab](Project_006387/README.md) |
+| 006388 | [Cisco Packet Tracer: Dashboard — Recovery for Two-Node Lab](Project_006388/README.md) |
+| 006389 | [Cisco Packet Tracer: Dashboard — Reporting for Two-Node Lab](Project_006389/README.md) |
+| 006390 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Two-Node Lab](Project_006390/README.md) |
+| 006391 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Help Desk](Project_006391/README.md) |
+| 006392 | [Cisco Packet Tracer: Dashboard — Automation for Help Desk](Project_006392/README.md) |
+| 006393 | [Cisco Packet Tracer: Dashboard — Recovery for Help Desk](Project_006393/README.md) |
+| 006394 | [Cisco Packet Tracer: Dashboard — Reporting for Help Desk](Project_006394/README.md) |
+| 006395 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Help Desk](Project_006395/README.md) |
+| 006396 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Portfolio Demo](Project_006396/README.md) |
+| 006397 | [Cisco Packet Tracer: Dashboard — Automation for Portfolio Demo](Project_006397/README.md) |
+| 006398 | [Cisco Packet Tracer: Dashboard — Recovery for Portfolio Demo](Project_006398/README.md) |
+| 006399 | [Cisco Packet Tracer: Dashboard — Reporting for Portfolio Demo](Project_006399/README.md) |
+| 006400 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Portfolio Demo](Project_006400/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
