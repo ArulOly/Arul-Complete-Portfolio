@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008198 | [VirtualBox: Log Analysis — Recovery for Portfolio Demo](Project_008198/README.md) |
 | 008199 | [VirtualBox: Log Analysis — Reporting for Portfolio Demo](Project_008199/README.md) |
 | 008200 | [VirtualBox: Log Analysis — Usability Improvement for Portfolio Demo](Project_008200/README.md) |
+| 008201 | [VirtualBox: Backup Verification — Baseline Setup for School Lab](Project_008201/README.md) |
+| 008202 | [VirtualBox: Backup Verification — Automation for School Lab](Project_008202/README.md) |
+| 008203 | [VirtualBox: Backup Verification — Recovery for School Lab](Project_008203/README.md) |
+| 008204 | [VirtualBox: Backup Verification — Reporting for School Lab](Project_008204/README.md) |
+| 008205 | [VirtualBox: Backup Verification — Usability Improvement for School Lab](Project_008205/README.md) |
+| 008206 | [VirtualBox: Backup Verification — Baseline Setup for Small Business](Project_008206/README.md) |
+| 008207 | [VirtualBox: Backup Verification — Automation for Small Business](Project_008207/README.md) |
+| 008208 | [VirtualBox: Backup Verification — Recovery for Small Business](Project_008208/README.md) |
+| 008209 | [VirtualBox: Backup Verification — Reporting for Small Business](Project_008209/README.md) |
+| 008210 | [VirtualBox: Backup Verification — Usability Improvement for Small Business](Project_008210/README.md) |
+| 008211 | [VirtualBox: Backup Verification — Baseline Setup for Home Development](Project_008211/README.md) |
+| 008212 | [VirtualBox: Backup Verification — Automation for Home Development](Project_008212/README.md) |
+| 008213 | [VirtualBox: Backup Verification — Recovery for Home Development](Project_008213/README.md) |
+| 008214 | [VirtualBox: Backup Verification — Reporting for Home Development](Project_008214/README.md) |
+| 008215 | [VirtualBox: Backup Verification — Usability Improvement for Home Development](Project_008215/README.md) |
+| 008216 | [VirtualBox: Backup Verification — Baseline Setup for Public Dataset](Project_008216/README.md) |
+| 008217 | [VirtualBox: Backup Verification — Automation for Public Dataset](Project_008217/README.md) |
+| 008218 | [VirtualBox: Backup Verification — Recovery for Public Dataset](Project_008218/README.md) |
+| 008219 | [VirtualBox: Backup Verification — Reporting for Public Dataset](Project_008219/README.md) |
+| 008220 | [VirtualBox: Backup Verification — Usability Improvement for Public Dataset](Project_008220/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
