@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001438 | [Windows Server 2025: Alerting — Recovery for Two-Node Lab](Project_001438/README.md) |
 | 001439 | [Windows Server 2025: Alerting — Reporting for Two-Node Lab](Project_001439/README.md) |
 | 001440 | [Windows Server 2025: Alerting — Usability Improvement for Two-Node Lab](Project_001440/README.md) |
+| 001441 | [Windows Server 2025: Alerting — Baseline Setup for Help Desk](Project_001441/README.md) |
+| 001442 | [Windows Server 2025: Alerting — Automation for Help Desk](Project_001442/README.md) |
+| 001443 | [Windows Server 2025: Alerting — Recovery for Help Desk](Project_001443/README.md) |
+| 001444 | [Windows Server 2025: Alerting — Reporting for Help Desk](Project_001444/README.md) |
+| 001445 | [Windows Server 2025: Alerting — Usability Improvement for Help Desk](Project_001445/README.md) |
+| 001446 | [Windows Server 2025: Alerting — Baseline Setup for Portfolio Demo](Project_001446/README.md) |
+| 001447 | [Windows Server 2025: Alerting — Automation for Portfolio Demo](Project_001447/README.md) |
+| 001448 | [Windows Server 2025: Alerting — Recovery for Portfolio Demo](Project_001448/README.md) |
+| 001449 | [Windows Server 2025: Alerting — Reporting for Portfolio Demo](Project_001449/README.md) |
+| 001450 | [Windows Server 2025: Alerting — Usability Improvement for Portfolio Demo](Project_001450/README.md) |
+| 001451 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for School Lab](Project_001451/README.md) |
+| 001452 | [Windows Server 2025: Scheduled Reporting — Automation for School Lab](Project_001452/README.md) |
+| 001453 | [Windows Server 2025: Scheduled Reporting — Recovery for School Lab](Project_001453/README.md) |
+| 001454 | [Windows Server 2025: Scheduled Reporting — Reporting for School Lab](Project_001454/README.md) |
+| 001455 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for School Lab](Project_001455/README.md) |
+| 001456 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Small Business](Project_001456/README.md) |
+| 001457 | [Windows Server 2025: Scheduled Reporting — Automation for Small Business](Project_001457/README.md) |
+| 001458 | [Windows Server 2025: Scheduled Reporting — Recovery for Small Business](Project_001458/README.md) |
+| 001459 | [Windows Server 2025: Scheduled Reporting — Reporting for Small Business](Project_001459/README.md) |
+| 001460 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Small Business](Project_001460/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
