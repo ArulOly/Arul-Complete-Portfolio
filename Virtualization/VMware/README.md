@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009138 | [VMware: Audit — Recovery for Two-Node Lab](Project_009138/README.md) |
 | 009139 | [VMware: Audit — Reporting for Two-Node Lab](Project_009139/README.md) |
 | 009140 | [VMware: Audit — Usability Improvement for Two-Node Lab](Project_009140/README.md) |
+| 009141 | [VMware: Audit — Baseline Setup for Help Desk](Project_009141/README.md) |
+| 009142 | [VMware: Audit — Automation for Help Desk](Project_009142/README.md) |
+| 009143 | [VMware: Audit — Recovery for Help Desk](Project_009143/README.md) |
+| 009144 | [VMware: Audit — Reporting for Help Desk](Project_009144/README.md) |
+| 009145 | [VMware: Audit — Usability Improvement for Help Desk](Project_009145/README.md) |
+| 009146 | [VMware: Audit — Baseline Setup for Portfolio Demo](Project_009146/README.md) |
+| 009147 | [VMware: Audit — Automation for Portfolio Demo](Project_009147/README.md) |
+| 009148 | [VMware: Audit — Recovery for Portfolio Demo](Project_009148/README.md) |
+| 009149 | [VMware: Audit — Reporting for Portfolio Demo](Project_009149/README.md) |
+| 009150 | [VMware: Audit — Usability Improvement for Portfolio Demo](Project_009150/README.md) |
+| 009151 | [VMware: Log Analysis — Baseline Setup for School Lab](Project_009151/README.md) |
+| 009152 | [VMware: Log Analysis — Automation for School Lab](Project_009152/README.md) |
+| 009153 | [VMware: Log Analysis — Recovery for School Lab](Project_009153/README.md) |
+| 009154 | [VMware: Log Analysis — Reporting for School Lab](Project_009154/README.md) |
+| 009155 | [VMware: Log Analysis — Usability Improvement for School Lab](Project_009155/README.md) |
+| 009156 | [VMware: Log Analysis — Baseline Setup for Small Business](Project_009156/README.md) |
+| 009157 | [VMware: Log Analysis — Automation for Small Business](Project_009157/README.md) |
+| 009158 | [VMware: Log Analysis — Recovery for Small Business](Project_009158/README.md) |
+| 009159 | [VMware: Log Analysis — Reporting for Small Business](Project_009159/README.md) |
+| 009160 | [VMware: Log Analysis — Usability Improvement for Small Business](Project_009160/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
