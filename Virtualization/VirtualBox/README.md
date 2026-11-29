@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008298 | [VirtualBox: Data Import — Recovery for Portfolio Demo](Project_008298/README.md) |
 | 008299 | [VirtualBox: Data Import — Reporting for Portfolio Demo](Project_008299/README.md) |
 | 008300 | [VirtualBox: Data Import — Usability Improvement for Portfolio Demo](Project_008300/README.md) |
+| 008301 | [VirtualBox: Data Export — Baseline Setup for School Lab](Project_008301/README.md) |
+| 008302 | [VirtualBox: Data Export — Automation for School Lab](Project_008302/README.md) |
+| 008303 | [VirtualBox: Data Export — Recovery for School Lab](Project_008303/README.md) |
+| 008304 | [VirtualBox: Data Export — Reporting for School Lab](Project_008304/README.md) |
+| 008305 | [VirtualBox: Data Export — Usability Improvement for School Lab](Project_008305/README.md) |
+| 008306 | [VirtualBox: Data Export — Baseline Setup for Small Business](Project_008306/README.md) |
+| 008307 | [VirtualBox: Data Export — Automation for Small Business](Project_008307/README.md) |
+| 008308 | [VirtualBox: Data Export — Recovery for Small Business](Project_008308/README.md) |
+| 008309 | [VirtualBox: Data Export — Reporting for Small Business](Project_008309/README.md) |
+| 008310 | [VirtualBox: Data Export — Usability Improvement for Small Business](Project_008310/README.md) |
+| 008311 | [VirtualBox: Data Export — Baseline Setup for Home Development](Project_008311/README.md) |
+| 008312 | [VirtualBox: Data Export — Automation for Home Development](Project_008312/README.md) |
+| 008313 | [VirtualBox: Data Export — Recovery for Home Development](Project_008313/README.md) |
+| 008314 | [VirtualBox: Data Export — Reporting for Home Development](Project_008314/README.md) |
+| 008315 | [VirtualBox: Data Export — Usability Improvement for Home Development](Project_008315/README.md) |
+| 008316 | [VirtualBox: Data Export — Baseline Setup for Public Dataset](Project_008316/README.md) |
+| 008317 | [VirtualBox: Data Export — Automation for Public Dataset](Project_008317/README.md) |
+| 008318 | [VirtualBox: Data Export — Recovery for Public Dataset](Project_008318/README.md) |
+| 008319 | [VirtualBox: Data Export — Reporting for Public Dataset](Project_008319/README.md) |
+| 008320 | [VirtualBox: Data Export — Usability Improvement for Public Dataset](Project_008320/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
