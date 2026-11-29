@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007558 | [Cisco IOS: Performance Baseline — Recovery for Small Business](Project_007558/README.md) |
 | 007559 | [Cisco IOS: Performance Baseline — Reporting for Small Business](Project_007559/README.md) |
 | 007560 | [Cisco IOS: Performance Baseline — Usability Improvement for Small Business](Project_007560/README.md) |
+| 007561 | [Cisco IOS: Performance Baseline — Baseline Setup for Home Development](Project_007561/README.md) |
+| 007562 | [Cisco IOS: Performance Baseline — Automation for Home Development](Project_007562/README.md) |
+| 007563 | [Cisco IOS: Performance Baseline — Recovery for Home Development](Project_007563/README.md) |
+| 007564 | [Cisco IOS: Performance Baseline — Reporting for Home Development](Project_007564/README.md) |
+| 007565 | [Cisco IOS: Performance Baseline — Usability Improvement for Home Development](Project_007565/README.md) |
+| 007566 | [Cisco IOS: Performance Baseline — Baseline Setup for Public Dataset](Project_007566/README.md) |
+| 007567 | [Cisco IOS: Performance Baseline — Automation for Public Dataset](Project_007567/README.md) |
+| 007568 | [Cisco IOS: Performance Baseline — Recovery for Public Dataset](Project_007568/README.md) |
+| 007569 | [Cisco IOS: Performance Baseline — Reporting for Public Dataset](Project_007569/README.md) |
+| 007570 | [Cisco IOS: Performance Baseline — Usability Improvement for Public Dataset](Project_007570/README.md) |
+| 007571 | [Cisco IOS: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_007571/README.md) |
+| 007572 | [Cisco IOS: Performance Baseline — Automation for Branch Office Simulator](Project_007572/README.md) |
+| 007573 | [Cisco IOS: Performance Baseline — Recovery for Branch Office Simulator](Project_007573/README.md) |
+| 007574 | [Cisco IOS: Performance Baseline — Reporting for Branch Office Simulator](Project_007574/README.md) |
+| 007575 | [Cisco IOS: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_007575/README.md) |
+| 007576 | [Cisco IOS: Performance Baseline — Baseline Setup for Offline Classroom](Project_007576/README.md) |
+| 007577 | [Cisco IOS: Performance Baseline — Automation for Offline Classroom](Project_007577/README.md) |
+| 007578 | [Cisco IOS: Performance Baseline — Recovery for Offline Classroom](Project_007578/README.md) |
+| 007579 | [Cisco IOS: Performance Baseline — Reporting for Offline Classroom](Project_007579/README.md) |
+| 007580 | [Cisco IOS: Performance Baseline — Usability Improvement for Offline Classroom](Project_007580/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
