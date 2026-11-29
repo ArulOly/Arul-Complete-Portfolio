@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013878 | [MikroTik: Automation — Recovery for Offline Classroom](Project_013878/README.md) |
 | 013879 | [MikroTik: Automation — Reporting for Offline Classroom](Project_013879/README.md) |
 | 013880 | [MikroTik: Automation — Usability Improvement for Offline Classroom](Project_013880/README.md) |
+| 013881 | [MikroTik: Automation — Baseline Setup for Single-Host Lab](Project_013881/README.md) |
+| 013882 | [MikroTik: Automation — Automation for Single-Host Lab](Project_013882/README.md) |
+| 013883 | [MikroTik: Automation — Recovery for Single-Host Lab](Project_013883/README.md) |
+| 013884 | [MikroTik: Automation — Reporting for Single-Host Lab](Project_013884/README.md) |
+| 013885 | [MikroTik: Automation — Usability Improvement for Single-Host Lab](Project_013885/README.md) |
+| 013886 | [MikroTik: Automation — Baseline Setup for Two-Node Lab](Project_013886/README.md) |
+| 013887 | [MikroTik: Automation — Automation for Two-Node Lab](Project_013887/README.md) |
+| 013888 | [MikroTik: Automation — Recovery for Two-Node Lab](Project_013888/README.md) |
+| 013889 | [MikroTik: Automation — Reporting for Two-Node Lab](Project_013889/README.md) |
+| 013890 | [MikroTik: Automation — Usability Improvement for Two-Node Lab](Project_013890/README.md) |
+| 013891 | [MikroTik: Automation — Baseline Setup for Help Desk](Project_013891/README.md) |
+| 013892 | [MikroTik: Automation — Automation for Help Desk](Project_013892/README.md) |
+| 013893 | [MikroTik: Automation — Recovery for Help Desk](Project_013893/README.md) |
+| 013894 | [MikroTik: Automation — Reporting for Help Desk](Project_013894/README.md) |
+| 013895 | [MikroTik: Automation — Usability Improvement for Help Desk](Project_013895/README.md) |
+| 013896 | [MikroTik: Automation — Baseline Setup for Portfolio Demo](Project_013896/README.md) |
+| 013897 | [MikroTik: Automation — Automation for Portfolio Demo](Project_013897/README.md) |
+| 013898 | [MikroTik: Automation — Recovery for Portfolio Demo](Project_013898/README.md) |
+| 013899 | [MikroTik: Automation — Reporting for Portfolio Demo](Project_013899/README.md) |
+| 013900 | [MikroTik: Automation — Usability Improvement for Portfolio Demo](Project_013900/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
