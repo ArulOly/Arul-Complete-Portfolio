@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006358 | [Cisco Packet Tracer: Dashboard — Recovery for Small Business](Project_006358/README.md) |
 | 006359 | [Cisco Packet Tracer: Dashboard — Reporting for Small Business](Project_006359/README.md) |
 | 006360 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Small Business](Project_006360/README.md) |
+| 006361 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Home Development](Project_006361/README.md) |
+| 006362 | [Cisco Packet Tracer: Dashboard — Automation for Home Development](Project_006362/README.md) |
+| 006363 | [Cisco Packet Tracer: Dashboard — Recovery for Home Development](Project_006363/README.md) |
+| 006364 | [Cisco Packet Tracer: Dashboard — Reporting for Home Development](Project_006364/README.md) |
+| 006365 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Home Development](Project_006365/README.md) |
+| 006366 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Public Dataset](Project_006366/README.md) |
+| 006367 | [Cisco Packet Tracer: Dashboard — Automation for Public Dataset](Project_006367/README.md) |
+| 006368 | [Cisco Packet Tracer: Dashboard — Recovery for Public Dataset](Project_006368/README.md) |
+| 006369 | [Cisco Packet Tracer: Dashboard — Reporting for Public Dataset](Project_006369/README.md) |
+| 006370 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Public Dataset](Project_006370/README.md) |
+| 006371 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Branch Office Simulator](Project_006371/README.md) |
+| 006372 | [Cisco Packet Tracer: Dashboard — Automation for Branch Office Simulator](Project_006372/README.md) |
+| 006373 | [Cisco Packet Tracer: Dashboard — Recovery for Branch Office Simulator](Project_006373/README.md) |
+| 006374 | [Cisco Packet Tracer: Dashboard — Reporting for Branch Office Simulator](Project_006374/README.md) |
+| 006375 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Branch Office Simulator](Project_006375/README.md) |
+| 006376 | [Cisco Packet Tracer: Dashboard — Baseline Setup for Offline Classroom](Project_006376/README.md) |
+| 006377 | [Cisco Packet Tracer: Dashboard — Automation for Offline Classroom](Project_006377/README.md) |
+| 006378 | [Cisco Packet Tracer: Dashboard — Recovery for Offline Classroom](Project_006378/README.md) |
+| 006379 | [Cisco Packet Tracer: Dashboard — Reporting for Offline Classroom](Project_006379/README.md) |
+| 006380 | [Cisco Packet Tracer: Dashboard — Usability Improvement for Offline Classroom](Project_006380/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
