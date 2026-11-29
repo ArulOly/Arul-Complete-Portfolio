@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006038 | [Cisco Packet Tracer: Inventory — Recovery for Two-Node Lab](Project_006038/README.md) |
 | 006039 | [Cisco Packet Tracer: Inventory — Reporting for Two-Node Lab](Project_006039/README.md) |
 | 006040 | [Cisco Packet Tracer: Inventory — Usability Improvement for Two-Node Lab](Project_006040/README.md) |
+| 006041 | [Cisco Packet Tracer: Inventory — Baseline Setup for Help Desk](Project_006041/README.md) |
+| 006042 | [Cisco Packet Tracer: Inventory — Automation for Help Desk](Project_006042/README.md) |
+| 006043 | [Cisco Packet Tracer: Inventory — Recovery for Help Desk](Project_006043/README.md) |
+| 006044 | [Cisco Packet Tracer: Inventory — Reporting for Help Desk](Project_006044/README.md) |
+| 006045 | [Cisco Packet Tracer: Inventory — Usability Improvement for Help Desk](Project_006045/README.md) |
+| 006046 | [Cisco Packet Tracer: Inventory — Baseline Setup for Portfolio Demo](Project_006046/README.md) |
+| 006047 | [Cisco Packet Tracer: Inventory — Automation for Portfolio Demo](Project_006047/README.md) |
+| 006048 | [Cisco Packet Tracer: Inventory — Recovery for Portfolio Demo](Project_006048/README.md) |
+| 006049 | [Cisco Packet Tracer: Inventory — Reporting for Portfolio Demo](Project_006049/README.md) |
+| 006050 | [Cisco Packet Tracer: Inventory — Usability Improvement for Portfolio Demo](Project_006050/README.md) |
+| 006051 | [Cisco Packet Tracer: Monitoring — Baseline Setup for School Lab](Project_006051/README.md) |
+| 006052 | [Cisco Packet Tracer: Monitoring — Automation for School Lab](Project_006052/README.md) |
+| 006053 | [Cisco Packet Tracer: Monitoring — Recovery for School Lab](Project_006053/README.md) |
+| 006054 | [Cisco Packet Tracer: Monitoring — Reporting for School Lab](Project_006054/README.md) |
+| 006055 | [Cisco Packet Tracer: Monitoring — Usability Improvement for School Lab](Project_006055/README.md) |
+| 006056 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Small Business](Project_006056/README.md) |
+| 006057 | [Cisco Packet Tracer: Monitoring — Automation for Small Business](Project_006057/README.md) |
+| 006058 | [Cisco Packet Tracer: Monitoring — Recovery for Small Business](Project_006058/README.md) |
+| 006059 | [Cisco Packet Tracer: Monitoring — Reporting for Small Business](Project_006059/README.md) |
+| 006060 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Small Business](Project_006060/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
