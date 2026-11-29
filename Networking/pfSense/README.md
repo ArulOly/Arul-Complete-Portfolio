@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011838 | [pfSense: Documentation Generation — Recovery for Two-Node Lab](Project_011838/README.md) |
 | 011839 | [pfSense: Documentation Generation — Reporting for Two-Node Lab](Project_011839/README.md) |
 | 011840 | [pfSense: Documentation Generation — Usability Improvement for Two-Node Lab](Project_011840/README.md) |
+| 011841 | [pfSense: Documentation Generation — Baseline Setup for Help Desk](Project_011841/README.md) |
+| 011842 | [pfSense: Documentation Generation — Automation for Help Desk](Project_011842/README.md) |
+| 011843 | [pfSense: Documentation Generation — Recovery for Help Desk](Project_011843/README.md) |
+| 011844 | [pfSense: Documentation Generation — Reporting for Help Desk](Project_011844/README.md) |
+| 011845 | [pfSense: Documentation Generation — Usability Improvement for Help Desk](Project_011845/README.md) |
+| 011846 | [pfSense: Documentation Generation — Baseline Setup for Portfolio Demo](Project_011846/README.md) |
+| 011847 | [pfSense: Documentation Generation — Automation for Portfolio Demo](Project_011847/README.md) |
+| 011848 | [pfSense: Documentation Generation — Recovery for Portfolio Demo](Project_011848/README.md) |
+| 011849 | [pfSense: Documentation Generation — Reporting for Portfolio Demo](Project_011849/README.md) |
+| 011850 | [pfSense: Documentation Generation — Usability Improvement for Portfolio Demo](Project_011850/README.md) |
+| 011851 | [pfSense: Automation — Baseline Setup for School Lab](Project_011851/README.md) |
+| 011852 | [pfSense: Automation — Automation for School Lab](Project_011852/README.md) |
+| 011853 | [pfSense: Automation — Recovery for School Lab](Project_011853/README.md) |
+| 011854 | [pfSense: Automation — Reporting for School Lab](Project_011854/README.md) |
+| 011855 | [pfSense: Automation — Usability Improvement for School Lab](Project_011855/README.md) |
+| 011856 | [pfSense: Automation — Baseline Setup for Small Business](Project_011856/README.md) |
+| 011857 | [pfSense: Automation — Automation for Small Business](Project_011857/README.md) |
+| 011858 | [pfSense: Automation — Recovery for Small Business](Project_011858/README.md) |
+| 011859 | [pfSense: Automation — Reporting for Small Business](Project_011859/README.md) |
+| 011860 | [pfSense: Automation — Usability Improvement for Small Business](Project_011860/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
