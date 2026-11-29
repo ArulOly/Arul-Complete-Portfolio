@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012118 | [OPNsense: Audit — Recovery for Public Dataset](Project_012118/README.md) |
 | 012119 | [OPNsense: Audit — Reporting for Public Dataset](Project_012119/README.md) |
 | 012120 | [OPNsense: Audit — Usability Improvement for Public Dataset](Project_012120/README.md) |
+| 012121 | [OPNsense: Audit — Baseline Setup for Branch Office Simulator](Project_012121/README.md) |
+| 012122 | [OPNsense: Audit — Automation for Branch Office Simulator](Project_012122/README.md) |
+| 012123 | [OPNsense: Audit — Recovery for Branch Office Simulator](Project_012123/README.md) |
+| 012124 | [OPNsense: Audit — Reporting for Branch Office Simulator](Project_012124/README.md) |
+| 012125 | [OPNsense: Audit — Usability Improvement for Branch Office Simulator](Project_012125/README.md) |
+| 012126 | [OPNsense: Audit — Baseline Setup for Offline Classroom](Project_012126/README.md) |
+| 012127 | [OPNsense: Audit — Automation for Offline Classroom](Project_012127/README.md) |
+| 012128 | [OPNsense: Audit — Recovery for Offline Classroom](Project_012128/README.md) |
+| 012129 | [OPNsense: Audit — Reporting for Offline Classroom](Project_012129/README.md) |
+| 012130 | [OPNsense: Audit — Usability Improvement for Offline Classroom](Project_012130/README.md) |
+| 012131 | [OPNsense: Audit — Baseline Setup for Single-Host Lab](Project_012131/README.md) |
+| 012132 | [OPNsense: Audit — Automation for Single-Host Lab](Project_012132/README.md) |
+| 012133 | [OPNsense: Audit — Recovery for Single-Host Lab](Project_012133/README.md) |
+| 012134 | [OPNsense: Audit — Reporting for Single-Host Lab](Project_012134/README.md) |
+| 012135 | [OPNsense: Audit — Usability Improvement for Single-Host Lab](Project_012135/README.md) |
+| 012136 | [OPNsense: Audit — Baseline Setup for Two-Node Lab](Project_012136/README.md) |
+| 012137 | [OPNsense: Audit — Automation for Two-Node Lab](Project_012137/README.md) |
+| 012138 | [OPNsense: Audit — Recovery for Two-Node Lab](Project_012138/README.md) |
+| 012139 | [OPNsense: Audit — Reporting for Two-Node Lab](Project_012139/README.md) |
+| 012140 | [OPNsense: Audit — Usability Improvement for Two-Node Lab](Project_012140/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
