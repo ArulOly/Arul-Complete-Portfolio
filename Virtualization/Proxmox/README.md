@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010978 | [Proxmox: Recovery Test — Recovery for Offline Classroom](Project_010978/README.md) |
 | 010979 | [Proxmox: Recovery Test — Reporting for Offline Classroom](Project_010979/README.md) |
 | 010980 | [Proxmox: Recovery Test — Usability Improvement for Offline Classroom](Project_010980/README.md) |
+| 010981 | [Proxmox: Recovery Test — Baseline Setup for Single-Host Lab](Project_010981/README.md) |
+| 010982 | [Proxmox: Recovery Test — Automation for Single-Host Lab](Project_010982/README.md) |
+| 010983 | [Proxmox: Recovery Test — Recovery for Single-Host Lab](Project_010983/README.md) |
+| 010984 | [Proxmox: Recovery Test — Reporting for Single-Host Lab](Project_010984/README.md) |
+| 010985 | [Proxmox: Recovery Test — Usability Improvement for Single-Host Lab](Project_010985/README.md) |
+| 010986 | [Proxmox: Recovery Test — Baseline Setup for Two-Node Lab](Project_010986/README.md) |
+| 010987 | [Proxmox: Recovery Test — Automation for Two-Node Lab](Project_010987/README.md) |
+| 010988 | [Proxmox: Recovery Test — Recovery for Two-Node Lab](Project_010988/README.md) |
+| 010989 | [Proxmox: Recovery Test — Reporting for Two-Node Lab](Project_010989/README.md) |
+| 010990 | [Proxmox: Recovery Test — Usability Improvement for Two-Node Lab](Project_010990/README.md) |
+| 010991 | [Proxmox: Recovery Test — Baseline Setup for Help Desk](Project_010991/README.md) |
+| 010992 | [Proxmox: Recovery Test — Automation for Help Desk](Project_010992/README.md) |
+| 010993 | [Proxmox: Recovery Test — Recovery for Help Desk](Project_010993/README.md) |
+| 010994 | [Proxmox: Recovery Test — Reporting for Help Desk](Project_010994/README.md) |
+| 010995 | [Proxmox: Recovery Test — Usability Improvement for Help Desk](Project_010995/README.md) |
+| 010996 | [Proxmox: Recovery Test — Baseline Setup for Portfolio Demo](Project_010996/README.md) |
+| 010997 | [Proxmox: Recovery Test — Automation for Portfolio Demo](Project_010997/README.md) |
+| 010998 | [Proxmox: Recovery Test — Recovery for Portfolio Demo](Project_010998/README.md) |
+| 010999 | [Proxmox: Recovery Test — Reporting for Portfolio Demo](Project_010999/README.md) |
+| 011000 | [Proxmox: Recovery Test — Usability Improvement for Portfolio Demo](Project_011000/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
