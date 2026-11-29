@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006798 | [Cisco Packet Tracer: Data Validation — Recovery for Portfolio Demo](Project_006798/README.md) |
 | 006799 | [Cisco Packet Tracer: Data Validation — Reporting for Portfolio Demo](Project_006799/README.md) |
 | 006800 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Portfolio Demo](Project_006800/README.md) |
+| 006801 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for School Lab](Project_006801/README.md) |
+| 006802 | [Cisco Packet Tracer: Documentation Generation — Automation for School Lab](Project_006802/README.md) |
+| 006803 | [Cisco Packet Tracer: Documentation Generation — Recovery for School Lab](Project_006803/README.md) |
+| 006804 | [Cisco Packet Tracer: Documentation Generation — Reporting for School Lab](Project_006804/README.md) |
+| 006805 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for School Lab](Project_006805/README.md) |
+| 006806 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Small Business](Project_006806/README.md) |
+| 006807 | [Cisco Packet Tracer: Documentation Generation — Automation for Small Business](Project_006807/README.md) |
+| 006808 | [Cisco Packet Tracer: Documentation Generation — Recovery for Small Business](Project_006808/README.md) |
+| 006809 | [Cisco Packet Tracer: Documentation Generation — Reporting for Small Business](Project_006809/README.md) |
+| 006810 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Small Business](Project_006810/README.md) |
+| 006811 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Home Development](Project_006811/README.md) |
+| 006812 | [Cisco Packet Tracer: Documentation Generation — Automation for Home Development](Project_006812/README.md) |
+| 006813 | [Cisco Packet Tracer: Documentation Generation — Recovery for Home Development](Project_006813/README.md) |
+| 006814 | [Cisco Packet Tracer: Documentation Generation — Reporting for Home Development](Project_006814/README.md) |
+| 006815 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Home Development](Project_006815/README.md) |
+| 006816 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Public Dataset](Project_006816/README.md) |
+| 006817 | [Cisco Packet Tracer: Documentation Generation — Automation for Public Dataset](Project_006817/README.md) |
+| 006818 | [Cisco Packet Tracer: Documentation Generation — Recovery for Public Dataset](Project_006818/README.md) |
+| 006819 | [Cisco Packet Tracer: Documentation Generation — Reporting for Public Dataset](Project_006819/README.md) |
+| 006820 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Public Dataset](Project_006820/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
