@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010958 | [Proxmox: Recovery Test — Recovery for Small Business](Project_010958/README.md) |
 | 010959 | [Proxmox: Recovery Test — Reporting for Small Business](Project_010959/README.md) |
 | 010960 | [Proxmox: Recovery Test — Usability Improvement for Small Business](Project_010960/README.md) |
+| 010961 | [Proxmox: Recovery Test — Baseline Setup for Home Development](Project_010961/README.md) |
+| 010962 | [Proxmox: Recovery Test — Automation for Home Development](Project_010962/README.md) |
+| 010963 | [Proxmox: Recovery Test — Recovery for Home Development](Project_010963/README.md) |
+| 010964 | [Proxmox: Recovery Test — Reporting for Home Development](Project_010964/README.md) |
+| 010965 | [Proxmox: Recovery Test — Usability Improvement for Home Development](Project_010965/README.md) |
+| 010966 | [Proxmox: Recovery Test — Baseline Setup for Public Dataset](Project_010966/README.md) |
+| 010967 | [Proxmox: Recovery Test — Automation for Public Dataset](Project_010967/README.md) |
+| 010968 | [Proxmox: Recovery Test — Recovery for Public Dataset](Project_010968/README.md) |
+| 010969 | [Proxmox: Recovery Test — Reporting for Public Dataset](Project_010969/README.md) |
+| 010970 | [Proxmox: Recovery Test — Usability Improvement for Public Dataset](Project_010970/README.md) |
+| 010971 | [Proxmox: Recovery Test — Baseline Setup for Branch Office Simulator](Project_010971/README.md) |
+| 010972 | [Proxmox: Recovery Test — Automation for Branch Office Simulator](Project_010972/README.md) |
+| 010973 | [Proxmox: Recovery Test — Recovery for Branch Office Simulator](Project_010973/README.md) |
+| 010974 | [Proxmox: Recovery Test — Reporting for Branch Office Simulator](Project_010974/README.md) |
+| 010975 | [Proxmox: Recovery Test — Usability Improvement for Branch Office Simulator](Project_010975/README.md) |
+| 010976 | [Proxmox: Recovery Test — Baseline Setup for Offline Classroom](Project_010976/README.md) |
+| 010977 | [Proxmox: Recovery Test — Automation for Offline Classroom](Project_010977/README.md) |
+| 010978 | [Proxmox: Recovery Test — Recovery for Offline Classroom](Project_010978/README.md) |
+| 010979 | [Proxmox: Recovery Test — Reporting for Offline Classroom](Project_010979/README.md) |
+| 010980 | [Proxmox: Recovery Test — Usability Improvement for Offline Classroom](Project_010980/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
