@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000218 | [Windows 11: Backup Verification — Recovery for Public Dataset](Project_000218/README.md) |
 | 000219 | [Windows 11: Backup Verification — Reporting for Public Dataset](Project_000219/README.md) |
 | 000220 | [Windows 11: Backup Verification — Usability Improvement for Public Dataset](Project_000220/README.md) |
+| 000221 | [Windows 11: Backup Verification — Baseline Setup for Branch Office Simulator](Project_000221/README.md) |
+| 000222 | [Windows 11: Backup Verification — Automation for Branch Office Simulator](Project_000222/README.md) |
+| 000223 | [Windows 11: Backup Verification — Recovery for Branch Office Simulator](Project_000223/README.md) |
+| 000224 | [Windows 11: Backup Verification — Reporting for Branch Office Simulator](Project_000224/README.md) |
+| 000225 | [Windows 11: Backup Verification — Usability Improvement for Branch Office Simulator](Project_000225/README.md) |
+| 000226 | [Windows 11: Backup Verification — Baseline Setup for Offline Classroom](Project_000226/README.md) |
+| 000227 | [Windows 11: Backup Verification — Automation for Offline Classroom](Project_000227/README.md) |
+| 000228 | [Windows 11: Backup Verification — Recovery for Offline Classroom](Project_000228/README.md) |
+| 000229 | [Windows 11: Backup Verification — Reporting for Offline Classroom](Project_000229/README.md) |
+| 000230 | [Windows 11: Backup Verification — Usability Improvement for Offline Classroom](Project_000230/README.md) |
+| 000231 | [Windows 11: Backup Verification — Baseline Setup for Single-Host Lab](Project_000231/README.md) |
+| 000232 | [Windows 11: Backup Verification — Automation for Single-Host Lab](Project_000232/README.md) |
+| 000233 | [Windows 11: Backup Verification — Recovery for Single-Host Lab](Project_000233/README.md) |
+| 000234 | [Windows 11: Backup Verification — Reporting for Single-Host Lab](Project_000234/README.md) |
+| 000235 | [Windows 11: Backup Verification — Usability Improvement for Single-Host Lab](Project_000235/README.md) |
+| 000236 | [Windows 11: Backup Verification — Baseline Setup for Two-Node Lab](Project_000236/README.md) |
+| 000237 | [Windows 11: Backup Verification — Automation for Two-Node Lab](Project_000237/README.md) |
+| 000238 | [Windows 11: Backup Verification — Recovery for Two-Node Lab](Project_000238/README.md) |
+| 000239 | [Windows 11: Backup Verification — Reporting for Two-Node Lab](Project_000239/README.md) |
+| 000240 | [Windows 11: Backup Verification — Usability Improvement for Two-Node Lab](Project_000240/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
