@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012438 | [OPNsense: Alerting — Recovery for Two-Node Lab](Project_012438/README.md) |
 | 012439 | [OPNsense: Alerting — Reporting for Two-Node Lab](Project_012439/README.md) |
 | 012440 | [OPNsense: Alerting — Usability Improvement for Two-Node Lab](Project_012440/README.md) |
+| 012441 | [OPNsense: Alerting — Baseline Setup for Help Desk](Project_012441/README.md) |
+| 012442 | [OPNsense: Alerting — Automation for Help Desk](Project_012442/README.md) |
+| 012443 | [OPNsense: Alerting — Recovery for Help Desk](Project_012443/README.md) |
+| 012444 | [OPNsense: Alerting — Reporting for Help Desk](Project_012444/README.md) |
+| 012445 | [OPNsense: Alerting — Usability Improvement for Help Desk](Project_012445/README.md) |
+| 012446 | [OPNsense: Alerting — Baseline Setup for Portfolio Demo](Project_012446/README.md) |
+| 012447 | [OPNsense: Alerting — Automation for Portfolio Demo](Project_012447/README.md) |
+| 012448 | [OPNsense: Alerting — Recovery for Portfolio Demo](Project_012448/README.md) |
+| 012449 | [OPNsense: Alerting — Reporting for Portfolio Demo](Project_012449/README.md) |
+| 012450 | [OPNsense: Alerting — Usability Improvement for Portfolio Demo](Project_012450/README.md) |
+| 012451 | [OPNsense: Scheduled Reporting — Baseline Setup for School Lab](Project_012451/README.md) |
+| 012452 | [OPNsense: Scheduled Reporting — Automation for School Lab](Project_012452/README.md) |
+| 012453 | [OPNsense: Scheduled Reporting — Recovery for School Lab](Project_012453/README.md) |
+| 012454 | [OPNsense: Scheduled Reporting — Reporting for School Lab](Project_012454/README.md) |
+| 012455 | [OPNsense: Scheduled Reporting — Usability Improvement for School Lab](Project_012455/README.md) |
+| 012456 | [OPNsense: Scheduled Reporting — Baseline Setup for Small Business](Project_012456/README.md) |
+| 012457 | [OPNsense: Scheduled Reporting — Automation for Small Business](Project_012457/README.md) |
+| 012458 | [OPNsense: Scheduled Reporting — Recovery for Small Business](Project_012458/README.md) |
+| 012459 | [OPNsense: Scheduled Reporting — Reporting for Small Business](Project_012459/README.md) |
+| 012460 | [OPNsense: Scheduled Reporting — Usability Improvement for Small Business](Project_012460/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
