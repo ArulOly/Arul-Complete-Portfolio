@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011858 | [pfSense: Automation — Recovery for Small Business](Project_011858/README.md) |
 | 011859 | [pfSense: Automation — Reporting for Small Business](Project_011859/README.md) |
 | 011860 | [pfSense: Automation — Usability Improvement for Small Business](Project_011860/README.md) |
+| 011861 | [pfSense: Automation — Baseline Setup for Home Development](Project_011861/README.md) |
+| 011862 | [pfSense: Automation — Automation for Home Development](Project_011862/README.md) |
+| 011863 | [pfSense: Automation — Recovery for Home Development](Project_011863/README.md) |
+| 011864 | [pfSense: Automation — Reporting for Home Development](Project_011864/README.md) |
+| 011865 | [pfSense: Automation — Usability Improvement for Home Development](Project_011865/README.md) |
+| 011866 | [pfSense: Automation — Baseline Setup for Public Dataset](Project_011866/README.md) |
+| 011867 | [pfSense: Automation — Automation for Public Dataset](Project_011867/README.md) |
+| 011868 | [pfSense: Automation — Recovery for Public Dataset](Project_011868/README.md) |
+| 011869 | [pfSense: Automation — Reporting for Public Dataset](Project_011869/README.md) |
+| 011870 | [pfSense: Automation — Usability Improvement for Public Dataset](Project_011870/README.md) |
+| 011871 | [pfSense: Automation — Baseline Setup for Branch Office Simulator](Project_011871/README.md) |
+| 011872 | [pfSense: Automation — Automation for Branch Office Simulator](Project_011872/README.md) |
+| 011873 | [pfSense: Automation — Recovery for Branch Office Simulator](Project_011873/README.md) |
+| 011874 | [pfSense: Automation — Reporting for Branch Office Simulator](Project_011874/README.md) |
+| 011875 | [pfSense: Automation — Usability Improvement for Branch Office Simulator](Project_011875/README.md) |
+| 011876 | [pfSense: Automation — Baseline Setup for Offline Classroom](Project_011876/README.md) |
+| 011877 | [pfSense: Automation — Automation for Offline Classroom](Project_011877/README.md) |
+| 011878 | [pfSense: Automation — Recovery for Offline Classroom](Project_011878/README.md) |
+| 011879 | [pfSense: Automation — Reporting for Offline Classroom](Project_011879/README.md) |
+| 011880 | [pfSense: Automation — Usability Improvement for Offline Classroom](Project_011880/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
