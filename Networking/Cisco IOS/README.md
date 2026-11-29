@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007798 | [Cisco IOS: Data Validation — Recovery for Portfolio Demo](Project_007798/README.md) |
 | 007799 | [Cisco IOS: Data Validation — Reporting for Portfolio Demo](Project_007799/README.md) |
 | 007800 | [Cisco IOS: Data Validation — Usability Improvement for Portfolio Demo](Project_007800/README.md) |
+| 007801 | [Cisco IOS: Documentation Generation — Baseline Setup for School Lab](Project_007801/README.md) |
+| 007802 | [Cisco IOS: Documentation Generation — Automation for School Lab](Project_007802/README.md) |
+| 007803 | [Cisco IOS: Documentation Generation — Recovery for School Lab](Project_007803/README.md) |
+| 007804 | [Cisco IOS: Documentation Generation — Reporting for School Lab](Project_007804/README.md) |
+| 007805 | [Cisco IOS: Documentation Generation — Usability Improvement for School Lab](Project_007805/README.md) |
+| 007806 | [Cisco IOS: Documentation Generation — Baseline Setup for Small Business](Project_007806/README.md) |
+| 007807 | [Cisco IOS: Documentation Generation — Automation for Small Business](Project_007807/README.md) |
+| 007808 | [Cisco IOS: Documentation Generation — Recovery for Small Business](Project_007808/README.md) |
+| 007809 | [Cisco IOS: Documentation Generation — Reporting for Small Business](Project_007809/README.md) |
+| 007810 | [Cisco IOS: Documentation Generation — Usability Improvement for Small Business](Project_007810/README.md) |
+| 007811 | [Cisco IOS: Documentation Generation — Baseline Setup for Home Development](Project_007811/README.md) |
+| 007812 | [Cisco IOS: Documentation Generation — Automation for Home Development](Project_007812/README.md) |
+| 007813 | [Cisco IOS: Documentation Generation — Recovery for Home Development](Project_007813/README.md) |
+| 007814 | [Cisco IOS: Documentation Generation — Reporting for Home Development](Project_007814/README.md) |
+| 007815 | [Cisco IOS: Documentation Generation — Usability Improvement for Home Development](Project_007815/README.md) |
+| 007816 | [Cisco IOS: Documentation Generation — Baseline Setup for Public Dataset](Project_007816/README.md) |
+| 007817 | [Cisco IOS: Documentation Generation — Automation for Public Dataset](Project_007817/README.md) |
+| 007818 | [Cisco IOS: Documentation Generation — Recovery for Public Dataset](Project_007818/README.md) |
+| 007819 | [Cisco IOS: Documentation Generation — Reporting for Public Dataset](Project_007819/README.md) |
+| 007820 | [Cisco IOS: Documentation Generation — Usability Improvement for Public Dataset](Project_007820/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
