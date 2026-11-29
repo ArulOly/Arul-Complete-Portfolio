@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,100 of 2,000
+**Documented** 1,200 of 2,000
 
 ## Projects
 
@@ -1108,5 +1108,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 077098 | [Design An Audit Log Viewer — Conference Schedule](Project_077098/README.md) |
 | 077099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_077099/README.md) |
 | 077100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_077100/README.md) |
+| 077101 | [Build A Workflow Status Tracker — School Library](Project_077101/README.md) |
+| 077102 | [Build A Workflow Status Tracker — Community Garden](Project_077102/README.md) |
+| 077103 | [Build A Workflow Status Tracker — Public Transport Timetable](Project_077103/README.md) |
+| 077104 | [Build A Workflow Status Tracker — Museum Exhibit](Project_077104/README.md) |
+| 077105 | [Build A Workflow Status Tracker — Local Weather Archive](Project_077105/README.md) |
+| 077106 | [Build A Workflow Status Tracker — Student Club](Project_077106/README.md) |
+| 077107 | [Build A Workflow Status Tracker — Sports Tournament](Project_077107/README.md) |
+| 077108 | [Build A Workflow Status Tracker — Recycling Program](Project_077108/README.md) |
+| 077109 | [Build A Workflow Status Tracker — City Tree Inventory](Project_077109/README.md) |
+| 077110 | [Build A Workflow Status Tracker — Classroom Attendance](Project_077110/README.md) |
+| 077111 | [Build A Workflow Status Tracker — Volunteer Roster](Project_077111/README.md) |
+| 077112 | [Build A Workflow Status Tracker — Small Bookstore](Project_077112/README.md) |
+| 077113 | [Build A Workflow Status Tracker — Campus Cafeteria](Project_077113/README.md) |
+| 077114 | [Build A Workflow Status Tracker — Science Fair](Project_077114/README.md) |
+| 077115 | [Build A Workflow Status Tracker — Animal Shelter](Project_077115/README.md) |
+| 077116 | [Build A Workflow Status Tracker — Local History Archive](Project_077116/README.md) |
+| 077117 | [Build A Workflow Status Tracker — Neighborhood Events](Project_077117/README.md) |
+| 077118 | [Build A Workflow Status Tracker — Bike Share Station](Project_077118/README.md) |
+| 077119 | [Build A Workflow Status Tracker — School Timetable](Project_077119/README.md) |
+| 077120 | [Build A Workflow Status Tracker — Art Gallery](Project_077120/README.md) |
+| 077121 | [Build A Workflow Status Tracker — Community Health Education](Project_077121/README.md) |
+| 077122 | [Build A Workflow Status Tracker — Food Donation Inventory](Project_077122/README.md) |
+| 077123 | [Build A Workflow Status Tracker — Language Learning Group](Project_077123/README.md) |
+| 077124 | [Build A Workflow Status Tracker — Public Park Maintenance](Project_077124/README.md) |
+| 077125 | [Build A Workflow Status Tracker — Energy Usage Sample](Project_077125/README.md) |
+| 077126 | [Build A Workflow Status Tracker — Water Consumption Sample](Project_077126/README.md) |
+| 077127 | [Build A Workflow Status Tracker — School Equipment Checkout](Project_077127/README.md) |
+| 077128 | [Build A Workflow Status Tracker — Charity Fundraiser](Project_077128/README.md) |
+| 077129 | [Build A Workflow Status Tracker — Music Practice Log](Project_077129/README.md) |
+| 077130 | [Build A Workflow Status Tracker — Reading Challenge](Project_077130/README.md) |
+| 077131 | [Build A Workflow Status Tracker — Online Course Catalog](Project_077131/README.md) |
+| 077132 | [Build A Workflow Status Tracker — Farmers Market](Project_077132/README.md) |
+| 077133 | [Build A Workflow Status Tracker — Accessible Travel Guide](Project_077133/README.md) |
+| 077134 | [Build A Workflow Status Tracker — Wildlife Observation](Project_077134/README.md) |
+| 077135 | [Build A Workflow Status Tracker — Campus Room Booking](Project_077135/README.md) |
+| 077136 | [Build A Workflow Status Tracker — Photography Collection](Project_077136/README.md) |
+| 077137 | [Build A Workflow Status Tracker — Study Planner](Project_077137/README.md) |
+| 077138 | [Build A Workflow Status Tracker — Plant Nursery](Project_077138/README.md) |
+| 077139 | [Build A Workflow Status Tracker — Makerspace Equipment](Project_077139/README.md) |
+| 077140 | [Build A Workflow Status Tracker — Heritage Trail](Project_077140/README.md) |
+| 077141 | [Build A Workflow Status Tracker — Community Workshop](Project_077141/README.md) |
+| 077142 | [Build A Workflow Status Tracker — Movie Review Collection](Project_077142/README.md) |
+| 077143 | [Build A Workflow Status Tracker — Digital Recipe Book](Project_077143/README.md) |
+| 077144 | [Build A Workflow Status Tracker — School Newsletter](Project_077144/README.md) |
+| 077145 | [Build A Workflow Status Tracker — Science Experiment Log](Project_077145/README.md) |
+| 077146 | [Build A Workflow Status Tracker — Fictional Retail Store](Project_077146/README.md) |
+| 077147 | [Build A Workflow Status Tracker — Board Game Collection](Project_077147/README.md) |
+| 077148 | [Build A Workflow Status Tracker — Conference Schedule](Project_077148/README.md) |
+| 077149 | [Build A Workflow Status Tracker — Public Datasets Catalog](Project_077149/README.md) |
+| 077150 | [Build A Workflow Status Tracker — Personal Knowledge Base](Project_077150/README.md) |
+| 077151 | [Create A File Consistency Checker — School Library](Project_077151/README.md) |
+| 077152 | [Create A File Consistency Checker — Community Garden](Project_077152/README.md) |
+| 077153 | [Create A File Consistency Checker — Public Transport Timetable](Project_077153/README.md) |
+| 077154 | [Create A File Consistency Checker — Museum Exhibit](Project_077154/README.md) |
+| 077155 | [Create A File Consistency Checker — Local Weather Archive](Project_077155/README.md) |
+| 077156 | [Create A File Consistency Checker — Student Club](Project_077156/README.md) |
+| 077157 | [Create A File Consistency Checker — Sports Tournament](Project_077157/README.md) |
+| 077158 | [Create A File Consistency Checker — Recycling Program](Project_077158/README.md) |
+| 077159 | [Create A File Consistency Checker — City Tree Inventory](Project_077159/README.md) |
+| 077160 | [Create A File Consistency Checker — Classroom Attendance](Project_077160/README.md) |
+| 077161 | [Create A File Consistency Checker — Volunteer Roster](Project_077161/README.md) |
+| 077162 | [Create A File Consistency Checker — Small Bookstore](Project_077162/README.md) |
+| 077163 | [Create A File Consistency Checker — Campus Cafeteria](Project_077163/README.md) |
+| 077164 | [Create A File Consistency Checker — Science Fair](Project_077164/README.md) |
+| 077165 | [Create A File Consistency Checker — Animal Shelter](Project_077165/README.md) |
+| 077166 | [Create A File Consistency Checker — Local History Archive](Project_077166/README.md) |
+| 077167 | [Create A File Consistency Checker — Neighborhood Events](Project_077167/README.md) |
+| 077168 | [Create A File Consistency Checker — Bike Share Station](Project_077168/README.md) |
+| 077169 | [Create A File Consistency Checker — School Timetable](Project_077169/README.md) |
+| 077170 | [Create A File Consistency Checker — Art Gallery](Project_077170/README.md) |
+| 077171 | [Create A File Consistency Checker — Community Health Education](Project_077171/README.md) |
+| 077172 | [Create A File Consistency Checker — Food Donation Inventory](Project_077172/README.md) |
+| 077173 | [Create A File Consistency Checker — Language Learning Group](Project_077173/README.md) |
+| 077174 | [Create A File Consistency Checker — Public Park Maintenance](Project_077174/README.md) |
+| 077175 | [Create A File Consistency Checker — Energy Usage Sample](Project_077175/README.md) |
+| 077176 | [Create A File Consistency Checker — Water Consumption Sample](Project_077176/README.md) |
+| 077177 | [Create A File Consistency Checker — School Equipment Checkout](Project_077177/README.md) |
+| 077178 | [Create A File Consistency Checker — Charity Fundraiser](Project_077178/README.md) |
+| 077179 | [Create A File Consistency Checker — Music Practice Log](Project_077179/README.md) |
+| 077180 | [Create A File Consistency Checker — Reading Challenge](Project_077180/README.md) |
+| 077181 | [Create A File Consistency Checker — Online Course Catalog](Project_077181/README.md) |
+| 077182 | [Create A File Consistency Checker — Farmers Market](Project_077182/README.md) |
+| 077183 | [Create A File Consistency Checker — Accessible Travel Guide](Project_077183/README.md) |
+| 077184 | [Create A File Consistency Checker — Wildlife Observation](Project_077184/README.md) |
+| 077185 | [Create A File Consistency Checker — Campus Room Booking](Project_077185/README.md) |
+| 077186 | [Create A File Consistency Checker — Photography Collection](Project_077186/README.md) |
+| 077187 | [Create A File Consistency Checker — Study Planner](Project_077187/README.md) |
+| 077188 | [Create A File Consistency Checker — Plant Nursery](Project_077188/README.md) |
+| 077189 | [Create A File Consistency Checker — Makerspace Equipment](Project_077189/README.md) |
+| 077190 | [Create A File Consistency Checker — Heritage Trail](Project_077190/README.md) |
+| 077191 | [Create A File Consistency Checker — Community Workshop](Project_077191/README.md) |
+| 077192 | [Create A File Consistency Checker — Movie Review Collection](Project_077192/README.md) |
+| 077193 | [Create A File Consistency Checker — Digital Recipe Book](Project_077193/README.md) |
+| 077194 | [Create A File Consistency Checker — School Newsletter](Project_077194/README.md) |
+| 077195 | [Create A File Consistency Checker — Science Experiment Log](Project_077195/README.md) |
+| 077196 | [Create A File Consistency Checker — Fictional Retail Store](Project_077196/README.md) |
+| 077197 | [Create A File Consistency Checker — Board Game Collection](Project_077197/README.md) |
+| 077198 | [Create A File Consistency Checker — Conference Schedule](Project_077198/README.md) |
+| 077199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_077199/README.md) |
+| 077200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_077200/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
