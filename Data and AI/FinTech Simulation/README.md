@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 100 of 2,000
+**Documented** 200 of 2,000
 
 ## Projects
 
@@ -108,5 +108,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 076098 | [Create A Validation Pipeline — Conference Schedule](Project_076098/README.md) |
 | 076099 | [Create A Validation Pipeline — Public Datasets Catalog](Project_076099/README.md) |
 | 076100 | [Create A Validation Pipeline — Personal Knowledge Base](Project_076100/README.md) |
+| 076101 | [Develop A Progress Dashboard — School Library](Project_076101/README.md) |
+| 076102 | [Develop A Progress Dashboard — Community Garden](Project_076102/README.md) |
+| 076103 | [Develop A Progress Dashboard — Public Transport Timetable](Project_076103/README.md) |
+| 076104 | [Develop A Progress Dashboard — Museum Exhibit](Project_076104/README.md) |
+| 076105 | [Develop A Progress Dashboard — Local Weather Archive](Project_076105/README.md) |
+| 076106 | [Develop A Progress Dashboard — Student Club](Project_076106/README.md) |
+| 076107 | [Develop A Progress Dashboard — Sports Tournament](Project_076107/README.md) |
+| 076108 | [Develop A Progress Dashboard — Recycling Program](Project_076108/README.md) |
+| 076109 | [Develop A Progress Dashboard — City Tree Inventory](Project_076109/README.md) |
+| 076110 | [Develop A Progress Dashboard — Classroom Attendance](Project_076110/README.md) |
+| 076111 | [Develop A Progress Dashboard — Volunteer Roster](Project_076111/README.md) |
+| 076112 | [Develop A Progress Dashboard — Small Bookstore](Project_076112/README.md) |
+| 076113 | [Develop A Progress Dashboard — Campus Cafeteria](Project_076113/README.md) |
+| 076114 | [Develop A Progress Dashboard — Science Fair](Project_076114/README.md) |
+| 076115 | [Develop A Progress Dashboard — Animal Shelter](Project_076115/README.md) |
+| 076116 | [Develop A Progress Dashboard — Local History Archive](Project_076116/README.md) |
+| 076117 | [Develop A Progress Dashboard — Neighborhood Events](Project_076117/README.md) |
+| 076118 | [Develop A Progress Dashboard — Bike Share Station](Project_076118/README.md) |
+| 076119 | [Develop A Progress Dashboard — School Timetable](Project_076119/README.md) |
+| 076120 | [Develop A Progress Dashboard — Art Gallery](Project_076120/README.md) |
+| 076121 | [Develop A Progress Dashboard — Community Health Education](Project_076121/README.md) |
+| 076122 | [Develop A Progress Dashboard — Food Donation Inventory](Project_076122/README.md) |
+| 076123 | [Develop A Progress Dashboard — Language Learning Group](Project_076123/README.md) |
+| 076124 | [Develop A Progress Dashboard — Public Park Maintenance](Project_076124/README.md) |
+| 076125 | [Develop A Progress Dashboard — Energy Usage Sample](Project_076125/README.md) |
+| 076126 | [Develop A Progress Dashboard — Water Consumption Sample](Project_076126/README.md) |
+| 076127 | [Develop A Progress Dashboard — School Equipment Checkout](Project_076127/README.md) |
+| 076128 | [Develop A Progress Dashboard — Charity Fundraiser](Project_076128/README.md) |
+| 076129 | [Develop A Progress Dashboard — Music Practice Log](Project_076129/README.md) |
+| 076130 | [Develop A Progress Dashboard — Reading Challenge](Project_076130/README.md) |
+| 076131 | [Develop A Progress Dashboard — Online Course Catalog](Project_076131/README.md) |
+| 076132 | [Develop A Progress Dashboard — Farmers Market](Project_076132/README.md) |
+| 076133 | [Develop A Progress Dashboard — Accessible Travel Guide](Project_076133/README.md) |
+| 076134 | [Develop A Progress Dashboard — Wildlife Observation](Project_076134/README.md) |
+| 076135 | [Develop A Progress Dashboard — Campus Room Booking](Project_076135/README.md) |
+| 076136 | [Develop A Progress Dashboard — Photography Collection](Project_076136/README.md) |
+| 076137 | [Develop A Progress Dashboard — Study Planner](Project_076137/README.md) |
+| 076138 | [Develop A Progress Dashboard — Plant Nursery](Project_076138/README.md) |
+| 076139 | [Develop A Progress Dashboard — Makerspace Equipment](Project_076139/README.md) |
+| 076140 | [Develop A Progress Dashboard — Heritage Trail](Project_076140/README.md) |
+| 076141 | [Develop A Progress Dashboard — Community Workshop](Project_076141/README.md) |
+| 076142 | [Develop A Progress Dashboard — Movie Review Collection](Project_076142/README.md) |
+| 076143 | [Develop A Progress Dashboard — Digital Recipe Book](Project_076143/README.md) |
+| 076144 | [Develop A Progress Dashboard — School Newsletter](Project_076144/README.md) |
+| 076145 | [Develop A Progress Dashboard — Science Experiment Log](Project_076145/README.md) |
+| 076146 | [Develop A Progress Dashboard — Fictional Retail Store](Project_076146/README.md) |
+| 076147 | [Develop A Progress Dashboard — Board Game Collection](Project_076147/README.md) |
+| 076148 | [Develop A Progress Dashboard — Conference Schedule](Project_076148/README.md) |
+| 076149 | [Develop A Progress Dashboard — Public Datasets Catalog](Project_076149/README.md) |
+| 076150 | [Develop A Progress Dashboard — Personal Knowledge Base](Project_076150/README.md) |
+| 076151 | [Design A Rules-Based Recommender — School Library](Project_076151/README.md) |
+| 076152 | [Design A Rules-Based Recommender — Community Garden](Project_076152/README.md) |
+| 076153 | [Design A Rules-Based Recommender — Public Transport Timetable](Project_076153/README.md) |
+| 076154 | [Design A Rules-Based Recommender — Museum Exhibit](Project_076154/README.md) |
+| 076155 | [Design A Rules-Based Recommender — Local Weather Archive](Project_076155/README.md) |
+| 076156 | [Design A Rules-Based Recommender — Student Club](Project_076156/README.md) |
+| 076157 | [Design A Rules-Based Recommender — Sports Tournament](Project_076157/README.md) |
+| 076158 | [Design A Rules-Based Recommender — Recycling Program](Project_076158/README.md) |
+| 076159 | [Design A Rules-Based Recommender — City Tree Inventory](Project_076159/README.md) |
+| 076160 | [Design A Rules-Based Recommender — Classroom Attendance](Project_076160/README.md) |
+| 076161 | [Design A Rules-Based Recommender — Volunteer Roster](Project_076161/README.md) |
+| 076162 | [Design A Rules-Based Recommender — Small Bookstore](Project_076162/README.md) |
+| 076163 | [Design A Rules-Based Recommender — Campus Cafeteria](Project_076163/README.md) |
+| 076164 | [Design A Rules-Based Recommender — Science Fair](Project_076164/README.md) |
+| 076165 | [Design A Rules-Based Recommender — Animal Shelter](Project_076165/README.md) |
+| 076166 | [Design A Rules-Based Recommender — Local History Archive](Project_076166/README.md) |
+| 076167 | [Design A Rules-Based Recommender — Neighborhood Events](Project_076167/README.md) |
+| 076168 | [Design A Rules-Based Recommender — Bike Share Station](Project_076168/README.md) |
+| 076169 | [Design A Rules-Based Recommender — School Timetable](Project_076169/README.md) |
+| 076170 | [Design A Rules-Based Recommender — Art Gallery](Project_076170/README.md) |
+| 076171 | [Design A Rules-Based Recommender — Community Health Education](Project_076171/README.md) |
+| 076172 | [Design A Rules-Based Recommender — Food Donation Inventory](Project_076172/README.md) |
+| 076173 | [Design A Rules-Based Recommender — Language Learning Group](Project_076173/README.md) |
+| 076174 | [Design A Rules-Based Recommender — Public Park Maintenance](Project_076174/README.md) |
+| 076175 | [Design A Rules-Based Recommender — Energy Usage Sample](Project_076175/README.md) |
+| 076176 | [Design A Rules-Based Recommender — Water Consumption Sample](Project_076176/README.md) |
+| 076177 | [Design A Rules-Based Recommender — School Equipment Checkout](Project_076177/README.md) |
+| 076178 | [Design A Rules-Based Recommender — Charity Fundraiser](Project_076178/README.md) |
+| 076179 | [Design A Rules-Based Recommender — Music Practice Log](Project_076179/README.md) |
+| 076180 | [Design A Rules-Based Recommender — Reading Challenge](Project_076180/README.md) |
+| 076181 | [Design A Rules-Based Recommender — Online Course Catalog](Project_076181/README.md) |
+| 076182 | [Design A Rules-Based Recommender — Farmers Market](Project_076182/README.md) |
+| 076183 | [Design A Rules-Based Recommender — Accessible Travel Guide](Project_076183/README.md) |
+| 076184 | [Design A Rules-Based Recommender — Wildlife Observation](Project_076184/README.md) |
+| 076185 | [Design A Rules-Based Recommender — Campus Room Booking](Project_076185/README.md) |
+| 076186 | [Design A Rules-Based Recommender — Photography Collection](Project_076186/README.md) |
+| 076187 | [Design A Rules-Based Recommender — Study Planner](Project_076187/README.md) |
+| 076188 | [Design A Rules-Based Recommender — Plant Nursery](Project_076188/README.md) |
+| 076189 | [Design A Rules-Based Recommender — Makerspace Equipment](Project_076189/README.md) |
+| 076190 | [Design A Rules-Based Recommender — Heritage Trail](Project_076190/README.md) |
+| 076191 | [Design A Rules-Based Recommender — Community Workshop](Project_076191/README.md) |
+| 076192 | [Design A Rules-Based Recommender — Movie Review Collection](Project_076192/README.md) |
+| 076193 | [Design A Rules-Based Recommender — Digital Recipe Book](Project_076193/README.md) |
+| 076194 | [Design A Rules-Based Recommender — School Newsletter](Project_076194/README.md) |
+| 076195 | [Design A Rules-Based Recommender — Science Experiment Log](Project_076195/README.md) |
+| 076196 | [Design A Rules-Based Recommender — Fictional Retail Store](Project_076196/README.md) |
+| 076197 | [Design A Rules-Based Recommender — Board Game Collection](Project_076197/README.md) |
+| 076198 | [Design A Rules-Based Recommender — Conference Schedule](Project_076198/README.md) |
+| 076199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_076199/README.md) |
+| 076200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_076200/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
