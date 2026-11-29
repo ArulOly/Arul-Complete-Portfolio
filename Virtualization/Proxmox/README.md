@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010638 | [Proxmox: Service Check — Recovery for Two-Node Lab](Project_010638/README.md) |
 | 010639 | [Proxmox: Service Check — Reporting for Two-Node Lab](Project_010639/README.md) |
 | 010640 | [Proxmox: Service Check — Usability Improvement for Two-Node Lab](Project_010640/README.md) |
+| 010641 | [Proxmox: Service Check — Baseline Setup for Help Desk](Project_010641/README.md) |
+| 010642 | [Proxmox: Service Check — Automation for Help Desk](Project_010642/README.md) |
+| 010643 | [Proxmox: Service Check — Recovery for Help Desk](Project_010643/README.md) |
+| 010644 | [Proxmox: Service Check — Reporting for Help Desk](Project_010644/README.md) |
+| 010645 | [Proxmox: Service Check — Usability Improvement for Help Desk](Project_010645/README.md) |
+| 010646 | [Proxmox: Service Check — Baseline Setup for Portfolio Demo](Project_010646/README.md) |
+| 010647 | [Proxmox: Service Check — Automation for Portfolio Demo](Project_010647/README.md) |
+| 010648 | [Proxmox: Service Check — Recovery for Portfolio Demo](Project_010648/README.md) |
+| 010649 | [Proxmox: Service Check — Reporting for Portfolio Demo](Project_010649/README.md) |
+| 010650 | [Proxmox: Service Check — Usability Improvement for Portfolio Demo](Project_010650/README.md) |
+| 010651 | [Proxmox: Configuration Comparison — Baseline Setup for School Lab](Project_010651/README.md) |
+| 010652 | [Proxmox: Configuration Comparison — Automation for School Lab](Project_010652/README.md) |
+| 010653 | [Proxmox: Configuration Comparison — Recovery for School Lab](Project_010653/README.md) |
+| 010654 | [Proxmox: Configuration Comparison — Reporting for School Lab](Project_010654/README.md) |
+| 010655 | [Proxmox: Configuration Comparison — Usability Improvement for School Lab](Project_010655/README.md) |
+| 010656 | [Proxmox: Configuration Comparison — Baseline Setup for Small Business](Project_010656/README.md) |
+| 010657 | [Proxmox: Configuration Comparison — Automation for Small Business](Project_010657/README.md) |
+| 010658 | [Proxmox: Configuration Comparison — Recovery for Small Business](Project_010658/README.md) |
+| 010659 | [Proxmox: Configuration Comparison — Reporting for Small Business](Project_010659/README.md) |
+| 010660 | [Proxmox: Configuration Comparison — Usability Improvement for Small Business](Project_010660/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
