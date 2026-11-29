@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009598 | [VMware: Performance Baseline — Recovery for Portfolio Demo](Project_009598/README.md) |
 | 009599 | [VMware: Performance Baseline — Reporting for Portfolio Demo](Project_009599/README.md) |
 | 009600 | [VMware: Performance Baseline — Usability Improvement for Portfolio Demo](Project_009600/README.md) |
+| 009601 | [VMware: Service Check — Baseline Setup for School Lab](Project_009601/README.md) |
+| 009602 | [VMware: Service Check — Automation for School Lab](Project_009602/README.md) |
+| 009603 | [VMware: Service Check — Recovery for School Lab](Project_009603/README.md) |
+| 009604 | [VMware: Service Check — Reporting for School Lab](Project_009604/README.md) |
+| 009605 | [VMware: Service Check — Usability Improvement for School Lab](Project_009605/README.md) |
+| 009606 | [VMware: Service Check — Baseline Setup for Small Business](Project_009606/README.md) |
+| 009607 | [VMware: Service Check — Automation for Small Business](Project_009607/README.md) |
+| 009608 | [VMware: Service Check — Recovery for Small Business](Project_009608/README.md) |
+| 009609 | [VMware: Service Check — Reporting for Small Business](Project_009609/README.md) |
+| 009610 | [VMware: Service Check — Usability Improvement for Small Business](Project_009610/README.md) |
+| 009611 | [VMware: Service Check — Baseline Setup for Home Development](Project_009611/README.md) |
+| 009612 | [VMware: Service Check — Automation for Home Development](Project_009612/README.md) |
+| 009613 | [VMware: Service Check — Recovery for Home Development](Project_009613/README.md) |
+| 009614 | [VMware: Service Check — Reporting for Home Development](Project_009614/README.md) |
+| 009615 | [VMware: Service Check — Usability Improvement for Home Development](Project_009615/README.md) |
+| 009616 | [VMware: Service Check — Baseline Setup for Public Dataset](Project_009616/README.md) |
+| 009617 | [VMware: Service Check — Automation for Public Dataset](Project_009617/README.md) |
+| 009618 | [VMware: Service Check — Recovery for Public Dataset](Project_009618/README.md) |
+| 009619 | [VMware: Service Check — Reporting for Public Dataset](Project_009619/README.md) |
+| 009620 | [VMware: Service Check — Usability Improvement for Public Dataset](Project_009620/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
