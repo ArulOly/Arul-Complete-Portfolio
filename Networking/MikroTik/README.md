@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013538 | [MikroTik: Access Review — Recovery for Two-Node Lab](Project_013538/README.md) |
 | 013539 | [MikroTik: Access Review — Reporting for Two-Node Lab](Project_013539/README.md) |
 | 013540 | [MikroTik: Access Review — Usability Improvement for Two-Node Lab](Project_013540/README.md) |
+| 013541 | [MikroTik: Access Review — Baseline Setup for Help Desk](Project_013541/README.md) |
+| 013542 | [MikroTik: Access Review — Automation for Help Desk](Project_013542/README.md) |
+| 013543 | [MikroTik: Access Review — Recovery for Help Desk](Project_013543/README.md) |
+| 013544 | [MikroTik: Access Review — Reporting for Help Desk](Project_013544/README.md) |
+| 013545 | [MikroTik: Access Review — Usability Improvement for Help Desk](Project_013545/README.md) |
+| 013546 | [MikroTik: Access Review — Baseline Setup for Portfolio Demo](Project_013546/README.md) |
+| 013547 | [MikroTik: Access Review — Automation for Portfolio Demo](Project_013547/README.md) |
+| 013548 | [MikroTik: Access Review — Recovery for Portfolio Demo](Project_013548/README.md) |
+| 013549 | [MikroTik: Access Review — Reporting for Portfolio Demo](Project_013549/README.md) |
+| 013550 | [MikroTik: Access Review — Usability Improvement for Portfolio Demo](Project_013550/README.md) |
+| 013551 | [MikroTik: Performance Baseline — Baseline Setup for School Lab](Project_013551/README.md) |
+| 013552 | [MikroTik: Performance Baseline — Automation for School Lab](Project_013552/README.md) |
+| 013553 | [MikroTik: Performance Baseline — Recovery for School Lab](Project_013553/README.md) |
+| 013554 | [MikroTik: Performance Baseline — Reporting for School Lab](Project_013554/README.md) |
+| 013555 | [MikroTik: Performance Baseline — Usability Improvement for School Lab](Project_013555/README.md) |
+| 013556 | [MikroTik: Performance Baseline — Baseline Setup for Small Business](Project_013556/README.md) |
+| 013557 | [MikroTik: Performance Baseline — Automation for Small Business](Project_013557/README.md) |
+| 013558 | [MikroTik: Performance Baseline — Recovery for Small Business](Project_013558/README.md) |
+| 013559 | [MikroTik: Performance Baseline — Reporting for Small Business](Project_013559/README.md) |
+| 013560 | [MikroTik: Performance Baseline — Usability Improvement for Small Business](Project_013560/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
