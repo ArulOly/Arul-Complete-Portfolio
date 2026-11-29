@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012238 | [OPNsense: Backup Verification — Recovery for Two-Node Lab](Project_012238/README.md) |
 | 012239 | [OPNsense: Backup Verification — Reporting for Two-Node Lab](Project_012239/README.md) |
 | 012240 | [OPNsense: Backup Verification — Usability Improvement for Two-Node Lab](Project_012240/README.md) |
+| 012241 | [OPNsense: Backup Verification — Baseline Setup for Help Desk](Project_012241/README.md) |
+| 012242 | [OPNsense: Backup Verification — Automation for Help Desk](Project_012242/README.md) |
+| 012243 | [OPNsense: Backup Verification — Recovery for Help Desk](Project_012243/README.md) |
+| 012244 | [OPNsense: Backup Verification — Reporting for Help Desk](Project_012244/README.md) |
+| 012245 | [OPNsense: Backup Verification — Usability Improvement for Help Desk](Project_012245/README.md) |
+| 012246 | [OPNsense: Backup Verification — Baseline Setup for Portfolio Demo](Project_012246/README.md) |
+| 012247 | [OPNsense: Backup Verification — Automation for Portfolio Demo](Project_012247/README.md) |
+| 012248 | [OPNsense: Backup Verification — Recovery for Portfolio Demo](Project_012248/README.md) |
+| 012249 | [OPNsense: Backup Verification — Reporting for Portfolio Demo](Project_012249/README.md) |
+| 012250 | [OPNsense: Backup Verification — Usability Improvement for Portfolio Demo](Project_012250/README.md) |
+| 012251 | [OPNsense: Data Import — Baseline Setup for School Lab](Project_012251/README.md) |
+| 012252 | [OPNsense: Data Import — Automation for School Lab](Project_012252/README.md) |
+| 012253 | [OPNsense: Data Import — Recovery for School Lab](Project_012253/README.md) |
+| 012254 | [OPNsense: Data Import — Reporting for School Lab](Project_012254/README.md) |
+| 012255 | [OPNsense: Data Import — Usability Improvement for School Lab](Project_012255/README.md) |
+| 012256 | [OPNsense: Data Import — Baseline Setup for Small Business](Project_012256/README.md) |
+| 012257 | [OPNsense: Data Import — Automation for Small Business](Project_012257/README.md) |
+| 012258 | [OPNsense: Data Import — Recovery for Small Business](Project_012258/README.md) |
+| 012259 | [OPNsense: Data Import — Reporting for Small Business](Project_012259/README.md) |
+| 012260 | [OPNsense: Data Import — Usability Improvement for Small Business](Project_012260/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
