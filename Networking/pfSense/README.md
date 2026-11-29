@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011118 | [pfSense: Audit — Recovery for Public Dataset](Project_011118/README.md) |
 | 011119 | [pfSense: Audit — Reporting for Public Dataset](Project_011119/README.md) |
 | 011120 | [pfSense: Audit — Usability Improvement for Public Dataset](Project_011120/README.md) |
+| 011121 | [pfSense: Audit — Baseline Setup for Branch Office Simulator](Project_011121/README.md) |
+| 011122 | [pfSense: Audit — Automation for Branch Office Simulator](Project_011122/README.md) |
+| 011123 | [pfSense: Audit — Recovery for Branch Office Simulator](Project_011123/README.md) |
+| 011124 | [pfSense: Audit — Reporting for Branch Office Simulator](Project_011124/README.md) |
+| 011125 | [pfSense: Audit — Usability Improvement for Branch Office Simulator](Project_011125/README.md) |
+| 011126 | [pfSense: Audit — Baseline Setup for Offline Classroom](Project_011126/README.md) |
+| 011127 | [pfSense: Audit — Automation for Offline Classroom](Project_011127/README.md) |
+| 011128 | [pfSense: Audit — Recovery for Offline Classroom](Project_011128/README.md) |
+| 011129 | [pfSense: Audit — Reporting for Offline Classroom](Project_011129/README.md) |
+| 011130 | [pfSense: Audit — Usability Improvement for Offline Classroom](Project_011130/README.md) |
+| 011131 | [pfSense: Audit — Baseline Setup for Single-Host Lab](Project_011131/README.md) |
+| 011132 | [pfSense: Audit — Automation for Single-Host Lab](Project_011132/README.md) |
+| 011133 | [pfSense: Audit — Recovery for Single-Host Lab](Project_011133/README.md) |
+| 011134 | [pfSense: Audit — Reporting for Single-Host Lab](Project_011134/README.md) |
+| 011135 | [pfSense: Audit — Usability Improvement for Single-Host Lab](Project_011135/README.md) |
+| 011136 | [pfSense: Audit — Baseline Setup for Two-Node Lab](Project_011136/README.md) |
+| 011137 | [pfSense: Audit — Automation for Two-Node Lab](Project_011137/README.md) |
+| 011138 | [pfSense: Audit — Recovery for Two-Node Lab](Project_011138/README.md) |
+| 011139 | [pfSense: Audit — Reporting for Two-Node Lab](Project_011139/README.md) |
+| 011140 | [pfSense: Audit — Usability Improvement for Two-Node Lab](Project_011140/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
