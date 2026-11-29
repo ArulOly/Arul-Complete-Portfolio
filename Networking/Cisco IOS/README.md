@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007738 | [Cisco IOS: Error Handling — Recovery for Two-Node Lab](Project_007738/README.md) |
 | 007739 | [Cisco IOS: Error Handling — Reporting for Two-Node Lab](Project_007739/README.md) |
 | 007740 | [Cisco IOS: Error Handling — Usability Improvement for Two-Node Lab](Project_007740/README.md) |
+| 007741 | [Cisco IOS: Error Handling — Baseline Setup for Help Desk](Project_007741/README.md) |
+| 007742 | [Cisco IOS: Error Handling — Automation for Help Desk](Project_007742/README.md) |
+| 007743 | [Cisco IOS: Error Handling — Recovery for Help Desk](Project_007743/README.md) |
+| 007744 | [Cisco IOS: Error Handling — Reporting for Help Desk](Project_007744/README.md) |
+| 007745 | [Cisco IOS: Error Handling — Usability Improvement for Help Desk](Project_007745/README.md) |
+| 007746 | [Cisco IOS: Error Handling — Baseline Setup for Portfolio Demo](Project_007746/README.md) |
+| 007747 | [Cisco IOS: Error Handling — Automation for Portfolio Demo](Project_007747/README.md) |
+| 007748 | [Cisco IOS: Error Handling — Recovery for Portfolio Demo](Project_007748/README.md) |
+| 007749 | [Cisco IOS: Error Handling — Reporting for Portfolio Demo](Project_007749/README.md) |
+| 007750 | [Cisco IOS: Error Handling — Usability Improvement for Portfolio Demo](Project_007750/README.md) |
+| 007751 | [Cisco IOS: Data Validation — Baseline Setup for School Lab](Project_007751/README.md) |
+| 007752 | [Cisco IOS: Data Validation — Automation for School Lab](Project_007752/README.md) |
+| 007753 | [Cisco IOS: Data Validation — Recovery for School Lab](Project_007753/README.md) |
+| 007754 | [Cisco IOS: Data Validation — Reporting for School Lab](Project_007754/README.md) |
+| 007755 | [Cisco IOS: Data Validation — Usability Improvement for School Lab](Project_007755/README.md) |
+| 007756 | [Cisco IOS: Data Validation — Baseline Setup for Small Business](Project_007756/README.md) |
+| 007757 | [Cisco IOS: Data Validation — Automation for Small Business](Project_007757/README.md) |
+| 007758 | [Cisco IOS: Data Validation — Recovery for Small Business](Project_007758/README.md) |
+| 007759 | [Cisco IOS: Data Validation — Reporting for Small Business](Project_007759/README.md) |
+| 007760 | [Cisco IOS: Data Validation — Usability Improvement for Small Business](Project_007760/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
