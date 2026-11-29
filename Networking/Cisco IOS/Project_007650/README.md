@@ -1,0 +1,154 @@
+# Cisco IOS: Service Check — Usability Improvement for Portfolio Demo (Project 007650)
+
+## Project overview
+
+A repeatable portfolio demonstration provides the setting for this service check exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The portfolio demo setting needs a repeatable check for service check using a documented sample.
+
+## Project objectives
+
+- Check healthy service checks with a local sample and a documented threshold.
+- Use a concise result that labels the metric and its flagged count.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+Cisco IOS practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check healthy service checks with a local sample and a documented threshold.
+- Use a concise result that labels the metric and its flagged count.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated Cisco IOS practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete Cisco IOS source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=summary
+threshold=3
+operator=lt
+primary=(2)
+fallback=()
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 3 with comparison lt. A flagged observation means health checks failed.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "007650",
+  "asset": "DEMO-02",
+  "metric": "healthy service checks",
+  "limit": 3,
+  "comparison": "lt",
+  "finding": "health checks failed",
+  "mode": "summary",
+  "primary": [
+    2
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+Run these read-only commands in the CLI of your isolated practice router. Command availability varies by device model. Use the displayed observations to create your own fixture.
+
+```text
+show ip interface brief
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate Cisco IOS example has not been executed on the target platform.
+
+```json
+{
+  "source": "primary",
+  "readings": 1,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice service check using Cisco IOS and check a repeatable usability improvement workflow in the portfolio demo scenario.
+
+## Conclusion
+
+The project records an observable service check result for training case `DEMO-02`.
+
+[Back to the Cisco IOS project index](../README.md)

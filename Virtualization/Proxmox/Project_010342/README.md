@@ -1,0 +1,155 @@
+# Proxmox: Data Export — Automation for Help Desk (Project 010342)
+
+## Project overview
+
+A help desk training queue provides the setting for this data export exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The help desk setting needs a repeatable check for data export using a documented sample.
+
+## Project objectives
+
+- Check exported rows with a local sample and a documented threshold.
+- Evaluate the readings in input order.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+Proxmox practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check exported rows with a local sample and a documented threshold.
+- Evaluate the readings in input order.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated Proxmox practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete Proxmox source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=batch
+threshold=50
+operator=gt
+primary=(51 50)
+fallback=()
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 50 with comparison gt. A flagged observation means unexpected exported rows.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "010342",
+  "asset": "DESK-14",
+  "metric": "exported rows",
+  "limit": 50,
+  "comparison": "gt",
+  "finding": "unexpected exported rows",
+  "mode": "batch",
+  "primary": [
+    51,
+    50
+  ],
+  "fallback": []
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+The command reads configuration for the sample VM ID. On your authorized practice node, replace the number with an existing practice VM ID.
+
+```sh
+qm config 942
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate Proxmox example has not been executed on the target platform.
+
+```json
+{
+  "source": "primary",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice data export using Proxmox and check a repeatable automation workflow in the help desk scenario.
+
+## Conclusion
+
+The project records an observable data export result for training case `DESK-14`.
+
+[Back to the Proxmox project index](../README.md)

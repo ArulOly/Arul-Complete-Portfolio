@@ -1,0 +1,156 @@
+# OPNsense: Recovery Test — Recovery for Public Dataset (Project 012968)
+
+## Project overview
+
+A synthetic public-data exercise provides the setting for this recovery test exercise. This project includes source code, sample data, and instructions to run it. The readings are synthetic.
+
+## Problem statement
+
+The public dataset setting needs a repeatable check for recovery test using a documented sample.
+
+## Project objectives
+
+- Check unrestored records with a local sample and a documented threshold.
+- Use the fallback observations when the primary set is empty.
+- Reproduce the sample result and inspect how the project handles its documented edge case.
+
+## Technologies used
+
+OPNsense practice commands and a portable shell check for synthetic observations.
+
+## System architecture
+
+`Synthetic readings → validation → threshold evaluation → report`
+
+## Features
+
+- Check unrestored records with a local sample and a documented threshold.
+- Use the fallback observations when the primary set is empty.
+
+## Prerequisites
+
+Use Bash for the fixture and an isolated OPNsense practice environment for the platform example. Use a text editor and a local practice directory.
+
+## Complete OPNsense source code
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+export LC_ALL=C
+
+mode=recovery
+threshold=0
+operator=gt
+primary=()
+fallback=(1 0)
+if (( $# )); then
+  primary=("$@")
+fi
+source=primary
+active=("${primary[@]}")
+if (( ${#active[@]} == 0 )) && [[ $mode == recovery ]]; then
+  active=("${fallback[@]}")
+  source=fallback
+fi
+(( ${#active[@]} )) || { printf '%s\n' 'Provide at least one reading.' >&2; exit 2; }
+flagged=0
+for reading in "${active[@]}"; do
+  if [[ ! $reading =~ ^[0-9]{1,9}$ ]]; then
+    printf '%s\n' 'Expected a nonnegative integer with at most nine digits.' >&2
+    exit 2
+  fi
+  number=$((10#$reading))
+  case $operator in
+    lt) if (( number < threshold )); then ((flagged+=1)); fi ;;
+    gt) if (( number > threshold )); then ((flagged+=1)); fi ;;
+    ge) if (( number >= threshold )); then ((flagged+=1)); fi ;;
+  esac
+done
+printf '{"source":"%s","readings":%d,"flagged":%d}\n' "$source" "${#active[@]}" "$flagged"
+```
+
+## Implementation explanation
+
+The cutoff is 0 with comparison gt. A flagged observation means recovery remains incomplete.
+
+## Sample input data
+
+The program embeds this synthetic input.
+
+```json
+{
+  "project": "012968",
+  "asset": "DATA-12",
+  "metric": "unrestored records",
+  "limit": 0,
+  "comparison": "gt",
+  "finding": "recovery remains incomplete",
+  "mode": "recovery",
+  "primary": [],
+  "fallback": [
+    1,
+    0
+  ]
+}
+```
+
+## Execution instructions
+
+Save the main code block as `practice.sh` and run `bash practice.sh`. Pass integer arguments to try different readings.
+
+### Platform practice
+
+Save the table declaration as `practice.pf`. On a disposable FreeBSD-based practice system, `pfctl -n -f practice.pf` performs a syntax-only check. The declaration uses a documentation address and does not define any filtering rule.
+
+```pf
+# Local practice table, project 012968
+table <portfolio_lab> const { 192.0.2.18 }
+```
+
+## Example output
+
+Illustrative excerpt for the synthetic sample.
+
+```json
+{
+  "source": "fallback",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Testing and validation
+
+Executed the Bash fixture check, confirmed the sample report, and observed exit status 2 with malformed input. The separate OPNsense example has not been executed on the target platform.
+
+```json
+{
+  "source": "fallback",
+  "readings": 2,
+  "flagged": 1
+}
+```
+
+## Error handling
+
+Malformed or negative readings produce a diagnostic. Recovery uses its fallback when the primary list is empty.
+
+## Troubleshooting
+
+- Confirm the documented runtime and copy the complete source block.
+- Start with the documented sample and use the filename or request path shown above.
+- Compare the observed value with the example before changing an input.
+
+## Limitations
+
+The main report uses synthetic observations. The separate platform example is for an isolated practice environment.
+
+## Learning outcomes
+
+Practice recovery test using OPNsense and check a repeatable recovery workflow in the public dataset scenario.
+
+## Conclusion
+
+The project records an observable recovery test result for training case `DATA-12`.
+
+[Back to the OPNsense project index](../README.md)
