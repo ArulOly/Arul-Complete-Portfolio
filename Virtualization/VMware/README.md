@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009658 | [VMware: Configuration Comparison — Recovery for Small Business](Project_009658/README.md) |
 | 009659 | [VMware: Configuration Comparison — Reporting for Small Business](Project_009659/README.md) |
 | 009660 | [VMware: Configuration Comparison — Usability Improvement for Small Business](Project_009660/README.md) |
+| 009661 | [VMware: Configuration Comparison — Baseline Setup for Home Development](Project_009661/README.md) |
+| 009662 | [VMware: Configuration Comparison — Automation for Home Development](Project_009662/README.md) |
+| 009663 | [VMware: Configuration Comparison — Recovery for Home Development](Project_009663/README.md) |
+| 009664 | [VMware: Configuration Comparison — Reporting for Home Development](Project_009664/README.md) |
+| 009665 | [VMware: Configuration Comparison — Usability Improvement for Home Development](Project_009665/README.md) |
+| 009666 | [VMware: Configuration Comparison — Baseline Setup for Public Dataset](Project_009666/README.md) |
+| 009667 | [VMware: Configuration Comparison — Automation for Public Dataset](Project_009667/README.md) |
+| 009668 | [VMware: Configuration Comparison — Recovery for Public Dataset](Project_009668/README.md) |
+| 009669 | [VMware: Configuration Comparison — Reporting for Public Dataset](Project_009669/README.md) |
+| 009670 | [VMware: Configuration Comparison — Usability Improvement for Public Dataset](Project_009670/README.md) |
+| 009671 | [VMware: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_009671/README.md) |
+| 009672 | [VMware: Configuration Comparison — Automation for Branch Office Simulator](Project_009672/README.md) |
+| 009673 | [VMware: Configuration Comparison — Recovery for Branch Office Simulator](Project_009673/README.md) |
+| 009674 | [VMware: Configuration Comparison — Reporting for Branch Office Simulator](Project_009674/README.md) |
+| 009675 | [VMware: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_009675/README.md) |
+| 009676 | [VMware: Configuration Comparison — Baseline Setup for Offline Classroom](Project_009676/README.md) |
+| 009677 | [VMware: Configuration Comparison — Automation for Offline Classroom](Project_009677/README.md) |
+| 009678 | [VMware: Configuration Comparison — Recovery for Offline Classroom](Project_009678/README.md) |
+| 009679 | [VMware: Configuration Comparison — Reporting for Offline Classroom](Project_009679/README.md) |
+| 009680 | [VMware: Configuration Comparison — Usability Improvement for Offline Classroom](Project_009680/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
