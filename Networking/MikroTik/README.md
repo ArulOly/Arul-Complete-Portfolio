@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013238 | [MikroTik: Backup Verification — Recovery for Two-Node Lab](Project_013238/README.md) |
 | 013239 | [MikroTik: Backup Verification — Reporting for Two-Node Lab](Project_013239/README.md) |
 | 013240 | [MikroTik: Backup Verification — Usability Improvement for Two-Node Lab](Project_013240/README.md) |
+| 013241 | [MikroTik: Backup Verification — Baseline Setup for Help Desk](Project_013241/README.md) |
+| 013242 | [MikroTik: Backup Verification — Automation for Help Desk](Project_013242/README.md) |
+| 013243 | [MikroTik: Backup Verification — Recovery for Help Desk](Project_013243/README.md) |
+| 013244 | [MikroTik: Backup Verification — Reporting for Help Desk](Project_013244/README.md) |
+| 013245 | [MikroTik: Backup Verification — Usability Improvement for Help Desk](Project_013245/README.md) |
+| 013246 | [MikroTik: Backup Verification — Baseline Setup for Portfolio Demo](Project_013246/README.md) |
+| 013247 | [MikroTik: Backup Verification — Automation for Portfolio Demo](Project_013247/README.md) |
+| 013248 | [MikroTik: Backup Verification — Recovery for Portfolio Demo](Project_013248/README.md) |
+| 013249 | [MikroTik: Backup Verification — Reporting for Portfolio Demo](Project_013249/README.md) |
+| 013250 | [MikroTik: Backup Verification — Usability Improvement for Portfolio Demo](Project_013250/README.md) |
+| 013251 | [MikroTik: Data Import — Baseline Setup for School Lab](Project_013251/README.md) |
+| 013252 | [MikroTik: Data Import — Automation for School Lab](Project_013252/README.md) |
+| 013253 | [MikroTik: Data Import — Recovery for School Lab](Project_013253/README.md) |
+| 013254 | [MikroTik: Data Import — Reporting for School Lab](Project_013254/README.md) |
+| 013255 | [MikroTik: Data Import — Usability Improvement for School Lab](Project_013255/README.md) |
+| 013256 | [MikroTik: Data Import — Baseline Setup for Small Business](Project_013256/README.md) |
+| 013257 | [MikroTik: Data Import — Automation for Small Business](Project_013257/README.md) |
+| 013258 | [MikroTik: Data Import — Recovery for Small Business](Project_013258/README.md) |
+| 013259 | [MikroTik: Data Import — Reporting for Small Business](Project_013259/README.md) |
+| 013260 | [MikroTik: Data Import — Usability Improvement for Small Business](Project_013260/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
