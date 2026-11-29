@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006198 | [Cisco Packet Tracer: Log Analysis — Recovery for Portfolio Demo](Project_006198/README.md) |
 | 006199 | [Cisco Packet Tracer: Log Analysis — Reporting for Portfolio Demo](Project_006199/README.md) |
 | 006200 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Portfolio Demo](Project_006200/README.md) |
+| 006201 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for School Lab](Project_006201/README.md) |
+| 006202 | [Cisco Packet Tracer: Backup Verification — Automation for School Lab](Project_006202/README.md) |
+| 006203 | [Cisco Packet Tracer: Backup Verification — Recovery for School Lab](Project_006203/README.md) |
+| 006204 | [Cisco Packet Tracer: Backup Verification — Reporting for School Lab](Project_006204/README.md) |
+| 006205 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for School Lab](Project_006205/README.md) |
+| 006206 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Small Business](Project_006206/README.md) |
+| 006207 | [Cisco Packet Tracer: Backup Verification — Automation for Small Business](Project_006207/README.md) |
+| 006208 | [Cisco Packet Tracer: Backup Verification — Recovery for Small Business](Project_006208/README.md) |
+| 006209 | [Cisco Packet Tracer: Backup Verification — Reporting for Small Business](Project_006209/README.md) |
+| 006210 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Small Business](Project_006210/README.md) |
+| 006211 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Home Development](Project_006211/README.md) |
+| 006212 | [Cisco Packet Tracer: Backup Verification — Automation for Home Development](Project_006212/README.md) |
+| 006213 | [Cisco Packet Tracer: Backup Verification — Recovery for Home Development](Project_006213/README.md) |
+| 006214 | [Cisco Packet Tracer: Backup Verification — Reporting for Home Development](Project_006214/README.md) |
+| 006215 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Home Development](Project_006215/README.md) |
+| 006216 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Public Dataset](Project_006216/README.md) |
+| 006217 | [Cisco Packet Tracer: Backup Verification — Automation for Public Dataset](Project_006217/README.md) |
+| 006218 | [Cisco Packet Tracer: Backup Verification — Recovery for Public Dataset](Project_006218/README.md) |
+| 006219 | [Cisco Packet Tracer: Backup Verification — Reporting for Public Dataset](Project_006219/README.md) |
+| 006220 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Public Dataset](Project_006220/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
