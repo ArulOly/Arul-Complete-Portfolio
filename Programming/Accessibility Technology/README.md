@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 200 of 2,000
+**Documented** 300 of 2,000
 
 ## Projects
 
@@ -208,5 +208,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 068198 | [Design A Rules-Based Recommender — Conference Schedule](Project_068198/README.md) |
 | 068199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_068199/README.md) |
 | 068200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_068200/README.md) |
+| 068201 | [Implement A Comparison Tool — School Library](Project_068201/README.md) |
+| 068202 | [Implement A Comparison Tool — Community Garden](Project_068202/README.md) |
+| 068203 | [Implement A Comparison Tool — Public Transport Timetable](Project_068203/README.md) |
+| 068204 | [Implement A Comparison Tool — Museum Exhibit](Project_068204/README.md) |
+| 068205 | [Implement A Comparison Tool — Local Weather Archive](Project_068205/README.md) |
+| 068206 | [Implement A Comparison Tool — Student Club](Project_068206/README.md) |
+| 068207 | [Implement A Comparison Tool — Sports Tournament](Project_068207/README.md) |
+| 068208 | [Implement A Comparison Tool — Recycling Program](Project_068208/README.md) |
+| 068209 | [Implement A Comparison Tool — City Tree Inventory](Project_068209/README.md) |
+| 068210 | [Implement A Comparison Tool — Classroom Attendance](Project_068210/README.md) |
+| 068211 | [Implement A Comparison Tool — Volunteer Roster](Project_068211/README.md) |
+| 068212 | [Implement A Comparison Tool — Small Bookstore](Project_068212/README.md) |
+| 068213 | [Implement A Comparison Tool — Campus Cafeteria](Project_068213/README.md) |
+| 068214 | [Implement A Comparison Tool — Science Fair](Project_068214/README.md) |
+| 068215 | [Implement A Comparison Tool — Animal Shelter](Project_068215/README.md) |
+| 068216 | [Implement A Comparison Tool — Local History Archive](Project_068216/README.md) |
+| 068217 | [Implement A Comparison Tool — Neighborhood Events](Project_068217/README.md) |
+| 068218 | [Implement A Comparison Tool — Bike Share Station](Project_068218/README.md) |
+| 068219 | [Implement A Comparison Tool — School Timetable](Project_068219/README.md) |
+| 068220 | [Implement A Comparison Tool — Art Gallery](Project_068220/README.md) |
+| 068221 | [Implement A Comparison Tool — Community Health Education](Project_068221/README.md) |
+| 068222 | [Implement A Comparison Tool — Food Donation Inventory](Project_068222/README.md) |
+| 068223 | [Implement A Comparison Tool — Language Learning Group](Project_068223/README.md) |
+| 068224 | [Implement A Comparison Tool — Public Park Maintenance](Project_068224/README.md) |
+| 068225 | [Implement A Comparison Tool — Energy Usage Sample](Project_068225/README.md) |
+| 068226 | [Implement A Comparison Tool — Water Consumption Sample](Project_068226/README.md) |
+| 068227 | [Implement A Comparison Tool — School Equipment Checkout](Project_068227/README.md) |
+| 068228 | [Implement A Comparison Tool — Charity Fundraiser](Project_068228/README.md) |
+| 068229 | [Implement A Comparison Tool — Music Practice Log](Project_068229/README.md) |
+| 068230 | [Implement A Comparison Tool — Reading Challenge](Project_068230/README.md) |
+| 068231 | [Implement A Comparison Tool — Online Course Catalog](Project_068231/README.md) |
+| 068232 | [Implement A Comparison Tool — Farmers Market](Project_068232/README.md) |
+| 068233 | [Implement A Comparison Tool — Accessible Travel Guide](Project_068233/README.md) |
+| 068234 | [Implement A Comparison Tool — Wildlife Observation](Project_068234/README.md) |
+| 068235 | [Implement A Comparison Tool — Campus Room Booking](Project_068235/README.md) |
+| 068236 | [Implement A Comparison Tool — Photography Collection](Project_068236/README.md) |
+| 068237 | [Implement A Comparison Tool — Study Planner](Project_068237/README.md) |
+| 068238 | [Implement A Comparison Tool — Plant Nursery](Project_068238/README.md) |
+| 068239 | [Implement A Comparison Tool — Makerspace Equipment](Project_068239/README.md) |
+| 068240 | [Implement A Comparison Tool — Heritage Trail](Project_068240/README.md) |
+| 068241 | [Implement A Comparison Tool — Community Workshop](Project_068241/README.md) |
+| 068242 | [Implement A Comparison Tool — Movie Review Collection](Project_068242/README.md) |
+| 068243 | [Implement A Comparison Tool — Digital Recipe Book](Project_068243/README.md) |
+| 068244 | [Implement A Comparison Tool — School Newsletter](Project_068244/README.md) |
+| 068245 | [Implement A Comparison Tool — Science Experiment Log](Project_068245/README.md) |
+| 068246 | [Implement A Comparison Tool — Fictional Retail Store](Project_068246/README.md) |
+| 068247 | [Implement A Comparison Tool — Board Game Collection](Project_068247/README.md) |
+| 068248 | [Implement A Comparison Tool — Conference Schedule](Project_068248/README.md) |
+| 068249 | [Implement A Comparison Tool — Public Datasets Catalog](Project_068249/README.md) |
+| 068250 | [Implement A Comparison Tool — Personal Knowledge Base](Project_068250/README.md) |
+| 068251 | [Build A Data-Cleaning Utility — School Library](Project_068251/README.md) |
+| 068252 | [Build A Data-Cleaning Utility — Community Garden](Project_068252/README.md) |
+| 068253 | [Build A Data-Cleaning Utility — Public Transport Timetable](Project_068253/README.md) |
+| 068254 | [Build A Data-Cleaning Utility — Museum Exhibit](Project_068254/README.md) |
+| 068255 | [Build A Data-Cleaning Utility — Local Weather Archive](Project_068255/README.md) |
+| 068256 | [Build A Data-Cleaning Utility — Student Club](Project_068256/README.md) |
+| 068257 | [Build A Data-Cleaning Utility — Sports Tournament](Project_068257/README.md) |
+| 068258 | [Build A Data-Cleaning Utility — Recycling Program](Project_068258/README.md) |
+| 068259 | [Build A Data-Cleaning Utility — City Tree Inventory](Project_068259/README.md) |
+| 068260 | [Build A Data-Cleaning Utility — Classroom Attendance](Project_068260/README.md) |
+| 068261 | [Build A Data-Cleaning Utility — Volunteer Roster](Project_068261/README.md) |
+| 068262 | [Build A Data-Cleaning Utility — Small Bookstore](Project_068262/README.md) |
+| 068263 | [Build A Data-Cleaning Utility — Campus Cafeteria](Project_068263/README.md) |
+| 068264 | [Build A Data-Cleaning Utility — Science Fair](Project_068264/README.md) |
+| 068265 | [Build A Data-Cleaning Utility — Animal Shelter](Project_068265/README.md) |
+| 068266 | [Build A Data-Cleaning Utility — Local History Archive](Project_068266/README.md) |
+| 068267 | [Build A Data-Cleaning Utility — Neighborhood Events](Project_068267/README.md) |
+| 068268 | [Build A Data-Cleaning Utility — Bike Share Station](Project_068268/README.md) |
+| 068269 | [Build A Data-Cleaning Utility — School Timetable](Project_068269/README.md) |
+| 068270 | [Build A Data-Cleaning Utility — Art Gallery](Project_068270/README.md) |
+| 068271 | [Build A Data-Cleaning Utility — Community Health Education](Project_068271/README.md) |
+| 068272 | [Build A Data-Cleaning Utility — Food Donation Inventory](Project_068272/README.md) |
+| 068273 | [Build A Data-Cleaning Utility — Language Learning Group](Project_068273/README.md) |
+| 068274 | [Build A Data-Cleaning Utility — Public Park Maintenance](Project_068274/README.md) |
+| 068275 | [Build A Data-Cleaning Utility — Energy Usage Sample](Project_068275/README.md) |
+| 068276 | [Build A Data-Cleaning Utility — Water Consumption Sample](Project_068276/README.md) |
+| 068277 | [Build A Data-Cleaning Utility — School Equipment Checkout](Project_068277/README.md) |
+| 068278 | [Build A Data-Cleaning Utility — Charity Fundraiser](Project_068278/README.md) |
+| 068279 | [Build A Data-Cleaning Utility — Music Practice Log](Project_068279/README.md) |
+| 068280 | [Build A Data-Cleaning Utility — Reading Challenge](Project_068280/README.md) |
+| 068281 | [Build A Data-Cleaning Utility — Online Course Catalog](Project_068281/README.md) |
+| 068282 | [Build A Data-Cleaning Utility — Farmers Market](Project_068282/README.md) |
+| 068283 | [Build A Data-Cleaning Utility — Accessible Travel Guide](Project_068283/README.md) |
+| 068284 | [Build A Data-Cleaning Utility — Wildlife Observation](Project_068284/README.md) |
+| 068285 | [Build A Data-Cleaning Utility — Campus Room Booking](Project_068285/README.md) |
+| 068286 | [Build A Data-Cleaning Utility — Photography Collection](Project_068286/README.md) |
+| 068287 | [Build A Data-Cleaning Utility — Study Planner](Project_068287/README.md) |
+| 068288 | [Build A Data-Cleaning Utility — Plant Nursery](Project_068288/README.md) |
+| 068289 | [Build A Data-Cleaning Utility — Makerspace Equipment](Project_068289/README.md) |
+| 068290 | [Build A Data-Cleaning Utility — Heritage Trail](Project_068290/README.md) |
+| 068291 | [Build A Data-Cleaning Utility — Community Workshop](Project_068291/README.md) |
+| 068292 | [Build A Data-Cleaning Utility — Movie Review Collection](Project_068292/README.md) |
+| 068293 | [Build A Data-Cleaning Utility — Digital Recipe Book](Project_068293/README.md) |
+| 068294 | [Build A Data-Cleaning Utility — School Newsletter](Project_068294/README.md) |
+| 068295 | [Build A Data-Cleaning Utility — Science Experiment Log](Project_068295/README.md) |
+| 068296 | [Build A Data-Cleaning Utility — Fictional Retail Store](Project_068296/README.md) |
+| 068297 | [Build A Data-Cleaning Utility — Board Game Collection](Project_068297/README.md) |
+| 068298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_068298/README.md) |
+| 068299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_068299/README.md) |
+| 068300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_068300/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
