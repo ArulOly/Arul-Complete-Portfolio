@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010838 | [Proxmox: Documentation Generation — Recovery for Two-Node Lab](Project_010838/README.md) |
 | 010839 | [Proxmox: Documentation Generation — Reporting for Two-Node Lab](Project_010839/README.md) |
 | 010840 | [Proxmox: Documentation Generation — Usability Improvement for Two-Node Lab](Project_010840/README.md) |
+| 010841 | [Proxmox: Documentation Generation — Baseline Setup for Help Desk](Project_010841/README.md) |
+| 010842 | [Proxmox: Documentation Generation — Automation for Help Desk](Project_010842/README.md) |
+| 010843 | [Proxmox: Documentation Generation — Recovery for Help Desk](Project_010843/README.md) |
+| 010844 | [Proxmox: Documentation Generation — Reporting for Help Desk](Project_010844/README.md) |
+| 010845 | [Proxmox: Documentation Generation — Usability Improvement for Help Desk](Project_010845/README.md) |
+| 010846 | [Proxmox: Documentation Generation — Baseline Setup for Portfolio Demo](Project_010846/README.md) |
+| 010847 | [Proxmox: Documentation Generation — Automation for Portfolio Demo](Project_010847/README.md) |
+| 010848 | [Proxmox: Documentation Generation — Recovery for Portfolio Demo](Project_010848/README.md) |
+| 010849 | [Proxmox: Documentation Generation — Reporting for Portfolio Demo](Project_010849/README.md) |
+| 010850 | [Proxmox: Documentation Generation — Usability Improvement for Portfolio Demo](Project_010850/README.md) |
+| 010851 | [Proxmox: Automation — Baseline Setup for School Lab](Project_010851/README.md) |
+| 010852 | [Proxmox: Automation — Automation for School Lab](Project_010852/README.md) |
+| 010853 | [Proxmox: Automation — Recovery for School Lab](Project_010853/README.md) |
+| 010854 | [Proxmox: Automation — Reporting for School Lab](Project_010854/README.md) |
+| 010855 | [Proxmox: Automation — Usability Improvement for School Lab](Project_010855/README.md) |
+| 010856 | [Proxmox: Automation — Baseline Setup for Small Business](Project_010856/README.md) |
+| 010857 | [Proxmox: Automation — Automation for Small Business](Project_010857/README.md) |
+| 010858 | [Proxmox: Automation — Recovery for Small Business](Project_010858/README.md) |
+| 010859 | [Proxmox: Automation — Reporting for Small Business](Project_010859/README.md) |
+| 010860 | [Proxmox: Automation — Usability Improvement for Small Business](Project_010860/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
