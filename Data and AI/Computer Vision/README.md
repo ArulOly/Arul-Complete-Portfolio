@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 600 of 2,000
+**Documented** 700 of 2,000
 
 ## Projects
 
@@ -608,5 +608,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 056598 | [Implement An Import-Export Utility — Conference Schedule](Project_056598/README.md) |
 | 056599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_056599/README.md) |
 | 056600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_056600/README.md) |
+| 056601 | [Build A Metadata Index — School Library](Project_056601/README.md) |
+| 056602 | [Build A Metadata Index — Community Garden](Project_056602/README.md) |
+| 056603 | [Build A Metadata Index — Public Transport Timetable](Project_056603/README.md) |
+| 056604 | [Build A Metadata Index — Museum Exhibit](Project_056604/README.md) |
+| 056605 | [Build A Metadata Index — Local Weather Archive](Project_056605/README.md) |
+| 056606 | [Build A Metadata Index — Student Club](Project_056606/README.md) |
+| 056607 | [Build A Metadata Index — Sports Tournament](Project_056607/README.md) |
+| 056608 | [Build A Metadata Index — Recycling Program](Project_056608/README.md) |
+| 056609 | [Build A Metadata Index — City Tree Inventory](Project_056609/README.md) |
+| 056610 | [Build A Metadata Index — Classroom Attendance](Project_056610/README.md) |
+| 056611 | [Build A Metadata Index — Volunteer Roster](Project_056611/README.md) |
+| 056612 | [Build A Metadata Index — Small Bookstore](Project_056612/README.md) |
+| 056613 | [Build A Metadata Index — Campus Cafeteria](Project_056613/README.md) |
+| 056614 | [Build A Metadata Index — Science Fair](Project_056614/README.md) |
+| 056615 | [Build A Metadata Index — Animal Shelter](Project_056615/README.md) |
+| 056616 | [Build A Metadata Index — Local History Archive](Project_056616/README.md) |
+| 056617 | [Build A Metadata Index — Neighborhood Events](Project_056617/README.md) |
+| 056618 | [Build A Metadata Index — Bike Share Station](Project_056618/README.md) |
+| 056619 | [Build A Metadata Index — School Timetable](Project_056619/README.md) |
+| 056620 | [Build A Metadata Index — Art Gallery](Project_056620/README.md) |
+| 056621 | [Build A Metadata Index — Community Health Education](Project_056621/README.md) |
+| 056622 | [Build A Metadata Index — Food Donation Inventory](Project_056622/README.md) |
+| 056623 | [Build A Metadata Index — Language Learning Group](Project_056623/README.md) |
+| 056624 | [Build A Metadata Index — Public Park Maintenance](Project_056624/README.md) |
+| 056625 | [Build A Metadata Index — Energy Usage Sample](Project_056625/README.md) |
+| 056626 | [Build A Metadata Index — Water Consumption Sample](Project_056626/README.md) |
+| 056627 | [Build A Metadata Index — School Equipment Checkout](Project_056627/README.md) |
+| 056628 | [Build A Metadata Index — Charity Fundraiser](Project_056628/README.md) |
+| 056629 | [Build A Metadata Index — Music Practice Log](Project_056629/README.md) |
+| 056630 | [Build A Metadata Index — Reading Challenge](Project_056630/README.md) |
+| 056631 | [Build A Metadata Index — Online Course Catalog](Project_056631/README.md) |
+| 056632 | [Build A Metadata Index — Farmers Market](Project_056632/README.md) |
+| 056633 | [Build A Metadata Index — Accessible Travel Guide](Project_056633/README.md) |
+| 056634 | [Build A Metadata Index — Wildlife Observation](Project_056634/README.md) |
+| 056635 | [Build A Metadata Index — Campus Room Booking](Project_056635/README.md) |
+| 056636 | [Build A Metadata Index — Photography Collection](Project_056636/README.md) |
+| 056637 | [Build A Metadata Index — Study Planner](Project_056637/README.md) |
+| 056638 | [Build A Metadata Index — Plant Nursery](Project_056638/README.md) |
+| 056639 | [Build A Metadata Index — Makerspace Equipment](Project_056639/README.md) |
+| 056640 | [Build A Metadata Index — Heritage Trail](Project_056640/README.md) |
+| 056641 | [Build A Metadata Index — Community Workshop](Project_056641/README.md) |
+| 056642 | [Build A Metadata Index — Movie Review Collection](Project_056642/README.md) |
+| 056643 | [Build A Metadata Index — Digital Recipe Book](Project_056643/README.md) |
+| 056644 | [Build A Metadata Index — School Newsletter](Project_056644/README.md) |
+| 056645 | [Build A Metadata Index — Science Experiment Log](Project_056645/README.md) |
+| 056646 | [Build A Metadata Index — Fictional Retail Store](Project_056646/README.md) |
+| 056647 | [Build A Metadata Index — Board Game Collection](Project_056647/README.md) |
+| 056648 | [Build A Metadata Index — Conference Schedule](Project_056648/README.md) |
+| 056649 | [Build A Metadata Index — Public Datasets Catalog](Project_056649/README.md) |
+| 056650 | [Build A Metadata Index — Personal Knowledge Base](Project_056650/README.md) |
+| 056651 | [Create A Batch-Processing Workflow — School Library](Project_056651/README.md) |
+| 056652 | [Create A Batch-Processing Workflow — Community Garden](Project_056652/README.md) |
+| 056653 | [Create A Batch-Processing Workflow — Public Transport Timetable](Project_056653/README.md) |
+| 056654 | [Create A Batch-Processing Workflow — Museum Exhibit](Project_056654/README.md) |
+| 056655 | [Create A Batch-Processing Workflow — Local Weather Archive](Project_056655/README.md) |
+| 056656 | [Create A Batch-Processing Workflow — Student Club](Project_056656/README.md) |
+| 056657 | [Create A Batch-Processing Workflow — Sports Tournament](Project_056657/README.md) |
+| 056658 | [Create A Batch-Processing Workflow — Recycling Program](Project_056658/README.md) |
+| 056659 | [Create A Batch-Processing Workflow — City Tree Inventory](Project_056659/README.md) |
+| 056660 | [Create A Batch-Processing Workflow — Classroom Attendance](Project_056660/README.md) |
+| 056661 | [Create A Batch-Processing Workflow — Volunteer Roster](Project_056661/README.md) |
+| 056662 | [Create A Batch-Processing Workflow — Small Bookstore](Project_056662/README.md) |
+| 056663 | [Create A Batch-Processing Workflow — Campus Cafeteria](Project_056663/README.md) |
+| 056664 | [Create A Batch-Processing Workflow — Science Fair](Project_056664/README.md) |
+| 056665 | [Create A Batch-Processing Workflow — Animal Shelter](Project_056665/README.md) |
+| 056666 | [Create A Batch-Processing Workflow — Local History Archive](Project_056666/README.md) |
+| 056667 | [Create A Batch-Processing Workflow — Neighborhood Events](Project_056667/README.md) |
+| 056668 | [Create A Batch-Processing Workflow — Bike Share Station](Project_056668/README.md) |
+| 056669 | [Create A Batch-Processing Workflow — School Timetable](Project_056669/README.md) |
+| 056670 | [Create A Batch-Processing Workflow — Art Gallery](Project_056670/README.md) |
+| 056671 | [Create A Batch-Processing Workflow — Community Health Education](Project_056671/README.md) |
+| 056672 | [Create A Batch-Processing Workflow — Food Donation Inventory](Project_056672/README.md) |
+| 056673 | [Create A Batch-Processing Workflow — Language Learning Group](Project_056673/README.md) |
+| 056674 | [Create A Batch-Processing Workflow — Public Park Maintenance](Project_056674/README.md) |
+| 056675 | [Create A Batch-Processing Workflow — Energy Usage Sample](Project_056675/README.md) |
+| 056676 | [Create A Batch-Processing Workflow — Water Consumption Sample](Project_056676/README.md) |
+| 056677 | [Create A Batch-Processing Workflow — School Equipment Checkout](Project_056677/README.md) |
+| 056678 | [Create A Batch-Processing Workflow — Charity Fundraiser](Project_056678/README.md) |
+| 056679 | [Create A Batch-Processing Workflow — Music Practice Log](Project_056679/README.md) |
+| 056680 | [Create A Batch-Processing Workflow — Reading Challenge](Project_056680/README.md) |
+| 056681 | [Create A Batch-Processing Workflow — Online Course Catalog](Project_056681/README.md) |
+| 056682 | [Create A Batch-Processing Workflow — Farmers Market](Project_056682/README.md) |
+| 056683 | [Create A Batch-Processing Workflow — Accessible Travel Guide](Project_056683/README.md) |
+| 056684 | [Create A Batch-Processing Workflow — Wildlife Observation](Project_056684/README.md) |
+| 056685 | [Create A Batch-Processing Workflow — Campus Room Booking](Project_056685/README.md) |
+| 056686 | [Create A Batch-Processing Workflow — Photography Collection](Project_056686/README.md) |
+| 056687 | [Create A Batch-Processing Workflow — Study Planner](Project_056687/README.md) |
+| 056688 | [Create A Batch-Processing Workflow — Plant Nursery](Project_056688/README.md) |
+| 056689 | [Create A Batch-Processing Workflow — Makerspace Equipment](Project_056689/README.md) |
+| 056690 | [Create A Batch-Processing Workflow — Heritage Trail](Project_056690/README.md) |
+| 056691 | [Create A Batch-Processing Workflow — Community Workshop](Project_056691/README.md) |
+| 056692 | [Create A Batch-Processing Workflow — Movie Review Collection](Project_056692/README.md) |
+| 056693 | [Create A Batch-Processing Workflow — Digital Recipe Book](Project_056693/README.md) |
+| 056694 | [Create A Batch-Processing Workflow — School Newsletter](Project_056694/README.md) |
+| 056695 | [Create A Batch-Processing Workflow — Science Experiment Log](Project_056695/README.md) |
+| 056696 | [Create A Batch-Processing Workflow — Fictional Retail Store](Project_056696/README.md) |
+| 056697 | [Create A Batch-Processing Workflow — Board Game Collection](Project_056697/README.md) |
+| 056698 | [Create A Batch-Processing Workflow — Conference Schedule](Project_056698/README.md) |
+| 056699 | [Create A Batch-Processing Workflow — Public Datasets Catalog](Project_056699/README.md) |
+| 056700 | [Create A Batch-Processing Workflow — Personal Knowledge Base](Project_056700/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
