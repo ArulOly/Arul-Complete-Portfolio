@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007958 | [Cisco IOS: Recovery Test — Recovery for Small Business](Project_007958/README.md) |
 | 007959 | [Cisco IOS: Recovery Test — Reporting for Small Business](Project_007959/README.md) |
 | 007960 | [Cisco IOS: Recovery Test — Usability Improvement for Small Business](Project_007960/README.md) |
+| 007961 | [Cisco IOS: Recovery Test — Baseline Setup for Home Development](Project_007961/README.md) |
+| 007962 | [Cisco IOS: Recovery Test — Automation for Home Development](Project_007962/README.md) |
+| 007963 | [Cisco IOS: Recovery Test — Recovery for Home Development](Project_007963/README.md) |
+| 007964 | [Cisco IOS: Recovery Test — Reporting for Home Development](Project_007964/README.md) |
+| 007965 | [Cisco IOS: Recovery Test — Usability Improvement for Home Development](Project_007965/README.md) |
+| 007966 | [Cisco IOS: Recovery Test — Baseline Setup for Public Dataset](Project_007966/README.md) |
+| 007967 | [Cisco IOS: Recovery Test — Automation for Public Dataset](Project_007967/README.md) |
+| 007968 | [Cisco IOS: Recovery Test — Recovery for Public Dataset](Project_007968/README.md) |
+| 007969 | [Cisco IOS: Recovery Test — Reporting for Public Dataset](Project_007969/README.md) |
+| 007970 | [Cisco IOS: Recovery Test — Usability Improvement for Public Dataset](Project_007970/README.md) |
+| 007971 | [Cisco IOS: Recovery Test — Baseline Setup for Branch Office Simulator](Project_007971/README.md) |
+| 007972 | [Cisco IOS: Recovery Test — Automation for Branch Office Simulator](Project_007972/README.md) |
+| 007973 | [Cisco IOS: Recovery Test — Recovery for Branch Office Simulator](Project_007973/README.md) |
+| 007974 | [Cisco IOS: Recovery Test — Reporting for Branch Office Simulator](Project_007974/README.md) |
+| 007975 | [Cisco IOS: Recovery Test — Usability Improvement for Branch Office Simulator](Project_007975/README.md) |
+| 007976 | [Cisco IOS: Recovery Test — Baseline Setup for Offline Classroom](Project_007976/README.md) |
+| 007977 | [Cisco IOS: Recovery Test — Automation for Offline Classroom](Project_007977/README.md) |
+| 007978 | [Cisco IOS: Recovery Test — Recovery for Offline Classroom](Project_007978/README.md) |
+| 007979 | [Cisco IOS: Recovery Test — Reporting for Offline Classroom](Project_007979/README.md) |
+| 007980 | [Cisco IOS: Recovery Test — Usability Improvement for Offline Classroom](Project_007980/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
