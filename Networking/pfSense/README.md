@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011258 | [pfSense: Data Import — Recovery for Small Business](Project_011258/README.md) |
 | 011259 | [pfSense: Data Import — Reporting for Small Business](Project_011259/README.md) |
 | 011260 | [pfSense: Data Import — Usability Improvement for Small Business](Project_011260/README.md) |
+| 011261 | [pfSense: Data Import — Baseline Setup for Home Development](Project_011261/README.md) |
+| 011262 | [pfSense: Data Import — Automation for Home Development](Project_011262/README.md) |
+| 011263 | [pfSense: Data Import — Recovery for Home Development](Project_011263/README.md) |
+| 011264 | [pfSense: Data Import — Reporting for Home Development](Project_011264/README.md) |
+| 011265 | [pfSense: Data Import — Usability Improvement for Home Development](Project_011265/README.md) |
+| 011266 | [pfSense: Data Import — Baseline Setup for Public Dataset](Project_011266/README.md) |
+| 011267 | [pfSense: Data Import — Automation for Public Dataset](Project_011267/README.md) |
+| 011268 | [pfSense: Data Import — Recovery for Public Dataset](Project_011268/README.md) |
+| 011269 | [pfSense: Data Import — Reporting for Public Dataset](Project_011269/README.md) |
+| 011270 | [pfSense: Data Import — Usability Improvement for Public Dataset](Project_011270/README.md) |
+| 011271 | [pfSense: Data Import — Baseline Setup for Branch Office Simulator](Project_011271/README.md) |
+| 011272 | [pfSense: Data Import — Automation for Branch Office Simulator](Project_011272/README.md) |
+| 011273 | [pfSense: Data Import — Recovery for Branch Office Simulator](Project_011273/README.md) |
+| 011274 | [pfSense: Data Import — Reporting for Branch Office Simulator](Project_011274/README.md) |
+| 011275 | [pfSense: Data Import — Usability Improvement for Branch Office Simulator](Project_011275/README.md) |
+| 011276 | [pfSense: Data Import — Baseline Setup for Offline Classroom](Project_011276/README.md) |
+| 011277 | [pfSense: Data Import — Automation for Offline Classroom](Project_011277/README.md) |
+| 011278 | [pfSense: Data Import — Recovery for Offline Classroom](Project_011278/README.md) |
+| 011279 | [pfSense: Data Import — Reporting for Offline Classroom](Project_011279/README.md) |
+| 011280 | [pfSense: Data Import — Usability Improvement for Offline Classroom](Project_011280/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
