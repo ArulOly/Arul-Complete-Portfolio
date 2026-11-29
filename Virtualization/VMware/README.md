@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009418 | [VMware: Alerting — Recovery for Public Dataset](Project_009418/README.md) |
 | 009419 | [VMware: Alerting — Reporting for Public Dataset](Project_009419/README.md) |
 | 009420 | [VMware: Alerting — Usability Improvement for Public Dataset](Project_009420/README.md) |
+| 009421 | [VMware: Alerting — Baseline Setup for Branch Office Simulator](Project_009421/README.md) |
+| 009422 | [VMware: Alerting — Automation for Branch Office Simulator](Project_009422/README.md) |
+| 009423 | [VMware: Alerting — Recovery for Branch Office Simulator](Project_009423/README.md) |
+| 009424 | [VMware: Alerting — Reporting for Branch Office Simulator](Project_009424/README.md) |
+| 009425 | [VMware: Alerting — Usability Improvement for Branch Office Simulator](Project_009425/README.md) |
+| 009426 | [VMware: Alerting — Baseline Setup for Offline Classroom](Project_009426/README.md) |
+| 009427 | [VMware: Alerting — Automation for Offline Classroom](Project_009427/README.md) |
+| 009428 | [VMware: Alerting — Recovery for Offline Classroom](Project_009428/README.md) |
+| 009429 | [VMware: Alerting — Reporting for Offline Classroom](Project_009429/README.md) |
+| 009430 | [VMware: Alerting — Usability Improvement for Offline Classroom](Project_009430/README.md) |
+| 009431 | [VMware: Alerting — Baseline Setup for Single-Host Lab](Project_009431/README.md) |
+| 009432 | [VMware: Alerting — Automation for Single-Host Lab](Project_009432/README.md) |
+| 009433 | [VMware: Alerting — Recovery for Single-Host Lab](Project_009433/README.md) |
+| 009434 | [VMware: Alerting — Reporting for Single-Host Lab](Project_009434/README.md) |
+| 009435 | [VMware: Alerting — Usability Improvement for Single-Host Lab](Project_009435/README.md) |
+| 009436 | [VMware: Alerting — Baseline Setup for Two-Node Lab](Project_009436/README.md) |
+| 009437 | [VMware: Alerting — Automation for Two-Node Lab](Project_009437/README.md) |
+| 009438 | [VMware: Alerting — Recovery for Two-Node Lab](Project_009438/README.md) |
+| 009439 | [VMware: Alerting — Reporting for Two-Node Lab](Project_009439/README.md) |
+| 009440 | [VMware: Alerting — Usability Improvement for Two-Node Lab](Project_009440/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
