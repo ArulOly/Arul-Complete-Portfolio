@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013458 | [MikroTik: Scheduled Reporting — Recovery for Small Business](Project_013458/README.md) |
 | 013459 | [MikroTik: Scheduled Reporting — Reporting for Small Business](Project_013459/README.md) |
 | 013460 | [MikroTik: Scheduled Reporting — Usability Improvement for Small Business](Project_013460/README.md) |
+| 013461 | [MikroTik: Scheduled Reporting — Baseline Setup for Home Development](Project_013461/README.md) |
+| 013462 | [MikroTik: Scheduled Reporting — Automation for Home Development](Project_013462/README.md) |
+| 013463 | [MikroTik: Scheduled Reporting — Recovery for Home Development](Project_013463/README.md) |
+| 013464 | [MikroTik: Scheduled Reporting — Reporting for Home Development](Project_013464/README.md) |
+| 013465 | [MikroTik: Scheduled Reporting — Usability Improvement for Home Development](Project_013465/README.md) |
+| 013466 | [MikroTik: Scheduled Reporting — Baseline Setup for Public Dataset](Project_013466/README.md) |
+| 013467 | [MikroTik: Scheduled Reporting — Automation for Public Dataset](Project_013467/README.md) |
+| 013468 | [MikroTik: Scheduled Reporting — Recovery for Public Dataset](Project_013468/README.md) |
+| 013469 | [MikroTik: Scheduled Reporting — Reporting for Public Dataset](Project_013469/README.md) |
+| 013470 | [MikroTik: Scheduled Reporting — Usability Improvement for Public Dataset](Project_013470/README.md) |
+| 013471 | [MikroTik: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_013471/README.md) |
+| 013472 | [MikroTik: Scheduled Reporting — Automation for Branch Office Simulator](Project_013472/README.md) |
+| 013473 | [MikroTik: Scheduled Reporting — Recovery for Branch Office Simulator](Project_013473/README.md) |
+| 013474 | [MikroTik: Scheduled Reporting — Reporting for Branch Office Simulator](Project_013474/README.md) |
+| 013475 | [MikroTik: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_013475/README.md) |
+| 013476 | [MikroTik: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_013476/README.md) |
+| 013477 | [MikroTik: Scheduled Reporting — Automation for Offline Classroom](Project_013477/README.md) |
+| 013478 | [MikroTik: Scheduled Reporting — Recovery for Offline Classroom](Project_013478/README.md) |
+| 013479 | [MikroTik: Scheduled Reporting — Reporting for Offline Classroom](Project_013479/README.md) |
+| 013480 | [MikroTik: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_013480/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
