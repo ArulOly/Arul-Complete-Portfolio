@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011638 | [pfSense: Service Check — Recovery for Two-Node Lab](Project_011638/README.md) |
 | 011639 | [pfSense: Service Check — Reporting for Two-Node Lab](Project_011639/README.md) |
 | 011640 | [pfSense: Service Check — Usability Improvement for Two-Node Lab](Project_011640/README.md) |
+| 011641 | [pfSense: Service Check — Baseline Setup for Help Desk](Project_011641/README.md) |
+| 011642 | [pfSense: Service Check — Automation for Help Desk](Project_011642/README.md) |
+| 011643 | [pfSense: Service Check — Recovery for Help Desk](Project_011643/README.md) |
+| 011644 | [pfSense: Service Check — Reporting for Help Desk](Project_011644/README.md) |
+| 011645 | [pfSense: Service Check — Usability Improvement for Help Desk](Project_011645/README.md) |
+| 011646 | [pfSense: Service Check — Baseline Setup for Portfolio Demo](Project_011646/README.md) |
+| 011647 | [pfSense: Service Check — Automation for Portfolio Demo](Project_011647/README.md) |
+| 011648 | [pfSense: Service Check — Recovery for Portfolio Demo](Project_011648/README.md) |
+| 011649 | [pfSense: Service Check — Reporting for Portfolio Demo](Project_011649/README.md) |
+| 011650 | [pfSense: Service Check — Usability Improvement for Portfolio Demo](Project_011650/README.md) |
+| 011651 | [pfSense: Configuration Comparison — Baseline Setup for School Lab](Project_011651/README.md) |
+| 011652 | [pfSense: Configuration Comparison — Automation for School Lab](Project_011652/README.md) |
+| 011653 | [pfSense: Configuration Comparison — Recovery for School Lab](Project_011653/README.md) |
+| 011654 | [pfSense: Configuration Comparison — Reporting for School Lab](Project_011654/README.md) |
+| 011655 | [pfSense: Configuration Comparison — Usability Improvement for School Lab](Project_011655/README.md) |
+| 011656 | [pfSense: Configuration Comparison — Baseline Setup for Small Business](Project_011656/README.md) |
+| 011657 | [pfSense: Configuration Comparison — Automation for Small Business](Project_011657/README.md) |
+| 011658 | [pfSense: Configuration Comparison — Recovery for Small Business](Project_011658/README.md) |
+| 011659 | [pfSense: Configuration Comparison — Reporting for Small Business](Project_011659/README.md) |
+| 011660 | [pfSense: Configuration Comparison — Usability Improvement for Small Business](Project_011660/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
