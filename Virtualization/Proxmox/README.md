@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010438 | [Proxmox: Alerting — Recovery for Two-Node Lab](Project_010438/README.md) |
 | 010439 | [Proxmox: Alerting — Reporting for Two-Node Lab](Project_010439/README.md) |
 | 010440 | [Proxmox: Alerting — Usability Improvement for Two-Node Lab](Project_010440/README.md) |
+| 010441 | [Proxmox: Alerting — Baseline Setup for Help Desk](Project_010441/README.md) |
+| 010442 | [Proxmox: Alerting — Automation for Help Desk](Project_010442/README.md) |
+| 010443 | [Proxmox: Alerting — Recovery for Help Desk](Project_010443/README.md) |
+| 010444 | [Proxmox: Alerting — Reporting for Help Desk](Project_010444/README.md) |
+| 010445 | [Proxmox: Alerting — Usability Improvement for Help Desk](Project_010445/README.md) |
+| 010446 | [Proxmox: Alerting — Baseline Setup for Portfolio Demo](Project_010446/README.md) |
+| 010447 | [Proxmox: Alerting — Automation for Portfolio Demo](Project_010447/README.md) |
+| 010448 | [Proxmox: Alerting — Recovery for Portfolio Demo](Project_010448/README.md) |
+| 010449 | [Proxmox: Alerting — Reporting for Portfolio Demo](Project_010449/README.md) |
+| 010450 | [Proxmox: Alerting — Usability Improvement for Portfolio Demo](Project_010450/README.md) |
+| 010451 | [Proxmox: Scheduled Reporting — Baseline Setup for School Lab](Project_010451/README.md) |
+| 010452 | [Proxmox: Scheduled Reporting — Automation for School Lab](Project_010452/README.md) |
+| 010453 | [Proxmox: Scheduled Reporting — Recovery for School Lab](Project_010453/README.md) |
+| 010454 | [Proxmox: Scheduled Reporting — Reporting for School Lab](Project_010454/README.md) |
+| 010455 | [Proxmox: Scheduled Reporting — Usability Improvement for School Lab](Project_010455/README.md) |
+| 010456 | [Proxmox: Scheduled Reporting — Baseline Setup for Small Business](Project_010456/README.md) |
+| 010457 | [Proxmox: Scheduled Reporting — Automation for Small Business](Project_010457/README.md) |
+| 010458 | [Proxmox: Scheduled Reporting — Recovery for Small Business](Project_010458/README.md) |
+| 010459 | [Proxmox: Scheduled Reporting — Reporting for Small Business](Project_010459/README.md) |
+| 010460 | [Proxmox: Scheduled Reporting — Usability Improvement for Small Business](Project_010460/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
