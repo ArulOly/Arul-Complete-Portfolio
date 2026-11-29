@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001598 | [Windows Server 2025: Performance Baseline — Recovery for Portfolio Demo](Project_001598/README.md) |
 | 001599 | [Windows Server 2025: Performance Baseline — Reporting for Portfolio Demo](Project_001599/README.md) |
 | 001600 | [Windows Server 2025: Performance Baseline — Usability Improvement for Portfolio Demo](Project_001600/README.md) |
+| 001601 | [Windows Server 2025: Service Check — Baseline Setup for School Lab](Project_001601/README.md) |
+| 001602 | [Windows Server 2025: Service Check — Automation for School Lab](Project_001602/README.md) |
+| 001603 | [Windows Server 2025: Service Check — Recovery for School Lab](Project_001603/README.md) |
+| 001604 | [Windows Server 2025: Service Check — Reporting for School Lab](Project_001604/README.md) |
+| 001605 | [Windows Server 2025: Service Check — Usability Improvement for School Lab](Project_001605/README.md) |
+| 001606 | [Windows Server 2025: Service Check — Baseline Setup for Small Business](Project_001606/README.md) |
+| 001607 | [Windows Server 2025: Service Check — Automation for Small Business](Project_001607/README.md) |
+| 001608 | [Windows Server 2025: Service Check — Recovery for Small Business](Project_001608/README.md) |
+| 001609 | [Windows Server 2025: Service Check — Reporting for Small Business](Project_001609/README.md) |
+| 001610 | [Windows Server 2025: Service Check — Usability Improvement for Small Business](Project_001610/README.md) |
+| 001611 | [Windows Server 2025: Service Check — Baseline Setup for Home Development](Project_001611/README.md) |
+| 001612 | [Windows Server 2025: Service Check — Automation for Home Development](Project_001612/README.md) |
+| 001613 | [Windows Server 2025: Service Check — Recovery for Home Development](Project_001613/README.md) |
+| 001614 | [Windows Server 2025: Service Check — Reporting for Home Development](Project_001614/README.md) |
+| 001615 | [Windows Server 2025: Service Check — Usability Improvement for Home Development](Project_001615/README.md) |
+| 001616 | [Windows Server 2025: Service Check — Baseline Setup for Public Dataset](Project_001616/README.md) |
+| 001617 | [Windows Server 2025: Service Check — Automation for Public Dataset](Project_001617/README.md) |
+| 001618 | [Windows Server 2025: Service Check — Recovery for Public Dataset](Project_001618/README.md) |
+| 001619 | [Windows Server 2025: Service Check — Reporting for Public Dataset](Project_001619/README.md) |
+| 001620 | [Windows Server 2025: Service Check — Usability Improvement for Public Dataset](Project_001620/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
