@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,700 of 2,000
+**Documented** 1,800 of 2,000
 
 ## Projects
 
@@ -1708,5 +1708,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 051698 | [Design A Reusable Component — Conference Schedule](Project_051698/README.md) |
 | 051699 | [Design A Reusable Component — Public Datasets Catalog](Project_051699/README.md) |
 | 051700 | [Design A Reusable Component — Personal Knowledge Base](Project_051700/README.md) |
+| 051701 | [Build A Command-Line Assistant — School Library](Project_051701/README.md) |
+| 051702 | [Build A Command-Line Assistant — Community Garden](Project_051702/README.md) |
+| 051703 | [Build A Command-Line Assistant — Public Transport Timetable](Project_051703/README.md) |
+| 051704 | [Build A Command-Line Assistant — Museum Exhibit](Project_051704/README.md) |
+| 051705 | [Build A Command-Line Assistant — Local Weather Archive](Project_051705/README.md) |
+| 051706 | [Build A Command-Line Assistant — Student Club](Project_051706/README.md) |
+| 051707 | [Build A Command-Line Assistant — Sports Tournament](Project_051707/README.md) |
+| 051708 | [Build A Command-Line Assistant — Recycling Program](Project_051708/README.md) |
+| 051709 | [Build A Command-Line Assistant — City Tree Inventory](Project_051709/README.md) |
+| 051710 | [Build A Command-Line Assistant — Classroom Attendance](Project_051710/README.md) |
+| 051711 | [Build A Command-Line Assistant — Volunteer Roster](Project_051711/README.md) |
+| 051712 | [Build A Command-Line Assistant — Small Bookstore](Project_051712/README.md) |
+| 051713 | [Build A Command-Line Assistant — Campus Cafeteria](Project_051713/README.md) |
+| 051714 | [Build A Command-Line Assistant — Science Fair](Project_051714/README.md) |
+| 051715 | [Build A Command-Line Assistant — Animal Shelter](Project_051715/README.md) |
+| 051716 | [Build A Command-Line Assistant — Local History Archive](Project_051716/README.md) |
+| 051717 | [Build A Command-Line Assistant — Neighborhood Events](Project_051717/README.md) |
+| 051718 | [Build A Command-Line Assistant — Bike Share Station](Project_051718/README.md) |
+| 051719 | [Build A Command-Line Assistant — School Timetable](Project_051719/README.md) |
+| 051720 | [Build A Command-Line Assistant — Art Gallery](Project_051720/README.md) |
+| 051721 | [Build A Command-Line Assistant — Community Health Education](Project_051721/README.md) |
+| 051722 | [Build A Command-Line Assistant — Food Donation Inventory](Project_051722/README.md) |
+| 051723 | [Build A Command-Line Assistant — Language Learning Group](Project_051723/README.md) |
+| 051724 | [Build A Command-Line Assistant — Public Park Maintenance](Project_051724/README.md) |
+| 051725 | [Build A Command-Line Assistant — Energy Usage Sample](Project_051725/README.md) |
+| 051726 | [Build A Command-Line Assistant — Water Consumption Sample](Project_051726/README.md) |
+| 051727 | [Build A Command-Line Assistant — School Equipment Checkout](Project_051727/README.md) |
+| 051728 | [Build A Command-Line Assistant — Charity Fundraiser](Project_051728/README.md) |
+| 051729 | [Build A Command-Line Assistant — Music Practice Log](Project_051729/README.md) |
+| 051730 | [Build A Command-Line Assistant — Reading Challenge](Project_051730/README.md) |
+| 051731 | [Build A Command-Line Assistant — Online Course Catalog](Project_051731/README.md) |
+| 051732 | [Build A Command-Line Assistant — Farmers Market](Project_051732/README.md) |
+| 051733 | [Build A Command-Line Assistant — Accessible Travel Guide](Project_051733/README.md) |
+| 051734 | [Build A Command-Line Assistant — Wildlife Observation](Project_051734/README.md) |
+| 051735 | [Build A Command-Line Assistant — Campus Room Booking](Project_051735/README.md) |
+| 051736 | [Build A Command-Line Assistant — Photography Collection](Project_051736/README.md) |
+| 051737 | [Build A Command-Line Assistant — Study Planner](Project_051737/README.md) |
+| 051738 | [Build A Command-Line Assistant — Plant Nursery](Project_051738/README.md) |
+| 051739 | [Build A Command-Line Assistant — Makerspace Equipment](Project_051739/README.md) |
+| 051740 | [Build A Command-Line Assistant — Heritage Trail](Project_051740/README.md) |
+| 051741 | [Build A Command-Line Assistant — Community Workshop](Project_051741/README.md) |
+| 051742 | [Build A Command-Line Assistant — Movie Review Collection](Project_051742/README.md) |
+| 051743 | [Build A Command-Line Assistant — Digital Recipe Book](Project_051743/README.md) |
+| 051744 | [Build A Command-Line Assistant — School Newsletter](Project_051744/README.md) |
+| 051745 | [Build A Command-Line Assistant — Science Experiment Log](Project_051745/README.md) |
+| 051746 | [Build A Command-Line Assistant — Fictional Retail Store](Project_051746/README.md) |
+| 051747 | [Build A Command-Line Assistant — Board Game Collection](Project_051747/README.md) |
+| 051748 | [Build A Command-Line Assistant — Conference Schedule](Project_051748/README.md) |
+| 051749 | [Build A Command-Line Assistant — Public Datasets Catalog](Project_051749/README.md) |
+| 051750 | [Build A Command-Line Assistant — Personal Knowledge Base](Project_051750/README.md) |
+| 051751 | [Create A Dashboard With Drilldowns — School Library](Project_051751/README.md) |
+| 051752 | [Create A Dashboard With Drilldowns — Community Garden](Project_051752/README.md) |
+| 051753 | [Create A Dashboard With Drilldowns — Public Transport Timetable](Project_051753/README.md) |
+| 051754 | [Create A Dashboard With Drilldowns — Museum Exhibit](Project_051754/README.md) |
+| 051755 | [Create A Dashboard With Drilldowns — Local Weather Archive](Project_051755/README.md) |
+| 051756 | [Create A Dashboard With Drilldowns — Student Club](Project_051756/README.md) |
+| 051757 | [Create A Dashboard With Drilldowns — Sports Tournament](Project_051757/README.md) |
+| 051758 | [Create A Dashboard With Drilldowns — Recycling Program](Project_051758/README.md) |
+| 051759 | [Create A Dashboard With Drilldowns — City Tree Inventory](Project_051759/README.md) |
+| 051760 | [Create A Dashboard With Drilldowns — Classroom Attendance](Project_051760/README.md) |
+| 051761 | [Create A Dashboard With Drilldowns — Volunteer Roster](Project_051761/README.md) |
+| 051762 | [Create A Dashboard With Drilldowns — Small Bookstore](Project_051762/README.md) |
+| 051763 | [Create A Dashboard With Drilldowns — Campus Cafeteria](Project_051763/README.md) |
+| 051764 | [Create A Dashboard With Drilldowns — Science Fair](Project_051764/README.md) |
+| 051765 | [Create A Dashboard With Drilldowns — Animal Shelter](Project_051765/README.md) |
+| 051766 | [Create A Dashboard With Drilldowns — Local History Archive](Project_051766/README.md) |
+| 051767 | [Create A Dashboard With Drilldowns — Neighborhood Events](Project_051767/README.md) |
+| 051768 | [Create A Dashboard With Drilldowns — Bike Share Station](Project_051768/README.md) |
+| 051769 | [Create A Dashboard With Drilldowns — School Timetable](Project_051769/README.md) |
+| 051770 | [Create A Dashboard With Drilldowns — Art Gallery](Project_051770/README.md) |
+| 051771 | [Create A Dashboard With Drilldowns — Community Health Education](Project_051771/README.md) |
+| 051772 | [Create A Dashboard With Drilldowns — Food Donation Inventory](Project_051772/README.md) |
+| 051773 | [Create A Dashboard With Drilldowns — Language Learning Group](Project_051773/README.md) |
+| 051774 | [Create A Dashboard With Drilldowns — Public Park Maintenance](Project_051774/README.md) |
+| 051775 | [Create A Dashboard With Drilldowns — Energy Usage Sample](Project_051775/README.md) |
+| 051776 | [Create A Dashboard With Drilldowns — Water Consumption Sample](Project_051776/README.md) |
+| 051777 | [Create A Dashboard With Drilldowns — School Equipment Checkout](Project_051777/README.md) |
+| 051778 | [Create A Dashboard With Drilldowns — Charity Fundraiser](Project_051778/README.md) |
+| 051779 | [Create A Dashboard With Drilldowns — Music Practice Log](Project_051779/README.md) |
+| 051780 | [Create A Dashboard With Drilldowns — Reading Challenge](Project_051780/README.md) |
+| 051781 | [Create A Dashboard With Drilldowns — Online Course Catalog](Project_051781/README.md) |
+| 051782 | [Create A Dashboard With Drilldowns — Farmers Market](Project_051782/README.md) |
+| 051783 | [Create A Dashboard With Drilldowns — Accessible Travel Guide](Project_051783/README.md) |
+| 051784 | [Create A Dashboard With Drilldowns — Wildlife Observation](Project_051784/README.md) |
+| 051785 | [Create A Dashboard With Drilldowns — Campus Room Booking](Project_051785/README.md) |
+| 051786 | [Create A Dashboard With Drilldowns — Photography Collection](Project_051786/README.md) |
+| 051787 | [Create A Dashboard With Drilldowns — Study Planner](Project_051787/README.md) |
+| 051788 | [Create A Dashboard With Drilldowns — Plant Nursery](Project_051788/README.md) |
+| 051789 | [Create A Dashboard With Drilldowns — Makerspace Equipment](Project_051789/README.md) |
+| 051790 | [Create A Dashboard With Drilldowns — Heritage Trail](Project_051790/README.md) |
+| 051791 | [Create A Dashboard With Drilldowns — Community Workshop](Project_051791/README.md) |
+| 051792 | [Create A Dashboard With Drilldowns — Movie Review Collection](Project_051792/README.md) |
+| 051793 | [Create A Dashboard With Drilldowns — Digital Recipe Book](Project_051793/README.md) |
+| 051794 | [Create A Dashboard With Drilldowns — School Newsletter](Project_051794/README.md) |
+| 051795 | [Create A Dashboard With Drilldowns — Science Experiment Log](Project_051795/README.md) |
+| 051796 | [Create A Dashboard With Drilldowns — Fictional Retail Store](Project_051796/README.md) |
+| 051797 | [Create A Dashboard With Drilldowns — Board Game Collection](Project_051797/README.md) |
+| 051798 | [Create A Dashboard With Drilldowns — Conference Schedule](Project_051798/README.md) |
+| 051799 | [Create A Dashboard With Drilldowns — Public Datasets Catalog](Project_051799/README.md) |
+| 051800 | [Create A Dashboard With Drilldowns — Personal Knowledge Base](Project_051800/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
