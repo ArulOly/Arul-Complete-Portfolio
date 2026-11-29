@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008518 | [VirtualBox: Access Review — Recovery for Public Dataset](Project_008518/README.md) |
 | 008519 | [VirtualBox: Access Review — Reporting for Public Dataset](Project_008519/README.md) |
 | 008520 | [VirtualBox: Access Review — Usability Improvement for Public Dataset](Project_008520/README.md) |
+| 008521 | [VirtualBox: Access Review — Baseline Setup for Branch Office Simulator](Project_008521/README.md) |
+| 008522 | [VirtualBox: Access Review — Automation for Branch Office Simulator](Project_008522/README.md) |
+| 008523 | [VirtualBox: Access Review — Recovery for Branch Office Simulator](Project_008523/README.md) |
+| 008524 | [VirtualBox: Access Review — Reporting for Branch Office Simulator](Project_008524/README.md) |
+| 008525 | [VirtualBox: Access Review — Usability Improvement for Branch Office Simulator](Project_008525/README.md) |
+| 008526 | [VirtualBox: Access Review — Baseline Setup for Offline Classroom](Project_008526/README.md) |
+| 008527 | [VirtualBox: Access Review — Automation for Offline Classroom](Project_008527/README.md) |
+| 008528 | [VirtualBox: Access Review — Recovery for Offline Classroom](Project_008528/README.md) |
+| 008529 | [VirtualBox: Access Review — Reporting for Offline Classroom](Project_008529/README.md) |
+| 008530 | [VirtualBox: Access Review — Usability Improvement for Offline Classroom](Project_008530/README.md) |
+| 008531 | [VirtualBox: Access Review — Baseline Setup for Single-Host Lab](Project_008531/README.md) |
+| 008532 | [VirtualBox: Access Review — Automation for Single-Host Lab](Project_008532/README.md) |
+| 008533 | [VirtualBox: Access Review — Recovery for Single-Host Lab](Project_008533/README.md) |
+| 008534 | [VirtualBox: Access Review — Reporting for Single-Host Lab](Project_008534/README.md) |
+| 008535 | [VirtualBox: Access Review — Usability Improvement for Single-Host Lab](Project_008535/README.md) |
+| 008536 | [VirtualBox: Access Review — Baseline Setup for Two-Node Lab](Project_008536/README.md) |
+| 008537 | [VirtualBox: Access Review — Automation for Two-Node Lab](Project_008537/README.md) |
+| 008538 | [VirtualBox: Access Review — Recovery for Two-Node Lab](Project_008538/README.md) |
+| 008539 | [VirtualBox: Access Review — Reporting for Two-Node Lab](Project_008539/README.md) |
+| 008540 | [VirtualBox: Access Review — Usability Improvement for Two-Node Lab](Project_008540/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
