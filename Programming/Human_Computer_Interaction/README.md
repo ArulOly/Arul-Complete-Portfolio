@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 800 of 2,000
+**Documented** 1,000 of 2,000
 
 ## Projects
 
@@ -808,5 +808,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 082798 | [Build A Synthetic Dataset Generator — Conference Schedule](Project_082798/README.md) |
 | 082799 | [Build A Synthetic Dataset Generator — Public Datasets Catalog](Project_082799/README.md) |
 | 082800 | [Build A Synthetic Dataset Generator — Personal Knowledge Base](Project_082800/README.md) |
+| 082801 | [Implement A Version Comparison Report — School Library](Project_082801/README.md) |
+| 082802 | [Implement A Version Comparison Report — Community Garden](Project_082802/README.md) |
+| 082803 | [Implement A Version Comparison Report — Public Transport Timetable](Project_082803/README.md) |
+| 082804 | [Implement A Version Comparison Report — Museum Exhibit](Project_082804/README.md) |
+| 082805 | [Implement A Version Comparison Report — Local Weather Archive](Project_082805/README.md) |
+| 082806 | [Implement A Version Comparison Report — Student Club](Project_082806/README.md) |
+| 082807 | [Implement A Version Comparison Report — Sports Tournament](Project_082807/README.md) |
+| 082808 | [Implement A Version Comparison Report — Recycling Program](Project_082808/README.md) |
+| 082809 | [Implement A Version Comparison Report — City Tree Inventory](Project_082809/README.md) |
+| 082810 | [Implement A Version Comparison Report — Classroom Attendance](Project_082810/README.md) |
+| 082811 | [Implement A Version Comparison Report — Volunteer Roster](Project_082811/README.md) |
+| 082812 | [Implement A Version Comparison Report — Small Bookstore](Project_082812/README.md) |
+| 082813 | [Implement A Version Comparison Report — Campus Cafeteria](Project_082813/README.md) |
+| 082814 | [Implement A Version Comparison Report — Science Fair](Project_082814/README.md) |
+| 082815 | [Implement A Version Comparison Report — Animal Shelter](Project_082815/README.md) |
+| 082816 | [Implement A Version Comparison Report — Local History Archive](Project_082816/README.md) |
+| 082817 | [Implement A Version Comparison Report — Neighborhood Events](Project_082817/README.md) |
+| 082818 | [Implement A Version Comparison Report — Bike Share Station](Project_082818/README.md) |
+| 082819 | [Implement A Version Comparison Report — School Timetable](Project_082819/README.md) |
+| 082820 | [Implement A Version Comparison Report — Art Gallery](Project_082820/README.md) |
+| 082821 | [Implement A Version Comparison Report — Community Health Education](Project_082821/README.md) |
+| 082822 | [Implement A Version Comparison Report — Food Donation Inventory](Project_082822/README.md) |
+| 082823 | [Implement A Version Comparison Report — Language Learning Group](Project_082823/README.md) |
+| 082824 | [Implement A Version Comparison Report — Public Park Maintenance](Project_082824/README.md) |
+| 082825 | [Implement A Version Comparison Report — Energy Usage Sample](Project_082825/README.md) |
+| 082826 | [Implement A Version Comparison Report — Water Consumption Sample](Project_082826/README.md) |
+| 082827 | [Implement A Version Comparison Report — School Equipment Checkout](Project_082827/README.md) |
+| 082828 | [Implement A Version Comparison Report — Charity Fundraiser](Project_082828/README.md) |
+| 082829 | [Implement A Version Comparison Report — Music Practice Log](Project_082829/README.md) |
+| 082830 | [Implement A Version Comparison Report — Reading Challenge](Project_082830/README.md) |
+| 082831 | [Implement A Version Comparison Report — Online Course Catalog](Project_082831/README.md) |
+| 082832 | [Implement A Version Comparison Report — Farmers Market](Project_082832/README.md) |
+| 082833 | [Implement A Version Comparison Report — Accessible Travel Guide](Project_082833/README.md) |
+| 082834 | [Implement A Version Comparison Report — Wildlife Observation](Project_082834/README.md) |
+| 082835 | [Implement A Version Comparison Report — Campus Room Booking](Project_082835/README.md) |
+| 082836 | [Implement A Version Comparison Report — Photography Collection](Project_082836/README.md) |
+| 082837 | [Implement A Version Comparison Report — Study Planner](Project_082837/README.md) |
+| 082838 | [Implement A Version Comparison Report — Plant Nursery](Project_082838/README.md) |
+| 082839 | [Implement A Version Comparison Report — Makerspace Equipment](Project_082839/README.md) |
+| 082840 | [Implement A Version Comparison Report — Heritage Trail](Project_082840/README.md) |
+| 082841 | [Implement A Version Comparison Report — Community Workshop](Project_082841/README.md) |
+| 082842 | [Implement A Version Comparison Report — Movie Review Collection](Project_082842/README.md) |
+| 082843 | [Implement A Version Comparison Report — Digital Recipe Book](Project_082843/README.md) |
+| 082844 | [Implement A Version Comparison Report — School Newsletter](Project_082844/README.md) |
+| 082845 | [Implement A Version Comparison Report — Science Experiment Log](Project_082845/README.md) |
+| 082846 | [Implement A Version Comparison Report — Fictional Retail Store](Project_082846/README.md) |
+| 082847 | [Implement A Version Comparison Report — Board Game Collection](Project_082847/README.md) |
+| 082848 | [Implement A Version Comparison Report — Conference Schedule](Project_082848/README.md) |
+| 082849 | [Implement A Version Comparison Report — Public Datasets Catalog](Project_082849/README.md) |
+| 082850 | [Implement A Version Comparison Report — Personal Knowledge Base](Project_082850/README.md) |
+| 082851 | [Create A Performance Benchmark — School Library](Project_082851/README.md) |
+| 082852 | [Create A Performance Benchmark — Community Garden](Project_082852/README.md) |
+| 082853 | [Create A Performance Benchmark — Public Transport Timetable](Project_082853/README.md) |
+| 082854 | [Create A Performance Benchmark — Museum Exhibit](Project_082854/README.md) |
+| 082855 | [Create A Performance Benchmark — Local Weather Archive](Project_082855/README.md) |
+| 082856 | [Create A Performance Benchmark — Student Club](Project_082856/README.md) |
+| 082857 | [Create A Performance Benchmark — Sports Tournament](Project_082857/README.md) |
+| 082858 | [Create A Performance Benchmark — Recycling Program](Project_082858/README.md) |
+| 082859 | [Create A Performance Benchmark — City Tree Inventory](Project_082859/README.md) |
+| 082860 | [Create A Performance Benchmark — Classroom Attendance](Project_082860/README.md) |
+| 082861 | [Create A Performance Benchmark — Volunteer Roster](Project_082861/README.md) |
+| 082862 | [Create A Performance Benchmark — Small Bookstore](Project_082862/README.md) |
+| 082863 | [Create A Performance Benchmark — Campus Cafeteria](Project_082863/README.md) |
+| 082864 | [Create A Performance Benchmark — Science Fair](Project_082864/README.md) |
+| 082865 | [Create A Performance Benchmark — Animal Shelter](Project_082865/README.md) |
+| 082866 | [Create A Performance Benchmark — Local History Archive](Project_082866/README.md) |
+| 082867 | [Create A Performance Benchmark — Neighborhood Events](Project_082867/README.md) |
+| 082868 | [Create A Performance Benchmark — Bike Share Station](Project_082868/README.md) |
+| 082869 | [Create A Performance Benchmark — School Timetable](Project_082869/README.md) |
+| 082870 | [Create A Performance Benchmark — Art Gallery](Project_082870/README.md) |
+| 082871 | [Create A Performance Benchmark — Community Health Education](Project_082871/README.md) |
+| 082872 | [Create A Performance Benchmark — Food Donation Inventory](Project_082872/README.md) |
+| 082873 | [Create A Performance Benchmark — Language Learning Group](Project_082873/README.md) |
+| 082874 | [Create A Performance Benchmark — Public Park Maintenance](Project_082874/README.md) |
+| 082875 | [Create A Performance Benchmark — Energy Usage Sample](Project_082875/README.md) |
+| 082876 | [Create A Performance Benchmark — Water Consumption Sample](Project_082876/README.md) |
+| 082877 | [Create A Performance Benchmark — School Equipment Checkout](Project_082877/README.md) |
+| 082878 | [Create A Performance Benchmark — Charity Fundraiser](Project_082878/README.md) |
+| 082879 | [Create A Performance Benchmark — Music Practice Log](Project_082879/README.md) |
+| 082880 | [Create A Performance Benchmark — Reading Challenge](Project_082880/README.md) |
+| 082881 | [Create A Performance Benchmark — Online Course Catalog](Project_082881/README.md) |
+| 082882 | [Create A Performance Benchmark — Farmers Market](Project_082882/README.md) |
+| 082883 | [Create A Performance Benchmark — Accessible Travel Guide](Project_082883/README.md) |
+| 082884 | [Create A Performance Benchmark — Wildlife Observation](Project_082884/README.md) |
+| 082885 | [Create A Performance Benchmark — Campus Room Booking](Project_082885/README.md) |
+| 082886 | [Create A Performance Benchmark — Photography Collection](Project_082886/README.md) |
+| 082887 | [Create A Performance Benchmark — Study Planner](Project_082887/README.md) |
+| 082888 | [Create A Performance Benchmark — Plant Nursery](Project_082888/README.md) |
+| 082889 | [Create A Performance Benchmark — Makerspace Equipment](Project_082889/README.md) |
+| 082890 | [Create A Performance Benchmark — Heritage Trail](Project_082890/README.md) |
+| 082891 | [Create A Performance Benchmark — Community Workshop](Project_082891/README.md) |
+| 082892 | [Create A Performance Benchmark — Movie Review Collection](Project_082892/README.md) |
+| 082893 | [Create A Performance Benchmark — Digital Recipe Book](Project_082893/README.md) |
+| 082894 | [Create A Performance Benchmark — School Newsletter](Project_082894/README.md) |
+| 082895 | [Create A Performance Benchmark — Science Experiment Log](Project_082895/README.md) |
+| 082896 | [Create A Performance Benchmark — Fictional Retail Store](Project_082896/README.md) |
+| 082897 | [Create A Performance Benchmark — Board Game Collection](Project_082897/README.md) |
+| 082898 | [Create A Performance Benchmark — Conference Schedule](Project_082898/README.md) |
+| 082899 | [Create A Performance Benchmark — Public Datasets Catalog](Project_082899/README.md) |
+| 082900 | [Create A Performance Benchmark — Personal Knowledge Base](Project_082900/README.md) |
+| 082901 | [Develop A User Preferences Manager — School Library](Project_082901/README.md) |
+| 082902 | [Develop A User Preferences Manager — Community Garden](Project_082902/README.md) |
+| 082903 | [Develop A User Preferences Manager — Public Transport Timetable](Project_082903/README.md) |
+| 082904 | [Develop A User Preferences Manager — Museum Exhibit](Project_082904/README.md) |
+| 082905 | [Develop A User Preferences Manager — Local Weather Archive](Project_082905/README.md) |
+| 082906 | [Develop A User Preferences Manager — Student Club](Project_082906/README.md) |
+| 082907 | [Develop A User Preferences Manager — Sports Tournament](Project_082907/README.md) |
+| 082908 | [Develop A User Preferences Manager — Recycling Program](Project_082908/README.md) |
+| 082909 | [Develop A User Preferences Manager — City Tree Inventory](Project_082909/README.md) |
+| 082910 | [Develop A User Preferences Manager — Classroom Attendance](Project_082910/README.md) |
+| 082911 | [Develop A User Preferences Manager — Volunteer Roster](Project_082911/README.md) |
+| 082912 | [Develop A User Preferences Manager — Small Bookstore](Project_082912/README.md) |
+| 082913 | [Develop A User Preferences Manager — Campus Cafeteria](Project_082913/README.md) |
+| 082914 | [Develop A User Preferences Manager — Science Fair](Project_082914/README.md) |
+| 082915 | [Develop A User Preferences Manager — Animal Shelter](Project_082915/README.md) |
+| 082916 | [Develop A User Preferences Manager — Local History Archive](Project_082916/README.md) |
+| 082917 | [Develop A User Preferences Manager — Neighborhood Events](Project_082917/README.md) |
+| 082918 | [Develop A User Preferences Manager — Bike Share Station](Project_082918/README.md) |
+| 082919 | [Develop A User Preferences Manager — School Timetable](Project_082919/README.md) |
+| 082920 | [Develop A User Preferences Manager — Art Gallery](Project_082920/README.md) |
+| 082921 | [Develop A User Preferences Manager — Community Health Education](Project_082921/README.md) |
+| 082922 | [Develop A User Preferences Manager — Food Donation Inventory](Project_082922/README.md) |
+| 082923 | [Develop A User Preferences Manager — Language Learning Group](Project_082923/README.md) |
+| 082924 | [Develop A User Preferences Manager — Public Park Maintenance](Project_082924/README.md) |
+| 082925 | [Develop A User Preferences Manager — Energy Usage Sample](Project_082925/README.md) |
+| 082926 | [Develop A User Preferences Manager — Water Consumption Sample](Project_082926/README.md) |
+| 082927 | [Develop A User Preferences Manager — School Equipment Checkout](Project_082927/README.md) |
+| 082928 | [Develop A User Preferences Manager — Charity Fundraiser](Project_082928/README.md) |
+| 082929 | [Develop A User Preferences Manager — Music Practice Log](Project_082929/README.md) |
+| 082930 | [Develop A User Preferences Manager — Reading Challenge](Project_082930/README.md) |
+| 082931 | [Develop A User Preferences Manager — Online Course Catalog](Project_082931/README.md) |
+| 082932 | [Develop A User Preferences Manager — Farmers Market](Project_082932/README.md) |
+| 082933 | [Develop A User Preferences Manager — Accessible Travel Guide](Project_082933/README.md) |
+| 082934 | [Develop A User Preferences Manager — Wildlife Observation](Project_082934/README.md) |
+| 082935 | [Develop A User Preferences Manager — Campus Room Booking](Project_082935/README.md) |
+| 082936 | [Develop A User Preferences Manager — Photography Collection](Project_082936/README.md) |
+| 082937 | [Develop A User Preferences Manager — Study Planner](Project_082937/README.md) |
+| 082938 | [Develop A User Preferences Manager — Plant Nursery](Project_082938/README.md) |
+| 082939 | [Develop A User Preferences Manager — Makerspace Equipment](Project_082939/README.md) |
+| 082940 | [Develop A User Preferences Manager — Heritage Trail](Project_082940/README.md) |
+| 082941 | [Develop A User Preferences Manager — Community Workshop](Project_082941/README.md) |
+| 082942 | [Develop A User Preferences Manager — Movie Review Collection](Project_082942/README.md) |
+| 082943 | [Develop A User Preferences Manager — Digital Recipe Book](Project_082943/README.md) |
+| 082944 | [Develop A User Preferences Manager — School Newsletter](Project_082944/README.md) |
+| 082945 | [Develop A User Preferences Manager — Science Experiment Log](Project_082945/README.md) |
+| 082946 | [Develop A User Preferences Manager — Fictional Retail Store](Project_082946/README.md) |
+| 082947 | [Develop A User Preferences Manager — Board Game Collection](Project_082947/README.md) |
+| 082948 | [Develop A User Preferences Manager — Conference Schedule](Project_082948/README.md) |
+| 082949 | [Develop A User Preferences Manager — Public Datasets Catalog](Project_082949/README.md) |
+| 082950 | [Develop A User Preferences Manager — Personal Knowledge Base](Project_082950/README.md) |
+| 082951 | [Build A Simple Forecasting Baseline — School Library](Project_082951/README.md) |
+| 082952 | [Build A Simple Forecasting Baseline — Community Garden](Project_082952/README.md) |
+| 082953 | [Build A Simple Forecasting Baseline — Public Transport Timetable](Project_082953/README.md) |
+| 082954 | [Build A Simple Forecasting Baseline — Museum Exhibit](Project_082954/README.md) |
+| 082955 | [Build A Simple Forecasting Baseline — Local Weather Archive](Project_082955/README.md) |
+| 082956 | [Build A Simple Forecasting Baseline — Student Club](Project_082956/README.md) |
+| 082957 | [Build A Simple Forecasting Baseline — Sports Tournament](Project_082957/README.md) |
+| 082958 | [Build A Simple Forecasting Baseline — Recycling Program](Project_082958/README.md) |
+| 082959 | [Build A Simple Forecasting Baseline — City Tree Inventory](Project_082959/README.md) |
+| 082960 | [Build A Simple Forecasting Baseline — Classroom Attendance](Project_082960/README.md) |
+| 082961 | [Build A Simple Forecasting Baseline — Volunteer Roster](Project_082961/README.md) |
+| 082962 | [Build A Simple Forecasting Baseline — Small Bookstore](Project_082962/README.md) |
+| 082963 | [Build A Simple Forecasting Baseline — Campus Cafeteria](Project_082963/README.md) |
+| 082964 | [Build A Simple Forecasting Baseline — Science Fair](Project_082964/README.md) |
+| 082965 | [Build A Simple Forecasting Baseline — Animal Shelter](Project_082965/README.md) |
+| 082966 | [Build A Simple Forecasting Baseline — Local History Archive](Project_082966/README.md) |
+| 082967 | [Build A Simple Forecasting Baseline — Neighborhood Events](Project_082967/README.md) |
+| 082968 | [Build A Simple Forecasting Baseline — Bike Share Station](Project_082968/README.md) |
+| 082969 | [Build A Simple Forecasting Baseline — School Timetable](Project_082969/README.md) |
+| 082970 | [Build A Simple Forecasting Baseline — Art Gallery](Project_082970/README.md) |
+| 082971 | [Build A Simple Forecasting Baseline — Community Health Education](Project_082971/README.md) |
+| 082972 | [Build A Simple Forecasting Baseline — Food Donation Inventory](Project_082972/README.md) |
+| 082973 | [Build A Simple Forecasting Baseline — Language Learning Group](Project_082973/README.md) |
+| 082974 | [Build A Simple Forecasting Baseline — Public Park Maintenance](Project_082974/README.md) |
+| 082975 | [Build A Simple Forecasting Baseline — Energy Usage Sample](Project_082975/README.md) |
+| 082976 | [Build A Simple Forecasting Baseline — Water Consumption Sample](Project_082976/README.md) |
+| 082977 | [Build A Simple Forecasting Baseline — School Equipment Checkout](Project_082977/README.md) |
+| 082978 | [Build A Simple Forecasting Baseline — Charity Fundraiser](Project_082978/README.md) |
+| 082979 | [Build A Simple Forecasting Baseline — Music Practice Log](Project_082979/README.md) |
+| 082980 | [Build A Simple Forecasting Baseline — Reading Challenge](Project_082980/README.md) |
+| 082981 | [Build A Simple Forecasting Baseline — Online Course Catalog](Project_082981/README.md) |
+| 082982 | [Build A Simple Forecasting Baseline — Farmers Market](Project_082982/README.md) |
+| 082983 | [Build A Simple Forecasting Baseline — Accessible Travel Guide](Project_082983/README.md) |
+| 082984 | [Build A Simple Forecasting Baseline — Wildlife Observation](Project_082984/README.md) |
+| 082985 | [Build A Simple Forecasting Baseline — Campus Room Booking](Project_082985/README.md) |
+| 082986 | [Build A Simple Forecasting Baseline — Photography Collection](Project_082986/README.md) |
+| 082987 | [Build A Simple Forecasting Baseline — Study Planner](Project_082987/README.md) |
+| 082988 | [Build A Simple Forecasting Baseline — Plant Nursery](Project_082988/README.md) |
+| 082989 | [Build A Simple Forecasting Baseline — Makerspace Equipment](Project_082989/README.md) |
+| 082990 | [Build A Simple Forecasting Baseline — Heritage Trail](Project_082990/README.md) |
+| 082991 | [Build A Simple Forecasting Baseline — Community Workshop](Project_082991/README.md) |
+| 082992 | [Build A Simple Forecasting Baseline — Movie Review Collection](Project_082992/README.md) |
+| 082993 | [Build A Simple Forecasting Baseline — Digital Recipe Book](Project_082993/README.md) |
+| 082994 | [Build A Simple Forecasting Baseline — School Newsletter](Project_082994/README.md) |
+| 082995 | [Build A Simple Forecasting Baseline — Science Experiment Log](Project_082995/README.md) |
+| 082996 | [Build A Simple Forecasting Baseline — Fictional Retail Store](Project_082996/README.md) |
+| 082997 | [Build A Simple Forecasting Baseline — Board Game Collection](Project_082997/README.md) |
+| 082998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_082998/README.md) |
+| 082999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_082999/README.md) |
+| 083000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_083000/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
