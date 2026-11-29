@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007478 | [Cisco IOS: Scheduled Reporting — Recovery for Offline Classroom](Project_007478/README.md) |
 | 007479 | [Cisco IOS: Scheduled Reporting — Reporting for Offline Classroom](Project_007479/README.md) |
 | 007480 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_007480/README.md) |
+| 007481 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_007481/README.md) |
+| 007482 | [Cisco IOS: Scheduled Reporting — Automation for Single-Host Lab](Project_007482/README.md) |
+| 007483 | [Cisco IOS: Scheduled Reporting — Recovery for Single-Host Lab](Project_007483/README.md) |
+| 007484 | [Cisco IOS: Scheduled Reporting — Reporting for Single-Host Lab](Project_007484/README.md) |
+| 007485 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_007485/README.md) |
+| 007486 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_007486/README.md) |
+| 007487 | [Cisco IOS: Scheduled Reporting — Automation for Two-Node Lab](Project_007487/README.md) |
+| 007488 | [Cisco IOS: Scheduled Reporting — Recovery for Two-Node Lab](Project_007488/README.md) |
+| 007489 | [Cisco IOS: Scheduled Reporting — Reporting for Two-Node Lab](Project_007489/README.md) |
+| 007490 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_007490/README.md) |
+| 007491 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Help Desk](Project_007491/README.md) |
+| 007492 | [Cisco IOS: Scheduled Reporting — Automation for Help Desk](Project_007492/README.md) |
+| 007493 | [Cisco IOS: Scheduled Reporting — Recovery for Help Desk](Project_007493/README.md) |
+| 007494 | [Cisco IOS: Scheduled Reporting — Reporting for Help Desk](Project_007494/README.md) |
+| 007495 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Help Desk](Project_007495/README.md) |
+| 007496 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_007496/README.md) |
+| 007497 | [Cisco IOS: Scheduled Reporting — Automation for Portfolio Demo](Project_007497/README.md) |
+| 007498 | [Cisco IOS: Scheduled Reporting — Recovery for Portfolio Demo](Project_007498/README.md) |
+| 007499 | [Cisco IOS: Scheduled Reporting — Reporting for Portfolio Demo](Project_007499/README.md) |
+| 007500 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_007500/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
