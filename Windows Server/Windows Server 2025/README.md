@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001358 | [Windows Server 2025: Dashboard — Recovery for Small Business](Project_001358/README.md) |
 | 001359 | [Windows Server 2025: Dashboard — Reporting for Small Business](Project_001359/README.md) |
 | 001360 | [Windows Server 2025: Dashboard — Usability Improvement for Small Business](Project_001360/README.md) |
+| 001361 | [Windows Server 2025: Dashboard — Baseline Setup for Home Development](Project_001361/README.md) |
+| 001362 | [Windows Server 2025: Dashboard — Automation for Home Development](Project_001362/README.md) |
+| 001363 | [Windows Server 2025: Dashboard — Recovery for Home Development](Project_001363/README.md) |
+| 001364 | [Windows Server 2025: Dashboard — Reporting for Home Development](Project_001364/README.md) |
+| 001365 | [Windows Server 2025: Dashboard — Usability Improvement for Home Development](Project_001365/README.md) |
+| 001366 | [Windows Server 2025: Dashboard — Baseline Setup for Public Dataset](Project_001366/README.md) |
+| 001367 | [Windows Server 2025: Dashboard — Automation for Public Dataset](Project_001367/README.md) |
+| 001368 | [Windows Server 2025: Dashboard — Recovery for Public Dataset](Project_001368/README.md) |
+| 001369 | [Windows Server 2025: Dashboard — Reporting for Public Dataset](Project_001369/README.md) |
+| 001370 | [Windows Server 2025: Dashboard — Usability Improvement for Public Dataset](Project_001370/README.md) |
+| 001371 | [Windows Server 2025: Dashboard — Baseline Setup for Branch Office Simulator](Project_001371/README.md) |
+| 001372 | [Windows Server 2025: Dashboard — Automation for Branch Office Simulator](Project_001372/README.md) |
+| 001373 | [Windows Server 2025: Dashboard — Recovery for Branch Office Simulator](Project_001373/README.md) |
+| 001374 | [Windows Server 2025: Dashboard — Reporting for Branch Office Simulator](Project_001374/README.md) |
+| 001375 | [Windows Server 2025: Dashboard — Usability Improvement for Branch Office Simulator](Project_001375/README.md) |
+| 001376 | [Windows Server 2025: Dashboard — Baseline Setup for Offline Classroom](Project_001376/README.md) |
+| 001377 | [Windows Server 2025: Dashboard — Automation for Offline Classroom](Project_001377/README.md) |
+| 001378 | [Windows Server 2025: Dashboard — Recovery for Offline Classroom](Project_001378/README.md) |
+| 001379 | [Windows Server 2025: Dashboard — Reporting for Offline Classroom](Project_001379/README.md) |
+| 001380 | [Windows Server 2025: Dashboard — Usability Improvement for Offline Classroom](Project_001380/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
