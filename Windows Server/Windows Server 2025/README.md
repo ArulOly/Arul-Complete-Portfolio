@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001238 | [Windows Server 2025: Backup Verification — Recovery for Two-Node Lab](Project_001238/README.md) |
 | 001239 | [Windows Server 2025: Backup Verification — Reporting for Two-Node Lab](Project_001239/README.md) |
 | 001240 | [Windows Server 2025: Backup Verification — Usability Improvement for Two-Node Lab](Project_001240/README.md) |
+| 001241 | [Windows Server 2025: Backup Verification — Baseline Setup for Help Desk](Project_001241/README.md) |
+| 001242 | [Windows Server 2025: Backup Verification — Automation for Help Desk](Project_001242/README.md) |
+| 001243 | [Windows Server 2025: Backup Verification — Recovery for Help Desk](Project_001243/README.md) |
+| 001244 | [Windows Server 2025: Backup Verification — Reporting for Help Desk](Project_001244/README.md) |
+| 001245 | [Windows Server 2025: Backup Verification — Usability Improvement for Help Desk](Project_001245/README.md) |
+| 001246 | [Windows Server 2025: Backup Verification — Baseline Setup for Portfolio Demo](Project_001246/README.md) |
+| 001247 | [Windows Server 2025: Backup Verification — Automation for Portfolio Demo](Project_001247/README.md) |
+| 001248 | [Windows Server 2025: Backup Verification — Recovery for Portfolio Demo](Project_001248/README.md) |
+| 001249 | [Windows Server 2025: Backup Verification — Reporting for Portfolio Demo](Project_001249/README.md) |
+| 001250 | [Windows Server 2025: Backup Verification — Usability Improvement for Portfolio Demo](Project_001250/README.md) |
+| 001251 | [Windows Server 2025: Data Import — Baseline Setup for School Lab](Project_001251/README.md) |
+| 001252 | [Windows Server 2025: Data Import — Automation for School Lab](Project_001252/README.md) |
+| 001253 | [Windows Server 2025: Data Import — Recovery for School Lab](Project_001253/README.md) |
+| 001254 | [Windows Server 2025: Data Import — Reporting for School Lab](Project_001254/README.md) |
+| 001255 | [Windows Server 2025: Data Import — Usability Improvement for School Lab](Project_001255/README.md) |
+| 001256 | [Windows Server 2025: Data Import — Baseline Setup for Small Business](Project_001256/README.md) |
+| 001257 | [Windows Server 2025: Data Import — Automation for Small Business](Project_001257/README.md) |
+| 001258 | [Windows Server 2025: Data Import — Recovery for Small Business](Project_001258/README.md) |
+| 001259 | [Windows Server 2025: Data Import — Reporting for Small Business](Project_001259/README.md) |
+| 001260 | [Windows Server 2025: Data Import — Usability Improvement for Small Business](Project_001260/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
