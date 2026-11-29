@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010158 | [Proxmox: Log Analysis — Recovery for Small Business](Project_010158/README.md) |
 | 010159 | [Proxmox: Log Analysis — Reporting for Small Business](Project_010159/README.md) |
 | 010160 | [Proxmox: Log Analysis — Usability Improvement for Small Business](Project_010160/README.md) |
+| 010161 | [Proxmox: Log Analysis — Baseline Setup for Home Development](Project_010161/README.md) |
+| 010162 | [Proxmox: Log Analysis — Automation for Home Development](Project_010162/README.md) |
+| 010163 | [Proxmox: Log Analysis — Recovery for Home Development](Project_010163/README.md) |
+| 010164 | [Proxmox: Log Analysis — Reporting for Home Development](Project_010164/README.md) |
+| 010165 | [Proxmox: Log Analysis — Usability Improvement for Home Development](Project_010165/README.md) |
+| 010166 | [Proxmox: Log Analysis — Baseline Setup for Public Dataset](Project_010166/README.md) |
+| 010167 | [Proxmox: Log Analysis — Automation for Public Dataset](Project_010167/README.md) |
+| 010168 | [Proxmox: Log Analysis — Recovery for Public Dataset](Project_010168/README.md) |
+| 010169 | [Proxmox: Log Analysis — Reporting for Public Dataset](Project_010169/README.md) |
+| 010170 | [Proxmox: Log Analysis — Usability Improvement for Public Dataset](Project_010170/README.md) |
+| 010171 | [Proxmox: Log Analysis — Baseline Setup for Branch Office Simulator](Project_010171/README.md) |
+| 010172 | [Proxmox: Log Analysis — Automation for Branch Office Simulator](Project_010172/README.md) |
+| 010173 | [Proxmox: Log Analysis — Recovery for Branch Office Simulator](Project_010173/README.md) |
+| 010174 | [Proxmox: Log Analysis — Reporting for Branch Office Simulator](Project_010174/README.md) |
+| 010175 | [Proxmox: Log Analysis — Usability Improvement for Branch Office Simulator](Project_010175/README.md) |
+| 010176 | [Proxmox: Log Analysis — Baseline Setup for Offline Classroom](Project_010176/README.md) |
+| 010177 | [Proxmox: Log Analysis — Automation for Offline Classroom](Project_010177/README.md) |
+| 010178 | [Proxmox: Log Analysis — Recovery for Offline Classroom](Project_010178/README.md) |
+| 010179 | [Proxmox: Log Analysis — Reporting for Offline Classroom](Project_010179/README.md) |
+| 010180 | [Proxmox: Log Analysis — Usability Improvement for Offline Classroom](Project_010180/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
