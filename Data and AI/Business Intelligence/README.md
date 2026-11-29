@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,400 of 2,000
+**Documented** 1,500 of 2,000
 
 ## Projects
 
@@ -1408,5 +1408,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 061398 | [Build A Summarization Baseline — Conference Schedule](Project_061398/README.md) |
 | 061399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_061399/README.md) |
 | 061400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_061400/README.md) |
+| 061401 | [Design A Classification Baseline — School Library](Project_061401/README.md) |
+| 061402 | [Design A Classification Baseline — Community Garden](Project_061402/README.md) |
+| 061403 | [Design A Classification Baseline — Public Transport Timetable](Project_061403/README.md) |
+| 061404 | [Design A Classification Baseline — Museum Exhibit](Project_061404/README.md) |
+| 061405 | [Design A Classification Baseline — Local Weather Archive](Project_061405/README.md) |
+| 061406 | [Design A Classification Baseline — Student Club](Project_061406/README.md) |
+| 061407 | [Design A Classification Baseline — Sports Tournament](Project_061407/README.md) |
+| 061408 | [Design A Classification Baseline — Recycling Program](Project_061408/README.md) |
+| 061409 | [Design A Classification Baseline — City Tree Inventory](Project_061409/README.md) |
+| 061410 | [Design A Classification Baseline — Classroom Attendance](Project_061410/README.md) |
+| 061411 | [Design A Classification Baseline — Volunteer Roster](Project_061411/README.md) |
+| 061412 | [Design A Classification Baseline — Small Bookstore](Project_061412/README.md) |
+| 061413 | [Design A Classification Baseline — Campus Cafeteria](Project_061413/README.md) |
+| 061414 | [Design A Classification Baseline — Science Fair](Project_061414/README.md) |
+| 061415 | [Design A Classification Baseline — Animal Shelter](Project_061415/README.md) |
+| 061416 | [Design A Classification Baseline — Local History Archive](Project_061416/README.md) |
+| 061417 | [Design A Classification Baseline — Neighborhood Events](Project_061417/README.md) |
+| 061418 | [Design A Classification Baseline — Bike Share Station](Project_061418/README.md) |
+| 061419 | [Design A Classification Baseline — School Timetable](Project_061419/README.md) |
+| 061420 | [Design A Classification Baseline — Art Gallery](Project_061420/README.md) |
+| 061421 | [Design A Classification Baseline — Community Health Education](Project_061421/README.md) |
+| 061422 | [Design A Classification Baseline — Food Donation Inventory](Project_061422/README.md) |
+| 061423 | [Design A Classification Baseline — Language Learning Group](Project_061423/README.md) |
+| 061424 | [Design A Classification Baseline — Public Park Maintenance](Project_061424/README.md) |
+| 061425 | [Design A Classification Baseline — Energy Usage Sample](Project_061425/README.md) |
+| 061426 | [Design A Classification Baseline — Water Consumption Sample](Project_061426/README.md) |
+| 061427 | [Design A Classification Baseline — School Equipment Checkout](Project_061427/README.md) |
+| 061428 | [Design A Classification Baseline — Charity Fundraiser](Project_061428/README.md) |
+| 061429 | [Design A Classification Baseline — Music Practice Log](Project_061429/README.md) |
+| 061430 | [Design A Classification Baseline — Reading Challenge](Project_061430/README.md) |
+| 061431 | [Design A Classification Baseline — Online Course Catalog](Project_061431/README.md) |
+| 061432 | [Design A Classification Baseline — Farmers Market](Project_061432/README.md) |
+| 061433 | [Design A Classification Baseline — Accessible Travel Guide](Project_061433/README.md) |
+| 061434 | [Design A Classification Baseline — Wildlife Observation](Project_061434/README.md) |
+| 061435 | [Design A Classification Baseline — Campus Room Booking](Project_061435/README.md) |
+| 061436 | [Design A Classification Baseline — Photography Collection](Project_061436/README.md) |
+| 061437 | [Design A Classification Baseline — Study Planner](Project_061437/README.md) |
+| 061438 | [Design A Classification Baseline — Plant Nursery](Project_061438/README.md) |
+| 061439 | [Design A Classification Baseline — Makerspace Equipment](Project_061439/README.md) |
+| 061440 | [Design A Classification Baseline — Heritage Trail](Project_061440/README.md) |
+| 061441 | [Design A Classification Baseline — Community Workshop](Project_061441/README.md) |
+| 061442 | [Design A Classification Baseline — Movie Review Collection](Project_061442/README.md) |
+| 061443 | [Design A Classification Baseline — Digital Recipe Book](Project_061443/README.md) |
+| 061444 | [Design A Classification Baseline — School Newsletter](Project_061444/README.md) |
+| 061445 | [Design A Classification Baseline — Science Experiment Log](Project_061445/README.md) |
+| 061446 | [Design A Classification Baseline — Fictional Retail Store](Project_061446/README.md) |
+| 061447 | [Design A Classification Baseline — Board Game Collection](Project_061447/README.md) |
+| 061448 | [Design A Classification Baseline — Conference Schedule](Project_061448/README.md) |
+| 061449 | [Design A Classification Baseline — Public Datasets Catalog](Project_061449/README.md) |
+| 061450 | [Design A Classification Baseline — Personal Knowledge Base](Project_061450/README.md) |
+| 061451 | [Create A Data Lineage Map — School Library](Project_061451/README.md) |
+| 061452 | [Create A Data Lineage Map — Community Garden](Project_061452/README.md) |
+| 061453 | [Create A Data Lineage Map — Public Transport Timetable](Project_061453/README.md) |
+| 061454 | [Create A Data Lineage Map — Museum Exhibit](Project_061454/README.md) |
+| 061455 | [Create A Data Lineage Map — Local Weather Archive](Project_061455/README.md) |
+| 061456 | [Create A Data Lineage Map — Student Club](Project_061456/README.md) |
+| 061457 | [Create A Data Lineage Map — Sports Tournament](Project_061457/README.md) |
+| 061458 | [Create A Data Lineage Map — Recycling Program](Project_061458/README.md) |
+| 061459 | [Create A Data Lineage Map — City Tree Inventory](Project_061459/README.md) |
+| 061460 | [Create A Data Lineage Map — Classroom Attendance](Project_061460/README.md) |
+| 061461 | [Create A Data Lineage Map — Volunteer Roster](Project_061461/README.md) |
+| 061462 | [Create A Data Lineage Map — Small Bookstore](Project_061462/README.md) |
+| 061463 | [Create A Data Lineage Map — Campus Cafeteria](Project_061463/README.md) |
+| 061464 | [Create A Data Lineage Map — Science Fair](Project_061464/README.md) |
+| 061465 | [Create A Data Lineage Map — Animal Shelter](Project_061465/README.md) |
+| 061466 | [Create A Data Lineage Map — Local History Archive](Project_061466/README.md) |
+| 061467 | [Create A Data Lineage Map — Neighborhood Events](Project_061467/README.md) |
+| 061468 | [Create A Data Lineage Map — Bike Share Station](Project_061468/README.md) |
+| 061469 | [Create A Data Lineage Map — School Timetable](Project_061469/README.md) |
+| 061470 | [Create A Data Lineage Map — Art Gallery](Project_061470/README.md) |
+| 061471 | [Create A Data Lineage Map — Community Health Education](Project_061471/README.md) |
+| 061472 | [Create A Data Lineage Map — Food Donation Inventory](Project_061472/README.md) |
+| 061473 | [Create A Data Lineage Map — Language Learning Group](Project_061473/README.md) |
+| 061474 | [Create A Data Lineage Map — Public Park Maintenance](Project_061474/README.md) |
+| 061475 | [Create A Data Lineage Map — Energy Usage Sample](Project_061475/README.md) |
+| 061476 | [Create A Data Lineage Map — Water Consumption Sample](Project_061476/README.md) |
+| 061477 | [Create A Data Lineage Map — School Equipment Checkout](Project_061477/README.md) |
+| 061478 | [Create A Data Lineage Map — Charity Fundraiser](Project_061478/README.md) |
+| 061479 | [Create A Data Lineage Map — Music Practice Log](Project_061479/README.md) |
+| 061480 | [Create A Data Lineage Map — Reading Challenge](Project_061480/README.md) |
+| 061481 | [Create A Data Lineage Map — Online Course Catalog](Project_061481/README.md) |
+| 061482 | [Create A Data Lineage Map — Farmers Market](Project_061482/README.md) |
+| 061483 | [Create A Data Lineage Map — Accessible Travel Guide](Project_061483/README.md) |
+| 061484 | [Create A Data Lineage Map — Wildlife Observation](Project_061484/README.md) |
+| 061485 | [Create A Data Lineage Map — Campus Room Booking](Project_061485/README.md) |
+| 061486 | [Create A Data Lineage Map — Photography Collection](Project_061486/README.md) |
+| 061487 | [Create A Data Lineage Map — Study Planner](Project_061487/README.md) |
+| 061488 | [Create A Data Lineage Map — Plant Nursery](Project_061488/README.md) |
+| 061489 | [Create A Data Lineage Map — Makerspace Equipment](Project_061489/README.md) |
+| 061490 | [Create A Data Lineage Map — Heritage Trail](Project_061490/README.md) |
+| 061491 | [Create A Data Lineage Map — Community Workshop](Project_061491/README.md) |
+| 061492 | [Create A Data Lineage Map — Movie Review Collection](Project_061492/README.md) |
+| 061493 | [Create A Data Lineage Map — Digital Recipe Book](Project_061493/README.md) |
+| 061494 | [Create A Data Lineage Map — School Newsletter](Project_061494/README.md) |
+| 061495 | [Create A Data Lineage Map — Science Experiment Log](Project_061495/README.md) |
+| 061496 | [Create A Data Lineage Map — Fictional Retail Store](Project_061496/README.md) |
+| 061497 | [Create A Data Lineage Map — Board Game Collection](Project_061497/README.md) |
+| 061498 | [Create A Data Lineage Map — Conference Schedule](Project_061498/README.md) |
+| 061499 | [Create A Data Lineage Map — Public Datasets Catalog](Project_061499/README.md) |
+| 061500 | [Create A Data Lineage Map — Personal Knowledge Base](Project_061500/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
