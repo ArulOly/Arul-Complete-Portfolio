@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009098 | [VMware: Monitoring — Recovery for Portfolio Demo](Project_009098/README.md) |
 | 009099 | [VMware: Monitoring — Reporting for Portfolio Demo](Project_009099/README.md) |
 | 009100 | [VMware: Monitoring — Usability Improvement for Portfolio Demo](Project_009100/README.md) |
+| 009101 | [VMware: Audit — Baseline Setup for School Lab](Project_009101/README.md) |
+| 009102 | [VMware: Audit — Automation for School Lab](Project_009102/README.md) |
+| 009103 | [VMware: Audit — Recovery for School Lab](Project_009103/README.md) |
+| 009104 | [VMware: Audit — Reporting for School Lab](Project_009104/README.md) |
+| 009105 | [VMware: Audit — Usability Improvement for School Lab](Project_009105/README.md) |
+| 009106 | [VMware: Audit — Baseline Setup for Small Business](Project_009106/README.md) |
+| 009107 | [VMware: Audit — Automation for Small Business](Project_009107/README.md) |
+| 009108 | [VMware: Audit — Recovery for Small Business](Project_009108/README.md) |
+| 009109 | [VMware: Audit — Reporting for Small Business](Project_009109/README.md) |
+| 009110 | [VMware: Audit — Usability Improvement for Small Business](Project_009110/README.md) |
+| 009111 | [VMware: Audit — Baseline Setup for Home Development](Project_009111/README.md) |
+| 009112 | [VMware: Audit — Automation for Home Development](Project_009112/README.md) |
+| 009113 | [VMware: Audit — Recovery for Home Development](Project_009113/README.md) |
+| 009114 | [VMware: Audit — Reporting for Home Development](Project_009114/README.md) |
+| 009115 | [VMware: Audit — Usability Improvement for Home Development](Project_009115/README.md) |
+| 009116 | [VMware: Audit — Baseline Setup for Public Dataset](Project_009116/README.md) |
+| 009117 | [VMware: Audit — Automation for Public Dataset](Project_009117/README.md) |
+| 009118 | [VMware: Audit — Recovery for Public Dataset](Project_009118/README.md) |
+| 009119 | [VMware: Audit — Reporting for Public Dataset](Project_009119/README.md) |
+| 009120 | [VMware: Audit — Usability Improvement for Public Dataset](Project_009120/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
