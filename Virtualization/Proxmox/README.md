@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010778 | [Proxmox: Data Validation — Recovery for Offline Classroom](Project_010778/README.md) |
 | 010779 | [Proxmox: Data Validation — Reporting for Offline Classroom](Project_010779/README.md) |
 | 010780 | [Proxmox: Data Validation — Usability Improvement for Offline Classroom](Project_010780/README.md) |
+| 010781 | [Proxmox: Data Validation — Baseline Setup for Single-Host Lab](Project_010781/README.md) |
+| 010782 | [Proxmox: Data Validation — Automation for Single-Host Lab](Project_010782/README.md) |
+| 010783 | [Proxmox: Data Validation — Recovery for Single-Host Lab](Project_010783/README.md) |
+| 010784 | [Proxmox: Data Validation — Reporting for Single-Host Lab](Project_010784/README.md) |
+| 010785 | [Proxmox: Data Validation — Usability Improvement for Single-Host Lab](Project_010785/README.md) |
+| 010786 | [Proxmox: Data Validation — Baseline Setup for Two-Node Lab](Project_010786/README.md) |
+| 010787 | [Proxmox: Data Validation — Automation for Two-Node Lab](Project_010787/README.md) |
+| 010788 | [Proxmox: Data Validation — Recovery for Two-Node Lab](Project_010788/README.md) |
+| 010789 | [Proxmox: Data Validation — Reporting for Two-Node Lab](Project_010789/README.md) |
+| 010790 | [Proxmox: Data Validation — Usability Improvement for Two-Node Lab](Project_010790/README.md) |
+| 010791 | [Proxmox: Data Validation — Baseline Setup for Help Desk](Project_010791/README.md) |
+| 010792 | [Proxmox: Data Validation — Automation for Help Desk](Project_010792/README.md) |
+| 010793 | [Proxmox: Data Validation — Recovery for Help Desk](Project_010793/README.md) |
+| 010794 | [Proxmox: Data Validation — Reporting for Help Desk](Project_010794/README.md) |
+| 010795 | [Proxmox: Data Validation — Usability Improvement for Help Desk](Project_010795/README.md) |
+| 010796 | [Proxmox: Data Validation — Baseline Setup for Portfolio Demo](Project_010796/README.md) |
+| 010797 | [Proxmox: Data Validation — Automation for Portfolio Demo](Project_010797/README.md) |
+| 010798 | [Proxmox: Data Validation — Recovery for Portfolio Demo](Project_010798/README.md) |
+| 010799 | [Proxmox: Data Validation — Reporting for Portfolio Demo](Project_010799/README.md) |
+| 010800 | [Proxmox: Data Validation — Usability Improvement for Portfolio Demo](Project_010800/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
