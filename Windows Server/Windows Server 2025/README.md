@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001418 | [Windows Server 2025: Alerting — Recovery for Public Dataset](Project_001418/README.md) |
 | 001419 | [Windows Server 2025: Alerting — Reporting for Public Dataset](Project_001419/README.md) |
 | 001420 | [Windows Server 2025: Alerting — Usability Improvement for Public Dataset](Project_001420/README.md) |
+| 001421 | [Windows Server 2025: Alerting — Baseline Setup for Branch Office Simulator](Project_001421/README.md) |
+| 001422 | [Windows Server 2025: Alerting — Automation for Branch Office Simulator](Project_001422/README.md) |
+| 001423 | [Windows Server 2025: Alerting — Recovery for Branch Office Simulator](Project_001423/README.md) |
+| 001424 | [Windows Server 2025: Alerting — Reporting for Branch Office Simulator](Project_001424/README.md) |
+| 001425 | [Windows Server 2025: Alerting — Usability Improvement for Branch Office Simulator](Project_001425/README.md) |
+| 001426 | [Windows Server 2025: Alerting — Baseline Setup for Offline Classroom](Project_001426/README.md) |
+| 001427 | [Windows Server 2025: Alerting — Automation for Offline Classroom](Project_001427/README.md) |
+| 001428 | [Windows Server 2025: Alerting — Recovery for Offline Classroom](Project_001428/README.md) |
+| 001429 | [Windows Server 2025: Alerting — Reporting for Offline Classroom](Project_001429/README.md) |
+| 001430 | [Windows Server 2025: Alerting — Usability Improvement for Offline Classroom](Project_001430/README.md) |
+| 001431 | [Windows Server 2025: Alerting — Baseline Setup for Single-Host Lab](Project_001431/README.md) |
+| 001432 | [Windows Server 2025: Alerting — Automation for Single-Host Lab](Project_001432/README.md) |
+| 001433 | [Windows Server 2025: Alerting — Recovery for Single-Host Lab](Project_001433/README.md) |
+| 001434 | [Windows Server 2025: Alerting — Reporting for Single-Host Lab](Project_001434/README.md) |
+| 001435 | [Windows Server 2025: Alerting — Usability Improvement for Single-Host Lab](Project_001435/README.md) |
+| 001436 | [Windows Server 2025: Alerting — Baseline Setup for Two-Node Lab](Project_001436/README.md) |
+| 001437 | [Windows Server 2025: Alerting — Automation for Two-Node Lab](Project_001437/README.md) |
+| 001438 | [Windows Server 2025: Alerting — Recovery for Two-Node Lab](Project_001438/README.md) |
+| 001439 | [Windows Server 2025: Alerting — Reporting for Two-Node Lab](Project_001439/README.md) |
+| 001440 | [Windows Server 2025: Alerting — Usability Improvement for Two-Node Lab](Project_001440/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
