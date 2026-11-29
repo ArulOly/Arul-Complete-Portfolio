@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008398 | [VirtualBox: Dashboard — Recovery for Portfolio Demo](Project_008398/README.md) |
 | 008399 | [VirtualBox: Dashboard — Reporting for Portfolio Demo](Project_008399/README.md) |
 | 008400 | [VirtualBox: Dashboard — Usability Improvement for Portfolio Demo](Project_008400/README.md) |
+| 008401 | [VirtualBox: Alerting — Baseline Setup for School Lab](Project_008401/README.md) |
+| 008402 | [VirtualBox: Alerting — Automation for School Lab](Project_008402/README.md) |
+| 008403 | [VirtualBox: Alerting — Recovery for School Lab](Project_008403/README.md) |
+| 008404 | [VirtualBox: Alerting — Reporting for School Lab](Project_008404/README.md) |
+| 008405 | [VirtualBox: Alerting — Usability Improvement for School Lab](Project_008405/README.md) |
+| 008406 | [VirtualBox: Alerting — Baseline Setup for Small Business](Project_008406/README.md) |
+| 008407 | [VirtualBox: Alerting — Automation for Small Business](Project_008407/README.md) |
+| 008408 | [VirtualBox: Alerting — Recovery for Small Business](Project_008408/README.md) |
+| 008409 | [VirtualBox: Alerting — Reporting for Small Business](Project_008409/README.md) |
+| 008410 | [VirtualBox: Alerting — Usability Improvement for Small Business](Project_008410/README.md) |
+| 008411 | [VirtualBox: Alerting — Baseline Setup for Home Development](Project_008411/README.md) |
+| 008412 | [VirtualBox: Alerting — Automation for Home Development](Project_008412/README.md) |
+| 008413 | [VirtualBox: Alerting — Recovery for Home Development](Project_008413/README.md) |
+| 008414 | [VirtualBox: Alerting — Reporting for Home Development](Project_008414/README.md) |
+| 008415 | [VirtualBox: Alerting — Usability Improvement for Home Development](Project_008415/README.md) |
+| 008416 | [VirtualBox: Alerting — Baseline Setup for Public Dataset](Project_008416/README.md) |
+| 008417 | [VirtualBox: Alerting — Automation for Public Dataset](Project_008417/README.md) |
+| 008418 | [VirtualBox: Alerting — Recovery for Public Dataset](Project_008418/README.md) |
+| 008419 | [VirtualBox: Alerting — Reporting for Public Dataset](Project_008419/README.md) |
+| 008420 | [VirtualBox: Alerting — Usability Improvement for Public Dataset](Project_008420/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
