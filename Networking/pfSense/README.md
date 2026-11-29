@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011698 | [pfSense: Configuration Comparison — Recovery for Portfolio Demo](Project_011698/README.md) |
 | 011699 | [pfSense: Configuration Comparison — Reporting for Portfolio Demo](Project_011699/README.md) |
 | 011700 | [pfSense: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_011700/README.md) |
+| 011701 | [pfSense: Error Handling — Baseline Setup for School Lab](Project_011701/README.md) |
+| 011702 | [pfSense: Error Handling — Automation for School Lab](Project_011702/README.md) |
+| 011703 | [pfSense: Error Handling — Recovery for School Lab](Project_011703/README.md) |
+| 011704 | [pfSense: Error Handling — Reporting for School Lab](Project_011704/README.md) |
+| 011705 | [pfSense: Error Handling — Usability Improvement for School Lab](Project_011705/README.md) |
+| 011706 | [pfSense: Error Handling — Baseline Setup for Small Business](Project_011706/README.md) |
+| 011707 | [pfSense: Error Handling — Automation for Small Business](Project_011707/README.md) |
+| 011708 | [pfSense: Error Handling — Recovery for Small Business](Project_011708/README.md) |
+| 011709 | [pfSense: Error Handling — Reporting for Small Business](Project_011709/README.md) |
+| 011710 | [pfSense: Error Handling — Usability Improvement for Small Business](Project_011710/README.md) |
+| 011711 | [pfSense: Error Handling — Baseline Setup for Home Development](Project_011711/README.md) |
+| 011712 | [pfSense: Error Handling — Automation for Home Development](Project_011712/README.md) |
+| 011713 | [pfSense: Error Handling — Recovery for Home Development](Project_011713/README.md) |
+| 011714 | [pfSense: Error Handling — Reporting for Home Development](Project_011714/README.md) |
+| 011715 | [pfSense: Error Handling — Usability Improvement for Home Development](Project_011715/README.md) |
+| 011716 | [pfSense: Error Handling — Baseline Setup for Public Dataset](Project_011716/README.md) |
+| 011717 | [pfSense: Error Handling — Automation for Public Dataset](Project_011717/README.md) |
+| 011718 | [pfSense: Error Handling — Recovery for Public Dataset](Project_011718/README.md) |
+| 011719 | [pfSense: Error Handling — Reporting for Public Dataset](Project_011719/README.md) |
+| 011720 | [pfSense: Error Handling — Usability Improvement for Public Dataset](Project_011720/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
