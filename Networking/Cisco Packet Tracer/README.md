@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006658 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Small Business](Project_006658/README.md) |
 | 006659 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Small Business](Project_006659/README.md) |
 | 006660 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Small Business](Project_006660/README.md) |
+| 006661 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Home Development](Project_006661/README.md) |
+| 006662 | [Cisco Packet Tracer: Configuration Comparison — Automation for Home Development](Project_006662/README.md) |
+| 006663 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Home Development](Project_006663/README.md) |
+| 006664 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Home Development](Project_006664/README.md) |
+| 006665 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Home Development](Project_006665/README.md) |
+| 006666 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Public Dataset](Project_006666/README.md) |
+| 006667 | [Cisco Packet Tracer: Configuration Comparison — Automation for Public Dataset](Project_006667/README.md) |
+| 006668 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Public Dataset](Project_006668/README.md) |
+| 006669 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Public Dataset](Project_006669/README.md) |
+| 006670 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Public Dataset](Project_006670/README.md) |
+| 006671 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_006671/README.md) |
+| 006672 | [Cisco Packet Tracer: Configuration Comparison — Automation for Branch Office Simulator](Project_006672/README.md) |
+| 006673 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Branch Office Simulator](Project_006673/README.md) |
+| 006674 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Branch Office Simulator](Project_006674/README.md) |
+| 006675 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_006675/README.md) |
+| 006676 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Offline Classroom](Project_006676/README.md) |
+| 006677 | [Cisco Packet Tracer: Configuration Comparison — Automation for Offline Classroom](Project_006677/README.md) |
+| 006678 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Offline Classroom](Project_006678/README.md) |
+| 006679 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Offline Classroom](Project_006679/README.md) |
+| 006680 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Offline Classroom](Project_006680/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
