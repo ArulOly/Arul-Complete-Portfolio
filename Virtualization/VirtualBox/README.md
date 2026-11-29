@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008738 | [VirtualBox: Error Handling — Recovery for Two-Node Lab](Project_008738/README.md) |
 | 008739 | [VirtualBox: Error Handling — Reporting for Two-Node Lab](Project_008739/README.md) |
 | 008740 | [VirtualBox: Error Handling — Usability Improvement for Two-Node Lab](Project_008740/README.md) |
+| 008741 | [VirtualBox: Error Handling — Baseline Setup for Help Desk](Project_008741/README.md) |
+| 008742 | [VirtualBox: Error Handling — Automation for Help Desk](Project_008742/README.md) |
+| 008743 | [VirtualBox: Error Handling — Recovery for Help Desk](Project_008743/README.md) |
+| 008744 | [VirtualBox: Error Handling — Reporting for Help Desk](Project_008744/README.md) |
+| 008745 | [VirtualBox: Error Handling — Usability Improvement for Help Desk](Project_008745/README.md) |
+| 008746 | [VirtualBox: Error Handling — Baseline Setup for Portfolio Demo](Project_008746/README.md) |
+| 008747 | [VirtualBox: Error Handling — Automation for Portfolio Demo](Project_008747/README.md) |
+| 008748 | [VirtualBox: Error Handling — Recovery for Portfolio Demo](Project_008748/README.md) |
+| 008749 | [VirtualBox: Error Handling — Reporting for Portfolio Demo](Project_008749/README.md) |
+| 008750 | [VirtualBox: Error Handling — Usability Improvement for Portfolio Demo](Project_008750/README.md) |
+| 008751 | [VirtualBox: Data Validation — Baseline Setup for School Lab](Project_008751/README.md) |
+| 008752 | [VirtualBox: Data Validation — Automation for School Lab](Project_008752/README.md) |
+| 008753 | [VirtualBox: Data Validation — Recovery for School Lab](Project_008753/README.md) |
+| 008754 | [VirtualBox: Data Validation — Reporting for School Lab](Project_008754/README.md) |
+| 008755 | [VirtualBox: Data Validation — Usability Improvement for School Lab](Project_008755/README.md) |
+| 008756 | [VirtualBox: Data Validation — Baseline Setup for Small Business](Project_008756/README.md) |
+| 008757 | [VirtualBox: Data Validation — Automation for Small Business](Project_008757/README.md) |
+| 008758 | [VirtualBox: Data Validation — Recovery for Small Business](Project_008758/README.md) |
+| 008759 | [VirtualBox: Data Validation — Reporting for Small Business](Project_008759/README.md) |
+| 008760 | [VirtualBox: Data Validation — Usability Improvement for Small Business](Project_008760/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
