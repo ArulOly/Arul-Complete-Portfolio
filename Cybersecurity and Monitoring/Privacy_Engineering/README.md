@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,200 of 2,000
+**Documented** 1,400 of 2,000
 
 ## Projects
 
@@ -1208,5 +1208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 085198 | [Create A File Consistency Checker — Conference Schedule](Project_085198/README.md) |
 | 085199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_085199/README.md) |
 | 085200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_085200/README.md) |
+| 085201 | [Implement A Searchable Faq — School Library](Project_085201/README.md) |
+| 085202 | [Implement A Searchable Faq — Community Garden](Project_085202/README.md) |
+| 085203 | [Implement A Searchable Faq — Public Transport Timetable](Project_085203/README.md) |
+| 085204 | [Implement A Searchable Faq — Museum Exhibit](Project_085204/README.md) |
+| 085205 | [Implement A Searchable Faq — Local Weather Archive](Project_085205/README.md) |
+| 085206 | [Implement A Searchable Faq — Student Club](Project_085206/README.md) |
+| 085207 | [Implement A Searchable Faq — Sports Tournament](Project_085207/README.md) |
+| 085208 | [Implement A Searchable Faq — Recycling Program](Project_085208/README.md) |
+| 085209 | [Implement A Searchable Faq — City Tree Inventory](Project_085209/README.md) |
+| 085210 | [Implement A Searchable Faq — Classroom Attendance](Project_085210/README.md) |
+| 085211 | [Implement A Searchable Faq — Volunteer Roster](Project_085211/README.md) |
+| 085212 | [Implement A Searchable Faq — Small Bookstore](Project_085212/README.md) |
+| 085213 | [Implement A Searchable Faq — Campus Cafeteria](Project_085213/README.md) |
+| 085214 | [Implement A Searchable Faq — Science Fair](Project_085214/README.md) |
+| 085215 | [Implement A Searchable Faq — Animal Shelter](Project_085215/README.md) |
+| 085216 | [Implement A Searchable Faq — Local History Archive](Project_085216/README.md) |
+| 085217 | [Implement A Searchable Faq — Neighborhood Events](Project_085217/README.md) |
+| 085218 | [Implement A Searchable Faq — Bike Share Station](Project_085218/README.md) |
+| 085219 | [Implement A Searchable Faq — School Timetable](Project_085219/README.md) |
+| 085220 | [Implement A Searchable Faq — Art Gallery](Project_085220/README.md) |
+| 085221 | [Implement A Searchable Faq — Community Health Education](Project_085221/README.md) |
+| 085222 | [Implement A Searchable Faq — Food Donation Inventory](Project_085222/README.md) |
+| 085223 | [Implement A Searchable Faq — Language Learning Group](Project_085223/README.md) |
+| 085224 | [Implement A Searchable Faq — Public Park Maintenance](Project_085224/README.md) |
+| 085225 | [Implement A Searchable Faq — Energy Usage Sample](Project_085225/README.md) |
+| 085226 | [Implement A Searchable Faq — Water Consumption Sample](Project_085226/README.md) |
+| 085227 | [Implement A Searchable Faq — School Equipment Checkout](Project_085227/README.md) |
+| 085228 | [Implement A Searchable Faq — Charity Fundraiser](Project_085228/README.md) |
+| 085229 | [Implement A Searchable Faq — Music Practice Log](Project_085229/README.md) |
+| 085230 | [Implement A Searchable Faq — Reading Challenge](Project_085230/README.md) |
+| 085231 | [Implement A Searchable Faq — Online Course Catalog](Project_085231/README.md) |
+| 085232 | [Implement A Searchable Faq — Farmers Market](Project_085232/README.md) |
+| 085233 | [Implement A Searchable Faq — Accessible Travel Guide](Project_085233/README.md) |
+| 085234 | [Implement A Searchable Faq — Wildlife Observation](Project_085234/README.md) |
+| 085235 | [Implement A Searchable Faq — Campus Room Booking](Project_085235/README.md) |
+| 085236 | [Implement A Searchable Faq — Photography Collection](Project_085236/README.md) |
+| 085237 | [Implement A Searchable Faq — Study Planner](Project_085237/README.md) |
+| 085238 | [Implement A Searchable Faq — Plant Nursery](Project_085238/README.md) |
+| 085239 | [Implement A Searchable Faq — Makerspace Equipment](Project_085239/README.md) |
+| 085240 | [Implement A Searchable Faq — Heritage Trail](Project_085240/README.md) |
+| 085241 | [Implement A Searchable Faq — Community Workshop](Project_085241/README.md) |
+| 085242 | [Implement A Searchable Faq — Movie Review Collection](Project_085242/README.md) |
+| 085243 | [Implement A Searchable Faq — Digital Recipe Book](Project_085243/README.md) |
+| 085244 | [Implement A Searchable Faq — School Newsletter](Project_085244/README.md) |
+| 085245 | [Implement A Searchable Faq — Science Experiment Log](Project_085245/README.md) |
+| 085246 | [Implement A Searchable Faq — Fictional Retail Store](Project_085246/README.md) |
+| 085247 | [Implement A Searchable Faq — Board Game Collection](Project_085247/README.md) |
+| 085248 | [Implement A Searchable Faq — Conference Schedule](Project_085248/README.md) |
+| 085249 | [Implement A Searchable Faq — Public Datasets Catalog](Project_085249/README.md) |
+| 085250 | [Implement A Searchable Faq — Personal Knowledge Base](Project_085250/README.md) |
+| 085251 | [Develop A Chart Export Tool — School Library](Project_085251/README.md) |
+| 085252 | [Develop A Chart Export Tool — Community Garden](Project_085252/README.md) |
+| 085253 | [Develop A Chart Export Tool — Public Transport Timetable](Project_085253/README.md) |
+| 085254 | [Develop A Chart Export Tool — Museum Exhibit](Project_085254/README.md) |
+| 085255 | [Develop A Chart Export Tool — Local Weather Archive](Project_085255/README.md) |
+| 085256 | [Develop A Chart Export Tool — Student Club](Project_085256/README.md) |
+| 085257 | [Develop A Chart Export Tool — Sports Tournament](Project_085257/README.md) |
+| 085258 | [Develop A Chart Export Tool — Recycling Program](Project_085258/README.md) |
+| 085259 | [Develop A Chart Export Tool — City Tree Inventory](Project_085259/README.md) |
+| 085260 | [Develop A Chart Export Tool — Classroom Attendance](Project_085260/README.md) |
+| 085261 | [Develop A Chart Export Tool — Volunteer Roster](Project_085261/README.md) |
+| 085262 | [Develop A Chart Export Tool — Small Bookstore](Project_085262/README.md) |
+| 085263 | [Develop A Chart Export Tool — Campus Cafeteria](Project_085263/README.md) |
+| 085264 | [Develop A Chart Export Tool — Science Fair](Project_085264/README.md) |
+| 085265 | [Develop A Chart Export Tool — Animal Shelter](Project_085265/README.md) |
+| 085266 | [Develop A Chart Export Tool — Local History Archive](Project_085266/README.md) |
+| 085267 | [Develop A Chart Export Tool — Neighborhood Events](Project_085267/README.md) |
+| 085268 | [Develop A Chart Export Tool — Bike Share Station](Project_085268/README.md) |
+| 085269 | [Develop A Chart Export Tool — School Timetable](Project_085269/README.md) |
+| 085270 | [Develop A Chart Export Tool — Art Gallery](Project_085270/README.md) |
+| 085271 | [Develop A Chart Export Tool — Community Health Education](Project_085271/README.md) |
+| 085272 | [Develop A Chart Export Tool — Food Donation Inventory](Project_085272/README.md) |
+| 085273 | [Develop A Chart Export Tool — Language Learning Group](Project_085273/README.md) |
+| 085274 | [Develop A Chart Export Tool — Public Park Maintenance](Project_085274/README.md) |
+| 085275 | [Develop A Chart Export Tool — Energy Usage Sample](Project_085275/README.md) |
+| 085276 | [Develop A Chart Export Tool — Water Consumption Sample](Project_085276/README.md) |
+| 085277 | [Develop A Chart Export Tool — School Equipment Checkout](Project_085277/README.md) |
+| 085278 | [Develop A Chart Export Tool — Charity Fundraiser](Project_085278/README.md) |
+| 085279 | [Develop A Chart Export Tool — Music Practice Log](Project_085279/README.md) |
+| 085280 | [Develop A Chart Export Tool — Reading Challenge](Project_085280/README.md) |
+| 085281 | [Develop A Chart Export Tool — Online Course Catalog](Project_085281/README.md) |
+| 085282 | [Develop A Chart Export Tool — Farmers Market](Project_085282/README.md) |
+| 085283 | [Develop A Chart Export Tool — Accessible Travel Guide](Project_085283/README.md) |
+| 085284 | [Develop A Chart Export Tool — Wildlife Observation](Project_085284/README.md) |
+| 085285 | [Develop A Chart Export Tool — Campus Room Booking](Project_085285/README.md) |
+| 085286 | [Develop A Chart Export Tool — Photography Collection](Project_085286/README.md) |
+| 085287 | [Develop A Chart Export Tool — Study Planner](Project_085287/README.md) |
+| 085288 | [Develop A Chart Export Tool — Plant Nursery](Project_085288/README.md) |
+| 085289 | [Develop A Chart Export Tool — Makerspace Equipment](Project_085289/README.md) |
+| 085290 | [Develop A Chart Export Tool — Heritage Trail](Project_085290/README.md) |
+| 085291 | [Develop A Chart Export Tool — Community Workshop](Project_085291/README.md) |
+| 085292 | [Develop A Chart Export Tool — Movie Review Collection](Project_085292/README.md) |
+| 085293 | [Develop A Chart Export Tool — Digital Recipe Book](Project_085293/README.md) |
+| 085294 | [Develop A Chart Export Tool — School Newsletter](Project_085294/README.md) |
+| 085295 | [Develop A Chart Export Tool — Science Experiment Log](Project_085295/README.md) |
+| 085296 | [Develop A Chart Export Tool — Fictional Retail Store](Project_085296/README.md) |
+| 085297 | [Develop A Chart Export Tool — Board Game Collection](Project_085297/README.md) |
+| 085298 | [Develop A Chart Export Tool — Conference Schedule](Project_085298/README.md) |
+| 085299 | [Develop A Chart Export Tool — Public Datasets Catalog](Project_085299/README.md) |
+| 085300 | [Develop A Chart Export Tool — Personal Knowledge Base](Project_085300/README.md) |
+| 085301 | [Create A Form Validation Assistant — School Library](Project_085301/README.md) |
+| 085302 | [Create A Form Validation Assistant — Community Garden](Project_085302/README.md) |
+| 085303 | [Create A Form Validation Assistant — Public Transport Timetable](Project_085303/README.md) |
+| 085304 | [Create A Form Validation Assistant — Museum Exhibit](Project_085304/README.md) |
+| 085305 | [Create A Form Validation Assistant — Local Weather Archive](Project_085305/README.md) |
+| 085306 | [Create A Form Validation Assistant — Student Club](Project_085306/README.md) |
+| 085307 | [Create A Form Validation Assistant — Sports Tournament](Project_085307/README.md) |
+| 085308 | [Create A Form Validation Assistant — Recycling Program](Project_085308/README.md) |
+| 085309 | [Create A Form Validation Assistant — City Tree Inventory](Project_085309/README.md) |
+| 085310 | [Create A Form Validation Assistant — Classroom Attendance](Project_085310/README.md) |
+| 085311 | [Create A Form Validation Assistant — Volunteer Roster](Project_085311/README.md) |
+| 085312 | [Create A Form Validation Assistant — Small Bookstore](Project_085312/README.md) |
+| 085313 | [Create A Form Validation Assistant — Campus Cafeteria](Project_085313/README.md) |
+| 085314 | [Create A Form Validation Assistant — Science Fair](Project_085314/README.md) |
+| 085315 | [Create A Form Validation Assistant — Animal Shelter](Project_085315/README.md) |
+| 085316 | [Create A Form Validation Assistant — Local History Archive](Project_085316/README.md) |
+| 085317 | [Create A Form Validation Assistant — Neighborhood Events](Project_085317/README.md) |
+| 085318 | [Create A Form Validation Assistant — Bike Share Station](Project_085318/README.md) |
+| 085319 | [Create A Form Validation Assistant — School Timetable](Project_085319/README.md) |
+| 085320 | [Create A Form Validation Assistant — Art Gallery](Project_085320/README.md) |
+| 085321 | [Create A Form Validation Assistant — Community Health Education](Project_085321/README.md) |
+| 085322 | [Create A Form Validation Assistant — Food Donation Inventory](Project_085322/README.md) |
+| 085323 | [Create A Form Validation Assistant — Language Learning Group](Project_085323/README.md) |
+| 085324 | [Create A Form Validation Assistant — Public Park Maintenance](Project_085324/README.md) |
+| 085325 | [Create A Form Validation Assistant — Energy Usage Sample](Project_085325/README.md) |
+| 085326 | [Create A Form Validation Assistant — Water Consumption Sample](Project_085326/README.md) |
+| 085327 | [Create A Form Validation Assistant — School Equipment Checkout](Project_085327/README.md) |
+| 085328 | [Create A Form Validation Assistant — Charity Fundraiser](Project_085328/README.md) |
+| 085329 | [Create A Form Validation Assistant — Music Practice Log](Project_085329/README.md) |
+| 085330 | [Create A Form Validation Assistant — Reading Challenge](Project_085330/README.md) |
+| 085331 | [Create A Form Validation Assistant — Online Course Catalog](Project_085331/README.md) |
+| 085332 | [Create A Form Validation Assistant — Farmers Market](Project_085332/README.md) |
+| 085333 | [Create A Form Validation Assistant — Accessible Travel Guide](Project_085333/README.md) |
+| 085334 | [Create A Form Validation Assistant — Wildlife Observation](Project_085334/README.md) |
+| 085335 | [Create A Form Validation Assistant — Campus Room Booking](Project_085335/README.md) |
+| 085336 | [Create A Form Validation Assistant — Photography Collection](Project_085336/README.md) |
+| 085337 | [Create A Form Validation Assistant — Study Planner](Project_085337/README.md) |
+| 085338 | [Create A Form Validation Assistant — Plant Nursery](Project_085338/README.md) |
+| 085339 | [Create A Form Validation Assistant — Makerspace Equipment](Project_085339/README.md) |
+| 085340 | [Create A Form Validation Assistant — Heritage Trail](Project_085340/README.md) |
+| 085341 | [Create A Form Validation Assistant — Community Workshop](Project_085341/README.md) |
+| 085342 | [Create A Form Validation Assistant — Movie Review Collection](Project_085342/README.md) |
+| 085343 | [Create A Form Validation Assistant — Digital Recipe Book](Project_085343/README.md) |
+| 085344 | [Create A Form Validation Assistant — School Newsletter](Project_085344/README.md) |
+| 085345 | [Create A Form Validation Assistant — Science Experiment Log](Project_085345/README.md) |
+| 085346 | [Create A Form Validation Assistant — Fictional Retail Store](Project_085346/README.md) |
+| 085347 | [Create A Form Validation Assistant — Board Game Collection](Project_085347/README.md) |
+| 085348 | [Create A Form Validation Assistant — Conference Schedule](Project_085348/README.md) |
+| 085349 | [Create A Form Validation Assistant — Public Datasets Catalog](Project_085349/README.md) |
+| 085350 | [Create A Form Validation Assistant — Personal Knowledge Base](Project_085350/README.md) |
+| 085351 | [Build A Summarization Baseline — School Library](Project_085351/README.md) |
+| 085352 | [Build A Summarization Baseline — Community Garden](Project_085352/README.md) |
+| 085353 | [Build A Summarization Baseline — Public Transport Timetable](Project_085353/README.md) |
+| 085354 | [Build A Summarization Baseline — Museum Exhibit](Project_085354/README.md) |
+| 085355 | [Build A Summarization Baseline — Local Weather Archive](Project_085355/README.md) |
+| 085356 | [Build A Summarization Baseline — Student Club](Project_085356/README.md) |
+| 085357 | [Build A Summarization Baseline — Sports Tournament](Project_085357/README.md) |
+| 085358 | [Build A Summarization Baseline — Recycling Program](Project_085358/README.md) |
+| 085359 | [Build A Summarization Baseline — City Tree Inventory](Project_085359/README.md) |
+| 085360 | [Build A Summarization Baseline — Classroom Attendance](Project_085360/README.md) |
+| 085361 | [Build A Summarization Baseline — Volunteer Roster](Project_085361/README.md) |
+| 085362 | [Build A Summarization Baseline — Small Bookstore](Project_085362/README.md) |
+| 085363 | [Build A Summarization Baseline — Campus Cafeteria](Project_085363/README.md) |
+| 085364 | [Build A Summarization Baseline — Science Fair](Project_085364/README.md) |
+| 085365 | [Build A Summarization Baseline — Animal Shelter](Project_085365/README.md) |
+| 085366 | [Build A Summarization Baseline — Local History Archive](Project_085366/README.md) |
+| 085367 | [Build A Summarization Baseline — Neighborhood Events](Project_085367/README.md) |
+| 085368 | [Build A Summarization Baseline — Bike Share Station](Project_085368/README.md) |
+| 085369 | [Build A Summarization Baseline — School Timetable](Project_085369/README.md) |
+| 085370 | [Build A Summarization Baseline — Art Gallery](Project_085370/README.md) |
+| 085371 | [Build A Summarization Baseline — Community Health Education](Project_085371/README.md) |
+| 085372 | [Build A Summarization Baseline — Food Donation Inventory](Project_085372/README.md) |
+| 085373 | [Build A Summarization Baseline — Language Learning Group](Project_085373/README.md) |
+| 085374 | [Build A Summarization Baseline — Public Park Maintenance](Project_085374/README.md) |
+| 085375 | [Build A Summarization Baseline — Energy Usage Sample](Project_085375/README.md) |
+| 085376 | [Build A Summarization Baseline — Water Consumption Sample](Project_085376/README.md) |
+| 085377 | [Build A Summarization Baseline — School Equipment Checkout](Project_085377/README.md) |
+| 085378 | [Build A Summarization Baseline — Charity Fundraiser](Project_085378/README.md) |
+| 085379 | [Build A Summarization Baseline — Music Practice Log](Project_085379/README.md) |
+| 085380 | [Build A Summarization Baseline — Reading Challenge](Project_085380/README.md) |
+| 085381 | [Build A Summarization Baseline — Online Course Catalog](Project_085381/README.md) |
+| 085382 | [Build A Summarization Baseline — Farmers Market](Project_085382/README.md) |
+| 085383 | [Build A Summarization Baseline — Accessible Travel Guide](Project_085383/README.md) |
+| 085384 | [Build A Summarization Baseline — Wildlife Observation](Project_085384/README.md) |
+| 085385 | [Build A Summarization Baseline — Campus Room Booking](Project_085385/README.md) |
+| 085386 | [Build A Summarization Baseline — Photography Collection](Project_085386/README.md) |
+| 085387 | [Build A Summarization Baseline — Study Planner](Project_085387/README.md) |
+| 085388 | [Build A Summarization Baseline — Plant Nursery](Project_085388/README.md) |
+| 085389 | [Build A Summarization Baseline — Makerspace Equipment](Project_085389/README.md) |
+| 085390 | [Build A Summarization Baseline — Heritage Trail](Project_085390/README.md) |
+| 085391 | [Build A Summarization Baseline — Community Workshop](Project_085391/README.md) |
+| 085392 | [Build A Summarization Baseline — Movie Review Collection](Project_085392/README.md) |
+| 085393 | [Build A Summarization Baseline — Digital Recipe Book](Project_085393/README.md) |
+| 085394 | [Build A Summarization Baseline — School Newsletter](Project_085394/README.md) |
+| 085395 | [Build A Summarization Baseline — Science Experiment Log](Project_085395/README.md) |
+| 085396 | [Build A Summarization Baseline — Fictional Retail Store](Project_085396/README.md) |
+| 085397 | [Build A Summarization Baseline — Board Game Collection](Project_085397/README.md) |
+| 085398 | [Build A Summarization Baseline — Conference Schedule](Project_085398/README.md) |
+| 085399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_085399/README.md) |
+| 085400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_085400/README.md) |
 
 [Browse Cybersecurity and Monitoring](../README.md) · [Portfolio home](../../README.md)
