@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000638 | [Windows 11: Service Check — Recovery for Two-Node Lab](Project_000638/README.md) |
 | 000639 | [Windows 11: Service Check — Reporting for Two-Node Lab](Project_000639/README.md) |
 | 000640 | [Windows 11: Service Check — Usability Improvement for Two-Node Lab](Project_000640/README.md) |
+| 000641 | [Windows 11: Service Check — Baseline Setup for Help Desk](Project_000641/README.md) |
+| 000642 | [Windows 11: Service Check — Automation for Help Desk](Project_000642/README.md) |
+| 000643 | [Windows 11: Service Check — Recovery for Help Desk](Project_000643/README.md) |
+| 000644 | [Windows 11: Service Check — Reporting for Help Desk](Project_000644/README.md) |
+| 000645 | [Windows 11: Service Check — Usability Improvement for Help Desk](Project_000645/README.md) |
+| 000646 | [Windows 11: Service Check — Baseline Setup for Portfolio Demo](Project_000646/README.md) |
+| 000647 | [Windows 11: Service Check — Automation for Portfolio Demo](Project_000647/README.md) |
+| 000648 | [Windows 11: Service Check — Recovery for Portfolio Demo](Project_000648/README.md) |
+| 000649 | [Windows 11: Service Check — Reporting for Portfolio Demo](Project_000649/README.md) |
+| 000650 | [Windows 11: Service Check — Usability Improvement for Portfolio Demo](Project_000650/README.md) |
+| 000651 | [Windows 11: Configuration Comparison — Baseline Setup for School Lab](Project_000651/README.md) |
+| 000652 | [Windows 11: Configuration Comparison — Automation for School Lab](Project_000652/README.md) |
+| 000653 | [Windows 11: Configuration Comparison — Recovery for School Lab](Project_000653/README.md) |
+| 000654 | [Windows 11: Configuration Comparison — Reporting for School Lab](Project_000654/README.md) |
+| 000655 | [Windows 11: Configuration Comparison — Usability Improvement for School Lab](Project_000655/README.md) |
+| 000656 | [Windows 11: Configuration Comparison — Baseline Setup for Small Business](Project_000656/README.md) |
+| 000657 | [Windows 11: Configuration Comparison — Automation for Small Business](Project_000657/README.md) |
+| 000658 | [Windows 11: Configuration Comparison — Recovery for Small Business](Project_000658/README.md) |
+| 000659 | [Windows 11: Configuration Comparison — Reporting for Small Business](Project_000659/README.md) |
+| 000660 | [Windows 11: Configuration Comparison — Usability Improvement for Small Business](Project_000660/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
