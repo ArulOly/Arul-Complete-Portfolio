@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008678 | [VirtualBox: Configuration Comparison — Recovery for Offline Classroom](Project_008678/README.md) |
 | 008679 | [VirtualBox: Configuration Comparison — Reporting for Offline Classroom](Project_008679/README.md) |
 | 008680 | [VirtualBox: Configuration Comparison — Usability Improvement for Offline Classroom](Project_008680/README.md) |
+| 008681 | [VirtualBox: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_008681/README.md) |
+| 008682 | [VirtualBox: Configuration Comparison — Automation for Single-Host Lab](Project_008682/README.md) |
+| 008683 | [VirtualBox: Configuration Comparison — Recovery for Single-Host Lab](Project_008683/README.md) |
+| 008684 | [VirtualBox: Configuration Comparison — Reporting for Single-Host Lab](Project_008684/README.md) |
+| 008685 | [VirtualBox: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_008685/README.md) |
+| 008686 | [VirtualBox: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_008686/README.md) |
+| 008687 | [VirtualBox: Configuration Comparison — Automation for Two-Node Lab](Project_008687/README.md) |
+| 008688 | [VirtualBox: Configuration Comparison — Recovery for Two-Node Lab](Project_008688/README.md) |
+| 008689 | [VirtualBox: Configuration Comparison — Reporting for Two-Node Lab](Project_008689/README.md) |
+| 008690 | [VirtualBox: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_008690/README.md) |
+| 008691 | [VirtualBox: Configuration Comparison — Baseline Setup for Help Desk](Project_008691/README.md) |
+| 008692 | [VirtualBox: Configuration Comparison — Automation for Help Desk](Project_008692/README.md) |
+| 008693 | [VirtualBox: Configuration Comparison — Recovery for Help Desk](Project_008693/README.md) |
+| 008694 | [VirtualBox: Configuration Comparison — Reporting for Help Desk](Project_008694/README.md) |
+| 008695 | [VirtualBox: Configuration Comparison — Usability Improvement for Help Desk](Project_008695/README.md) |
+| 008696 | [VirtualBox: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_008696/README.md) |
+| 008697 | [VirtualBox: Configuration Comparison — Automation for Portfolio Demo](Project_008697/README.md) |
+| 008698 | [VirtualBox: Configuration Comparison — Recovery for Portfolio Demo](Project_008698/README.md) |
+| 008699 | [VirtualBox: Configuration Comparison — Reporting for Portfolio Demo](Project_008699/README.md) |
+| 008700 | [VirtualBox: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_008700/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
