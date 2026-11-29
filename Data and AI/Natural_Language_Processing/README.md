@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 200 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -208,5 +208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 054198 | [Design A Rules-Based Recommender — Conference Schedule](Project_054198/README.md) |
 | 054199 | [Design A Rules-Based Recommender — Public Datasets Catalog](Project_054199/README.md) |
 | 054200 | [Design A Rules-Based Recommender — Personal Knowledge Base](Project_054200/README.md) |
+| 054201 | [Implement A Comparison Tool — School Library](Project_054201/README.md) |
+| 054202 | [Implement A Comparison Tool — Community Garden](Project_054202/README.md) |
+| 054203 | [Implement A Comparison Tool — Public Transport Timetable](Project_054203/README.md) |
+| 054204 | [Implement A Comparison Tool — Museum Exhibit](Project_054204/README.md) |
+| 054205 | [Implement A Comparison Tool — Local Weather Archive](Project_054205/README.md) |
+| 054206 | [Implement A Comparison Tool — Student Club](Project_054206/README.md) |
+| 054207 | [Implement A Comparison Tool — Sports Tournament](Project_054207/README.md) |
+| 054208 | [Implement A Comparison Tool — Recycling Program](Project_054208/README.md) |
+| 054209 | [Implement A Comparison Tool — City Tree Inventory](Project_054209/README.md) |
+| 054210 | [Implement A Comparison Tool — Classroom Attendance](Project_054210/README.md) |
+| 054211 | [Implement A Comparison Tool — Volunteer Roster](Project_054211/README.md) |
+| 054212 | [Implement A Comparison Tool — Small Bookstore](Project_054212/README.md) |
+| 054213 | [Implement A Comparison Tool — Campus Cafeteria](Project_054213/README.md) |
+| 054214 | [Implement A Comparison Tool — Science Fair](Project_054214/README.md) |
+| 054215 | [Implement A Comparison Tool — Animal Shelter](Project_054215/README.md) |
+| 054216 | [Implement A Comparison Tool — Local History Archive](Project_054216/README.md) |
+| 054217 | [Implement A Comparison Tool — Neighborhood Events](Project_054217/README.md) |
+| 054218 | [Implement A Comparison Tool — Bike Share Station](Project_054218/README.md) |
+| 054219 | [Implement A Comparison Tool — School Timetable](Project_054219/README.md) |
+| 054220 | [Implement A Comparison Tool — Art Gallery](Project_054220/README.md) |
+| 054221 | [Implement A Comparison Tool — Community Health Education](Project_054221/README.md) |
+| 054222 | [Implement A Comparison Tool — Food Donation Inventory](Project_054222/README.md) |
+| 054223 | [Implement A Comparison Tool — Language Learning Group](Project_054223/README.md) |
+| 054224 | [Implement A Comparison Tool — Public Park Maintenance](Project_054224/README.md) |
+| 054225 | [Implement A Comparison Tool — Energy Usage Sample](Project_054225/README.md) |
+| 054226 | [Implement A Comparison Tool — Water Consumption Sample](Project_054226/README.md) |
+| 054227 | [Implement A Comparison Tool — School Equipment Checkout](Project_054227/README.md) |
+| 054228 | [Implement A Comparison Tool — Charity Fundraiser](Project_054228/README.md) |
+| 054229 | [Implement A Comparison Tool — Music Practice Log](Project_054229/README.md) |
+| 054230 | [Implement A Comparison Tool — Reading Challenge](Project_054230/README.md) |
+| 054231 | [Implement A Comparison Tool — Online Course Catalog](Project_054231/README.md) |
+| 054232 | [Implement A Comparison Tool — Farmers Market](Project_054232/README.md) |
+| 054233 | [Implement A Comparison Tool — Accessible Travel Guide](Project_054233/README.md) |
+| 054234 | [Implement A Comparison Tool — Wildlife Observation](Project_054234/README.md) |
+| 054235 | [Implement A Comparison Tool — Campus Room Booking](Project_054235/README.md) |
+| 054236 | [Implement A Comparison Tool — Photography Collection](Project_054236/README.md) |
+| 054237 | [Implement A Comparison Tool — Study Planner](Project_054237/README.md) |
+| 054238 | [Implement A Comparison Tool — Plant Nursery](Project_054238/README.md) |
+| 054239 | [Implement A Comparison Tool — Makerspace Equipment](Project_054239/README.md) |
+| 054240 | [Implement A Comparison Tool — Heritage Trail](Project_054240/README.md) |
+| 054241 | [Implement A Comparison Tool — Community Workshop](Project_054241/README.md) |
+| 054242 | [Implement A Comparison Tool — Movie Review Collection](Project_054242/README.md) |
+| 054243 | [Implement A Comparison Tool — Digital Recipe Book](Project_054243/README.md) |
+| 054244 | [Implement A Comparison Tool — School Newsletter](Project_054244/README.md) |
+| 054245 | [Implement A Comparison Tool — Science Experiment Log](Project_054245/README.md) |
+| 054246 | [Implement A Comparison Tool — Fictional Retail Store](Project_054246/README.md) |
+| 054247 | [Implement A Comparison Tool — Board Game Collection](Project_054247/README.md) |
+| 054248 | [Implement A Comparison Tool — Conference Schedule](Project_054248/README.md) |
+| 054249 | [Implement A Comparison Tool — Public Datasets Catalog](Project_054249/README.md) |
+| 054250 | [Implement A Comparison Tool — Personal Knowledge Base](Project_054250/README.md) |
+| 054251 | [Build A Data-Cleaning Utility — School Library](Project_054251/README.md) |
+| 054252 | [Build A Data-Cleaning Utility — Community Garden](Project_054252/README.md) |
+| 054253 | [Build A Data-Cleaning Utility — Public Transport Timetable](Project_054253/README.md) |
+| 054254 | [Build A Data-Cleaning Utility — Museum Exhibit](Project_054254/README.md) |
+| 054255 | [Build A Data-Cleaning Utility — Local Weather Archive](Project_054255/README.md) |
+| 054256 | [Build A Data-Cleaning Utility — Student Club](Project_054256/README.md) |
+| 054257 | [Build A Data-Cleaning Utility — Sports Tournament](Project_054257/README.md) |
+| 054258 | [Build A Data-Cleaning Utility — Recycling Program](Project_054258/README.md) |
+| 054259 | [Build A Data-Cleaning Utility — City Tree Inventory](Project_054259/README.md) |
+| 054260 | [Build A Data-Cleaning Utility — Classroom Attendance](Project_054260/README.md) |
+| 054261 | [Build A Data-Cleaning Utility — Volunteer Roster](Project_054261/README.md) |
+| 054262 | [Build A Data-Cleaning Utility — Small Bookstore](Project_054262/README.md) |
+| 054263 | [Build A Data-Cleaning Utility — Campus Cafeteria](Project_054263/README.md) |
+| 054264 | [Build A Data-Cleaning Utility — Science Fair](Project_054264/README.md) |
+| 054265 | [Build A Data-Cleaning Utility — Animal Shelter](Project_054265/README.md) |
+| 054266 | [Build A Data-Cleaning Utility — Local History Archive](Project_054266/README.md) |
+| 054267 | [Build A Data-Cleaning Utility — Neighborhood Events](Project_054267/README.md) |
+| 054268 | [Build A Data-Cleaning Utility — Bike Share Station](Project_054268/README.md) |
+| 054269 | [Build A Data-Cleaning Utility — School Timetable](Project_054269/README.md) |
+| 054270 | [Build A Data-Cleaning Utility — Art Gallery](Project_054270/README.md) |
+| 054271 | [Build A Data-Cleaning Utility — Community Health Education](Project_054271/README.md) |
+| 054272 | [Build A Data-Cleaning Utility — Food Donation Inventory](Project_054272/README.md) |
+| 054273 | [Build A Data-Cleaning Utility — Language Learning Group](Project_054273/README.md) |
+| 054274 | [Build A Data-Cleaning Utility — Public Park Maintenance](Project_054274/README.md) |
+| 054275 | [Build A Data-Cleaning Utility — Energy Usage Sample](Project_054275/README.md) |
+| 054276 | [Build A Data-Cleaning Utility — Water Consumption Sample](Project_054276/README.md) |
+| 054277 | [Build A Data-Cleaning Utility — School Equipment Checkout](Project_054277/README.md) |
+| 054278 | [Build A Data-Cleaning Utility — Charity Fundraiser](Project_054278/README.md) |
+| 054279 | [Build A Data-Cleaning Utility — Music Practice Log](Project_054279/README.md) |
+| 054280 | [Build A Data-Cleaning Utility — Reading Challenge](Project_054280/README.md) |
+| 054281 | [Build A Data-Cleaning Utility — Online Course Catalog](Project_054281/README.md) |
+| 054282 | [Build A Data-Cleaning Utility — Farmers Market](Project_054282/README.md) |
+| 054283 | [Build A Data-Cleaning Utility — Accessible Travel Guide](Project_054283/README.md) |
+| 054284 | [Build A Data-Cleaning Utility — Wildlife Observation](Project_054284/README.md) |
+| 054285 | [Build A Data-Cleaning Utility — Campus Room Booking](Project_054285/README.md) |
+| 054286 | [Build A Data-Cleaning Utility — Photography Collection](Project_054286/README.md) |
+| 054287 | [Build A Data-Cleaning Utility — Study Planner](Project_054287/README.md) |
+| 054288 | [Build A Data-Cleaning Utility — Plant Nursery](Project_054288/README.md) |
+| 054289 | [Build A Data-Cleaning Utility — Makerspace Equipment](Project_054289/README.md) |
+| 054290 | [Build A Data-Cleaning Utility — Heritage Trail](Project_054290/README.md) |
+| 054291 | [Build A Data-Cleaning Utility — Community Workshop](Project_054291/README.md) |
+| 054292 | [Build A Data-Cleaning Utility — Movie Review Collection](Project_054292/README.md) |
+| 054293 | [Build A Data-Cleaning Utility — Digital Recipe Book](Project_054293/README.md) |
+| 054294 | [Build A Data-Cleaning Utility — School Newsletter](Project_054294/README.md) |
+| 054295 | [Build A Data-Cleaning Utility — Science Experiment Log](Project_054295/README.md) |
+| 054296 | [Build A Data-Cleaning Utility — Fictional Retail Store](Project_054296/README.md) |
+| 054297 | [Build A Data-Cleaning Utility — Board Game Collection](Project_054297/README.md) |
+| 054298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_054298/README.md) |
+| 054299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_054299/README.md) |
+| 054300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_054300/README.md) |
+| 054301 | [Create An Anomaly Report — School Library](Project_054301/README.md) |
+| 054302 | [Create An Anomaly Report — Community Garden](Project_054302/README.md) |
+| 054303 | [Create An Anomaly Report — Public Transport Timetable](Project_054303/README.md) |
+| 054304 | [Create An Anomaly Report — Museum Exhibit](Project_054304/README.md) |
+| 054305 | [Create An Anomaly Report — Local Weather Archive](Project_054305/README.md) |
+| 054306 | [Create An Anomaly Report — Student Club](Project_054306/README.md) |
+| 054307 | [Create An Anomaly Report — Sports Tournament](Project_054307/README.md) |
+| 054308 | [Create An Anomaly Report — Recycling Program](Project_054308/README.md) |
+| 054309 | [Create An Anomaly Report — City Tree Inventory](Project_054309/README.md) |
+| 054310 | [Create An Anomaly Report — Classroom Attendance](Project_054310/README.md) |
+| 054311 | [Create An Anomaly Report — Volunteer Roster](Project_054311/README.md) |
+| 054312 | [Create An Anomaly Report — Small Bookstore](Project_054312/README.md) |
+| 054313 | [Create An Anomaly Report — Campus Cafeteria](Project_054313/README.md) |
+| 054314 | [Create An Anomaly Report — Science Fair](Project_054314/README.md) |
+| 054315 | [Create An Anomaly Report — Animal Shelter](Project_054315/README.md) |
+| 054316 | [Create An Anomaly Report — Local History Archive](Project_054316/README.md) |
+| 054317 | [Create An Anomaly Report — Neighborhood Events](Project_054317/README.md) |
+| 054318 | [Create An Anomaly Report — Bike Share Station](Project_054318/README.md) |
+| 054319 | [Create An Anomaly Report — School Timetable](Project_054319/README.md) |
+| 054320 | [Create An Anomaly Report — Art Gallery](Project_054320/README.md) |
+| 054321 | [Create An Anomaly Report — Community Health Education](Project_054321/README.md) |
+| 054322 | [Create An Anomaly Report — Food Donation Inventory](Project_054322/README.md) |
+| 054323 | [Create An Anomaly Report — Language Learning Group](Project_054323/README.md) |
+| 054324 | [Create An Anomaly Report — Public Park Maintenance](Project_054324/README.md) |
+| 054325 | [Create An Anomaly Report — Energy Usage Sample](Project_054325/README.md) |
+| 054326 | [Create An Anomaly Report — Water Consumption Sample](Project_054326/README.md) |
+| 054327 | [Create An Anomaly Report — School Equipment Checkout](Project_054327/README.md) |
+| 054328 | [Create An Anomaly Report — Charity Fundraiser](Project_054328/README.md) |
+| 054329 | [Create An Anomaly Report — Music Practice Log](Project_054329/README.md) |
+| 054330 | [Create An Anomaly Report — Reading Challenge](Project_054330/README.md) |
+| 054331 | [Create An Anomaly Report — Online Course Catalog](Project_054331/README.md) |
+| 054332 | [Create An Anomaly Report — Farmers Market](Project_054332/README.md) |
+| 054333 | [Create An Anomaly Report — Accessible Travel Guide](Project_054333/README.md) |
+| 054334 | [Create An Anomaly Report — Wildlife Observation](Project_054334/README.md) |
+| 054335 | [Create An Anomaly Report — Campus Room Booking](Project_054335/README.md) |
+| 054336 | [Create An Anomaly Report — Photography Collection](Project_054336/README.md) |
+| 054337 | [Create An Anomaly Report — Study Planner](Project_054337/README.md) |
+| 054338 | [Create An Anomaly Report — Plant Nursery](Project_054338/README.md) |
+| 054339 | [Create An Anomaly Report — Makerspace Equipment](Project_054339/README.md) |
+| 054340 | [Create An Anomaly Report — Heritage Trail](Project_054340/README.md) |
+| 054341 | [Create An Anomaly Report — Community Workshop](Project_054341/README.md) |
+| 054342 | [Create An Anomaly Report — Movie Review Collection](Project_054342/README.md) |
+| 054343 | [Create An Anomaly Report — Digital Recipe Book](Project_054343/README.md) |
+| 054344 | [Create An Anomaly Report — School Newsletter](Project_054344/README.md) |
+| 054345 | [Create An Anomaly Report — Science Experiment Log](Project_054345/README.md) |
+| 054346 | [Create An Anomaly Report — Fictional Retail Store](Project_054346/README.md) |
+| 054347 | [Create An Anomaly Report — Board Game Collection](Project_054347/README.md) |
+| 054348 | [Create An Anomaly Report — Conference Schedule](Project_054348/README.md) |
+| 054349 | [Create An Anomaly Report — Public Datasets Catalog](Project_054349/README.md) |
+| 054350 | [Create An Anomaly Report — Personal Knowledge Base](Project_054350/README.md) |
+| 054351 | [Design A Configurable Alert System — School Library](Project_054351/README.md) |
+| 054352 | [Design A Configurable Alert System — Community Garden](Project_054352/README.md) |
+| 054353 | [Design A Configurable Alert System — Public Transport Timetable](Project_054353/README.md) |
+| 054354 | [Design A Configurable Alert System — Museum Exhibit](Project_054354/README.md) |
+| 054355 | [Design A Configurable Alert System — Local Weather Archive](Project_054355/README.md) |
+| 054356 | [Design A Configurable Alert System — Student Club](Project_054356/README.md) |
+| 054357 | [Design A Configurable Alert System — Sports Tournament](Project_054357/README.md) |
+| 054358 | [Design A Configurable Alert System — Recycling Program](Project_054358/README.md) |
+| 054359 | [Design A Configurable Alert System — City Tree Inventory](Project_054359/README.md) |
+| 054360 | [Design A Configurable Alert System — Classroom Attendance](Project_054360/README.md) |
+| 054361 | [Design A Configurable Alert System — Volunteer Roster](Project_054361/README.md) |
+| 054362 | [Design A Configurable Alert System — Small Bookstore](Project_054362/README.md) |
+| 054363 | [Design A Configurable Alert System — Campus Cafeteria](Project_054363/README.md) |
+| 054364 | [Design A Configurable Alert System — Science Fair](Project_054364/README.md) |
+| 054365 | [Design A Configurable Alert System — Animal Shelter](Project_054365/README.md) |
+| 054366 | [Design A Configurable Alert System — Local History Archive](Project_054366/README.md) |
+| 054367 | [Design A Configurable Alert System — Neighborhood Events](Project_054367/README.md) |
+| 054368 | [Design A Configurable Alert System — Bike Share Station](Project_054368/README.md) |
+| 054369 | [Design A Configurable Alert System — School Timetable](Project_054369/README.md) |
+| 054370 | [Design A Configurable Alert System — Art Gallery](Project_054370/README.md) |
+| 054371 | [Design A Configurable Alert System — Community Health Education](Project_054371/README.md) |
+| 054372 | [Design A Configurable Alert System — Food Donation Inventory](Project_054372/README.md) |
+| 054373 | [Design A Configurable Alert System — Language Learning Group](Project_054373/README.md) |
+| 054374 | [Design A Configurable Alert System — Public Park Maintenance](Project_054374/README.md) |
+| 054375 | [Design A Configurable Alert System — Energy Usage Sample](Project_054375/README.md) |
+| 054376 | [Design A Configurable Alert System — Water Consumption Sample](Project_054376/README.md) |
+| 054377 | [Design A Configurable Alert System — School Equipment Checkout](Project_054377/README.md) |
+| 054378 | [Design A Configurable Alert System — Charity Fundraiser](Project_054378/README.md) |
+| 054379 | [Design A Configurable Alert System — Music Practice Log](Project_054379/README.md) |
+| 054380 | [Design A Configurable Alert System — Reading Challenge](Project_054380/README.md) |
+| 054381 | [Design A Configurable Alert System — Online Course Catalog](Project_054381/README.md) |
+| 054382 | [Design A Configurable Alert System — Farmers Market](Project_054382/README.md) |
+| 054383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_054383/README.md) |
+| 054384 | [Design A Configurable Alert System — Wildlife Observation](Project_054384/README.md) |
+| 054385 | [Design A Configurable Alert System — Campus Room Booking](Project_054385/README.md) |
+| 054386 | [Design A Configurable Alert System — Photography Collection](Project_054386/README.md) |
+| 054387 | [Design A Configurable Alert System — Study Planner](Project_054387/README.md) |
+| 054388 | [Design A Configurable Alert System — Plant Nursery](Project_054388/README.md) |
+| 054389 | [Design A Configurable Alert System — Makerspace Equipment](Project_054389/README.md) |
+| 054390 | [Design A Configurable Alert System — Heritage Trail](Project_054390/README.md) |
+| 054391 | [Design A Configurable Alert System — Community Workshop](Project_054391/README.md) |
+| 054392 | [Design A Configurable Alert System — Movie Review Collection](Project_054392/README.md) |
+| 054393 | [Design A Configurable Alert System — Digital Recipe Book](Project_054393/README.md) |
+| 054394 | [Design A Configurable Alert System — School Newsletter](Project_054394/README.md) |
+| 054395 | [Design A Configurable Alert System — Science Experiment Log](Project_054395/README.md) |
+| 054396 | [Design A Configurable Alert System — Fictional Retail Store](Project_054396/README.md) |
+| 054397 | [Design A Configurable Alert System — Board Game Collection](Project_054397/README.md) |
+| 054398 | [Design A Configurable Alert System — Conference Schedule](Project_054398/README.md) |
+| 054399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_054399/README.md) |
+| 054400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_054400/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
