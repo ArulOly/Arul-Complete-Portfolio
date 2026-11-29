@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006298 | [Cisco Packet Tracer: Data Import — Recovery for Portfolio Demo](Project_006298/README.md) |
 | 006299 | [Cisco Packet Tracer: Data Import — Reporting for Portfolio Demo](Project_006299/README.md) |
 | 006300 | [Cisco Packet Tracer: Data Import — Usability Improvement for Portfolio Demo](Project_006300/README.md) |
+| 006301 | [Cisco Packet Tracer: Data Export — Baseline Setup for School Lab](Project_006301/README.md) |
+| 006302 | [Cisco Packet Tracer: Data Export — Automation for School Lab](Project_006302/README.md) |
+| 006303 | [Cisco Packet Tracer: Data Export — Recovery for School Lab](Project_006303/README.md) |
+| 006304 | [Cisco Packet Tracer: Data Export — Reporting for School Lab](Project_006304/README.md) |
+| 006305 | [Cisco Packet Tracer: Data Export — Usability Improvement for School Lab](Project_006305/README.md) |
+| 006306 | [Cisco Packet Tracer: Data Export — Baseline Setup for Small Business](Project_006306/README.md) |
+| 006307 | [Cisco Packet Tracer: Data Export — Automation for Small Business](Project_006307/README.md) |
+| 006308 | [Cisco Packet Tracer: Data Export — Recovery for Small Business](Project_006308/README.md) |
+| 006309 | [Cisco Packet Tracer: Data Export — Reporting for Small Business](Project_006309/README.md) |
+| 006310 | [Cisco Packet Tracer: Data Export — Usability Improvement for Small Business](Project_006310/README.md) |
+| 006311 | [Cisco Packet Tracer: Data Export — Baseline Setup for Home Development](Project_006311/README.md) |
+| 006312 | [Cisco Packet Tracer: Data Export — Automation for Home Development](Project_006312/README.md) |
+| 006313 | [Cisco Packet Tracer: Data Export — Recovery for Home Development](Project_006313/README.md) |
+| 006314 | [Cisco Packet Tracer: Data Export — Reporting for Home Development](Project_006314/README.md) |
+| 006315 | [Cisco Packet Tracer: Data Export — Usability Improvement for Home Development](Project_006315/README.md) |
+| 006316 | [Cisco Packet Tracer: Data Export — Baseline Setup for Public Dataset](Project_006316/README.md) |
+| 006317 | [Cisco Packet Tracer: Data Export — Automation for Public Dataset](Project_006317/README.md) |
+| 006318 | [Cisco Packet Tracer: Data Export — Recovery for Public Dataset](Project_006318/README.md) |
+| 006319 | [Cisco Packet Tracer: Data Export — Reporting for Public Dataset](Project_006319/README.md) |
+| 006320 | [Cisco Packet Tracer: Data Export — Usability Improvement for Public Dataset](Project_006320/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
