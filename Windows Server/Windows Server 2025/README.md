@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001578 | [Windows Server 2025: Performance Baseline — Recovery for Offline Classroom](Project_001578/README.md) |
 | 001579 | [Windows Server 2025: Performance Baseline — Reporting for Offline Classroom](Project_001579/README.md) |
 | 001580 | [Windows Server 2025: Performance Baseline — Usability Improvement for Offline Classroom](Project_001580/README.md) |
+| 001581 | [Windows Server 2025: Performance Baseline — Baseline Setup for Single-Host Lab](Project_001581/README.md) |
+| 001582 | [Windows Server 2025: Performance Baseline — Automation for Single-Host Lab](Project_001582/README.md) |
+| 001583 | [Windows Server 2025: Performance Baseline — Recovery for Single-Host Lab](Project_001583/README.md) |
+| 001584 | [Windows Server 2025: Performance Baseline — Reporting for Single-Host Lab](Project_001584/README.md) |
+| 001585 | [Windows Server 2025: Performance Baseline — Usability Improvement for Single-Host Lab](Project_001585/README.md) |
+| 001586 | [Windows Server 2025: Performance Baseline — Baseline Setup for Two-Node Lab](Project_001586/README.md) |
+| 001587 | [Windows Server 2025: Performance Baseline — Automation for Two-Node Lab](Project_001587/README.md) |
+| 001588 | [Windows Server 2025: Performance Baseline — Recovery for Two-Node Lab](Project_001588/README.md) |
+| 001589 | [Windows Server 2025: Performance Baseline — Reporting for Two-Node Lab](Project_001589/README.md) |
+| 001590 | [Windows Server 2025: Performance Baseline — Usability Improvement for Two-Node Lab](Project_001590/README.md) |
+| 001591 | [Windows Server 2025: Performance Baseline — Baseline Setup for Help Desk](Project_001591/README.md) |
+| 001592 | [Windows Server 2025: Performance Baseline — Automation for Help Desk](Project_001592/README.md) |
+| 001593 | [Windows Server 2025: Performance Baseline — Recovery for Help Desk](Project_001593/README.md) |
+| 001594 | [Windows Server 2025: Performance Baseline — Reporting for Help Desk](Project_001594/README.md) |
+| 001595 | [Windows Server 2025: Performance Baseline — Usability Improvement for Help Desk](Project_001595/README.md) |
+| 001596 | [Windows Server 2025: Performance Baseline — Baseline Setup for Portfolio Demo](Project_001596/README.md) |
+| 001597 | [Windows Server 2025: Performance Baseline — Automation for Portfolio Demo](Project_001597/README.md) |
+| 001598 | [Windows Server 2025: Performance Baseline — Recovery for Portfolio Demo](Project_001598/README.md) |
+| 001599 | [Windows Server 2025: Performance Baseline — Reporting for Portfolio Demo](Project_001599/README.md) |
+| 001600 | [Windows Server 2025: Performance Baseline — Usability Improvement for Portfolio Demo](Project_001600/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
