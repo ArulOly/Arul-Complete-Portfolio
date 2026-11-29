@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013358 | [MikroTik: Dashboard — Recovery for Small Business](Project_013358/README.md) |
 | 013359 | [MikroTik: Dashboard — Reporting for Small Business](Project_013359/README.md) |
 | 013360 | [MikroTik: Dashboard — Usability Improvement for Small Business](Project_013360/README.md) |
+| 013361 | [MikroTik: Dashboard — Baseline Setup for Home Development](Project_013361/README.md) |
+| 013362 | [MikroTik: Dashboard — Automation for Home Development](Project_013362/README.md) |
+| 013363 | [MikroTik: Dashboard — Recovery for Home Development](Project_013363/README.md) |
+| 013364 | [MikroTik: Dashboard — Reporting for Home Development](Project_013364/README.md) |
+| 013365 | [MikroTik: Dashboard — Usability Improvement for Home Development](Project_013365/README.md) |
+| 013366 | [MikroTik: Dashboard — Baseline Setup for Public Dataset](Project_013366/README.md) |
+| 013367 | [MikroTik: Dashboard — Automation for Public Dataset](Project_013367/README.md) |
+| 013368 | [MikroTik: Dashboard — Recovery for Public Dataset](Project_013368/README.md) |
+| 013369 | [MikroTik: Dashboard — Reporting for Public Dataset](Project_013369/README.md) |
+| 013370 | [MikroTik: Dashboard — Usability Improvement for Public Dataset](Project_013370/README.md) |
+| 013371 | [MikroTik: Dashboard — Baseline Setup for Branch Office Simulator](Project_013371/README.md) |
+| 013372 | [MikroTik: Dashboard — Automation for Branch Office Simulator](Project_013372/README.md) |
+| 013373 | [MikroTik: Dashboard — Recovery for Branch Office Simulator](Project_013373/README.md) |
+| 013374 | [MikroTik: Dashboard — Reporting for Branch Office Simulator](Project_013374/README.md) |
+| 013375 | [MikroTik: Dashboard — Usability Improvement for Branch Office Simulator](Project_013375/README.md) |
+| 013376 | [MikroTik: Dashboard — Baseline Setup for Offline Classroom](Project_013376/README.md) |
+| 013377 | [MikroTik: Dashboard — Automation for Offline Classroom](Project_013377/README.md) |
+| 013378 | [MikroTik: Dashboard — Recovery for Offline Classroom](Project_013378/README.md) |
+| 013379 | [MikroTik: Dashboard — Reporting for Offline Classroom](Project_013379/README.md) |
+| 013380 | [MikroTik: Dashboard — Usability Improvement for Offline Classroom](Project_013380/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
