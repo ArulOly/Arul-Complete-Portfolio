@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009878 | [VMware: Automation — Recovery for Offline Classroom](Project_009878/README.md) |
 | 009879 | [VMware: Automation — Reporting for Offline Classroom](Project_009879/README.md) |
 | 009880 | [VMware: Automation — Usability Improvement for Offline Classroom](Project_009880/README.md) |
+| 009881 | [VMware: Automation — Baseline Setup for Single-Host Lab](Project_009881/README.md) |
+| 009882 | [VMware: Automation — Automation for Single-Host Lab](Project_009882/README.md) |
+| 009883 | [VMware: Automation — Recovery for Single-Host Lab](Project_009883/README.md) |
+| 009884 | [VMware: Automation — Reporting for Single-Host Lab](Project_009884/README.md) |
+| 009885 | [VMware: Automation — Usability Improvement for Single-Host Lab](Project_009885/README.md) |
+| 009886 | [VMware: Automation — Baseline Setup for Two-Node Lab](Project_009886/README.md) |
+| 009887 | [VMware: Automation — Automation for Two-Node Lab](Project_009887/README.md) |
+| 009888 | [VMware: Automation — Recovery for Two-Node Lab](Project_009888/README.md) |
+| 009889 | [VMware: Automation — Reporting for Two-Node Lab](Project_009889/README.md) |
+| 009890 | [VMware: Automation — Usability Improvement for Two-Node Lab](Project_009890/README.md) |
+| 009891 | [VMware: Automation — Baseline Setup for Help Desk](Project_009891/README.md) |
+| 009892 | [VMware: Automation — Automation for Help Desk](Project_009892/README.md) |
+| 009893 | [VMware: Automation — Recovery for Help Desk](Project_009893/README.md) |
+| 009894 | [VMware: Automation — Reporting for Help Desk](Project_009894/README.md) |
+| 009895 | [VMware: Automation — Usability Improvement for Help Desk](Project_009895/README.md) |
+| 009896 | [VMware: Automation — Baseline Setup for Portfolio Demo](Project_009896/README.md) |
+| 009897 | [VMware: Automation — Automation for Portfolio Demo](Project_009897/README.md) |
+| 009898 | [VMware: Automation — Recovery for Portfolio Demo](Project_009898/README.md) |
+| 009899 | [VMware: Automation — Reporting for Portfolio Demo](Project_009899/README.md) |
+| 009900 | [VMware: Automation — Usability Improvement for Portfolio Demo](Project_009900/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
