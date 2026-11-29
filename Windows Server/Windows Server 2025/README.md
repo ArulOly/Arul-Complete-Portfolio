@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001318 | [Windows Server 2025: Data Export — Recovery for Public Dataset](Project_001318/README.md) |
 | 001319 | [Windows Server 2025: Data Export — Reporting for Public Dataset](Project_001319/README.md) |
 | 001320 | [Windows Server 2025: Data Export — Usability Improvement for Public Dataset](Project_001320/README.md) |
+| 001321 | [Windows Server 2025: Data Export — Baseline Setup for Branch Office Simulator](Project_001321/README.md) |
+| 001322 | [Windows Server 2025: Data Export — Automation for Branch Office Simulator](Project_001322/README.md) |
+| 001323 | [Windows Server 2025: Data Export — Recovery for Branch Office Simulator](Project_001323/README.md) |
+| 001324 | [Windows Server 2025: Data Export — Reporting for Branch Office Simulator](Project_001324/README.md) |
+| 001325 | [Windows Server 2025: Data Export — Usability Improvement for Branch Office Simulator](Project_001325/README.md) |
+| 001326 | [Windows Server 2025: Data Export — Baseline Setup for Offline Classroom](Project_001326/README.md) |
+| 001327 | [Windows Server 2025: Data Export — Automation for Offline Classroom](Project_001327/README.md) |
+| 001328 | [Windows Server 2025: Data Export — Recovery for Offline Classroom](Project_001328/README.md) |
+| 001329 | [Windows Server 2025: Data Export — Reporting for Offline Classroom](Project_001329/README.md) |
+| 001330 | [Windows Server 2025: Data Export — Usability Improvement for Offline Classroom](Project_001330/README.md) |
+| 001331 | [Windows Server 2025: Data Export — Baseline Setup for Single-Host Lab](Project_001331/README.md) |
+| 001332 | [Windows Server 2025: Data Export — Automation for Single-Host Lab](Project_001332/README.md) |
+| 001333 | [Windows Server 2025: Data Export — Recovery for Single-Host Lab](Project_001333/README.md) |
+| 001334 | [Windows Server 2025: Data Export — Reporting for Single-Host Lab](Project_001334/README.md) |
+| 001335 | [Windows Server 2025: Data Export — Usability Improvement for Single-Host Lab](Project_001335/README.md) |
+| 001336 | [Windows Server 2025: Data Export — Baseline Setup for Two-Node Lab](Project_001336/README.md) |
+| 001337 | [Windows Server 2025: Data Export — Automation for Two-Node Lab](Project_001337/README.md) |
+| 001338 | [Windows Server 2025: Data Export — Recovery for Two-Node Lab](Project_001338/README.md) |
+| 001339 | [Windows Server 2025: Data Export — Reporting for Two-Node Lab](Project_001339/README.md) |
+| 001340 | [Windows Server 2025: Data Export — Usability Improvement for Two-Node Lab](Project_001340/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
