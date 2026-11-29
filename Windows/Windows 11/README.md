@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000198 | [Windows 11: Log Analysis — Recovery for Portfolio Demo](Project_000198/README.md) |
 | 000199 | [Windows 11: Log Analysis — Reporting for Portfolio Demo](Project_000199/README.md) |
 | 000200 | [Windows 11: Log Analysis — Usability Improvement for Portfolio Demo](Project_000200/README.md) |
+| 000201 | [Windows 11: Backup Verification — Baseline Setup for School Lab](Project_000201/README.md) |
+| 000202 | [Windows 11: Backup Verification — Automation for School Lab](Project_000202/README.md) |
+| 000203 | [Windows 11: Backup Verification — Recovery for School Lab](Project_000203/README.md) |
+| 000204 | [Windows 11: Backup Verification — Reporting for School Lab](Project_000204/README.md) |
+| 000205 | [Windows 11: Backup Verification — Usability Improvement for School Lab](Project_000205/README.md) |
+| 000206 | [Windows 11: Backup Verification — Baseline Setup for Small Business](Project_000206/README.md) |
+| 000207 | [Windows 11: Backup Verification — Automation for Small Business](Project_000207/README.md) |
+| 000208 | [Windows 11: Backup Verification — Recovery for Small Business](Project_000208/README.md) |
+| 000209 | [Windows 11: Backup Verification — Reporting for Small Business](Project_000209/README.md) |
+| 000210 | [Windows 11: Backup Verification — Usability Improvement for Small Business](Project_000210/README.md) |
+| 000211 | [Windows 11: Backup Verification — Baseline Setup for Home Development](Project_000211/README.md) |
+| 000212 | [Windows 11: Backup Verification — Automation for Home Development](Project_000212/README.md) |
+| 000213 | [Windows 11: Backup Verification — Recovery for Home Development](Project_000213/README.md) |
+| 000214 | [Windows 11: Backup Verification — Reporting for Home Development](Project_000214/README.md) |
+| 000215 | [Windows 11: Backup Verification — Usability Improvement for Home Development](Project_000215/README.md) |
+| 000216 | [Windows 11: Backup Verification — Baseline Setup for Public Dataset](Project_000216/README.md) |
+| 000217 | [Windows 11: Backup Verification — Automation for Public Dataset](Project_000217/README.md) |
+| 000218 | [Windows 11: Backup Verification — Recovery for Public Dataset](Project_000218/README.md) |
+| 000219 | [Windows 11: Backup Verification — Reporting for Public Dataset](Project_000219/README.md) |
+| 000220 | [Windows 11: Backup Verification — Usability Improvement for Public Dataset](Project_000220/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
