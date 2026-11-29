@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011738 | [pfSense: Error Handling — Recovery for Two-Node Lab](Project_011738/README.md) |
 | 011739 | [pfSense: Error Handling — Reporting for Two-Node Lab](Project_011739/README.md) |
 | 011740 | [pfSense: Error Handling — Usability Improvement for Two-Node Lab](Project_011740/README.md) |
+| 011741 | [pfSense: Error Handling — Baseline Setup for Help Desk](Project_011741/README.md) |
+| 011742 | [pfSense: Error Handling — Automation for Help Desk](Project_011742/README.md) |
+| 011743 | [pfSense: Error Handling — Recovery for Help Desk](Project_011743/README.md) |
+| 011744 | [pfSense: Error Handling — Reporting for Help Desk](Project_011744/README.md) |
+| 011745 | [pfSense: Error Handling — Usability Improvement for Help Desk](Project_011745/README.md) |
+| 011746 | [pfSense: Error Handling — Baseline Setup for Portfolio Demo](Project_011746/README.md) |
+| 011747 | [pfSense: Error Handling — Automation for Portfolio Demo](Project_011747/README.md) |
+| 011748 | [pfSense: Error Handling — Recovery for Portfolio Demo](Project_011748/README.md) |
+| 011749 | [pfSense: Error Handling — Reporting for Portfolio Demo](Project_011749/README.md) |
+| 011750 | [pfSense: Error Handling — Usability Improvement for Portfolio Demo](Project_011750/README.md) |
+| 011751 | [pfSense: Data Validation — Baseline Setup for School Lab](Project_011751/README.md) |
+| 011752 | [pfSense: Data Validation — Automation for School Lab](Project_011752/README.md) |
+| 011753 | [pfSense: Data Validation — Recovery for School Lab](Project_011753/README.md) |
+| 011754 | [pfSense: Data Validation — Reporting for School Lab](Project_011754/README.md) |
+| 011755 | [pfSense: Data Validation — Usability Improvement for School Lab](Project_011755/README.md) |
+| 011756 | [pfSense: Data Validation — Baseline Setup for Small Business](Project_011756/README.md) |
+| 011757 | [pfSense: Data Validation — Automation for Small Business](Project_011757/README.md) |
+| 011758 | [pfSense: Data Validation — Recovery for Small Business](Project_011758/README.md) |
+| 011759 | [pfSense: Data Validation — Reporting for Small Business](Project_011759/README.md) |
+| 011760 | [pfSense: Data Validation — Usability Improvement for Small Business](Project_011760/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
