@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,000 of 2,000
+**Documented** 1,100 of 2,000
 
 ## Projects
 
@@ -1008,5 +1008,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 098998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_098998/README.md) |
 | 098999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_098999/README.md) |
 | 099000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_099000/README.md) |
+| 099001 | [Create A Tagging And Filtering Interface — School Library](Project_099001/README.md) |
+| 099002 | [Create A Tagging And Filtering Interface — Community Garden](Project_099002/README.md) |
+| 099003 | [Create A Tagging And Filtering Interface — Public Transport Timetable](Project_099003/README.md) |
+| 099004 | [Create A Tagging And Filtering Interface — Museum Exhibit](Project_099004/README.md) |
+| 099005 | [Create A Tagging And Filtering Interface — Local Weather Archive](Project_099005/README.md) |
+| 099006 | [Create A Tagging And Filtering Interface — Student Club](Project_099006/README.md) |
+| 099007 | [Create A Tagging And Filtering Interface — Sports Tournament](Project_099007/README.md) |
+| 099008 | [Create A Tagging And Filtering Interface — Recycling Program](Project_099008/README.md) |
+| 099009 | [Create A Tagging And Filtering Interface — City Tree Inventory](Project_099009/README.md) |
+| 099010 | [Create A Tagging And Filtering Interface — Classroom Attendance](Project_099010/README.md) |
+| 099011 | [Create A Tagging And Filtering Interface — Volunteer Roster](Project_099011/README.md) |
+| 099012 | [Create A Tagging And Filtering Interface — Small Bookstore](Project_099012/README.md) |
+| 099013 | [Create A Tagging And Filtering Interface — Campus Cafeteria](Project_099013/README.md) |
+| 099014 | [Create A Tagging And Filtering Interface — Science Fair](Project_099014/README.md) |
+| 099015 | [Create A Tagging And Filtering Interface — Animal Shelter](Project_099015/README.md) |
+| 099016 | [Create A Tagging And Filtering Interface — Local History Archive](Project_099016/README.md) |
+| 099017 | [Create A Tagging And Filtering Interface — Neighborhood Events](Project_099017/README.md) |
+| 099018 | [Create A Tagging And Filtering Interface — Bike Share Station](Project_099018/README.md) |
+| 099019 | [Create A Tagging And Filtering Interface — School Timetable](Project_099019/README.md) |
+| 099020 | [Create A Tagging And Filtering Interface — Art Gallery](Project_099020/README.md) |
+| 099021 | [Create A Tagging And Filtering Interface — Community Health Education](Project_099021/README.md) |
+| 099022 | [Create A Tagging And Filtering Interface — Food Donation Inventory](Project_099022/README.md) |
+| 099023 | [Create A Tagging And Filtering Interface — Language Learning Group](Project_099023/README.md) |
+| 099024 | [Create A Tagging And Filtering Interface — Public Park Maintenance](Project_099024/README.md) |
+| 099025 | [Create A Tagging And Filtering Interface — Energy Usage Sample](Project_099025/README.md) |
+| 099026 | [Create A Tagging And Filtering Interface — Water Consumption Sample](Project_099026/README.md) |
+| 099027 | [Create A Tagging And Filtering Interface — School Equipment Checkout](Project_099027/README.md) |
+| 099028 | [Create A Tagging And Filtering Interface — Charity Fundraiser](Project_099028/README.md) |
+| 099029 | [Create A Tagging And Filtering Interface — Music Practice Log](Project_099029/README.md) |
+| 099030 | [Create A Tagging And Filtering Interface — Reading Challenge](Project_099030/README.md) |
+| 099031 | [Create A Tagging And Filtering Interface — Online Course Catalog](Project_099031/README.md) |
+| 099032 | [Create A Tagging And Filtering Interface — Farmers Market](Project_099032/README.md) |
+| 099033 | [Create A Tagging And Filtering Interface — Accessible Travel Guide](Project_099033/README.md) |
+| 099034 | [Create A Tagging And Filtering Interface — Wildlife Observation](Project_099034/README.md) |
+| 099035 | [Create A Tagging And Filtering Interface — Campus Room Booking](Project_099035/README.md) |
+| 099036 | [Create A Tagging And Filtering Interface — Photography Collection](Project_099036/README.md) |
+| 099037 | [Create A Tagging And Filtering Interface — Study Planner](Project_099037/README.md) |
+| 099038 | [Create A Tagging And Filtering Interface — Plant Nursery](Project_099038/README.md) |
+| 099039 | [Create A Tagging And Filtering Interface — Makerspace Equipment](Project_099039/README.md) |
+| 099040 | [Create A Tagging And Filtering Interface — Heritage Trail](Project_099040/README.md) |
+| 099041 | [Create A Tagging And Filtering Interface — Community Workshop](Project_099041/README.md) |
+| 099042 | [Create A Tagging And Filtering Interface — Movie Review Collection](Project_099042/README.md) |
+| 099043 | [Create A Tagging And Filtering Interface — Digital Recipe Book](Project_099043/README.md) |
+| 099044 | [Create A Tagging And Filtering Interface — School Newsletter](Project_099044/README.md) |
+| 099045 | [Create A Tagging And Filtering Interface — Science Experiment Log](Project_099045/README.md) |
+| 099046 | [Create A Tagging And Filtering Interface — Fictional Retail Store](Project_099046/README.md) |
+| 099047 | [Create A Tagging And Filtering Interface — Board Game Collection](Project_099047/README.md) |
+| 099048 | [Create A Tagging And Filtering Interface — Conference Schedule](Project_099048/README.md) |
+| 099049 | [Create A Tagging And Filtering Interface — Public Datasets Catalog](Project_099049/README.md) |
+| 099050 | [Create A Tagging And Filtering Interface — Personal Knowledge Base](Project_099050/README.md) |
+| 099051 | [Design An Audit Log Viewer — School Library](Project_099051/README.md) |
+| 099052 | [Design An Audit Log Viewer — Community Garden](Project_099052/README.md) |
+| 099053 | [Design An Audit Log Viewer — Public Transport Timetable](Project_099053/README.md) |
+| 099054 | [Design An Audit Log Viewer — Museum Exhibit](Project_099054/README.md) |
+| 099055 | [Design An Audit Log Viewer — Local Weather Archive](Project_099055/README.md) |
+| 099056 | [Design An Audit Log Viewer — Student Club](Project_099056/README.md) |
+| 099057 | [Design An Audit Log Viewer — Sports Tournament](Project_099057/README.md) |
+| 099058 | [Design An Audit Log Viewer — Recycling Program](Project_099058/README.md) |
+| 099059 | [Design An Audit Log Viewer — City Tree Inventory](Project_099059/README.md) |
+| 099060 | [Design An Audit Log Viewer — Classroom Attendance](Project_099060/README.md) |
+| 099061 | [Design An Audit Log Viewer — Volunteer Roster](Project_099061/README.md) |
+| 099062 | [Design An Audit Log Viewer — Small Bookstore](Project_099062/README.md) |
+| 099063 | [Design An Audit Log Viewer — Campus Cafeteria](Project_099063/README.md) |
+| 099064 | [Design An Audit Log Viewer — Science Fair](Project_099064/README.md) |
+| 099065 | [Design An Audit Log Viewer — Animal Shelter](Project_099065/README.md) |
+| 099066 | [Design An Audit Log Viewer — Local History Archive](Project_099066/README.md) |
+| 099067 | [Design An Audit Log Viewer — Neighborhood Events](Project_099067/README.md) |
+| 099068 | [Design An Audit Log Viewer — Bike Share Station](Project_099068/README.md) |
+| 099069 | [Design An Audit Log Viewer — School Timetable](Project_099069/README.md) |
+| 099070 | [Design An Audit Log Viewer — Art Gallery](Project_099070/README.md) |
+| 099071 | [Design An Audit Log Viewer — Community Health Education](Project_099071/README.md) |
+| 099072 | [Design An Audit Log Viewer — Food Donation Inventory](Project_099072/README.md) |
+| 099073 | [Design An Audit Log Viewer — Language Learning Group](Project_099073/README.md) |
+| 099074 | [Design An Audit Log Viewer — Public Park Maintenance](Project_099074/README.md) |
+| 099075 | [Design An Audit Log Viewer — Energy Usage Sample](Project_099075/README.md) |
+| 099076 | [Design An Audit Log Viewer — Water Consumption Sample](Project_099076/README.md) |
+| 099077 | [Design An Audit Log Viewer — School Equipment Checkout](Project_099077/README.md) |
+| 099078 | [Design An Audit Log Viewer — Charity Fundraiser](Project_099078/README.md) |
+| 099079 | [Design An Audit Log Viewer — Music Practice Log](Project_099079/README.md) |
+| 099080 | [Design An Audit Log Viewer — Reading Challenge](Project_099080/README.md) |
+| 099081 | [Design An Audit Log Viewer — Online Course Catalog](Project_099081/README.md) |
+| 099082 | [Design An Audit Log Viewer — Farmers Market](Project_099082/README.md) |
+| 099083 | [Design An Audit Log Viewer — Accessible Travel Guide](Project_099083/README.md) |
+| 099084 | [Design An Audit Log Viewer — Wildlife Observation](Project_099084/README.md) |
+| 099085 | [Design An Audit Log Viewer — Campus Room Booking](Project_099085/README.md) |
+| 099086 | [Design An Audit Log Viewer — Photography Collection](Project_099086/README.md) |
+| 099087 | [Design An Audit Log Viewer — Study Planner](Project_099087/README.md) |
+| 099088 | [Design An Audit Log Viewer — Plant Nursery](Project_099088/README.md) |
+| 099089 | [Design An Audit Log Viewer — Makerspace Equipment](Project_099089/README.md) |
+| 099090 | [Design An Audit Log Viewer — Heritage Trail](Project_099090/README.md) |
+| 099091 | [Design An Audit Log Viewer — Community Workshop](Project_099091/README.md) |
+| 099092 | [Design An Audit Log Viewer — Movie Review Collection](Project_099092/README.md) |
+| 099093 | [Design An Audit Log Viewer — Digital Recipe Book](Project_099093/README.md) |
+| 099094 | [Design An Audit Log Viewer — School Newsletter](Project_099094/README.md) |
+| 099095 | [Design An Audit Log Viewer — Science Experiment Log](Project_099095/README.md) |
+| 099096 | [Design An Audit Log Viewer — Fictional Retail Store](Project_099096/README.md) |
+| 099097 | [Design An Audit Log Viewer — Board Game Collection](Project_099097/README.md) |
+| 099098 | [Design An Audit Log Viewer — Conference Schedule](Project_099098/README.md) |
+| 099099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_099099/README.md) |
+| 099100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_099100/README.md) |
 
 [Browse IT Operations](../README.md) · [Portfolio home](../../README.md)
