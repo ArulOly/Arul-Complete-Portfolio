@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011598 | [pfSense: Performance Baseline — Recovery for Portfolio Demo](Project_011598/README.md) |
 | 011599 | [pfSense: Performance Baseline — Reporting for Portfolio Demo](Project_011599/README.md) |
 | 011600 | [pfSense: Performance Baseline — Usability Improvement for Portfolio Demo](Project_011600/README.md) |
+| 011601 | [pfSense: Service Check — Baseline Setup for School Lab](Project_011601/README.md) |
+| 011602 | [pfSense: Service Check — Automation for School Lab](Project_011602/README.md) |
+| 011603 | [pfSense: Service Check — Recovery for School Lab](Project_011603/README.md) |
+| 011604 | [pfSense: Service Check — Reporting for School Lab](Project_011604/README.md) |
+| 011605 | [pfSense: Service Check — Usability Improvement for School Lab](Project_011605/README.md) |
+| 011606 | [pfSense: Service Check — Baseline Setup for Small Business](Project_011606/README.md) |
+| 011607 | [pfSense: Service Check — Automation for Small Business](Project_011607/README.md) |
+| 011608 | [pfSense: Service Check — Recovery for Small Business](Project_011608/README.md) |
+| 011609 | [pfSense: Service Check — Reporting for Small Business](Project_011609/README.md) |
+| 011610 | [pfSense: Service Check — Usability Improvement for Small Business](Project_011610/README.md) |
+| 011611 | [pfSense: Service Check — Baseline Setup for Home Development](Project_011611/README.md) |
+| 011612 | [pfSense: Service Check — Automation for Home Development](Project_011612/README.md) |
+| 011613 | [pfSense: Service Check — Recovery for Home Development](Project_011613/README.md) |
+| 011614 | [pfSense: Service Check — Reporting for Home Development](Project_011614/README.md) |
+| 011615 | [pfSense: Service Check — Usability Improvement for Home Development](Project_011615/README.md) |
+| 011616 | [pfSense: Service Check — Baseline Setup for Public Dataset](Project_011616/README.md) |
+| 011617 | [pfSense: Service Check — Automation for Public Dataset](Project_011617/README.md) |
+| 011618 | [pfSense: Service Check — Recovery for Public Dataset](Project_011618/README.md) |
+| 011619 | [pfSense: Service Check — Reporting for Public Dataset](Project_011619/README.md) |
+| 011620 | [pfSense: Service Check — Usability Improvement for Public Dataset](Project_011620/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
