@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006818 | [Cisco Packet Tracer: Documentation Generation — Recovery for Public Dataset](Project_006818/README.md) |
 | 006819 | [Cisco Packet Tracer: Documentation Generation — Reporting for Public Dataset](Project_006819/README.md) |
 | 006820 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Public Dataset](Project_006820/README.md) |
+| 006821 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_006821/README.md) |
+| 006822 | [Cisco Packet Tracer: Documentation Generation — Automation for Branch Office Simulator](Project_006822/README.md) |
+| 006823 | [Cisco Packet Tracer: Documentation Generation — Recovery for Branch Office Simulator](Project_006823/README.md) |
+| 006824 | [Cisco Packet Tracer: Documentation Generation — Reporting for Branch Office Simulator](Project_006824/README.md) |
+| 006825 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_006825/README.md) |
+| 006826 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Offline Classroom](Project_006826/README.md) |
+| 006827 | [Cisco Packet Tracer: Documentation Generation — Automation for Offline Classroom](Project_006827/README.md) |
+| 006828 | [Cisco Packet Tracer: Documentation Generation — Recovery for Offline Classroom](Project_006828/README.md) |
+| 006829 | [Cisco Packet Tracer: Documentation Generation — Reporting for Offline Classroom](Project_006829/README.md) |
+| 006830 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Offline Classroom](Project_006830/README.md) |
+| 006831 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Single-Host Lab](Project_006831/README.md) |
+| 006832 | [Cisco Packet Tracer: Documentation Generation — Automation for Single-Host Lab](Project_006832/README.md) |
+| 006833 | [Cisco Packet Tracer: Documentation Generation — Recovery for Single-Host Lab](Project_006833/README.md) |
+| 006834 | [Cisco Packet Tracer: Documentation Generation — Reporting for Single-Host Lab](Project_006834/README.md) |
+| 006835 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Single-Host Lab](Project_006835/README.md) |
+| 006836 | [Cisco Packet Tracer: Documentation Generation — Baseline Setup for Two-Node Lab](Project_006836/README.md) |
+| 006837 | [Cisco Packet Tracer: Documentation Generation — Automation for Two-Node Lab](Project_006837/README.md) |
+| 006838 | [Cisco Packet Tracer: Documentation Generation — Recovery for Two-Node Lab](Project_006838/README.md) |
+| 006839 | [Cisco Packet Tracer: Documentation Generation — Reporting for Two-Node Lab](Project_006839/README.md) |
+| 006840 | [Cisco Packet Tracer: Documentation Generation — Usability Improvement for Two-Node Lab](Project_006840/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
