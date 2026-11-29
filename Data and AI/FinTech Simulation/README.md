@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,900 of 2,000
+**Documented** 2,000 of 2,000
 
 ## Projects
 
@@ -1908,5 +1908,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 077898 | [Build A Report Scheduling Simulator — Conference Schedule](Project_077898/README.md) |
 | 077899 | [Build A Report Scheduling Simulator — Public Datasets Catalog](Project_077899/README.md) |
 | 077900 | [Build A Report Scheduling Simulator — Personal Knowledge Base](Project_077900/README.md) |
+| 077901 | [Design A Tutorial Walkthrough — School Library](Project_077901/README.md) |
+| 077902 | [Design A Tutorial Walkthrough — Community Garden](Project_077902/README.md) |
+| 077903 | [Design A Tutorial Walkthrough — Public Transport Timetable](Project_077903/README.md) |
+| 077904 | [Design A Tutorial Walkthrough — Museum Exhibit](Project_077904/README.md) |
+| 077905 | [Design A Tutorial Walkthrough — Local Weather Archive](Project_077905/README.md) |
+| 077906 | [Design A Tutorial Walkthrough — Student Club](Project_077906/README.md) |
+| 077907 | [Design A Tutorial Walkthrough — Sports Tournament](Project_077907/README.md) |
+| 077908 | [Design A Tutorial Walkthrough — Recycling Program](Project_077908/README.md) |
+| 077909 | [Design A Tutorial Walkthrough — City Tree Inventory](Project_077909/README.md) |
+| 077910 | [Design A Tutorial Walkthrough — Classroom Attendance](Project_077910/README.md) |
+| 077911 | [Design A Tutorial Walkthrough — Volunteer Roster](Project_077911/README.md) |
+| 077912 | [Design A Tutorial Walkthrough — Small Bookstore](Project_077912/README.md) |
+| 077913 | [Design A Tutorial Walkthrough — Campus Cafeteria](Project_077913/README.md) |
+| 077914 | [Design A Tutorial Walkthrough — Science Fair](Project_077914/README.md) |
+| 077915 | [Design A Tutorial Walkthrough — Animal Shelter](Project_077915/README.md) |
+| 077916 | [Design A Tutorial Walkthrough — Local History Archive](Project_077916/README.md) |
+| 077917 | [Design A Tutorial Walkthrough — Neighborhood Events](Project_077917/README.md) |
+| 077918 | [Design A Tutorial Walkthrough — Bike Share Station](Project_077918/README.md) |
+| 077919 | [Design A Tutorial Walkthrough — School Timetable](Project_077919/README.md) |
+| 077920 | [Design A Tutorial Walkthrough — Art Gallery](Project_077920/README.md) |
+| 077921 | [Design A Tutorial Walkthrough — Community Health Education](Project_077921/README.md) |
+| 077922 | [Design A Tutorial Walkthrough — Food Donation Inventory](Project_077922/README.md) |
+| 077923 | [Design A Tutorial Walkthrough — Language Learning Group](Project_077923/README.md) |
+| 077924 | [Design A Tutorial Walkthrough — Public Park Maintenance](Project_077924/README.md) |
+| 077925 | [Design A Tutorial Walkthrough — Energy Usage Sample](Project_077925/README.md) |
+| 077926 | [Design A Tutorial Walkthrough — Water Consumption Sample](Project_077926/README.md) |
+| 077927 | [Design A Tutorial Walkthrough — School Equipment Checkout](Project_077927/README.md) |
+| 077928 | [Design A Tutorial Walkthrough — Charity Fundraiser](Project_077928/README.md) |
+| 077929 | [Design A Tutorial Walkthrough — Music Practice Log](Project_077929/README.md) |
+| 077930 | [Design A Tutorial Walkthrough — Reading Challenge](Project_077930/README.md) |
+| 077931 | [Design A Tutorial Walkthrough — Online Course Catalog](Project_077931/README.md) |
+| 077932 | [Design A Tutorial Walkthrough — Farmers Market](Project_077932/README.md) |
+| 077933 | [Design A Tutorial Walkthrough — Accessible Travel Guide](Project_077933/README.md) |
+| 077934 | [Design A Tutorial Walkthrough — Wildlife Observation](Project_077934/README.md) |
+| 077935 | [Design A Tutorial Walkthrough — Campus Room Booking](Project_077935/README.md) |
+| 077936 | [Design A Tutorial Walkthrough — Photography Collection](Project_077936/README.md) |
+| 077937 | [Design A Tutorial Walkthrough — Study Planner](Project_077937/README.md) |
+| 077938 | [Design A Tutorial Walkthrough — Plant Nursery](Project_077938/README.md) |
+| 077939 | [Design A Tutorial Walkthrough — Makerspace Equipment](Project_077939/README.md) |
+| 077940 | [Design A Tutorial Walkthrough — Heritage Trail](Project_077940/README.md) |
+| 077941 | [Design A Tutorial Walkthrough — Community Workshop](Project_077941/README.md) |
+| 077942 | [Design A Tutorial Walkthrough — Movie Review Collection](Project_077942/README.md) |
+| 077943 | [Design A Tutorial Walkthrough — Digital Recipe Book](Project_077943/README.md) |
+| 077944 | [Design A Tutorial Walkthrough — School Newsletter](Project_077944/README.md) |
+| 077945 | [Design A Tutorial Walkthrough — Science Experiment Log](Project_077945/README.md) |
+| 077946 | [Design A Tutorial Walkthrough — Fictional Retail Store](Project_077946/README.md) |
+| 077947 | [Design A Tutorial Walkthrough — Board Game Collection](Project_077947/README.md) |
+| 077948 | [Design A Tutorial Walkthrough — Conference Schedule](Project_077948/README.md) |
+| 077949 | [Design A Tutorial Walkthrough — Public Datasets Catalog](Project_077949/README.md) |
+| 077950 | [Design A Tutorial Walkthrough — Personal Knowledge Base](Project_077950/README.md) |
+| 077951 | [Create A Project Handover Pack — School Library](Project_077951/README.md) |
+| 077952 | [Create A Project Handover Pack — Community Garden](Project_077952/README.md) |
+| 077953 | [Create A Project Handover Pack — Public Transport Timetable](Project_077953/README.md) |
+| 077954 | [Create A Project Handover Pack — Museum Exhibit](Project_077954/README.md) |
+| 077955 | [Create A Project Handover Pack — Local Weather Archive](Project_077955/README.md) |
+| 077956 | [Create A Project Handover Pack — Student Club](Project_077956/README.md) |
+| 077957 | [Create A Project Handover Pack — Sports Tournament](Project_077957/README.md) |
+| 077958 | [Create A Project Handover Pack — Recycling Program](Project_077958/README.md) |
+| 077959 | [Create A Project Handover Pack — City Tree Inventory](Project_077959/README.md) |
+| 077960 | [Create A Project Handover Pack — Classroom Attendance](Project_077960/README.md) |
+| 077961 | [Create A Project Handover Pack — Volunteer Roster](Project_077961/README.md) |
+| 077962 | [Create A Project Handover Pack — Small Bookstore](Project_077962/README.md) |
+| 077963 | [Create A Project Handover Pack — Campus Cafeteria](Project_077963/README.md) |
+| 077964 | [Create A Project Handover Pack — Science Fair](Project_077964/README.md) |
+| 077965 | [Create A Project Handover Pack — Animal Shelter](Project_077965/README.md) |
+| 077966 | [Create A Project Handover Pack — Local History Archive](Project_077966/README.md) |
+| 077967 | [Create A Project Handover Pack — Neighborhood Events](Project_077967/README.md) |
+| 077968 | [Create A Project Handover Pack — Bike Share Station](Project_077968/README.md) |
+| 077969 | [Create A Project Handover Pack — School Timetable](Project_077969/README.md) |
+| 077970 | [Create A Project Handover Pack — Art Gallery](Project_077970/README.md) |
+| 077971 | [Create A Project Handover Pack — Community Health Education](Project_077971/README.md) |
+| 077972 | [Create A Project Handover Pack — Food Donation Inventory](Project_077972/README.md) |
+| 077973 | [Create A Project Handover Pack — Language Learning Group](Project_077973/README.md) |
+| 077974 | [Create A Project Handover Pack — Public Park Maintenance](Project_077974/README.md) |
+| 077975 | [Create A Project Handover Pack — Energy Usage Sample](Project_077975/README.md) |
+| 077976 | [Create A Project Handover Pack — Water Consumption Sample](Project_077976/README.md) |
+| 077977 | [Create A Project Handover Pack — School Equipment Checkout](Project_077977/README.md) |
+| 077978 | [Create A Project Handover Pack — Charity Fundraiser](Project_077978/README.md) |
+| 077979 | [Create A Project Handover Pack — Music Practice Log](Project_077979/README.md) |
+| 077980 | [Create A Project Handover Pack — Reading Challenge](Project_077980/README.md) |
+| 077981 | [Create A Project Handover Pack — Online Course Catalog](Project_077981/README.md) |
+| 077982 | [Create A Project Handover Pack — Farmers Market](Project_077982/README.md) |
+| 077983 | [Create A Project Handover Pack — Accessible Travel Guide](Project_077983/README.md) |
+| 077984 | [Create A Project Handover Pack — Wildlife Observation](Project_077984/README.md) |
+| 077985 | [Create A Project Handover Pack — Campus Room Booking](Project_077985/README.md) |
+| 077986 | [Create A Project Handover Pack — Photography Collection](Project_077986/README.md) |
+| 077987 | [Create A Project Handover Pack — Study Planner](Project_077987/README.md) |
+| 077988 | [Create A Project Handover Pack — Plant Nursery](Project_077988/README.md) |
+| 077989 | [Create A Project Handover Pack — Makerspace Equipment](Project_077989/README.md) |
+| 077990 | [Create A Project Handover Pack — Heritage Trail](Project_077990/README.md) |
+| 077991 | [Create A Project Handover Pack — Community Workshop](Project_077991/README.md) |
+| 077992 | [Create A Project Handover Pack — Movie Review Collection](Project_077992/README.md) |
+| 077993 | [Create A Project Handover Pack — Digital Recipe Book](Project_077993/README.md) |
+| 077994 | [Create A Project Handover Pack — School Newsletter](Project_077994/README.md) |
+| 077995 | [Create A Project Handover Pack — Science Experiment Log](Project_077995/README.md) |
+| 077996 | [Create A Project Handover Pack — Fictional Retail Store](Project_077996/README.md) |
+| 077997 | [Create A Project Handover Pack — Board Game Collection](Project_077997/README.md) |
+| 077998 | [Create A Project Handover Pack — Conference Schedule](Project_077998/README.md) |
+| 077999 | [Create A Project Handover Pack — Public Datasets Catalog](Project_077999/README.md) |
+| 078000 | [Create A Project Handover Pack — Personal Knowledge Base](Project_078000/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
