@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,200 of 2,000
+**Documented** 1,400 of 2,000
 
 ## Projects
 
@@ -1208,5 +1208,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 075198 | [Create A File Consistency Checker — Conference Schedule](Project_075198/README.md) |
 | 075199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_075199/README.md) |
 | 075200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_075200/README.md) |
+| 075201 | [Implement A Searchable Faq — School Library](Project_075201/README.md) |
+| 075202 | [Implement A Searchable Faq — Community Garden](Project_075202/README.md) |
+| 075203 | [Implement A Searchable Faq — Public Transport Timetable](Project_075203/README.md) |
+| 075204 | [Implement A Searchable Faq — Museum Exhibit](Project_075204/README.md) |
+| 075205 | [Implement A Searchable Faq — Local Weather Archive](Project_075205/README.md) |
+| 075206 | [Implement A Searchable Faq — Student Club](Project_075206/README.md) |
+| 075207 | [Implement A Searchable Faq — Sports Tournament](Project_075207/README.md) |
+| 075208 | [Implement A Searchable Faq — Recycling Program](Project_075208/README.md) |
+| 075209 | [Implement A Searchable Faq — City Tree Inventory](Project_075209/README.md) |
+| 075210 | [Implement A Searchable Faq — Classroom Attendance](Project_075210/README.md) |
+| 075211 | [Implement A Searchable Faq — Volunteer Roster](Project_075211/README.md) |
+| 075212 | [Implement A Searchable Faq — Small Bookstore](Project_075212/README.md) |
+| 075213 | [Implement A Searchable Faq — Campus Cafeteria](Project_075213/README.md) |
+| 075214 | [Implement A Searchable Faq — Science Fair](Project_075214/README.md) |
+| 075215 | [Implement A Searchable Faq — Animal Shelter](Project_075215/README.md) |
+| 075216 | [Implement A Searchable Faq — Local History Archive](Project_075216/README.md) |
+| 075217 | [Implement A Searchable Faq — Neighborhood Events](Project_075217/README.md) |
+| 075218 | [Implement A Searchable Faq — Bike Share Station](Project_075218/README.md) |
+| 075219 | [Implement A Searchable Faq — School Timetable](Project_075219/README.md) |
+| 075220 | [Implement A Searchable Faq — Art Gallery](Project_075220/README.md) |
+| 075221 | [Implement A Searchable Faq — Community Health Education](Project_075221/README.md) |
+| 075222 | [Implement A Searchable Faq — Food Donation Inventory](Project_075222/README.md) |
+| 075223 | [Implement A Searchable Faq — Language Learning Group](Project_075223/README.md) |
+| 075224 | [Implement A Searchable Faq — Public Park Maintenance](Project_075224/README.md) |
+| 075225 | [Implement A Searchable Faq — Energy Usage Sample](Project_075225/README.md) |
+| 075226 | [Implement A Searchable Faq — Water Consumption Sample](Project_075226/README.md) |
+| 075227 | [Implement A Searchable Faq — School Equipment Checkout](Project_075227/README.md) |
+| 075228 | [Implement A Searchable Faq — Charity Fundraiser](Project_075228/README.md) |
+| 075229 | [Implement A Searchable Faq — Music Practice Log](Project_075229/README.md) |
+| 075230 | [Implement A Searchable Faq — Reading Challenge](Project_075230/README.md) |
+| 075231 | [Implement A Searchable Faq — Online Course Catalog](Project_075231/README.md) |
+| 075232 | [Implement A Searchable Faq — Farmers Market](Project_075232/README.md) |
+| 075233 | [Implement A Searchable Faq — Accessible Travel Guide](Project_075233/README.md) |
+| 075234 | [Implement A Searchable Faq — Wildlife Observation](Project_075234/README.md) |
+| 075235 | [Implement A Searchable Faq — Campus Room Booking](Project_075235/README.md) |
+| 075236 | [Implement A Searchable Faq — Photography Collection](Project_075236/README.md) |
+| 075237 | [Implement A Searchable Faq — Study Planner](Project_075237/README.md) |
+| 075238 | [Implement A Searchable Faq — Plant Nursery](Project_075238/README.md) |
+| 075239 | [Implement A Searchable Faq — Makerspace Equipment](Project_075239/README.md) |
+| 075240 | [Implement A Searchable Faq — Heritage Trail](Project_075240/README.md) |
+| 075241 | [Implement A Searchable Faq — Community Workshop](Project_075241/README.md) |
+| 075242 | [Implement A Searchable Faq — Movie Review Collection](Project_075242/README.md) |
+| 075243 | [Implement A Searchable Faq — Digital Recipe Book](Project_075243/README.md) |
+| 075244 | [Implement A Searchable Faq — School Newsletter](Project_075244/README.md) |
+| 075245 | [Implement A Searchable Faq — Science Experiment Log](Project_075245/README.md) |
+| 075246 | [Implement A Searchable Faq — Fictional Retail Store](Project_075246/README.md) |
+| 075247 | [Implement A Searchable Faq — Board Game Collection](Project_075247/README.md) |
+| 075248 | [Implement A Searchable Faq — Conference Schedule](Project_075248/README.md) |
+| 075249 | [Implement A Searchable Faq — Public Datasets Catalog](Project_075249/README.md) |
+| 075250 | [Implement A Searchable Faq — Personal Knowledge Base](Project_075250/README.md) |
+| 075251 | [Develop A Chart Export Tool — School Library](Project_075251/README.md) |
+| 075252 | [Develop A Chart Export Tool — Community Garden](Project_075252/README.md) |
+| 075253 | [Develop A Chart Export Tool — Public Transport Timetable](Project_075253/README.md) |
+| 075254 | [Develop A Chart Export Tool — Museum Exhibit](Project_075254/README.md) |
+| 075255 | [Develop A Chart Export Tool — Local Weather Archive](Project_075255/README.md) |
+| 075256 | [Develop A Chart Export Tool — Student Club](Project_075256/README.md) |
+| 075257 | [Develop A Chart Export Tool — Sports Tournament](Project_075257/README.md) |
+| 075258 | [Develop A Chart Export Tool — Recycling Program](Project_075258/README.md) |
+| 075259 | [Develop A Chart Export Tool — City Tree Inventory](Project_075259/README.md) |
+| 075260 | [Develop A Chart Export Tool — Classroom Attendance](Project_075260/README.md) |
+| 075261 | [Develop A Chart Export Tool — Volunteer Roster](Project_075261/README.md) |
+| 075262 | [Develop A Chart Export Tool — Small Bookstore](Project_075262/README.md) |
+| 075263 | [Develop A Chart Export Tool — Campus Cafeteria](Project_075263/README.md) |
+| 075264 | [Develop A Chart Export Tool — Science Fair](Project_075264/README.md) |
+| 075265 | [Develop A Chart Export Tool — Animal Shelter](Project_075265/README.md) |
+| 075266 | [Develop A Chart Export Tool — Local History Archive](Project_075266/README.md) |
+| 075267 | [Develop A Chart Export Tool — Neighborhood Events](Project_075267/README.md) |
+| 075268 | [Develop A Chart Export Tool — Bike Share Station](Project_075268/README.md) |
+| 075269 | [Develop A Chart Export Tool — School Timetable](Project_075269/README.md) |
+| 075270 | [Develop A Chart Export Tool — Art Gallery](Project_075270/README.md) |
+| 075271 | [Develop A Chart Export Tool — Community Health Education](Project_075271/README.md) |
+| 075272 | [Develop A Chart Export Tool — Food Donation Inventory](Project_075272/README.md) |
+| 075273 | [Develop A Chart Export Tool — Language Learning Group](Project_075273/README.md) |
+| 075274 | [Develop A Chart Export Tool — Public Park Maintenance](Project_075274/README.md) |
+| 075275 | [Develop A Chart Export Tool — Energy Usage Sample](Project_075275/README.md) |
+| 075276 | [Develop A Chart Export Tool — Water Consumption Sample](Project_075276/README.md) |
+| 075277 | [Develop A Chart Export Tool — School Equipment Checkout](Project_075277/README.md) |
+| 075278 | [Develop A Chart Export Tool — Charity Fundraiser](Project_075278/README.md) |
+| 075279 | [Develop A Chart Export Tool — Music Practice Log](Project_075279/README.md) |
+| 075280 | [Develop A Chart Export Tool — Reading Challenge](Project_075280/README.md) |
+| 075281 | [Develop A Chart Export Tool — Online Course Catalog](Project_075281/README.md) |
+| 075282 | [Develop A Chart Export Tool — Farmers Market](Project_075282/README.md) |
+| 075283 | [Develop A Chart Export Tool — Accessible Travel Guide](Project_075283/README.md) |
+| 075284 | [Develop A Chart Export Tool — Wildlife Observation](Project_075284/README.md) |
+| 075285 | [Develop A Chart Export Tool — Campus Room Booking](Project_075285/README.md) |
+| 075286 | [Develop A Chart Export Tool — Photography Collection](Project_075286/README.md) |
+| 075287 | [Develop A Chart Export Tool — Study Planner](Project_075287/README.md) |
+| 075288 | [Develop A Chart Export Tool — Plant Nursery](Project_075288/README.md) |
+| 075289 | [Develop A Chart Export Tool — Makerspace Equipment](Project_075289/README.md) |
+| 075290 | [Develop A Chart Export Tool — Heritage Trail](Project_075290/README.md) |
+| 075291 | [Develop A Chart Export Tool — Community Workshop](Project_075291/README.md) |
+| 075292 | [Develop A Chart Export Tool — Movie Review Collection](Project_075292/README.md) |
+| 075293 | [Develop A Chart Export Tool — Digital Recipe Book](Project_075293/README.md) |
+| 075294 | [Develop A Chart Export Tool — School Newsletter](Project_075294/README.md) |
+| 075295 | [Develop A Chart Export Tool — Science Experiment Log](Project_075295/README.md) |
+| 075296 | [Develop A Chart Export Tool — Fictional Retail Store](Project_075296/README.md) |
+| 075297 | [Develop A Chart Export Tool — Board Game Collection](Project_075297/README.md) |
+| 075298 | [Develop A Chart Export Tool — Conference Schedule](Project_075298/README.md) |
+| 075299 | [Develop A Chart Export Tool — Public Datasets Catalog](Project_075299/README.md) |
+| 075300 | [Develop A Chart Export Tool — Personal Knowledge Base](Project_075300/README.md) |
+| 075301 | [Create A Form Validation Assistant — School Library](Project_075301/README.md) |
+| 075302 | [Create A Form Validation Assistant — Community Garden](Project_075302/README.md) |
+| 075303 | [Create A Form Validation Assistant — Public Transport Timetable](Project_075303/README.md) |
+| 075304 | [Create A Form Validation Assistant — Museum Exhibit](Project_075304/README.md) |
+| 075305 | [Create A Form Validation Assistant — Local Weather Archive](Project_075305/README.md) |
+| 075306 | [Create A Form Validation Assistant — Student Club](Project_075306/README.md) |
+| 075307 | [Create A Form Validation Assistant — Sports Tournament](Project_075307/README.md) |
+| 075308 | [Create A Form Validation Assistant — Recycling Program](Project_075308/README.md) |
+| 075309 | [Create A Form Validation Assistant — City Tree Inventory](Project_075309/README.md) |
+| 075310 | [Create A Form Validation Assistant — Classroom Attendance](Project_075310/README.md) |
+| 075311 | [Create A Form Validation Assistant — Volunteer Roster](Project_075311/README.md) |
+| 075312 | [Create A Form Validation Assistant — Small Bookstore](Project_075312/README.md) |
+| 075313 | [Create A Form Validation Assistant — Campus Cafeteria](Project_075313/README.md) |
+| 075314 | [Create A Form Validation Assistant — Science Fair](Project_075314/README.md) |
+| 075315 | [Create A Form Validation Assistant — Animal Shelter](Project_075315/README.md) |
+| 075316 | [Create A Form Validation Assistant — Local History Archive](Project_075316/README.md) |
+| 075317 | [Create A Form Validation Assistant — Neighborhood Events](Project_075317/README.md) |
+| 075318 | [Create A Form Validation Assistant — Bike Share Station](Project_075318/README.md) |
+| 075319 | [Create A Form Validation Assistant — School Timetable](Project_075319/README.md) |
+| 075320 | [Create A Form Validation Assistant — Art Gallery](Project_075320/README.md) |
+| 075321 | [Create A Form Validation Assistant — Community Health Education](Project_075321/README.md) |
+| 075322 | [Create A Form Validation Assistant — Food Donation Inventory](Project_075322/README.md) |
+| 075323 | [Create A Form Validation Assistant — Language Learning Group](Project_075323/README.md) |
+| 075324 | [Create A Form Validation Assistant — Public Park Maintenance](Project_075324/README.md) |
+| 075325 | [Create A Form Validation Assistant — Energy Usage Sample](Project_075325/README.md) |
+| 075326 | [Create A Form Validation Assistant — Water Consumption Sample](Project_075326/README.md) |
+| 075327 | [Create A Form Validation Assistant — School Equipment Checkout](Project_075327/README.md) |
+| 075328 | [Create A Form Validation Assistant — Charity Fundraiser](Project_075328/README.md) |
+| 075329 | [Create A Form Validation Assistant — Music Practice Log](Project_075329/README.md) |
+| 075330 | [Create A Form Validation Assistant — Reading Challenge](Project_075330/README.md) |
+| 075331 | [Create A Form Validation Assistant — Online Course Catalog](Project_075331/README.md) |
+| 075332 | [Create A Form Validation Assistant — Farmers Market](Project_075332/README.md) |
+| 075333 | [Create A Form Validation Assistant — Accessible Travel Guide](Project_075333/README.md) |
+| 075334 | [Create A Form Validation Assistant — Wildlife Observation](Project_075334/README.md) |
+| 075335 | [Create A Form Validation Assistant — Campus Room Booking](Project_075335/README.md) |
+| 075336 | [Create A Form Validation Assistant — Photography Collection](Project_075336/README.md) |
+| 075337 | [Create A Form Validation Assistant — Study Planner](Project_075337/README.md) |
+| 075338 | [Create A Form Validation Assistant — Plant Nursery](Project_075338/README.md) |
+| 075339 | [Create A Form Validation Assistant — Makerspace Equipment](Project_075339/README.md) |
+| 075340 | [Create A Form Validation Assistant — Heritage Trail](Project_075340/README.md) |
+| 075341 | [Create A Form Validation Assistant — Community Workshop](Project_075341/README.md) |
+| 075342 | [Create A Form Validation Assistant — Movie Review Collection](Project_075342/README.md) |
+| 075343 | [Create A Form Validation Assistant — Digital Recipe Book](Project_075343/README.md) |
+| 075344 | [Create A Form Validation Assistant — School Newsletter](Project_075344/README.md) |
+| 075345 | [Create A Form Validation Assistant — Science Experiment Log](Project_075345/README.md) |
+| 075346 | [Create A Form Validation Assistant — Fictional Retail Store](Project_075346/README.md) |
+| 075347 | [Create A Form Validation Assistant — Board Game Collection](Project_075347/README.md) |
+| 075348 | [Create A Form Validation Assistant — Conference Schedule](Project_075348/README.md) |
+| 075349 | [Create A Form Validation Assistant — Public Datasets Catalog](Project_075349/README.md) |
+| 075350 | [Create A Form Validation Assistant — Personal Knowledge Base](Project_075350/README.md) |
+| 075351 | [Build A Summarization Baseline — School Library](Project_075351/README.md) |
+| 075352 | [Build A Summarization Baseline — Community Garden](Project_075352/README.md) |
+| 075353 | [Build A Summarization Baseline — Public Transport Timetable](Project_075353/README.md) |
+| 075354 | [Build A Summarization Baseline — Museum Exhibit](Project_075354/README.md) |
+| 075355 | [Build A Summarization Baseline — Local Weather Archive](Project_075355/README.md) |
+| 075356 | [Build A Summarization Baseline — Student Club](Project_075356/README.md) |
+| 075357 | [Build A Summarization Baseline — Sports Tournament](Project_075357/README.md) |
+| 075358 | [Build A Summarization Baseline — Recycling Program](Project_075358/README.md) |
+| 075359 | [Build A Summarization Baseline — City Tree Inventory](Project_075359/README.md) |
+| 075360 | [Build A Summarization Baseline — Classroom Attendance](Project_075360/README.md) |
+| 075361 | [Build A Summarization Baseline — Volunteer Roster](Project_075361/README.md) |
+| 075362 | [Build A Summarization Baseline — Small Bookstore](Project_075362/README.md) |
+| 075363 | [Build A Summarization Baseline — Campus Cafeteria](Project_075363/README.md) |
+| 075364 | [Build A Summarization Baseline — Science Fair](Project_075364/README.md) |
+| 075365 | [Build A Summarization Baseline — Animal Shelter](Project_075365/README.md) |
+| 075366 | [Build A Summarization Baseline — Local History Archive](Project_075366/README.md) |
+| 075367 | [Build A Summarization Baseline — Neighborhood Events](Project_075367/README.md) |
+| 075368 | [Build A Summarization Baseline — Bike Share Station](Project_075368/README.md) |
+| 075369 | [Build A Summarization Baseline — School Timetable](Project_075369/README.md) |
+| 075370 | [Build A Summarization Baseline — Art Gallery](Project_075370/README.md) |
+| 075371 | [Build A Summarization Baseline — Community Health Education](Project_075371/README.md) |
+| 075372 | [Build A Summarization Baseline — Food Donation Inventory](Project_075372/README.md) |
+| 075373 | [Build A Summarization Baseline — Language Learning Group](Project_075373/README.md) |
+| 075374 | [Build A Summarization Baseline — Public Park Maintenance](Project_075374/README.md) |
+| 075375 | [Build A Summarization Baseline — Energy Usage Sample](Project_075375/README.md) |
+| 075376 | [Build A Summarization Baseline — Water Consumption Sample](Project_075376/README.md) |
+| 075377 | [Build A Summarization Baseline — School Equipment Checkout](Project_075377/README.md) |
+| 075378 | [Build A Summarization Baseline — Charity Fundraiser](Project_075378/README.md) |
+| 075379 | [Build A Summarization Baseline — Music Practice Log](Project_075379/README.md) |
+| 075380 | [Build A Summarization Baseline — Reading Challenge](Project_075380/README.md) |
+| 075381 | [Build A Summarization Baseline — Online Course Catalog](Project_075381/README.md) |
+| 075382 | [Build A Summarization Baseline — Farmers Market](Project_075382/README.md) |
+| 075383 | [Build A Summarization Baseline — Accessible Travel Guide](Project_075383/README.md) |
+| 075384 | [Build A Summarization Baseline — Wildlife Observation](Project_075384/README.md) |
+| 075385 | [Build A Summarization Baseline — Campus Room Booking](Project_075385/README.md) |
+| 075386 | [Build A Summarization Baseline — Photography Collection](Project_075386/README.md) |
+| 075387 | [Build A Summarization Baseline — Study Planner](Project_075387/README.md) |
+| 075388 | [Build A Summarization Baseline — Plant Nursery](Project_075388/README.md) |
+| 075389 | [Build A Summarization Baseline — Makerspace Equipment](Project_075389/README.md) |
+| 075390 | [Build A Summarization Baseline — Heritage Trail](Project_075390/README.md) |
+| 075391 | [Build A Summarization Baseline — Community Workshop](Project_075391/README.md) |
+| 075392 | [Build A Summarization Baseline — Movie Review Collection](Project_075392/README.md) |
+| 075393 | [Build A Summarization Baseline — Digital Recipe Book](Project_075393/README.md) |
+| 075394 | [Build A Summarization Baseline — School Newsletter](Project_075394/README.md) |
+| 075395 | [Build A Summarization Baseline — Science Experiment Log](Project_075395/README.md) |
+| 075396 | [Build A Summarization Baseline — Fictional Retail Store](Project_075396/README.md) |
+| 075397 | [Build A Summarization Baseline — Board Game Collection](Project_075397/README.md) |
+| 075398 | [Build A Summarization Baseline — Conference Schedule](Project_075398/README.md) |
+| 075399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_075399/README.md) |
+| 075400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_075400/README.md) |
 
 [Browse IT Operations](../README.md) · [Portfolio home](../../README.md)
