@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008118 | [VirtualBox: Audit — Recovery for Public Dataset](Project_008118/README.md) |
 | 008119 | [VirtualBox: Audit — Reporting for Public Dataset](Project_008119/README.md) |
 | 008120 | [VirtualBox: Audit — Usability Improvement for Public Dataset](Project_008120/README.md) |
+| 008121 | [VirtualBox: Audit — Baseline Setup for Branch Office Simulator](Project_008121/README.md) |
+| 008122 | [VirtualBox: Audit — Automation for Branch Office Simulator](Project_008122/README.md) |
+| 008123 | [VirtualBox: Audit — Recovery for Branch Office Simulator](Project_008123/README.md) |
+| 008124 | [VirtualBox: Audit — Reporting for Branch Office Simulator](Project_008124/README.md) |
+| 008125 | [VirtualBox: Audit — Usability Improvement for Branch Office Simulator](Project_008125/README.md) |
+| 008126 | [VirtualBox: Audit — Baseline Setup for Offline Classroom](Project_008126/README.md) |
+| 008127 | [VirtualBox: Audit — Automation for Offline Classroom](Project_008127/README.md) |
+| 008128 | [VirtualBox: Audit — Recovery for Offline Classroom](Project_008128/README.md) |
+| 008129 | [VirtualBox: Audit — Reporting for Offline Classroom](Project_008129/README.md) |
+| 008130 | [VirtualBox: Audit — Usability Improvement for Offline Classroom](Project_008130/README.md) |
+| 008131 | [VirtualBox: Audit — Baseline Setup for Single-Host Lab](Project_008131/README.md) |
+| 008132 | [VirtualBox: Audit — Automation for Single-Host Lab](Project_008132/README.md) |
+| 008133 | [VirtualBox: Audit — Recovery for Single-Host Lab](Project_008133/README.md) |
+| 008134 | [VirtualBox: Audit — Reporting for Single-Host Lab](Project_008134/README.md) |
+| 008135 | [VirtualBox: Audit — Usability Improvement for Single-Host Lab](Project_008135/README.md) |
+| 008136 | [VirtualBox: Audit — Baseline Setup for Two-Node Lab](Project_008136/README.md) |
+| 008137 | [VirtualBox: Audit — Automation for Two-Node Lab](Project_008137/README.md) |
+| 008138 | [VirtualBox: Audit — Recovery for Two-Node Lab](Project_008138/README.md) |
+| 008139 | [VirtualBox: Audit — Reporting for Two-Node Lab](Project_008139/README.md) |
+| 008140 | [VirtualBox: Audit — Usability Improvement for Two-Node Lab](Project_008140/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
