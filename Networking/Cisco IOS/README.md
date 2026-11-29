@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007238 | [Cisco IOS: Backup Verification — Recovery for Two-Node Lab](Project_007238/README.md) |
 | 007239 | [Cisco IOS: Backup Verification — Reporting for Two-Node Lab](Project_007239/README.md) |
 | 007240 | [Cisco IOS: Backup Verification — Usability Improvement for Two-Node Lab](Project_007240/README.md) |
+| 007241 | [Cisco IOS: Backup Verification — Baseline Setup for Help Desk](Project_007241/README.md) |
+| 007242 | [Cisco IOS: Backup Verification — Automation for Help Desk](Project_007242/README.md) |
+| 007243 | [Cisco IOS: Backup Verification — Recovery for Help Desk](Project_007243/README.md) |
+| 007244 | [Cisco IOS: Backup Verification — Reporting for Help Desk](Project_007244/README.md) |
+| 007245 | [Cisco IOS: Backup Verification — Usability Improvement for Help Desk](Project_007245/README.md) |
+| 007246 | [Cisco IOS: Backup Verification — Baseline Setup for Portfolio Demo](Project_007246/README.md) |
+| 007247 | [Cisco IOS: Backup Verification — Automation for Portfolio Demo](Project_007247/README.md) |
+| 007248 | [Cisco IOS: Backup Verification — Recovery for Portfolio Demo](Project_007248/README.md) |
+| 007249 | [Cisco IOS: Backup Verification — Reporting for Portfolio Demo](Project_007249/README.md) |
+| 007250 | [Cisco IOS: Backup Verification — Usability Improvement for Portfolio Demo](Project_007250/README.md) |
+| 007251 | [Cisco IOS: Data Import — Baseline Setup for School Lab](Project_007251/README.md) |
+| 007252 | [Cisco IOS: Data Import — Automation for School Lab](Project_007252/README.md) |
+| 007253 | [Cisco IOS: Data Import — Recovery for School Lab](Project_007253/README.md) |
+| 007254 | [Cisco IOS: Data Import — Reporting for School Lab](Project_007254/README.md) |
+| 007255 | [Cisco IOS: Data Import — Usability Improvement for School Lab](Project_007255/README.md) |
+| 007256 | [Cisco IOS: Data Import — Baseline Setup for Small Business](Project_007256/README.md) |
+| 007257 | [Cisco IOS: Data Import — Automation for Small Business](Project_007257/README.md) |
+| 007258 | [Cisco IOS: Data Import — Recovery for Small Business](Project_007258/README.md) |
+| 007259 | [Cisco IOS: Data Import — Reporting for Small Business](Project_007259/README.md) |
+| 007260 | [Cisco IOS: Data Import — Usability Improvement for Small Business](Project_007260/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
