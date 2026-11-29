@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001918 | [Windows Server 2025: Visual Reporting — Recovery for Public Dataset](Project_001918/README.md) |
 | 001919 | [Windows Server 2025: Visual Reporting — Reporting for Public Dataset](Project_001919/README.md) |
 | 001920 | [Windows Server 2025: Visual Reporting — Usability Improvement for Public Dataset](Project_001920/README.md) |
+| 001921 | [Windows Server 2025: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_001921/README.md) |
+| 001922 | [Windows Server 2025: Visual Reporting — Automation for Branch Office Simulator](Project_001922/README.md) |
+| 001923 | [Windows Server 2025: Visual Reporting — Recovery for Branch Office Simulator](Project_001923/README.md) |
+| 001924 | [Windows Server 2025: Visual Reporting — Reporting for Branch Office Simulator](Project_001924/README.md) |
+| 001925 | [Windows Server 2025: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_001925/README.md) |
+| 001926 | [Windows Server 2025: Visual Reporting — Baseline Setup for Offline Classroom](Project_001926/README.md) |
+| 001927 | [Windows Server 2025: Visual Reporting — Automation for Offline Classroom](Project_001927/README.md) |
+| 001928 | [Windows Server 2025: Visual Reporting — Recovery for Offline Classroom](Project_001928/README.md) |
+| 001929 | [Windows Server 2025: Visual Reporting — Reporting for Offline Classroom](Project_001929/README.md) |
+| 001930 | [Windows Server 2025: Visual Reporting — Usability Improvement for Offline Classroom](Project_001930/README.md) |
+| 001931 | [Windows Server 2025: Visual Reporting — Baseline Setup for Single-Host Lab](Project_001931/README.md) |
+| 001932 | [Windows Server 2025: Visual Reporting — Automation for Single-Host Lab](Project_001932/README.md) |
+| 001933 | [Windows Server 2025: Visual Reporting — Recovery for Single-Host Lab](Project_001933/README.md) |
+| 001934 | [Windows Server 2025: Visual Reporting — Reporting for Single-Host Lab](Project_001934/README.md) |
+| 001935 | [Windows Server 2025: Visual Reporting — Usability Improvement for Single-Host Lab](Project_001935/README.md) |
+| 001936 | [Windows Server 2025: Visual Reporting — Baseline Setup for Two-Node Lab](Project_001936/README.md) |
+| 001937 | [Windows Server 2025: Visual Reporting — Automation for Two-Node Lab](Project_001937/README.md) |
+| 001938 | [Windows Server 2025: Visual Reporting — Recovery for Two-Node Lab](Project_001938/README.md) |
+| 001939 | [Windows Server 2025: Visual Reporting — Reporting for Two-Node Lab](Project_001939/README.md) |
+| 001940 | [Windows Server 2025: Visual Reporting — Usability Improvement for Two-Node Lab](Project_001940/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
