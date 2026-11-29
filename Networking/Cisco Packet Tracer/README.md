@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006318 | [Cisco Packet Tracer: Data Export — Recovery for Public Dataset](Project_006318/README.md) |
 | 006319 | [Cisco Packet Tracer: Data Export — Reporting for Public Dataset](Project_006319/README.md) |
 | 006320 | [Cisco Packet Tracer: Data Export — Usability Improvement for Public Dataset](Project_006320/README.md) |
+| 006321 | [Cisco Packet Tracer: Data Export — Baseline Setup for Branch Office Simulator](Project_006321/README.md) |
+| 006322 | [Cisco Packet Tracer: Data Export — Automation for Branch Office Simulator](Project_006322/README.md) |
+| 006323 | [Cisco Packet Tracer: Data Export — Recovery for Branch Office Simulator](Project_006323/README.md) |
+| 006324 | [Cisco Packet Tracer: Data Export — Reporting for Branch Office Simulator](Project_006324/README.md) |
+| 006325 | [Cisco Packet Tracer: Data Export — Usability Improvement for Branch Office Simulator](Project_006325/README.md) |
+| 006326 | [Cisco Packet Tracer: Data Export — Baseline Setup for Offline Classroom](Project_006326/README.md) |
+| 006327 | [Cisco Packet Tracer: Data Export — Automation for Offline Classroom](Project_006327/README.md) |
+| 006328 | [Cisco Packet Tracer: Data Export — Recovery for Offline Classroom](Project_006328/README.md) |
+| 006329 | [Cisco Packet Tracer: Data Export — Reporting for Offline Classroom](Project_006329/README.md) |
+| 006330 | [Cisco Packet Tracer: Data Export — Usability Improvement for Offline Classroom](Project_006330/README.md) |
+| 006331 | [Cisco Packet Tracer: Data Export — Baseline Setup for Single-Host Lab](Project_006331/README.md) |
+| 006332 | [Cisco Packet Tracer: Data Export — Automation for Single-Host Lab](Project_006332/README.md) |
+| 006333 | [Cisco Packet Tracer: Data Export — Recovery for Single-Host Lab](Project_006333/README.md) |
+| 006334 | [Cisco Packet Tracer: Data Export — Reporting for Single-Host Lab](Project_006334/README.md) |
+| 006335 | [Cisco Packet Tracer: Data Export — Usability Improvement for Single-Host Lab](Project_006335/README.md) |
+| 006336 | [Cisco Packet Tracer: Data Export — Baseline Setup for Two-Node Lab](Project_006336/README.md) |
+| 006337 | [Cisco Packet Tracer: Data Export — Automation for Two-Node Lab](Project_006337/README.md) |
+| 006338 | [Cisco Packet Tracer: Data Export — Recovery for Two-Node Lab](Project_006338/README.md) |
+| 006339 | [Cisco Packet Tracer: Data Export — Reporting for Two-Node Lab](Project_006339/README.md) |
+| 006340 | [Cisco Packet Tracer: Data Export — Usability Improvement for Two-Node Lab](Project_006340/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
