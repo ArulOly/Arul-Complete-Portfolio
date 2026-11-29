@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009798 | [VMware: Data Validation — Recovery for Portfolio Demo](Project_009798/README.md) |
 | 009799 | [VMware: Data Validation — Reporting for Portfolio Demo](Project_009799/README.md) |
 | 009800 | [VMware: Data Validation — Usability Improvement for Portfolio Demo](Project_009800/README.md) |
+| 009801 | [VMware: Documentation Generation — Baseline Setup for School Lab](Project_009801/README.md) |
+| 009802 | [VMware: Documentation Generation — Automation for School Lab](Project_009802/README.md) |
+| 009803 | [VMware: Documentation Generation — Recovery for School Lab](Project_009803/README.md) |
+| 009804 | [VMware: Documentation Generation — Reporting for School Lab](Project_009804/README.md) |
+| 009805 | [VMware: Documentation Generation — Usability Improvement for School Lab](Project_009805/README.md) |
+| 009806 | [VMware: Documentation Generation — Baseline Setup for Small Business](Project_009806/README.md) |
+| 009807 | [VMware: Documentation Generation — Automation for Small Business](Project_009807/README.md) |
+| 009808 | [VMware: Documentation Generation — Recovery for Small Business](Project_009808/README.md) |
+| 009809 | [VMware: Documentation Generation — Reporting for Small Business](Project_009809/README.md) |
+| 009810 | [VMware: Documentation Generation — Usability Improvement for Small Business](Project_009810/README.md) |
+| 009811 | [VMware: Documentation Generation — Baseline Setup for Home Development](Project_009811/README.md) |
+| 009812 | [VMware: Documentation Generation — Automation for Home Development](Project_009812/README.md) |
+| 009813 | [VMware: Documentation Generation — Recovery for Home Development](Project_009813/README.md) |
+| 009814 | [VMware: Documentation Generation — Reporting for Home Development](Project_009814/README.md) |
+| 009815 | [VMware: Documentation Generation — Usability Improvement for Home Development](Project_009815/README.md) |
+| 009816 | [VMware: Documentation Generation — Baseline Setup for Public Dataset](Project_009816/README.md) |
+| 009817 | [VMware: Documentation Generation — Automation for Public Dataset](Project_009817/README.md) |
+| 009818 | [VMware: Documentation Generation — Recovery for Public Dataset](Project_009818/README.md) |
+| 009819 | [VMware: Documentation Generation — Reporting for Public Dataset](Project_009819/README.md) |
+| 009820 | [VMware: Documentation Generation — Usability Improvement for Public Dataset](Project_009820/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
