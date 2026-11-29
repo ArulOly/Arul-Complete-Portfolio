@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008878 | [VirtualBox: Automation — Recovery for Offline Classroom](Project_008878/README.md) |
 | 008879 | [VirtualBox: Automation — Reporting for Offline Classroom](Project_008879/README.md) |
 | 008880 | [VirtualBox: Automation — Usability Improvement for Offline Classroom](Project_008880/README.md) |
+| 008881 | [VirtualBox: Automation — Baseline Setup for Single-Host Lab](Project_008881/README.md) |
+| 008882 | [VirtualBox: Automation — Automation for Single-Host Lab](Project_008882/README.md) |
+| 008883 | [VirtualBox: Automation — Recovery for Single-Host Lab](Project_008883/README.md) |
+| 008884 | [VirtualBox: Automation — Reporting for Single-Host Lab](Project_008884/README.md) |
+| 008885 | [VirtualBox: Automation — Usability Improvement for Single-Host Lab](Project_008885/README.md) |
+| 008886 | [VirtualBox: Automation — Baseline Setup for Two-Node Lab](Project_008886/README.md) |
+| 008887 | [VirtualBox: Automation — Automation for Two-Node Lab](Project_008887/README.md) |
+| 008888 | [VirtualBox: Automation — Recovery for Two-Node Lab](Project_008888/README.md) |
+| 008889 | [VirtualBox: Automation — Reporting for Two-Node Lab](Project_008889/README.md) |
+| 008890 | [VirtualBox: Automation — Usability Improvement for Two-Node Lab](Project_008890/README.md) |
+| 008891 | [VirtualBox: Automation — Baseline Setup for Help Desk](Project_008891/README.md) |
+| 008892 | [VirtualBox: Automation — Automation for Help Desk](Project_008892/README.md) |
+| 008893 | [VirtualBox: Automation — Recovery for Help Desk](Project_008893/README.md) |
+| 008894 | [VirtualBox: Automation — Reporting for Help Desk](Project_008894/README.md) |
+| 008895 | [VirtualBox: Automation — Usability Improvement for Help Desk](Project_008895/README.md) |
+| 008896 | [VirtualBox: Automation — Baseline Setup for Portfolio Demo](Project_008896/README.md) |
+| 008897 | [VirtualBox: Automation — Automation for Portfolio Demo](Project_008897/README.md) |
+| 008898 | [VirtualBox: Automation — Recovery for Portfolio Demo](Project_008898/README.md) |
+| 008899 | [VirtualBox: Automation — Reporting for Portfolio Demo](Project_008899/README.md) |
+| 008900 | [VirtualBox: Automation — Usability Improvement for Portfolio Demo](Project_008900/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
