@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011498 | [pfSense: Scheduled Reporting — Recovery for Portfolio Demo](Project_011498/README.md) |
 | 011499 | [pfSense: Scheduled Reporting — Reporting for Portfolio Demo](Project_011499/README.md) |
 | 011500 | [pfSense: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_011500/README.md) |
+| 011501 | [pfSense: Access Review — Baseline Setup for School Lab](Project_011501/README.md) |
+| 011502 | [pfSense: Access Review — Automation for School Lab](Project_011502/README.md) |
+| 011503 | [pfSense: Access Review — Recovery for School Lab](Project_011503/README.md) |
+| 011504 | [pfSense: Access Review — Reporting for School Lab](Project_011504/README.md) |
+| 011505 | [pfSense: Access Review — Usability Improvement for School Lab](Project_011505/README.md) |
+| 011506 | [pfSense: Access Review — Baseline Setup for Small Business](Project_011506/README.md) |
+| 011507 | [pfSense: Access Review — Automation for Small Business](Project_011507/README.md) |
+| 011508 | [pfSense: Access Review — Recovery for Small Business](Project_011508/README.md) |
+| 011509 | [pfSense: Access Review — Reporting for Small Business](Project_011509/README.md) |
+| 011510 | [pfSense: Access Review — Usability Improvement for Small Business](Project_011510/README.md) |
+| 011511 | [pfSense: Access Review — Baseline Setup for Home Development](Project_011511/README.md) |
+| 011512 | [pfSense: Access Review — Automation for Home Development](Project_011512/README.md) |
+| 011513 | [pfSense: Access Review — Recovery for Home Development](Project_011513/README.md) |
+| 011514 | [pfSense: Access Review — Reporting for Home Development](Project_011514/README.md) |
+| 011515 | [pfSense: Access Review — Usability Improvement for Home Development](Project_011515/README.md) |
+| 011516 | [pfSense: Access Review — Baseline Setup for Public Dataset](Project_011516/README.md) |
+| 011517 | [pfSense: Access Review — Automation for Public Dataset](Project_011517/README.md) |
+| 011518 | [pfSense: Access Review — Recovery for Public Dataset](Project_011518/README.md) |
+| 011519 | [pfSense: Access Review — Reporting for Public Dataset](Project_011519/README.md) |
+| 011520 | [pfSense: Access Review — Usability Improvement for Public Dataset](Project_011520/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
