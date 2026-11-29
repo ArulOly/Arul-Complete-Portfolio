@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,000 of 2,000
+**Documented** 1,200 of 2,000
 
 ## Projects
 
@@ -1008,5 +1008,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 082998 | [Build A Simple Forecasting Baseline — Conference Schedule](Project_082998/README.md) |
 | 082999 | [Build A Simple Forecasting Baseline — Public Datasets Catalog](Project_082999/README.md) |
 | 083000 | [Build A Simple Forecasting Baseline — Personal Knowledge Base](Project_083000/README.md) |
+| 083001 | [Create A Tagging And Filtering Interface — School Library](Project_083001/README.md) |
+| 083002 | [Create A Tagging And Filtering Interface — Community Garden](Project_083002/README.md) |
+| 083003 | [Create A Tagging And Filtering Interface — Public Transport Timetable](Project_083003/README.md) |
+| 083004 | [Create A Tagging And Filtering Interface — Museum Exhibit](Project_083004/README.md) |
+| 083005 | [Create A Tagging And Filtering Interface — Local Weather Archive](Project_083005/README.md) |
+| 083006 | [Create A Tagging And Filtering Interface — Student Club](Project_083006/README.md) |
+| 083007 | [Create A Tagging And Filtering Interface — Sports Tournament](Project_083007/README.md) |
+| 083008 | [Create A Tagging And Filtering Interface — Recycling Program](Project_083008/README.md) |
+| 083009 | [Create A Tagging And Filtering Interface — City Tree Inventory](Project_083009/README.md) |
+| 083010 | [Create A Tagging And Filtering Interface — Classroom Attendance](Project_083010/README.md) |
+| 083011 | [Create A Tagging And Filtering Interface — Volunteer Roster](Project_083011/README.md) |
+| 083012 | [Create A Tagging And Filtering Interface — Small Bookstore](Project_083012/README.md) |
+| 083013 | [Create A Tagging And Filtering Interface — Campus Cafeteria](Project_083013/README.md) |
+| 083014 | [Create A Tagging And Filtering Interface — Science Fair](Project_083014/README.md) |
+| 083015 | [Create A Tagging And Filtering Interface — Animal Shelter](Project_083015/README.md) |
+| 083016 | [Create A Tagging And Filtering Interface — Local History Archive](Project_083016/README.md) |
+| 083017 | [Create A Tagging And Filtering Interface — Neighborhood Events](Project_083017/README.md) |
+| 083018 | [Create A Tagging And Filtering Interface — Bike Share Station](Project_083018/README.md) |
+| 083019 | [Create A Tagging And Filtering Interface — School Timetable](Project_083019/README.md) |
+| 083020 | [Create A Tagging And Filtering Interface — Art Gallery](Project_083020/README.md) |
+| 083021 | [Create A Tagging And Filtering Interface — Community Health Education](Project_083021/README.md) |
+| 083022 | [Create A Tagging And Filtering Interface — Food Donation Inventory](Project_083022/README.md) |
+| 083023 | [Create A Tagging And Filtering Interface — Language Learning Group](Project_083023/README.md) |
+| 083024 | [Create A Tagging And Filtering Interface — Public Park Maintenance](Project_083024/README.md) |
+| 083025 | [Create A Tagging And Filtering Interface — Energy Usage Sample](Project_083025/README.md) |
+| 083026 | [Create A Tagging And Filtering Interface — Water Consumption Sample](Project_083026/README.md) |
+| 083027 | [Create A Tagging And Filtering Interface — School Equipment Checkout](Project_083027/README.md) |
+| 083028 | [Create A Tagging And Filtering Interface — Charity Fundraiser](Project_083028/README.md) |
+| 083029 | [Create A Tagging And Filtering Interface — Music Practice Log](Project_083029/README.md) |
+| 083030 | [Create A Tagging And Filtering Interface — Reading Challenge](Project_083030/README.md) |
+| 083031 | [Create A Tagging And Filtering Interface — Online Course Catalog](Project_083031/README.md) |
+| 083032 | [Create A Tagging And Filtering Interface — Farmers Market](Project_083032/README.md) |
+| 083033 | [Create A Tagging And Filtering Interface — Accessible Travel Guide](Project_083033/README.md) |
+| 083034 | [Create A Tagging And Filtering Interface — Wildlife Observation](Project_083034/README.md) |
+| 083035 | [Create A Tagging And Filtering Interface — Campus Room Booking](Project_083035/README.md) |
+| 083036 | [Create A Tagging And Filtering Interface — Photography Collection](Project_083036/README.md) |
+| 083037 | [Create A Tagging And Filtering Interface — Study Planner](Project_083037/README.md) |
+| 083038 | [Create A Tagging And Filtering Interface — Plant Nursery](Project_083038/README.md) |
+| 083039 | [Create A Tagging And Filtering Interface — Makerspace Equipment](Project_083039/README.md) |
+| 083040 | [Create A Tagging And Filtering Interface — Heritage Trail](Project_083040/README.md) |
+| 083041 | [Create A Tagging And Filtering Interface — Community Workshop](Project_083041/README.md) |
+| 083042 | [Create A Tagging And Filtering Interface — Movie Review Collection](Project_083042/README.md) |
+| 083043 | [Create A Tagging And Filtering Interface — Digital Recipe Book](Project_083043/README.md) |
+| 083044 | [Create A Tagging And Filtering Interface — School Newsletter](Project_083044/README.md) |
+| 083045 | [Create A Tagging And Filtering Interface — Science Experiment Log](Project_083045/README.md) |
+| 083046 | [Create A Tagging And Filtering Interface — Fictional Retail Store](Project_083046/README.md) |
+| 083047 | [Create A Tagging And Filtering Interface — Board Game Collection](Project_083047/README.md) |
+| 083048 | [Create A Tagging And Filtering Interface — Conference Schedule](Project_083048/README.md) |
+| 083049 | [Create A Tagging And Filtering Interface — Public Datasets Catalog](Project_083049/README.md) |
+| 083050 | [Create A Tagging And Filtering Interface — Personal Knowledge Base](Project_083050/README.md) |
+| 083051 | [Design An Audit Log Viewer — School Library](Project_083051/README.md) |
+| 083052 | [Design An Audit Log Viewer — Community Garden](Project_083052/README.md) |
+| 083053 | [Design An Audit Log Viewer — Public Transport Timetable](Project_083053/README.md) |
+| 083054 | [Design An Audit Log Viewer — Museum Exhibit](Project_083054/README.md) |
+| 083055 | [Design An Audit Log Viewer — Local Weather Archive](Project_083055/README.md) |
+| 083056 | [Design An Audit Log Viewer — Student Club](Project_083056/README.md) |
+| 083057 | [Design An Audit Log Viewer — Sports Tournament](Project_083057/README.md) |
+| 083058 | [Design An Audit Log Viewer — Recycling Program](Project_083058/README.md) |
+| 083059 | [Design An Audit Log Viewer — City Tree Inventory](Project_083059/README.md) |
+| 083060 | [Design An Audit Log Viewer — Classroom Attendance](Project_083060/README.md) |
+| 083061 | [Design An Audit Log Viewer — Volunteer Roster](Project_083061/README.md) |
+| 083062 | [Design An Audit Log Viewer — Small Bookstore](Project_083062/README.md) |
+| 083063 | [Design An Audit Log Viewer — Campus Cafeteria](Project_083063/README.md) |
+| 083064 | [Design An Audit Log Viewer — Science Fair](Project_083064/README.md) |
+| 083065 | [Design An Audit Log Viewer — Animal Shelter](Project_083065/README.md) |
+| 083066 | [Design An Audit Log Viewer — Local History Archive](Project_083066/README.md) |
+| 083067 | [Design An Audit Log Viewer — Neighborhood Events](Project_083067/README.md) |
+| 083068 | [Design An Audit Log Viewer — Bike Share Station](Project_083068/README.md) |
+| 083069 | [Design An Audit Log Viewer — School Timetable](Project_083069/README.md) |
+| 083070 | [Design An Audit Log Viewer — Art Gallery](Project_083070/README.md) |
+| 083071 | [Design An Audit Log Viewer — Community Health Education](Project_083071/README.md) |
+| 083072 | [Design An Audit Log Viewer — Food Donation Inventory](Project_083072/README.md) |
+| 083073 | [Design An Audit Log Viewer — Language Learning Group](Project_083073/README.md) |
+| 083074 | [Design An Audit Log Viewer — Public Park Maintenance](Project_083074/README.md) |
+| 083075 | [Design An Audit Log Viewer — Energy Usage Sample](Project_083075/README.md) |
+| 083076 | [Design An Audit Log Viewer — Water Consumption Sample](Project_083076/README.md) |
+| 083077 | [Design An Audit Log Viewer — School Equipment Checkout](Project_083077/README.md) |
+| 083078 | [Design An Audit Log Viewer — Charity Fundraiser](Project_083078/README.md) |
+| 083079 | [Design An Audit Log Viewer — Music Practice Log](Project_083079/README.md) |
+| 083080 | [Design An Audit Log Viewer — Reading Challenge](Project_083080/README.md) |
+| 083081 | [Design An Audit Log Viewer — Online Course Catalog](Project_083081/README.md) |
+| 083082 | [Design An Audit Log Viewer — Farmers Market](Project_083082/README.md) |
+| 083083 | [Design An Audit Log Viewer — Accessible Travel Guide](Project_083083/README.md) |
+| 083084 | [Design An Audit Log Viewer — Wildlife Observation](Project_083084/README.md) |
+| 083085 | [Design An Audit Log Viewer — Campus Room Booking](Project_083085/README.md) |
+| 083086 | [Design An Audit Log Viewer — Photography Collection](Project_083086/README.md) |
+| 083087 | [Design An Audit Log Viewer — Study Planner](Project_083087/README.md) |
+| 083088 | [Design An Audit Log Viewer — Plant Nursery](Project_083088/README.md) |
+| 083089 | [Design An Audit Log Viewer — Makerspace Equipment](Project_083089/README.md) |
+| 083090 | [Design An Audit Log Viewer — Heritage Trail](Project_083090/README.md) |
+| 083091 | [Design An Audit Log Viewer — Community Workshop](Project_083091/README.md) |
+| 083092 | [Design An Audit Log Viewer — Movie Review Collection](Project_083092/README.md) |
+| 083093 | [Design An Audit Log Viewer — Digital Recipe Book](Project_083093/README.md) |
+| 083094 | [Design An Audit Log Viewer — School Newsletter](Project_083094/README.md) |
+| 083095 | [Design An Audit Log Viewer — Science Experiment Log](Project_083095/README.md) |
+| 083096 | [Design An Audit Log Viewer — Fictional Retail Store](Project_083096/README.md) |
+| 083097 | [Design An Audit Log Viewer — Board Game Collection](Project_083097/README.md) |
+| 083098 | [Design An Audit Log Viewer — Conference Schedule](Project_083098/README.md) |
+| 083099 | [Design An Audit Log Viewer — Public Datasets Catalog](Project_083099/README.md) |
+| 083100 | [Design An Audit Log Viewer — Personal Knowledge Base](Project_083100/README.md) |
+| 083101 | [Build A Workflow Status Tracker — School Library](Project_083101/README.md) |
+| 083102 | [Build A Workflow Status Tracker — Community Garden](Project_083102/README.md) |
+| 083103 | [Build A Workflow Status Tracker — Public Transport Timetable](Project_083103/README.md) |
+| 083104 | [Build A Workflow Status Tracker — Museum Exhibit](Project_083104/README.md) |
+| 083105 | [Build A Workflow Status Tracker — Local Weather Archive](Project_083105/README.md) |
+| 083106 | [Build A Workflow Status Tracker — Student Club](Project_083106/README.md) |
+| 083107 | [Build A Workflow Status Tracker — Sports Tournament](Project_083107/README.md) |
+| 083108 | [Build A Workflow Status Tracker — Recycling Program](Project_083108/README.md) |
+| 083109 | [Build A Workflow Status Tracker — City Tree Inventory](Project_083109/README.md) |
+| 083110 | [Build A Workflow Status Tracker — Classroom Attendance](Project_083110/README.md) |
+| 083111 | [Build A Workflow Status Tracker — Volunteer Roster](Project_083111/README.md) |
+| 083112 | [Build A Workflow Status Tracker — Small Bookstore](Project_083112/README.md) |
+| 083113 | [Build A Workflow Status Tracker — Campus Cafeteria](Project_083113/README.md) |
+| 083114 | [Build A Workflow Status Tracker — Science Fair](Project_083114/README.md) |
+| 083115 | [Build A Workflow Status Tracker — Animal Shelter](Project_083115/README.md) |
+| 083116 | [Build A Workflow Status Tracker — Local History Archive](Project_083116/README.md) |
+| 083117 | [Build A Workflow Status Tracker — Neighborhood Events](Project_083117/README.md) |
+| 083118 | [Build A Workflow Status Tracker — Bike Share Station](Project_083118/README.md) |
+| 083119 | [Build A Workflow Status Tracker — School Timetable](Project_083119/README.md) |
+| 083120 | [Build A Workflow Status Tracker — Art Gallery](Project_083120/README.md) |
+| 083121 | [Build A Workflow Status Tracker — Community Health Education](Project_083121/README.md) |
+| 083122 | [Build A Workflow Status Tracker — Food Donation Inventory](Project_083122/README.md) |
+| 083123 | [Build A Workflow Status Tracker — Language Learning Group](Project_083123/README.md) |
+| 083124 | [Build A Workflow Status Tracker — Public Park Maintenance](Project_083124/README.md) |
+| 083125 | [Build A Workflow Status Tracker — Energy Usage Sample](Project_083125/README.md) |
+| 083126 | [Build A Workflow Status Tracker — Water Consumption Sample](Project_083126/README.md) |
+| 083127 | [Build A Workflow Status Tracker — School Equipment Checkout](Project_083127/README.md) |
+| 083128 | [Build A Workflow Status Tracker — Charity Fundraiser](Project_083128/README.md) |
+| 083129 | [Build A Workflow Status Tracker — Music Practice Log](Project_083129/README.md) |
+| 083130 | [Build A Workflow Status Tracker — Reading Challenge](Project_083130/README.md) |
+| 083131 | [Build A Workflow Status Tracker — Online Course Catalog](Project_083131/README.md) |
+| 083132 | [Build A Workflow Status Tracker — Farmers Market](Project_083132/README.md) |
+| 083133 | [Build A Workflow Status Tracker — Accessible Travel Guide](Project_083133/README.md) |
+| 083134 | [Build A Workflow Status Tracker — Wildlife Observation](Project_083134/README.md) |
+| 083135 | [Build A Workflow Status Tracker — Campus Room Booking](Project_083135/README.md) |
+| 083136 | [Build A Workflow Status Tracker — Photography Collection](Project_083136/README.md) |
+| 083137 | [Build A Workflow Status Tracker — Study Planner](Project_083137/README.md) |
+| 083138 | [Build A Workflow Status Tracker — Plant Nursery](Project_083138/README.md) |
+| 083139 | [Build A Workflow Status Tracker — Makerspace Equipment](Project_083139/README.md) |
+| 083140 | [Build A Workflow Status Tracker — Heritage Trail](Project_083140/README.md) |
+| 083141 | [Build A Workflow Status Tracker — Community Workshop](Project_083141/README.md) |
+| 083142 | [Build A Workflow Status Tracker — Movie Review Collection](Project_083142/README.md) |
+| 083143 | [Build A Workflow Status Tracker — Digital Recipe Book](Project_083143/README.md) |
+| 083144 | [Build A Workflow Status Tracker — School Newsletter](Project_083144/README.md) |
+| 083145 | [Build A Workflow Status Tracker — Science Experiment Log](Project_083145/README.md) |
+| 083146 | [Build A Workflow Status Tracker — Fictional Retail Store](Project_083146/README.md) |
+| 083147 | [Build A Workflow Status Tracker — Board Game Collection](Project_083147/README.md) |
+| 083148 | [Build A Workflow Status Tracker — Conference Schedule](Project_083148/README.md) |
+| 083149 | [Build A Workflow Status Tracker — Public Datasets Catalog](Project_083149/README.md) |
+| 083150 | [Build A Workflow Status Tracker — Personal Knowledge Base](Project_083150/README.md) |
+| 083151 | [Create A File Consistency Checker — School Library](Project_083151/README.md) |
+| 083152 | [Create A File Consistency Checker — Community Garden](Project_083152/README.md) |
+| 083153 | [Create A File Consistency Checker — Public Transport Timetable](Project_083153/README.md) |
+| 083154 | [Create A File Consistency Checker — Museum Exhibit](Project_083154/README.md) |
+| 083155 | [Create A File Consistency Checker — Local Weather Archive](Project_083155/README.md) |
+| 083156 | [Create A File Consistency Checker — Student Club](Project_083156/README.md) |
+| 083157 | [Create A File Consistency Checker — Sports Tournament](Project_083157/README.md) |
+| 083158 | [Create A File Consistency Checker — Recycling Program](Project_083158/README.md) |
+| 083159 | [Create A File Consistency Checker — City Tree Inventory](Project_083159/README.md) |
+| 083160 | [Create A File Consistency Checker — Classroom Attendance](Project_083160/README.md) |
+| 083161 | [Create A File Consistency Checker — Volunteer Roster](Project_083161/README.md) |
+| 083162 | [Create A File Consistency Checker — Small Bookstore](Project_083162/README.md) |
+| 083163 | [Create A File Consistency Checker — Campus Cafeteria](Project_083163/README.md) |
+| 083164 | [Create A File Consistency Checker — Science Fair](Project_083164/README.md) |
+| 083165 | [Create A File Consistency Checker — Animal Shelter](Project_083165/README.md) |
+| 083166 | [Create A File Consistency Checker — Local History Archive](Project_083166/README.md) |
+| 083167 | [Create A File Consistency Checker — Neighborhood Events](Project_083167/README.md) |
+| 083168 | [Create A File Consistency Checker — Bike Share Station](Project_083168/README.md) |
+| 083169 | [Create A File Consistency Checker — School Timetable](Project_083169/README.md) |
+| 083170 | [Create A File Consistency Checker — Art Gallery](Project_083170/README.md) |
+| 083171 | [Create A File Consistency Checker — Community Health Education](Project_083171/README.md) |
+| 083172 | [Create A File Consistency Checker — Food Donation Inventory](Project_083172/README.md) |
+| 083173 | [Create A File Consistency Checker — Language Learning Group](Project_083173/README.md) |
+| 083174 | [Create A File Consistency Checker — Public Park Maintenance](Project_083174/README.md) |
+| 083175 | [Create A File Consistency Checker — Energy Usage Sample](Project_083175/README.md) |
+| 083176 | [Create A File Consistency Checker — Water Consumption Sample](Project_083176/README.md) |
+| 083177 | [Create A File Consistency Checker — School Equipment Checkout](Project_083177/README.md) |
+| 083178 | [Create A File Consistency Checker — Charity Fundraiser](Project_083178/README.md) |
+| 083179 | [Create A File Consistency Checker — Music Practice Log](Project_083179/README.md) |
+| 083180 | [Create A File Consistency Checker — Reading Challenge](Project_083180/README.md) |
+| 083181 | [Create A File Consistency Checker — Online Course Catalog](Project_083181/README.md) |
+| 083182 | [Create A File Consistency Checker — Farmers Market](Project_083182/README.md) |
+| 083183 | [Create A File Consistency Checker — Accessible Travel Guide](Project_083183/README.md) |
+| 083184 | [Create A File Consistency Checker — Wildlife Observation](Project_083184/README.md) |
+| 083185 | [Create A File Consistency Checker — Campus Room Booking](Project_083185/README.md) |
+| 083186 | [Create A File Consistency Checker — Photography Collection](Project_083186/README.md) |
+| 083187 | [Create A File Consistency Checker — Study Planner](Project_083187/README.md) |
+| 083188 | [Create A File Consistency Checker — Plant Nursery](Project_083188/README.md) |
+| 083189 | [Create A File Consistency Checker — Makerspace Equipment](Project_083189/README.md) |
+| 083190 | [Create A File Consistency Checker — Heritage Trail](Project_083190/README.md) |
+| 083191 | [Create A File Consistency Checker — Community Workshop](Project_083191/README.md) |
+| 083192 | [Create A File Consistency Checker — Movie Review Collection](Project_083192/README.md) |
+| 083193 | [Create A File Consistency Checker — Digital Recipe Book](Project_083193/README.md) |
+| 083194 | [Create A File Consistency Checker — School Newsletter](Project_083194/README.md) |
+| 083195 | [Create A File Consistency Checker — Science Experiment Log](Project_083195/README.md) |
+| 083196 | [Create A File Consistency Checker — Fictional Retail Store](Project_083196/README.md) |
+| 083197 | [Create A File Consistency Checker — Board Game Collection](Project_083197/README.md) |
+| 083198 | [Create A File Consistency Checker — Conference Schedule](Project_083198/README.md) |
+| 083199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_083199/README.md) |
+| 083200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_083200/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
