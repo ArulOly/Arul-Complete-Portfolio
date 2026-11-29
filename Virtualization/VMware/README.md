@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009318 | [VMware: Data Export — Recovery for Public Dataset](Project_009318/README.md) |
 | 009319 | [VMware: Data Export — Reporting for Public Dataset](Project_009319/README.md) |
 | 009320 | [VMware: Data Export — Usability Improvement for Public Dataset](Project_009320/README.md) |
+| 009321 | [VMware: Data Export — Baseline Setup for Branch Office Simulator](Project_009321/README.md) |
+| 009322 | [VMware: Data Export — Automation for Branch Office Simulator](Project_009322/README.md) |
+| 009323 | [VMware: Data Export — Recovery for Branch Office Simulator](Project_009323/README.md) |
+| 009324 | [VMware: Data Export — Reporting for Branch Office Simulator](Project_009324/README.md) |
+| 009325 | [VMware: Data Export — Usability Improvement for Branch Office Simulator](Project_009325/README.md) |
+| 009326 | [VMware: Data Export — Baseline Setup for Offline Classroom](Project_009326/README.md) |
+| 009327 | [VMware: Data Export — Automation for Offline Classroom](Project_009327/README.md) |
+| 009328 | [VMware: Data Export — Recovery for Offline Classroom](Project_009328/README.md) |
+| 009329 | [VMware: Data Export — Reporting for Offline Classroom](Project_009329/README.md) |
+| 009330 | [VMware: Data Export — Usability Improvement for Offline Classroom](Project_009330/README.md) |
+| 009331 | [VMware: Data Export — Baseline Setup for Single-Host Lab](Project_009331/README.md) |
+| 009332 | [VMware: Data Export — Automation for Single-Host Lab](Project_009332/README.md) |
+| 009333 | [VMware: Data Export — Recovery for Single-Host Lab](Project_009333/README.md) |
+| 009334 | [VMware: Data Export — Reporting for Single-Host Lab](Project_009334/README.md) |
+| 009335 | [VMware: Data Export — Usability Improvement for Single-Host Lab](Project_009335/README.md) |
+| 009336 | [VMware: Data Export — Baseline Setup for Two-Node Lab](Project_009336/README.md) |
+| 009337 | [VMware: Data Export — Automation for Two-Node Lab](Project_009337/README.md) |
+| 009338 | [VMware: Data Export — Recovery for Two-Node Lab](Project_009338/README.md) |
+| 009339 | [VMware: Data Export — Reporting for Two-Node Lab](Project_009339/README.md) |
+| 009340 | [VMware: Data Export — Usability Improvement for Two-Node Lab](Project_009340/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
