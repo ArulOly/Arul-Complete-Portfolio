@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013378 | [MikroTik: Dashboard — Recovery for Offline Classroom](Project_013378/README.md) |
 | 013379 | [MikroTik: Dashboard — Reporting for Offline Classroom](Project_013379/README.md) |
 | 013380 | [MikroTik: Dashboard — Usability Improvement for Offline Classroom](Project_013380/README.md) |
+| 013381 | [MikroTik: Dashboard — Baseline Setup for Single-Host Lab](Project_013381/README.md) |
+| 013382 | [MikroTik: Dashboard — Automation for Single-Host Lab](Project_013382/README.md) |
+| 013383 | [MikroTik: Dashboard — Recovery for Single-Host Lab](Project_013383/README.md) |
+| 013384 | [MikroTik: Dashboard — Reporting for Single-Host Lab](Project_013384/README.md) |
+| 013385 | [MikroTik: Dashboard — Usability Improvement for Single-Host Lab](Project_013385/README.md) |
+| 013386 | [MikroTik: Dashboard — Baseline Setup for Two-Node Lab](Project_013386/README.md) |
+| 013387 | [MikroTik: Dashboard — Automation for Two-Node Lab](Project_013387/README.md) |
+| 013388 | [MikroTik: Dashboard — Recovery for Two-Node Lab](Project_013388/README.md) |
+| 013389 | [MikroTik: Dashboard — Reporting for Two-Node Lab](Project_013389/README.md) |
+| 013390 | [MikroTik: Dashboard — Usability Improvement for Two-Node Lab](Project_013390/README.md) |
+| 013391 | [MikroTik: Dashboard — Baseline Setup for Help Desk](Project_013391/README.md) |
+| 013392 | [MikroTik: Dashboard — Automation for Help Desk](Project_013392/README.md) |
+| 013393 | [MikroTik: Dashboard — Recovery for Help Desk](Project_013393/README.md) |
+| 013394 | [MikroTik: Dashboard — Reporting for Help Desk](Project_013394/README.md) |
+| 013395 | [MikroTik: Dashboard — Usability Improvement for Help Desk](Project_013395/README.md) |
+| 013396 | [MikroTik: Dashboard — Baseline Setup for Portfolio Demo](Project_013396/README.md) |
+| 013397 | [MikroTik: Dashboard — Automation for Portfolio Demo](Project_013397/README.md) |
+| 013398 | [MikroTik: Dashboard — Recovery for Portfolio Demo](Project_013398/README.md) |
+| 013399 | [MikroTik: Dashboard — Reporting for Portfolio Demo](Project_013399/README.md) |
+| 013400 | [MikroTik: Dashboard — Usability Improvement for Portfolio Demo](Project_013400/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
