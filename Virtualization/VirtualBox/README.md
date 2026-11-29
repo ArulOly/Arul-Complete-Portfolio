@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008238 | [VirtualBox: Backup Verification — Recovery for Two-Node Lab](Project_008238/README.md) |
 | 008239 | [VirtualBox: Backup Verification — Reporting for Two-Node Lab](Project_008239/README.md) |
 | 008240 | [VirtualBox: Backup Verification — Usability Improvement for Two-Node Lab](Project_008240/README.md) |
+| 008241 | [VirtualBox: Backup Verification — Baseline Setup for Help Desk](Project_008241/README.md) |
+| 008242 | [VirtualBox: Backup Verification — Automation for Help Desk](Project_008242/README.md) |
+| 008243 | [VirtualBox: Backup Verification — Recovery for Help Desk](Project_008243/README.md) |
+| 008244 | [VirtualBox: Backup Verification — Reporting for Help Desk](Project_008244/README.md) |
+| 008245 | [VirtualBox: Backup Verification — Usability Improvement for Help Desk](Project_008245/README.md) |
+| 008246 | [VirtualBox: Backup Verification — Baseline Setup for Portfolio Demo](Project_008246/README.md) |
+| 008247 | [VirtualBox: Backup Verification — Automation for Portfolio Demo](Project_008247/README.md) |
+| 008248 | [VirtualBox: Backup Verification — Recovery for Portfolio Demo](Project_008248/README.md) |
+| 008249 | [VirtualBox: Backup Verification — Reporting for Portfolio Demo](Project_008249/README.md) |
+| 008250 | [VirtualBox: Backup Verification — Usability Improvement for Portfolio Demo](Project_008250/README.md) |
+| 008251 | [VirtualBox: Data Import — Baseline Setup for School Lab](Project_008251/README.md) |
+| 008252 | [VirtualBox: Data Import — Automation for School Lab](Project_008252/README.md) |
+| 008253 | [VirtualBox: Data Import — Recovery for School Lab](Project_008253/README.md) |
+| 008254 | [VirtualBox: Data Import — Reporting for School Lab](Project_008254/README.md) |
+| 008255 | [VirtualBox: Data Import — Usability Improvement for School Lab](Project_008255/README.md) |
+| 008256 | [VirtualBox: Data Import — Baseline Setup for Small Business](Project_008256/README.md) |
+| 008257 | [VirtualBox: Data Import — Automation for Small Business](Project_008257/README.md) |
+| 008258 | [VirtualBox: Data Import — Recovery for Small Business](Project_008258/README.md) |
+| 008259 | [VirtualBox: Data Import — Reporting for Small Business](Project_008259/README.md) |
+| 008260 | [VirtualBox: Data Import — Usability Improvement for Small Business](Project_008260/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
