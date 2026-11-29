@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009058 | [VMware: Monitoring — Recovery for Small Business](Project_009058/README.md) |
 | 009059 | [VMware: Monitoring — Reporting for Small Business](Project_009059/README.md) |
 | 009060 | [VMware: Monitoring — Usability Improvement for Small Business](Project_009060/README.md) |
+| 009061 | [VMware: Monitoring — Baseline Setup for Home Development](Project_009061/README.md) |
+| 009062 | [VMware: Monitoring — Automation for Home Development](Project_009062/README.md) |
+| 009063 | [VMware: Monitoring — Recovery for Home Development](Project_009063/README.md) |
+| 009064 | [VMware: Monitoring — Reporting for Home Development](Project_009064/README.md) |
+| 009065 | [VMware: Monitoring — Usability Improvement for Home Development](Project_009065/README.md) |
+| 009066 | [VMware: Monitoring — Baseline Setup for Public Dataset](Project_009066/README.md) |
+| 009067 | [VMware: Monitoring — Automation for Public Dataset](Project_009067/README.md) |
+| 009068 | [VMware: Monitoring — Recovery for Public Dataset](Project_009068/README.md) |
+| 009069 | [VMware: Monitoring — Reporting for Public Dataset](Project_009069/README.md) |
+| 009070 | [VMware: Monitoring — Usability Improvement for Public Dataset](Project_009070/README.md) |
+| 009071 | [VMware: Monitoring — Baseline Setup for Branch Office Simulator](Project_009071/README.md) |
+| 009072 | [VMware: Monitoring — Automation for Branch Office Simulator](Project_009072/README.md) |
+| 009073 | [VMware: Monitoring — Recovery for Branch Office Simulator](Project_009073/README.md) |
+| 009074 | [VMware: Monitoring — Reporting for Branch Office Simulator](Project_009074/README.md) |
+| 009075 | [VMware: Monitoring — Usability Improvement for Branch Office Simulator](Project_009075/README.md) |
+| 009076 | [VMware: Monitoring — Baseline Setup for Offline Classroom](Project_009076/README.md) |
+| 009077 | [VMware: Monitoring — Automation for Offline Classroom](Project_009077/README.md) |
+| 009078 | [VMware: Monitoring — Recovery for Offline Classroom](Project_009078/README.md) |
+| 009079 | [VMware: Monitoring — Reporting for Offline Classroom](Project_009079/README.md) |
+| 009080 | [VMware: Monitoring — Usability Improvement for Offline Classroom](Project_009080/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
