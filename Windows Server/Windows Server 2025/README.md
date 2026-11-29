@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001138 | [Windows Server 2025: Audit — Recovery for Two-Node Lab](Project_001138/README.md) |
 | 001139 | [Windows Server 2025: Audit — Reporting for Two-Node Lab](Project_001139/README.md) |
 | 001140 | [Windows Server 2025: Audit — Usability Improvement for Two-Node Lab](Project_001140/README.md) |
+| 001141 | [Windows Server 2025: Audit — Baseline Setup for Help Desk](Project_001141/README.md) |
+| 001142 | [Windows Server 2025: Audit — Automation for Help Desk](Project_001142/README.md) |
+| 001143 | [Windows Server 2025: Audit — Recovery for Help Desk](Project_001143/README.md) |
+| 001144 | [Windows Server 2025: Audit — Reporting for Help Desk](Project_001144/README.md) |
+| 001145 | [Windows Server 2025: Audit — Usability Improvement for Help Desk](Project_001145/README.md) |
+| 001146 | [Windows Server 2025: Audit — Baseline Setup for Portfolio Demo](Project_001146/README.md) |
+| 001147 | [Windows Server 2025: Audit — Automation for Portfolio Demo](Project_001147/README.md) |
+| 001148 | [Windows Server 2025: Audit — Recovery for Portfolio Demo](Project_001148/README.md) |
+| 001149 | [Windows Server 2025: Audit — Reporting for Portfolio Demo](Project_001149/README.md) |
+| 001150 | [Windows Server 2025: Audit — Usability Improvement for Portfolio Demo](Project_001150/README.md) |
+| 001151 | [Windows Server 2025: Log Analysis — Baseline Setup for School Lab](Project_001151/README.md) |
+| 001152 | [Windows Server 2025: Log Analysis — Automation for School Lab](Project_001152/README.md) |
+| 001153 | [Windows Server 2025: Log Analysis — Recovery for School Lab](Project_001153/README.md) |
+| 001154 | [Windows Server 2025: Log Analysis — Reporting for School Lab](Project_001154/README.md) |
+| 001155 | [Windows Server 2025: Log Analysis — Usability Improvement for School Lab](Project_001155/README.md) |
+| 001156 | [Windows Server 2025: Log Analysis — Baseline Setup for Small Business](Project_001156/README.md) |
+| 001157 | [Windows Server 2025: Log Analysis — Automation for Small Business](Project_001157/README.md) |
+| 001158 | [Windows Server 2025: Log Analysis — Recovery for Small Business](Project_001158/README.md) |
+| 001159 | [Windows Server 2025: Log Analysis — Reporting for Small Business](Project_001159/README.md) |
+| 001160 | [Windows Server 2025: Log Analysis — Usability Improvement for Small Business](Project_001160/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
