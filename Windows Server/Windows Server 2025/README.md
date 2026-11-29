@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001558 | [Windows Server 2025: Performance Baseline — Recovery for Small Business](Project_001558/README.md) |
 | 001559 | [Windows Server 2025: Performance Baseline — Reporting for Small Business](Project_001559/README.md) |
 | 001560 | [Windows Server 2025: Performance Baseline — Usability Improvement for Small Business](Project_001560/README.md) |
+| 001561 | [Windows Server 2025: Performance Baseline — Baseline Setup for Home Development](Project_001561/README.md) |
+| 001562 | [Windows Server 2025: Performance Baseline — Automation for Home Development](Project_001562/README.md) |
+| 001563 | [Windows Server 2025: Performance Baseline — Recovery for Home Development](Project_001563/README.md) |
+| 001564 | [Windows Server 2025: Performance Baseline — Reporting for Home Development](Project_001564/README.md) |
+| 001565 | [Windows Server 2025: Performance Baseline — Usability Improvement for Home Development](Project_001565/README.md) |
+| 001566 | [Windows Server 2025: Performance Baseline — Baseline Setup for Public Dataset](Project_001566/README.md) |
+| 001567 | [Windows Server 2025: Performance Baseline — Automation for Public Dataset](Project_001567/README.md) |
+| 001568 | [Windows Server 2025: Performance Baseline — Recovery for Public Dataset](Project_001568/README.md) |
+| 001569 | [Windows Server 2025: Performance Baseline — Reporting for Public Dataset](Project_001569/README.md) |
+| 001570 | [Windows Server 2025: Performance Baseline — Usability Improvement for Public Dataset](Project_001570/README.md) |
+| 001571 | [Windows Server 2025: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_001571/README.md) |
+| 001572 | [Windows Server 2025: Performance Baseline — Automation for Branch Office Simulator](Project_001572/README.md) |
+| 001573 | [Windows Server 2025: Performance Baseline — Recovery for Branch Office Simulator](Project_001573/README.md) |
+| 001574 | [Windows Server 2025: Performance Baseline — Reporting for Branch Office Simulator](Project_001574/README.md) |
+| 001575 | [Windows Server 2025: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_001575/README.md) |
+| 001576 | [Windows Server 2025: Performance Baseline — Baseline Setup for Offline Classroom](Project_001576/README.md) |
+| 001577 | [Windows Server 2025: Performance Baseline — Automation for Offline Classroom](Project_001577/README.md) |
+| 001578 | [Windows Server 2025: Performance Baseline — Recovery for Offline Classroom](Project_001578/README.md) |
+| 001579 | [Windows Server 2025: Performance Baseline — Reporting for Offline Classroom](Project_001579/README.md) |
+| 001580 | [Windows Server 2025: Performance Baseline — Usability Improvement for Offline Classroom](Project_001580/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
