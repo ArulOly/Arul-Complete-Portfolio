@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006938 | [Cisco Packet Tracer: Visual Reporting — Recovery for Two-Node Lab](Project_006938/README.md) |
 | 006939 | [Cisco Packet Tracer: Visual Reporting — Reporting for Two-Node Lab](Project_006939/README.md) |
 | 006940 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Two-Node Lab](Project_006940/README.md) |
+| 006941 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Help Desk](Project_006941/README.md) |
+| 006942 | [Cisco Packet Tracer: Visual Reporting — Automation for Help Desk](Project_006942/README.md) |
+| 006943 | [Cisco Packet Tracer: Visual Reporting — Recovery for Help Desk](Project_006943/README.md) |
+| 006944 | [Cisco Packet Tracer: Visual Reporting — Reporting for Help Desk](Project_006944/README.md) |
+| 006945 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Help Desk](Project_006945/README.md) |
+| 006946 | [Cisco Packet Tracer: Visual Reporting — Baseline Setup for Portfolio Demo](Project_006946/README.md) |
+| 006947 | [Cisco Packet Tracer: Visual Reporting — Automation for Portfolio Demo](Project_006947/README.md) |
+| 006948 | [Cisco Packet Tracer: Visual Reporting — Recovery for Portfolio Demo](Project_006948/README.md) |
+| 006949 | [Cisco Packet Tracer: Visual Reporting — Reporting for Portfolio Demo](Project_006949/README.md) |
+| 006950 | [Cisco Packet Tracer: Visual Reporting — Usability Improvement for Portfolio Demo](Project_006950/README.md) |
+| 006951 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for School Lab](Project_006951/README.md) |
+| 006952 | [Cisco Packet Tracer: Recovery Test — Automation for School Lab](Project_006952/README.md) |
+| 006953 | [Cisco Packet Tracer: Recovery Test — Recovery for School Lab](Project_006953/README.md) |
+| 006954 | [Cisco Packet Tracer: Recovery Test — Reporting for School Lab](Project_006954/README.md) |
+| 006955 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for School Lab](Project_006955/README.md) |
+| 006956 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Small Business](Project_006956/README.md) |
+| 006957 | [Cisco Packet Tracer: Recovery Test — Automation for Small Business](Project_006957/README.md) |
+| 006958 | [Cisco Packet Tracer: Recovery Test — Recovery for Small Business](Project_006958/README.md) |
+| 006959 | [Cisco Packet Tracer: Recovery Test — Reporting for Small Business](Project_006959/README.md) |
+| 006960 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Small Business](Project_006960/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
