@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011518 | [pfSense: Access Review — Recovery for Public Dataset](Project_011518/README.md) |
 | 011519 | [pfSense: Access Review — Reporting for Public Dataset](Project_011519/README.md) |
 | 011520 | [pfSense: Access Review — Usability Improvement for Public Dataset](Project_011520/README.md) |
+| 011521 | [pfSense: Access Review — Baseline Setup for Branch Office Simulator](Project_011521/README.md) |
+| 011522 | [pfSense: Access Review — Automation for Branch Office Simulator](Project_011522/README.md) |
+| 011523 | [pfSense: Access Review — Recovery for Branch Office Simulator](Project_011523/README.md) |
+| 011524 | [pfSense: Access Review — Reporting for Branch Office Simulator](Project_011524/README.md) |
+| 011525 | [pfSense: Access Review — Usability Improvement for Branch Office Simulator](Project_011525/README.md) |
+| 011526 | [pfSense: Access Review — Baseline Setup for Offline Classroom](Project_011526/README.md) |
+| 011527 | [pfSense: Access Review — Automation for Offline Classroom](Project_011527/README.md) |
+| 011528 | [pfSense: Access Review — Recovery for Offline Classroom](Project_011528/README.md) |
+| 011529 | [pfSense: Access Review — Reporting for Offline Classroom](Project_011529/README.md) |
+| 011530 | [pfSense: Access Review — Usability Improvement for Offline Classroom](Project_011530/README.md) |
+| 011531 | [pfSense: Access Review — Baseline Setup for Single-Host Lab](Project_011531/README.md) |
+| 011532 | [pfSense: Access Review — Automation for Single-Host Lab](Project_011532/README.md) |
+| 011533 | [pfSense: Access Review — Recovery for Single-Host Lab](Project_011533/README.md) |
+| 011534 | [pfSense: Access Review — Reporting for Single-Host Lab](Project_011534/README.md) |
+| 011535 | [pfSense: Access Review — Usability Improvement for Single-Host Lab](Project_011535/README.md) |
+| 011536 | [pfSense: Access Review — Baseline Setup for Two-Node Lab](Project_011536/README.md) |
+| 011537 | [pfSense: Access Review — Automation for Two-Node Lab](Project_011537/README.md) |
+| 011538 | [pfSense: Access Review — Recovery for Two-Node Lab](Project_011538/README.md) |
+| 011539 | [pfSense: Access Review — Reporting for Two-Node Lab](Project_011539/README.md) |
+| 011540 | [pfSense: Access Review — Usability Improvement for Two-Node Lab](Project_011540/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
