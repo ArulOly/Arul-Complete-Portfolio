@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013838 | [MikroTik: Documentation Generation — Recovery for Two-Node Lab](Project_013838/README.md) |
 | 013839 | [MikroTik: Documentation Generation — Reporting for Two-Node Lab](Project_013839/README.md) |
 | 013840 | [MikroTik: Documentation Generation — Usability Improvement for Two-Node Lab](Project_013840/README.md) |
+| 013841 | [MikroTik: Documentation Generation — Baseline Setup for Help Desk](Project_013841/README.md) |
+| 013842 | [MikroTik: Documentation Generation — Automation for Help Desk](Project_013842/README.md) |
+| 013843 | [MikroTik: Documentation Generation — Recovery for Help Desk](Project_013843/README.md) |
+| 013844 | [MikroTik: Documentation Generation — Reporting for Help Desk](Project_013844/README.md) |
+| 013845 | [MikroTik: Documentation Generation — Usability Improvement for Help Desk](Project_013845/README.md) |
+| 013846 | [MikroTik: Documentation Generation — Baseline Setup for Portfolio Demo](Project_013846/README.md) |
+| 013847 | [MikroTik: Documentation Generation — Automation for Portfolio Demo](Project_013847/README.md) |
+| 013848 | [MikroTik: Documentation Generation — Recovery for Portfolio Demo](Project_013848/README.md) |
+| 013849 | [MikroTik: Documentation Generation — Reporting for Portfolio Demo](Project_013849/README.md) |
+| 013850 | [MikroTik: Documentation Generation — Usability Improvement for Portfolio Demo](Project_013850/README.md) |
+| 013851 | [MikroTik: Automation — Baseline Setup for School Lab](Project_013851/README.md) |
+| 013852 | [MikroTik: Automation — Automation for School Lab](Project_013852/README.md) |
+| 013853 | [MikroTik: Automation — Recovery for School Lab](Project_013853/README.md) |
+| 013854 | [MikroTik: Automation — Reporting for School Lab](Project_013854/README.md) |
+| 013855 | [MikroTik: Automation — Usability Improvement for School Lab](Project_013855/README.md) |
+| 013856 | [MikroTik: Automation — Baseline Setup for Small Business](Project_013856/README.md) |
+| 013857 | [MikroTik: Automation — Automation for Small Business](Project_013857/README.md) |
+| 013858 | [MikroTik: Automation — Recovery for Small Business](Project_013858/README.md) |
+| 013859 | [MikroTik: Automation — Reporting for Small Business](Project_013859/README.md) |
+| 013860 | [MikroTik: Automation — Usability Improvement for Small Business](Project_013860/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
