@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006958 | [Cisco Packet Tracer: Recovery Test — Recovery for Small Business](Project_006958/README.md) |
 | 006959 | [Cisco Packet Tracer: Recovery Test — Reporting for Small Business](Project_006959/README.md) |
 | 006960 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Small Business](Project_006960/README.md) |
+| 006961 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Home Development](Project_006961/README.md) |
+| 006962 | [Cisco Packet Tracer: Recovery Test — Automation for Home Development](Project_006962/README.md) |
+| 006963 | [Cisco Packet Tracer: Recovery Test — Recovery for Home Development](Project_006963/README.md) |
+| 006964 | [Cisco Packet Tracer: Recovery Test — Reporting for Home Development](Project_006964/README.md) |
+| 006965 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Home Development](Project_006965/README.md) |
+| 006966 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Public Dataset](Project_006966/README.md) |
+| 006967 | [Cisco Packet Tracer: Recovery Test — Automation for Public Dataset](Project_006967/README.md) |
+| 006968 | [Cisco Packet Tracer: Recovery Test — Recovery for Public Dataset](Project_006968/README.md) |
+| 006969 | [Cisco Packet Tracer: Recovery Test — Reporting for Public Dataset](Project_006969/README.md) |
+| 006970 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Public Dataset](Project_006970/README.md) |
+| 006971 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Branch Office Simulator](Project_006971/README.md) |
+| 006972 | [Cisco Packet Tracer: Recovery Test — Automation for Branch Office Simulator](Project_006972/README.md) |
+| 006973 | [Cisco Packet Tracer: Recovery Test — Recovery for Branch Office Simulator](Project_006973/README.md) |
+| 006974 | [Cisco Packet Tracer: Recovery Test — Reporting for Branch Office Simulator](Project_006974/README.md) |
+| 006975 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Branch Office Simulator](Project_006975/README.md) |
+| 006976 | [Cisco Packet Tracer: Recovery Test — Baseline Setup for Offline Classroom](Project_006976/README.md) |
+| 006977 | [Cisco Packet Tracer: Recovery Test — Automation for Offline Classroom](Project_006977/README.md) |
+| 006978 | [Cisco Packet Tracer: Recovery Test — Recovery for Offline Classroom](Project_006978/README.md) |
+| 006979 | [Cisco Packet Tracer: Recovery Test — Reporting for Offline Classroom](Project_006979/README.md) |
+| 006980 | [Cisco Packet Tracer: Recovery Test — Usability Improvement for Offline Classroom](Project_006980/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
