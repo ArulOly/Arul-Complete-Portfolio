@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011938 | [pfSense: Visual Reporting — Recovery for Two-Node Lab](Project_011938/README.md) |
 | 011939 | [pfSense: Visual Reporting — Reporting for Two-Node Lab](Project_011939/README.md) |
 | 011940 | [pfSense: Visual Reporting — Usability Improvement for Two-Node Lab](Project_011940/README.md) |
+| 011941 | [pfSense: Visual Reporting — Baseline Setup for Help Desk](Project_011941/README.md) |
+| 011942 | [pfSense: Visual Reporting — Automation for Help Desk](Project_011942/README.md) |
+| 011943 | [pfSense: Visual Reporting — Recovery for Help Desk](Project_011943/README.md) |
+| 011944 | [pfSense: Visual Reporting — Reporting for Help Desk](Project_011944/README.md) |
+| 011945 | [pfSense: Visual Reporting — Usability Improvement for Help Desk](Project_011945/README.md) |
+| 011946 | [pfSense: Visual Reporting — Baseline Setup for Portfolio Demo](Project_011946/README.md) |
+| 011947 | [pfSense: Visual Reporting — Automation for Portfolio Demo](Project_011947/README.md) |
+| 011948 | [pfSense: Visual Reporting — Recovery for Portfolio Demo](Project_011948/README.md) |
+| 011949 | [pfSense: Visual Reporting — Reporting for Portfolio Demo](Project_011949/README.md) |
+| 011950 | [pfSense: Visual Reporting — Usability Improvement for Portfolio Demo](Project_011950/README.md) |
+| 011951 | [pfSense: Recovery Test — Baseline Setup for School Lab](Project_011951/README.md) |
+| 011952 | [pfSense: Recovery Test — Automation for School Lab](Project_011952/README.md) |
+| 011953 | [pfSense: Recovery Test — Recovery for School Lab](Project_011953/README.md) |
+| 011954 | [pfSense: Recovery Test — Reporting for School Lab](Project_011954/README.md) |
+| 011955 | [pfSense: Recovery Test — Usability Improvement for School Lab](Project_011955/README.md) |
+| 011956 | [pfSense: Recovery Test — Baseline Setup for Small Business](Project_011956/README.md) |
+| 011957 | [pfSense: Recovery Test — Automation for Small Business](Project_011957/README.md) |
+| 011958 | [pfSense: Recovery Test — Recovery for Small Business](Project_011958/README.md) |
+| 011959 | [pfSense: Recovery Test — Reporting for Small Business](Project_011959/README.md) |
+| 011960 | [pfSense: Recovery Test — Usability Improvement for Small Business](Project_011960/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
