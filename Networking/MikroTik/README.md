@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013638 | [MikroTik: Service Check — Recovery for Two-Node Lab](Project_013638/README.md) |
 | 013639 | [MikroTik: Service Check — Reporting for Two-Node Lab](Project_013639/README.md) |
 | 013640 | [MikroTik: Service Check — Usability Improvement for Two-Node Lab](Project_013640/README.md) |
+| 013641 | [MikroTik: Service Check — Baseline Setup for Help Desk](Project_013641/README.md) |
+| 013642 | [MikroTik: Service Check — Automation for Help Desk](Project_013642/README.md) |
+| 013643 | [MikroTik: Service Check — Recovery for Help Desk](Project_013643/README.md) |
+| 013644 | [MikroTik: Service Check — Reporting for Help Desk](Project_013644/README.md) |
+| 013645 | [MikroTik: Service Check — Usability Improvement for Help Desk](Project_013645/README.md) |
+| 013646 | [MikroTik: Service Check — Baseline Setup for Portfolio Demo](Project_013646/README.md) |
+| 013647 | [MikroTik: Service Check — Automation for Portfolio Demo](Project_013647/README.md) |
+| 013648 | [MikroTik: Service Check — Recovery for Portfolio Demo](Project_013648/README.md) |
+| 013649 | [MikroTik: Service Check — Reporting for Portfolio Demo](Project_013649/README.md) |
+| 013650 | [MikroTik: Service Check — Usability Improvement for Portfolio Demo](Project_013650/README.md) |
+| 013651 | [MikroTik: Configuration Comparison — Baseline Setup for School Lab](Project_013651/README.md) |
+| 013652 | [MikroTik: Configuration Comparison — Automation for School Lab](Project_013652/README.md) |
+| 013653 | [MikroTik: Configuration Comparison — Recovery for School Lab](Project_013653/README.md) |
+| 013654 | [MikroTik: Configuration Comparison — Reporting for School Lab](Project_013654/README.md) |
+| 013655 | [MikroTik: Configuration Comparison — Usability Improvement for School Lab](Project_013655/README.md) |
+| 013656 | [MikroTik: Configuration Comparison — Baseline Setup for Small Business](Project_013656/README.md) |
+| 013657 | [MikroTik: Configuration Comparison — Automation for Small Business](Project_013657/README.md) |
+| 013658 | [MikroTik: Configuration Comparison — Recovery for Small Business](Project_013658/README.md) |
+| 013659 | [MikroTik: Configuration Comparison — Reporting for Small Business](Project_013659/README.md) |
+| 013660 | [MikroTik: Configuration Comparison — Usability Improvement for Small Business](Project_013660/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
