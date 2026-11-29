@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001078 | [Windows Server 2025: Monitoring — Recovery for Offline Classroom](Project_001078/README.md) |
 | 001079 | [Windows Server 2025: Monitoring — Reporting for Offline Classroom](Project_001079/README.md) |
 | 001080 | [Windows Server 2025: Monitoring — Usability Improvement for Offline Classroom](Project_001080/README.md) |
+| 001081 | [Windows Server 2025: Monitoring — Baseline Setup for Single-Host Lab](Project_001081/README.md) |
+| 001082 | [Windows Server 2025: Monitoring — Automation for Single-Host Lab](Project_001082/README.md) |
+| 001083 | [Windows Server 2025: Monitoring — Recovery for Single-Host Lab](Project_001083/README.md) |
+| 001084 | [Windows Server 2025: Monitoring — Reporting for Single-Host Lab](Project_001084/README.md) |
+| 001085 | [Windows Server 2025: Monitoring — Usability Improvement for Single-Host Lab](Project_001085/README.md) |
+| 001086 | [Windows Server 2025: Monitoring — Baseline Setup for Two-Node Lab](Project_001086/README.md) |
+| 001087 | [Windows Server 2025: Monitoring — Automation for Two-Node Lab](Project_001087/README.md) |
+| 001088 | [Windows Server 2025: Monitoring — Recovery for Two-Node Lab](Project_001088/README.md) |
+| 001089 | [Windows Server 2025: Monitoring — Reporting for Two-Node Lab](Project_001089/README.md) |
+| 001090 | [Windows Server 2025: Monitoring — Usability Improvement for Two-Node Lab](Project_001090/README.md) |
+| 001091 | [Windows Server 2025: Monitoring — Baseline Setup for Help Desk](Project_001091/README.md) |
+| 001092 | [Windows Server 2025: Monitoring — Automation for Help Desk](Project_001092/README.md) |
+| 001093 | [Windows Server 2025: Monitoring — Recovery for Help Desk](Project_001093/README.md) |
+| 001094 | [Windows Server 2025: Monitoring — Reporting for Help Desk](Project_001094/README.md) |
+| 001095 | [Windows Server 2025: Monitoring — Usability Improvement for Help Desk](Project_001095/README.md) |
+| 001096 | [Windows Server 2025: Monitoring — Baseline Setup for Portfolio Demo](Project_001096/README.md) |
+| 001097 | [Windows Server 2025: Monitoring — Automation for Portfolio Demo](Project_001097/README.md) |
+| 001098 | [Windows Server 2025: Monitoring — Recovery for Portfolio Demo](Project_001098/README.md) |
+| 001099 | [Windows Server 2025: Monitoring — Reporting for Portfolio Demo](Project_001099/README.md) |
+| 001100 | [Windows Server 2025: Monitoring — Usability Improvement for Portfolio Demo](Project_001100/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
