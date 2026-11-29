@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 500
+**Projects documented** 520
 
 ## Technology and setup
 
@@ -514,5 +514,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001498 | [Windows Server 2025: Scheduled Reporting — Recovery for Portfolio Demo](Project_001498/README.md) |
 | 001499 | [Windows Server 2025: Scheduled Reporting — Reporting for Portfolio Demo](Project_001499/README.md) |
 | 001500 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_001500/README.md) |
+| 001501 | [Windows Server 2025: Access Review — Baseline Setup for School Lab](Project_001501/README.md) |
+| 001502 | [Windows Server 2025: Access Review — Automation for School Lab](Project_001502/README.md) |
+| 001503 | [Windows Server 2025: Access Review — Recovery for School Lab](Project_001503/README.md) |
+| 001504 | [Windows Server 2025: Access Review — Reporting for School Lab](Project_001504/README.md) |
+| 001505 | [Windows Server 2025: Access Review — Usability Improvement for School Lab](Project_001505/README.md) |
+| 001506 | [Windows Server 2025: Access Review — Baseline Setup for Small Business](Project_001506/README.md) |
+| 001507 | [Windows Server 2025: Access Review — Automation for Small Business](Project_001507/README.md) |
+| 001508 | [Windows Server 2025: Access Review — Recovery for Small Business](Project_001508/README.md) |
+| 001509 | [Windows Server 2025: Access Review — Reporting for Small Business](Project_001509/README.md) |
+| 001510 | [Windows Server 2025: Access Review — Usability Improvement for Small Business](Project_001510/README.md) |
+| 001511 | [Windows Server 2025: Access Review — Baseline Setup for Home Development](Project_001511/README.md) |
+| 001512 | [Windows Server 2025: Access Review — Automation for Home Development](Project_001512/README.md) |
+| 001513 | [Windows Server 2025: Access Review — Recovery for Home Development](Project_001513/README.md) |
+| 001514 | [Windows Server 2025: Access Review — Reporting for Home Development](Project_001514/README.md) |
+| 001515 | [Windows Server 2025: Access Review — Usability Improvement for Home Development](Project_001515/README.md) |
+| 001516 | [Windows Server 2025: Access Review — Baseline Setup for Public Dataset](Project_001516/README.md) |
+| 001517 | [Windows Server 2025: Access Review — Automation for Public Dataset](Project_001517/README.md) |
+| 001518 | [Windows Server 2025: Access Review — Recovery for Public Dataset](Project_001518/README.md) |
+| 001519 | [Windows Server 2025: Access Review — Reporting for Public Dataset](Project_001519/README.md) |
+| 001520 | [Windows Server 2025: Access Review — Usability Improvement for Public Dataset](Project_001520/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
