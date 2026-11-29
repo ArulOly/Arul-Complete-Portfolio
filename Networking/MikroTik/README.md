@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013558 | [MikroTik: Performance Baseline — Recovery for Small Business](Project_013558/README.md) |
 | 013559 | [MikroTik: Performance Baseline — Reporting for Small Business](Project_013559/README.md) |
 | 013560 | [MikroTik: Performance Baseline — Usability Improvement for Small Business](Project_013560/README.md) |
+| 013561 | [MikroTik: Performance Baseline — Baseline Setup for Home Development](Project_013561/README.md) |
+| 013562 | [MikroTik: Performance Baseline — Automation for Home Development](Project_013562/README.md) |
+| 013563 | [MikroTik: Performance Baseline — Recovery for Home Development](Project_013563/README.md) |
+| 013564 | [MikroTik: Performance Baseline — Reporting for Home Development](Project_013564/README.md) |
+| 013565 | [MikroTik: Performance Baseline — Usability Improvement for Home Development](Project_013565/README.md) |
+| 013566 | [MikroTik: Performance Baseline — Baseline Setup for Public Dataset](Project_013566/README.md) |
+| 013567 | [MikroTik: Performance Baseline — Automation for Public Dataset](Project_013567/README.md) |
+| 013568 | [MikroTik: Performance Baseline — Recovery for Public Dataset](Project_013568/README.md) |
+| 013569 | [MikroTik: Performance Baseline — Reporting for Public Dataset](Project_013569/README.md) |
+| 013570 | [MikroTik: Performance Baseline — Usability Improvement for Public Dataset](Project_013570/README.md) |
+| 013571 | [MikroTik: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_013571/README.md) |
+| 013572 | [MikroTik: Performance Baseline — Automation for Branch Office Simulator](Project_013572/README.md) |
+| 013573 | [MikroTik: Performance Baseline — Recovery for Branch Office Simulator](Project_013573/README.md) |
+| 013574 | [MikroTik: Performance Baseline — Reporting for Branch Office Simulator](Project_013574/README.md) |
+| 013575 | [MikroTik: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_013575/README.md) |
+| 013576 | [MikroTik: Performance Baseline — Baseline Setup for Offline Classroom](Project_013576/README.md) |
+| 013577 | [MikroTik: Performance Baseline — Automation for Offline Classroom](Project_013577/README.md) |
+| 013578 | [MikroTik: Performance Baseline — Recovery for Offline Classroom](Project_013578/README.md) |
+| 013579 | [MikroTik: Performance Baseline — Reporting for Offline Classroom](Project_013579/README.md) |
+| 013580 | [MikroTik: Performance Baseline — Usability Improvement for Offline Classroom](Project_013580/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
