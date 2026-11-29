@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009758 | [VMware: Data Validation — Recovery for Small Business](Project_009758/README.md) |
 | 009759 | [VMware: Data Validation — Reporting for Small Business](Project_009759/README.md) |
 | 009760 | [VMware: Data Validation — Usability Improvement for Small Business](Project_009760/README.md) |
+| 009761 | [VMware: Data Validation — Baseline Setup for Home Development](Project_009761/README.md) |
+| 009762 | [VMware: Data Validation — Automation for Home Development](Project_009762/README.md) |
+| 009763 | [VMware: Data Validation — Recovery for Home Development](Project_009763/README.md) |
+| 009764 | [VMware: Data Validation — Reporting for Home Development](Project_009764/README.md) |
+| 009765 | [VMware: Data Validation — Usability Improvement for Home Development](Project_009765/README.md) |
+| 009766 | [VMware: Data Validation — Baseline Setup for Public Dataset](Project_009766/README.md) |
+| 009767 | [VMware: Data Validation — Automation for Public Dataset](Project_009767/README.md) |
+| 009768 | [VMware: Data Validation — Recovery for Public Dataset](Project_009768/README.md) |
+| 009769 | [VMware: Data Validation — Reporting for Public Dataset](Project_009769/README.md) |
+| 009770 | [VMware: Data Validation — Usability Improvement for Public Dataset](Project_009770/README.md) |
+| 009771 | [VMware: Data Validation — Baseline Setup for Branch Office Simulator](Project_009771/README.md) |
+| 009772 | [VMware: Data Validation — Automation for Branch Office Simulator](Project_009772/README.md) |
+| 009773 | [VMware: Data Validation — Recovery for Branch Office Simulator](Project_009773/README.md) |
+| 009774 | [VMware: Data Validation — Reporting for Branch Office Simulator](Project_009774/README.md) |
+| 009775 | [VMware: Data Validation — Usability Improvement for Branch Office Simulator](Project_009775/README.md) |
+| 009776 | [VMware: Data Validation — Baseline Setup for Offline Classroom](Project_009776/README.md) |
+| 009777 | [VMware: Data Validation — Automation for Offline Classroom](Project_009777/README.md) |
+| 009778 | [VMware: Data Validation — Recovery for Offline Classroom](Project_009778/README.md) |
+| 009779 | [VMware: Data Validation — Reporting for Offline Classroom](Project_009779/README.md) |
+| 009780 | [VMware: Data Validation — Usability Improvement for Offline Classroom](Project_009780/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
