@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010138 | [Proxmox: Audit — Recovery for Two-Node Lab](Project_010138/README.md) |
 | 010139 | [Proxmox: Audit — Reporting for Two-Node Lab](Project_010139/README.md) |
 | 010140 | [Proxmox: Audit — Usability Improvement for Two-Node Lab](Project_010140/README.md) |
+| 010141 | [Proxmox: Audit — Baseline Setup for Help Desk](Project_010141/README.md) |
+| 010142 | [Proxmox: Audit — Automation for Help Desk](Project_010142/README.md) |
+| 010143 | [Proxmox: Audit — Recovery for Help Desk](Project_010143/README.md) |
+| 010144 | [Proxmox: Audit — Reporting for Help Desk](Project_010144/README.md) |
+| 010145 | [Proxmox: Audit — Usability Improvement for Help Desk](Project_010145/README.md) |
+| 010146 | [Proxmox: Audit — Baseline Setup for Portfolio Demo](Project_010146/README.md) |
+| 010147 | [Proxmox: Audit — Automation for Portfolio Demo](Project_010147/README.md) |
+| 010148 | [Proxmox: Audit — Recovery for Portfolio Demo](Project_010148/README.md) |
+| 010149 | [Proxmox: Audit — Reporting for Portfolio Demo](Project_010149/README.md) |
+| 010150 | [Proxmox: Audit — Usability Improvement for Portfolio Demo](Project_010150/README.md) |
+| 010151 | [Proxmox: Log Analysis — Baseline Setup for School Lab](Project_010151/README.md) |
+| 010152 | [Proxmox: Log Analysis — Automation for School Lab](Project_010152/README.md) |
+| 010153 | [Proxmox: Log Analysis — Recovery for School Lab](Project_010153/README.md) |
+| 010154 | [Proxmox: Log Analysis — Reporting for School Lab](Project_010154/README.md) |
+| 010155 | [Proxmox: Log Analysis — Usability Improvement for School Lab](Project_010155/README.md) |
+| 010156 | [Proxmox: Log Analysis — Baseline Setup for Small Business](Project_010156/README.md) |
+| 010157 | [Proxmox: Log Analysis — Automation for Small Business](Project_010157/README.md) |
+| 010158 | [Proxmox: Log Analysis — Recovery for Small Business](Project_010158/README.md) |
+| 010159 | [Proxmox: Log Analysis — Reporting for Small Business](Project_010159/README.md) |
+| 010160 | [Proxmox: Log Analysis — Usability Improvement for Small Business](Project_010160/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
