@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012398 | [OPNsense: Dashboard — Recovery for Portfolio Demo](Project_012398/README.md) |
 | 012399 | [OPNsense: Dashboard — Reporting for Portfolio Demo](Project_012399/README.md) |
 | 012400 | [OPNsense: Dashboard — Usability Improvement for Portfolio Demo](Project_012400/README.md) |
+| 012401 | [OPNsense: Alerting — Baseline Setup for School Lab](Project_012401/README.md) |
+| 012402 | [OPNsense: Alerting — Automation for School Lab](Project_012402/README.md) |
+| 012403 | [OPNsense: Alerting — Recovery for School Lab](Project_012403/README.md) |
+| 012404 | [OPNsense: Alerting — Reporting for School Lab](Project_012404/README.md) |
+| 012405 | [OPNsense: Alerting — Usability Improvement for School Lab](Project_012405/README.md) |
+| 012406 | [OPNsense: Alerting — Baseline Setup for Small Business](Project_012406/README.md) |
+| 012407 | [OPNsense: Alerting — Automation for Small Business](Project_012407/README.md) |
+| 012408 | [OPNsense: Alerting — Recovery for Small Business](Project_012408/README.md) |
+| 012409 | [OPNsense: Alerting — Reporting for Small Business](Project_012409/README.md) |
+| 012410 | [OPNsense: Alerting — Usability Improvement for Small Business](Project_012410/README.md) |
+| 012411 | [OPNsense: Alerting — Baseline Setup for Home Development](Project_012411/README.md) |
+| 012412 | [OPNsense: Alerting — Automation for Home Development](Project_012412/README.md) |
+| 012413 | [OPNsense: Alerting — Recovery for Home Development](Project_012413/README.md) |
+| 012414 | [OPNsense: Alerting — Reporting for Home Development](Project_012414/README.md) |
+| 012415 | [OPNsense: Alerting — Usability Improvement for Home Development](Project_012415/README.md) |
+| 012416 | [OPNsense: Alerting — Baseline Setup for Public Dataset](Project_012416/README.md) |
+| 012417 | [OPNsense: Alerting — Automation for Public Dataset](Project_012417/README.md) |
+| 012418 | [OPNsense: Alerting — Recovery for Public Dataset](Project_012418/README.md) |
+| 012419 | [OPNsense: Alerting — Reporting for Public Dataset](Project_012419/README.md) |
+| 012420 | [OPNsense: Alerting — Usability Improvement for Public Dataset](Project_012420/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
