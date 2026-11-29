@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 200
+**Projects documented** 220
 
 ## Technology and setup
 
@@ -214,5 +214,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007198 | [Cisco IOS: Log Analysis — Recovery for Portfolio Demo](Project_007198/README.md) |
 | 007199 | [Cisco IOS: Log Analysis — Reporting for Portfolio Demo](Project_007199/README.md) |
 | 007200 | [Cisco IOS: Log Analysis — Usability Improvement for Portfolio Demo](Project_007200/README.md) |
+| 007201 | [Cisco IOS: Backup Verification — Baseline Setup for School Lab](Project_007201/README.md) |
+| 007202 | [Cisco IOS: Backup Verification — Automation for School Lab](Project_007202/README.md) |
+| 007203 | [Cisco IOS: Backup Verification — Recovery for School Lab](Project_007203/README.md) |
+| 007204 | [Cisco IOS: Backup Verification — Reporting for School Lab](Project_007204/README.md) |
+| 007205 | [Cisco IOS: Backup Verification — Usability Improvement for School Lab](Project_007205/README.md) |
+| 007206 | [Cisco IOS: Backup Verification — Baseline Setup for Small Business](Project_007206/README.md) |
+| 007207 | [Cisco IOS: Backup Verification — Automation for Small Business](Project_007207/README.md) |
+| 007208 | [Cisco IOS: Backup Verification — Recovery for Small Business](Project_007208/README.md) |
+| 007209 | [Cisco IOS: Backup Verification — Reporting for Small Business](Project_007209/README.md) |
+| 007210 | [Cisco IOS: Backup Verification — Usability Improvement for Small Business](Project_007210/README.md) |
+| 007211 | [Cisco IOS: Backup Verification — Baseline Setup for Home Development](Project_007211/README.md) |
+| 007212 | [Cisco IOS: Backup Verification — Automation for Home Development](Project_007212/README.md) |
+| 007213 | [Cisco IOS: Backup Verification — Recovery for Home Development](Project_007213/README.md) |
+| 007214 | [Cisco IOS: Backup Verification — Reporting for Home Development](Project_007214/README.md) |
+| 007215 | [Cisco IOS: Backup Verification — Usability Improvement for Home Development](Project_007215/README.md) |
+| 007216 | [Cisco IOS: Backup Verification — Baseline Setup for Public Dataset](Project_007216/README.md) |
+| 007217 | [Cisco IOS: Backup Verification — Automation for Public Dataset](Project_007217/README.md) |
+| 007218 | [Cisco IOS: Backup Verification — Recovery for Public Dataset](Project_007218/README.md) |
+| 007219 | [Cisco IOS: Backup Verification — Reporting for Public Dataset](Project_007219/README.md) |
+| 007220 | [Cisco IOS: Backup Verification — Usability Improvement for Public Dataset](Project_007220/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
