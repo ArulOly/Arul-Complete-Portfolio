@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011898 | [pfSense: Automation — Recovery for Portfolio Demo](Project_011898/README.md) |
 | 011899 | [pfSense: Automation — Reporting for Portfolio Demo](Project_011899/README.md) |
 | 011900 | [pfSense: Automation — Usability Improvement for Portfolio Demo](Project_011900/README.md) |
+| 011901 | [pfSense: Visual Reporting — Baseline Setup for School Lab](Project_011901/README.md) |
+| 011902 | [pfSense: Visual Reporting — Automation for School Lab](Project_011902/README.md) |
+| 011903 | [pfSense: Visual Reporting — Recovery for School Lab](Project_011903/README.md) |
+| 011904 | [pfSense: Visual Reporting — Reporting for School Lab](Project_011904/README.md) |
+| 011905 | [pfSense: Visual Reporting — Usability Improvement for School Lab](Project_011905/README.md) |
+| 011906 | [pfSense: Visual Reporting — Baseline Setup for Small Business](Project_011906/README.md) |
+| 011907 | [pfSense: Visual Reporting — Automation for Small Business](Project_011907/README.md) |
+| 011908 | [pfSense: Visual Reporting — Recovery for Small Business](Project_011908/README.md) |
+| 011909 | [pfSense: Visual Reporting — Reporting for Small Business](Project_011909/README.md) |
+| 011910 | [pfSense: Visual Reporting — Usability Improvement for Small Business](Project_011910/README.md) |
+| 011911 | [pfSense: Visual Reporting — Baseline Setup for Home Development](Project_011911/README.md) |
+| 011912 | [pfSense: Visual Reporting — Automation for Home Development](Project_011912/README.md) |
+| 011913 | [pfSense: Visual Reporting — Recovery for Home Development](Project_011913/README.md) |
+| 011914 | [pfSense: Visual Reporting — Reporting for Home Development](Project_011914/README.md) |
+| 011915 | [pfSense: Visual Reporting — Usability Improvement for Home Development](Project_011915/README.md) |
+| 011916 | [pfSense: Visual Reporting — Baseline Setup for Public Dataset](Project_011916/README.md) |
+| 011917 | [pfSense: Visual Reporting — Automation for Public Dataset](Project_011917/README.md) |
+| 011918 | [pfSense: Visual Reporting — Recovery for Public Dataset](Project_011918/README.md) |
+| 011919 | [pfSense: Visual Reporting — Reporting for Public Dataset](Project_011919/README.md) |
+| 011920 | [pfSense: Visual Reporting — Usability Improvement for Public Dataset](Project_011920/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
