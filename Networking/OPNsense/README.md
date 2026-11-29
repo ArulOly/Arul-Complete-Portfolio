@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012578 | [OPNsense: Performance Baseline — Recovery for Offline Classroom](Project_012578/README.md) |
 | 012579 | [OPNsense: Performance Baseline — Reporting for Offline Classroom](Project_012579/README.md) |
 | 012580 | [OPNsense: Performance Baseline — Usability Improvement for Offline Classroom](Project_012580/README.md) |
+| 012581 | [OPNsense: Performance Baseline — Baseline Setup for Single-Host Lab](Project_012581/README.md) |
+| 012582 | [OPNsense: Performance Baseline — Automation for Single-Host Lab](Project_012582/README.md) |
+| 012583 | [OPNsense: Performance Baseline — Recovery for Single-Host Lab](Project_012583/README.md) |
+| 012584 | [OPNsense: Performance Baseline — Reporting for Single-Host Lab](Project_012584/README.md) |
+| 012585 | [OPNsense: Performance Baseline — Usability Improvement for Single-Host Lab](Project_012585/README.md) |
+| 012586 | [OPNsense: Performance Baseline — Baseline Setup for Two-Node Lab](Project_012586/README.md) |
+| 012587 | [OPNsense: Performance Baseline — Automation for Two-Node Lab](Project_012587/README.md) |
+| 012588 | [OPNsense: Performance Baseline — Recovery for Two-Node Lab](Project_012588/README.md) |
+| 012589 | [OPNsense: Performance Baseline — Reporting for Two-Node Lab](Project_012589/README.md) |
+| 012590 | [OPNsense: Performance Baseline — Usability Improvement for Two-Node Lab](Project_012590/README.md) |
+| 012591 | [OPNsense: Performance Baseline — Baseline Setup for Help Desk](Project_012591/README.md) |
+| 012592 | [OPNsense: Performance Baseline — Automation for Help Desk](Project_012592/README.md) |
+| 012593 | [OPNsense: Performance Baseline — Recovery for Help Desk](Project_012593/README.md) |
+| 012594 | [OPNsense: Performance Baseline — Reporting for Help Desk](Project_012594/README.md) |
+| 012595 | [OPNsense: Performance Baseline — Usability Improvement for Help Desk](Project_012595/README.md) |
+| 012596 | [OPNsense: Performance Baseline — Baseline Setup for Portfolio Demo](Project_012596/README.md) |
+| 012597 | [OPNsense: Performance Baseline — Automation for Portfolio Demo](Project_012597/README.md) |
+| 012598 | [OPNsense: Performance Baseline — Recovery for Portfolio Demo](Project_012598/README.md) |
+| 012599 | [OPNsense: Performance Baseline — Reporting for Portfolio Demo](Project_012599/README.md) |
+| 012600 | [OPNsense: Performance Baseline — Usability Improvement for Portfolio Demo](Project_012600/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
