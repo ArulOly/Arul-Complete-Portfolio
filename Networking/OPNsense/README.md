@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012778 | [OPNsense: Data Validation — Recovery for Offline Classroom](Project_012778/README.md) |
 | 012779 | [OPNsense: Data Validation — Reporting for Offline Classroom](Project_012779/README.md) |
 | 012780 | [OPNsense: Data Validation — Usability Improvement for Offline Classroom](Project_012780/README.md) |
+| 012781 | [OPNsense: Data Validation — Baseline Setup for Single-Host Lab](Project_012781/README.md) |
+| 012782 | [OPNsense: Data Validation — Automation for Single-Host Lab](Project_012782/README.md) |
+| 012783 | [OPNsense: Data Validation — Recovery for Single-Host Lab](Project_012783/README.md) |
+| 012784 | [OPNsense: Data Validation — Reporting for Single-Host Lab](Project_012784/README.md) |
+| 012785 | [OPNsense: Data Validation — Usability Improvement for Single-Host Lab](Project_012785/README.md) |
+| 012786 | [OPNsense: Data Validation — Baseline Setup for Two-Node Lab](Project_012786/README.md) |
+| 012787 | [OPNsense: Data Validation — Automation for Two-Node Lab](Project_012787/README.md) |
+| 012788 | [OPNsense: Data Validation — Recovery for Two-Node Lab](Project_012788/README.md) |
+| 012789 | [OPNsense: Data Validation — Reporting for Two-Node Lab](Project_012789/README.md) |
+| 012790 | [OPNsense: Data Validation — Usability Improvement for Two-Node Lab](Project_012790/README.md) |
+| 012791 | [OPNsense: Data Validation — Baseline Setup for Help Desk](Project_012791/README.md) |
+| 012792 | [OPNsense: Data Validation — Automation for Help Desk](Project_012792/README.md) |
+| 012793 | [OPNsense: Data Validation — Recovery for Help Desk](Project_012793/README.md) |
+| 012794 | [OPNsense: Data Validation — Reporting for Help Desk](Project_012794/README.md) |
+| 012795 | [OPNsense: Data Validation — Usability Improvement for Help Desk](Project_012795/README.md) |
+| 012796 | [OPNsense: Data Validation — Baseline Setup for Portfolio Demo](Project_012796/README.md) |
+| 012797 | [OPNsense: Data Validation — Automation for Portfolio Demo](Project_012797/README.md) |
+| 012798 | [OPNsense: Data Validation — Recovery for Portfolio Demo](Project_012798/README.md) |
+| 012799 | [OPNsense: Data Validation — Reporting for Portfolio Demo](Project_012799/README.md) |
+| 012800 | [OPNsense: Data Validation — Usability Improvement for Portfolio Demo](Project_012800/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
