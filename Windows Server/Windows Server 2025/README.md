@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001338 | [Windows Server 2025: Data Export — Recovery for Two-Node Lab](Project_001338/README.md) |
 | 001339 | [Windows Server 2025: Data Export — Reporting for Two-Node Lab](Project_001339/README.md) |
 | 001340 | [Windows Server 2025: Data Export — Usability Improvement for Two-Node Lab](Project_001340/README.md) |
+| 001341 | [Windows Server 2025: Data Export — Baseline Setup for Help Desk](Project_001341/README.md) |
+| 001342 | [Windows Server 2025: Data Export — Automation for Help Desk](Project_001342/README.md) |
+| 001343 | [Windows Server 2025: Data Export — Recovery for Help Desk](Project_001343/README.md) |
+| 001344 | [Windows Server 2025: Data Export — Reporting for Help Desk](Project_001344/README.md) |
+| 001345 | [Windows Server 2025: Data Export — Usability Improvement for Help Desk](Project_001345/README.md) |
+| 001346 | [Windows Server 2025: Data Export — Baseline Setup for Portfolio Demo](Project_001346/README.md) |
+| 001347 | [Windows Server 2025: Data Export — Automation for Portfolio Demo](Project_001347/README.md) |
+| 001348 | [Windows Server 2025: Data Export — Recovery for Portfolio Demo](Project_001348/README.md) |
+| 001349 | [Windows Server 2025: Data Export — Reporting for Portfolio Demo](Project_001349/README.md) |
+| 001350 | [Windows Server 2025: Data Export — Usability Improvement for Portfolio Demo](Project_001350/README.md) |
+| 001351 | [Windows Server 2025: Dashboard — Baseline Setup for School Lab](Project_001351/README.md) |
+| 001352 | [Windows Server 2025: Dashboard — Automation for School Lab](Project_001352/README.md) |
+| 001353 | [Windows Server 2025: Dashboard — Recovery for School Lab](Project_001353/README.md) |
+| 001354 | [Windows Server 2025: Dashboard — Reporting for School Lab](Project_001354/README.md) |
+| 001355 | [Windows Server 2025: Dashboard — Usability Improvement for School Lab](Project_001355/README.md) |
+| 001356 | [Windows Server 2025: Dashboard — Baseline Setup for Small Business](Project_001356/README.md) |
+| 001357 | [Windows Server 2025: Dashboard — Automation for Small Business](Project_001357/README.md) |
+| 001358 | [Windows Server 2025: Dashboard — Recovery for Small Business](Project_001358/README.md) |
+| 001359 | [Windows Server 2025: Dashboard — Reporting for Small Business](Project_001359/README.md) |
+| 001360 | [Windows Server 2025: Dashboard — Usability Improvement for Small Business](Project_001360/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
