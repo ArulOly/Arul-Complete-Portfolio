@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010058 | [Proxmox: Monitoring — Recovery for Small Business](Project_010058/README.md) |
 | 010059 | [Proxmox: Monitoring — Reporting for Small Business](Project_010059/README.md) |
 | 010060 | [Proxmox: Monitoring — Usability Improvement for Small Business](Project_010060/README.md) |
+| 010061 | [Proxmox: Monitoring — Baseline Setup for Home Development](Project_010061/README.md) |
+| 010062 | [Proxmox: Monitoring — Automation for Home Development](Project_010062/README.md) |
+| 010063 | [Proxmox: Monitoring — Recovery for Home Development](Project_010063/README.md) |
+| 010064 | [Proxmox: Monitoring — Reporting for Home Development](Project_010064/README.md) |
+| 010065 | [Proxmox: Monitoring — Usability Improvement for Home Development](Project_010065/README.md) |
+| 010066 | [Proxmox: Monitoring — Baseline Setup for Public Dataset](Project_010066/README.md) |
+| 010067 | [Proxmox: Monitoring — Automation for Public Dataset](Project_010067/README.md) |
+| 010068 | [Proxmox: Monitoring — Recovery for Public Dataset](Project_010068/README.md) |
+| 010069 | [Proxmox: Monitoring — Reporting for Public Dataset](Project_010069/README.md) |
+| 010070 | [Proxmox: Monitoring — Usability Improvement for Public Dataset](Project_010070/README.md) |
+| 010071 | [Proxmox: Monitoring — Baseline Setup for Branch Office Simulator](Project_010071/README.md) |
+| 010072 | [Proxmox: Monitoring — Automation for Branch Office Simulator](Project_010072/README.md) |
+| 010073 | [Proxmox: Monitoring — Recovery for Branch Office Simulator](Project_010073/README.md) |
+| 010074 | [Proxmox: Monitoring — Reporting for Branch Office Simulator](Project_010074/README.md) |
+| 010075 | [Proxmox: Monitoring — Usability Improvement for Branch Office Simulator](Project_010075/README.md) |
+| 010076 | [Proxmox: Monitoring — Baseline Setup for Offline Classroom](Project_010076/README.md) |
+| 010077 | [Proxmox: Monitoring — Automation for Offline Classroom](Project_010077/README.md) |
+| 010078 | [Proxmox: Monitoring — Recovery for Offline Classroom](Project_010078/README.md) |
+| 010079 | [Proxmox: Monitoring — Reporting for Offline Classroom](Project_010079/README.md) |
+| 010080 | [Proxmox: Monitoring — Usability Improvement for Offline Classroom](Project_010080/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
