@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007058 | [Cisco IOS: Monitoring — Recovery for Small Business](Project_007058/README.md) |
 | 007059 | [Cisco IOS: Monitoring — Reporting for Small Business](Project_007059/README.md) |
 | 007060 | [Cisco IOS: Monitoring — Usability Improvement for Small Business](Project_007060/README.md) |
+| 007061 | [Cisco IOS: Monitoring — Baseline Setup for Home Development](Project_007061/README.md) |
+| 007062 | [Cisco IOS: Monitoring — Automation for Home Development](Project_007062/README.md) |
+| 007063 | [Cisco IOS: Monitoring — Recovery for Home Development](Project_007063/README.md) |
+| 007064 | [Cisco IOS: Monitoring — Reporting for Home Development](Project_007064/README.md) |
+| 007065 | [Cisco IOS: Monitoring — Usability Improvement for Home Development](Project_007065/README.md) |
+| 007066 | [Cisco IOS: Monitoring — Baseline Setup for Public Dataset](Project_007066/README.md) |
+| 007067 | [Cisco IOS: Monitoring — Automation for Public Dataset](Project_007067/README.md) |
+| 007068 | [Cisco IOS: Monitoring — Recovery for Public Dataset](Project_007068/README.md) |
+| 007069 | [Cisco IOS: Monitoring — Reporting for Public Dataset](Project_007069/README.md) |
+| 007070 | [Cisco IOS: Monitoring — Usability Improvement for Public Dataset](Project_007070/README.md) |
+| 007071 | [Cisco IOS: Monitoring — Baseline Setup for Branch Office Simulator](Project_007071/README.md) |
+| 007072 | [Cisco IOS: Monitoring — Automation for Branch Office Simulator](Project_007072/README.md) |
+| 007073 | [Cisco IOS: Monitoring — Recovery for Branch Office Simulator](Project_007073/README.md) |
+| 007074 | [Cisco IOS: Monitoring — Reporting for Branch Office Simulator](Project_007074/README.md) |
+| 007075 | [Cisco IOS: Monitoring — Usability Improvement for Branch Office Simulator](Project_007075/README.md) |
+| 007076 | [Cisco IOS: Monitoring — Baseline Setup for Offline Classroom](Project_007076/README.md) |
+| 007077 | [Cisco IOS: Monitoring — Automation for Offline Classroom](Project_007077/README.md) |
+| 007078 | [Cisco IOS: Monitoring — Recovery for Offline Classroom](Project_007078/README.md) |
+| 007079 | [Cisco IOS: Monitoring — Reporting for Offline Classroom](Project_007079/README.md) |
+| 007080 | [Cisco IOS: Monitoring — Usability Improvement for Offline Classroom](Project_007080/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
