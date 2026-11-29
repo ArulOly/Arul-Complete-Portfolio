@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001158 | [Windows Server 2025: Log Analysis — Recovery for Small Business](Project_001158/README.md) |
 | 001159 | [Windows Server 2025: Log Analysis — Reporting for Small Business](Project_001159/README.md) |
 | 001160 | [Windows Server 2025: Log Analysis — Usability Improvement for Small Business](Project_001160/README.md) |
+| 001161 | [Windows Server 2025: Log Analysis — Baseline Setup for Home Development](Project_001161/README.md) |
+| 001162 | [Windows Server 2025: Log Analysis — Automation for Home Development](Project_001162/README.md) |
+| 001163 | [Windows Server 2025: Log Analysis — Recovery for Home Development](Project_001163/README.md) |
+| 001164 | [Windows Server 2025: Log Analysis — Reporting for Home Development](Project_001164/README.md) |
+| 001165 | [Windows Server 2025: Log Analysis — Usability Improvement for Home Development](Project_001165/README.md) |
+| 001166 | [Windows Server 2025: Log Analysis — Baseline Setup for Public Dataset](Project_001166/README.md) |
+| 001167 | [Windows Server 2025: Log Analysis — Automation for Public Dataset](Project_001167/README.md) |
+| 001168 | [Windows Server 2025: Log Analysis — Recovery for Public Dataset](Project_001168/README.md) |
+| 001169 | [Windows Server 2025: Log Analysis — Reporting for Public Dataset](Project_001169/README.md) |
+| 001170 | [Windows Server 2025: Log Analysis — Usability Improvement for Public Dataset](Project_001170/README.md) |
+| 001171 | [Windows Server 2025: Log Analysis — Baseline Setup for Branch Office Simulator](Project_001171/README.md) |
+| 001172 | [Windows Server 2025: Log Analysis — Automation for Branch Office Simulator](Project_001172/README.md) |
+| 001173 | [Windows Server 2025: Log Analysis — Recovery for Branch Office Simulator](Project_001173/README.md) |
+| 001174 | [Windows Server 2025: Log Analysis — Reporting for Branch Office Simulator](Project_001174/README.md) |
+| 001175 | [Windows Server 2025: Log Analysis — Usability Improvement for Branch Office Simulator](Project_001175/README.md) |
+| 001176 | [Windows Server 2025: Log Analysis — Baseline Setup for Offline Classroom](Project_001176/README.md) |
+| 001177 | [Windows Server 2025: Log Analysis — Automation for Offline Classroom](Project_001177/README.md) |
+| 001178 | [Windows Server 2025: Log Analysis — Recovery for Offline Classroom](Project_001178/README.md) |
+| 001179 | [Windows Server 2025: Log Analysis — Reporting for Offline Classroom](Project_001179/README.md) |
+| 001180 | [Windows Server 2025: Log Analysis — Usability Improvement for Offline Classroom](Project_001180/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
