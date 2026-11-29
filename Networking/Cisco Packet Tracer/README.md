@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006458 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Small Business](Project_006458/README.md) |
 | 006459 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Small Business](Project_006459/README.md) |
 | 006460 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Small Business](Project_006460/README.md) |
+| 006461 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Home Development](Project_006461/README.md) |
+| 006462 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Home Development](Project_006462/README.md) |
+| 006463 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Home Development](Project_006463/README.md) |
+| 006464 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Home Development](Project_006464/README.md) |
+| 006465 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Home Development](Project_006465/README.md) |
+| 006466 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Public Dataset](Project_006466/README.md) |
+| 006467 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Public Dataset](Project_006467/README.md) |
+| 006468 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Public Dataset](Project_006468/README.md) |
+| 006469 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Public Dataset](Project_006469/README.md) |
+| 006470 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Public Dataset](Project_006470/README.md) |
+| 006471 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_006471/README.md) |
+| 006472 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Branch Office Simulator](Project_006472/README.md) |
+| 006473 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Branch Office Simulator](Project_006473/README.md) |
+| 006474 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Branch Office Simulator](Project_006474/README.md) |
+| 006475 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_006475/README.md) |
+| 006476 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_006476/README.md) |
+| 006477 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Offline Classroom](Project_006477/README.md) |
+| 006478 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Offline Classroom](Project_006478/README.md) |
+| 006479 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Offline Classroom](Project_006479/README.md) |
+| 006480 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_006480/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
