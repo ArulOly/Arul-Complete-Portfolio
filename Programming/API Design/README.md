@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,400 of 2,000
+**Documented** 1,500 of 2,000
 
 ## Projects
 
@@ -1408,5 +1408,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 089398 | [Build A Summarization Baseline — Conference Schedule](Project_089398/README.md) |
 | 089399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_089399/README.md) |
 | 089400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_089400/README.md) |
+| 089401 | [Design A Classification Baseline — School Library](Project_089401/README.md) |
+| 089402 | [Design A Classification Baseline — Community Garden](Project_089402/README.md) |
+| 089403 | [Design A Classification Baseline — Public Transport Timetable](Project_089403/README.md) |
+| 089404 | [Design A Classification Baseline — Museum Exhibit](Project_089404/README.md) |
+| 089405 | [Design A Classification Baseline — Local Weather Archive](Project_089405/README.md) |
+| 089406 | [Design A Classification Baseline — Student Club](Project_089406/README.md) |
+| 089407 | [Design A Classification Baseline — Sports Tournament](Project_089407/README.md) |
+| 089408 | [Design A Classification Baseline — Recycling Program](Project_089408/README.md) |
+| 089409 | [Design A Classification Baseline — City Tree Inventory](Project_089409/README.md) |
+| 089410 | [Design A Classification Baseline — Classroom Attendance](Project_089410/README.md) |
+| 089411 | [Design A Classification Baseline — Volunteer Roster](Project_089411/README.md) |
+| 089412 | [Design A Classification Baseline — Small Bookstore](Project_089412/README.md) |
+| 089413 | [Design A Classification Baseline — Campus Cafeteria](Project_089413/README.md) |
+| 089414 | [Design A Classification Baseline — Science Fair](Project_089414/README.md) |
+| 089415 | [Design A Classification Baseline — Animal Shelter](Project_089415/README.md) |
+| 089416 | [Design A Classification Baseline — Local History Archive](Project_089416/README.md) |
+| 089417 | [Design A Classification Baseline — Neighborhood Events](Project_089417/README.md) |
+| 089418 | [Design A Classification Baseline — Bike Share Station](Project_089418/README.md) |
+| 089419 | [Design A Classification Baseline — School Timetable](Project_089419/README.md) |
+| 089420 | [Design A Classification Baseline — Art Gallery](Project_089420/README.md) |
+| 089421 | [Design A Classification Baseline — Community Health Education](Project_089421/README.md) |
+| 089422 | [Design A Classification Baseline — Food Donation Inventory](Project_089422/README.md) |
+| 089423 | [Design A Classification Baseline — Language Learning Group](Project_089423/README.md) |
+| 089424 | [Design A Classification Baseline — Public Park Maintenance](Project_089424/README.md) |
+| 089425 | [Design A Classification Baseline — Energy Usage Sample](Project_089425/README.md) |
+| 089426 | [Design A Classification Baseline — Water Consumption Sample](Project_089426/README.md) |
+| 089427 | [Design A Classification Baseline — School Equipment Checkout](Project_089427/README.md) |
+| 089428 | [Design A Classification Baseline — Charity Fundraiser](Project_089428/README.md) |
+| 089429 | [Design A Classification Baseline — Music Practice Log](Project_089429/README.md) |
+| 089430 | [Design A Classification Baseline — Reading Challenge](Project_089430/README.md) |
+| 089431 | [Design A Classification Baseline — Online Course Catalog](Project_089431/README.md) |
+| 089432 | [Design A Classification Baseline — Farmers Market](Project_089432/README.md) |
+| 089433 | [Design A Classification Baseline — Accessible Travel Guide](Project_089433/README.md) |
+| 089434 | [Design A Classification Baseline — Wildlife Observation](Project_089434/README.md) |
+| 089435 | [Design A Classification Baseline — Campus Room Booking](Project_089435/README.md) |
+| 089436 | [Design A Classification Baseline — Photography Collection](Project_089436/README.md) |
+| 089437 | [Design A Classification Baseline — Study Planner](Project_089437/README.md) |
+| 089438 | [Design A Classification Baseline — Plant Nursery](Project_089438/README.md) |
+| 089439 | [Design A Classification Baseline — Makerspace Equipment](Project_089439/README.md) |
+| 089440 | [Design A Classification Baseline — Heritage Trail](Project_089440/README.md) |
+| 089441 | [Design A Classification Baseline — Community Workshop](Project_089441/README.md) |
+| 089442 | [Design A Classification Baseline — Movie Review Collection](Project_089442/README.md) |
+| 089443 | [Design A Classification Baseline — Digital Recipe Book](Project_089443/README.md) |
+| 089444 | [Design A Classification Baseline — School Newsletter](Project_089444/README.md) |
+| 089445 | [Design A Classification Baseline — Science Experiment Log](Project_089445/README.md) |
+| 089446 | [Design A Classification Baseline — Fictional Retail Store](Project_089446/README.md) |
+| 089447 | [Design A Classification Baseline — Board Game Collection](Project_089447/README.md) |
+| 089448 | [Design A Classification Baseline — Conference Schedule](Project_089448/README.md) |
+| 089449 | [Design A Classification Baseline — Public Datasets Catalog](Project_089449/README.md) |
+| 089450 | [Design A Classification Baseline — Personal Knowledge Base](Project_089450/README.md) |
+| 089451 | [Create A Data Lineage Map — School Library](Project_089451/README.md) |
+| 089452 | [Create A Data Lineage Map — Community Garden](Project_089452/README.md) |
+| 089453 | [Create A Data Lineage Map — Public Transport Timetable](Project_089453/README.md) |
+| 089454 | [Create A Data Lineage Map — Museum Exhibit](Project_089454/README.md) |
+| 089455 | [Create A Data Lineage Map — Local Weather Archive](Project_089455/README.md) |
+| 089456 | [Create A Data Lineage Map — Student Club](Project_089456/README.md) |
+| 089457 | [Create A Data Lineage Map — Sports Tournament](Project_089457/README.md) |
+| 089458 | [Create A Data Lineage Map — Recycling Program](Project_089458/README.md) |
+| 089459 | [Create A Data Lineage Map — City Tree Inventory](Project_089459/README.md) |
+| 089460 | [Create A Data Lineage Map — Classroom Attendance](Project_089460/README.md) |
+| 089461 | [Create A Data Lineage Map — Volunteer Roster](Project_089461/README.md) |
+| 089462 | [Create A Data Lineage Map — Small Bookstore](Project_089462/README.md) |
+| 089463 | [Create A Data Lineage Map — Campus Cafeteria](Project_089463/README.md) |
+| 089464 | [Create A Data Lineage Map — Science Fair](Project_089464/README.md) |
+| 089465 | [Create A Data Lineage Map — Animal Shelter](Project_089465/README.md) |
+| 089466 | [Create A Data Lineage Map — Local History Archive](Project_089466/README.md) |
+| 089467 | [Create A Data Lineage Map — Neighborhood Events](Project_089467/README.md) |
+| 089468 | [Create A Data Lineage Map — Bike Share Station](Project_089468/README.md) |
+| 089469 | [Create A Data Lineage Map — School Timetable](Project_089469/README.md) |
+| 089470 | [Create A Data Lineage Map — Art Gallery](Project_089470/README.md) |
+| 089471 | [Create A Data Lineage Map — Community Health Education](Project_089471/README.md) |
+| 089472 | [Create A Data Lineage Map — Food Donation Inventory](Project_089472/README.md) |
+| 089473 | [Create A Data Lineage Map — Language Learning Group](Project_089473/README.md) |
+| 089474 | [Create A Data Lineage Map — Public Park Maintenance](Project_089474/README.md) |
+| 089475 | [Create A Data Lineage Map — Energy Usage Sample](Project_089475/README.md) |
+| 089476 | [Create A Data Lineage Map — Water Consumption Sample](Project_089476/README.md) |
+| 089477 | [Create A Data Lineage Map — School Equipment Checkout](Project_089477/README.md) |
+| 089478 | [Create A Data Lineage Map — Charity Fundraiser](Project_089478/README.md) |
+| 089479 | [Create A Data Lineage Map — Music Practice Log](Project_089479/README.md) |
+| 089480 | [Create A Data Lineage Map — Reading Challenge](Project_089480/README.md) |
+| 089481 | [Create A Data Lineage Map — Online Course Catalog](Project_089481/README.md) |
+| 089482 | [Create A Data Lineage Map — Farmers Market](Project_089482/README.md) |
+| 089483 | [Create A Data Lineage Map — Accessible Travel Guide](Project_089483/README.md) |
+| 089484 | [Create A Data Lineage Map — Wildlife Observation](Project_089484/README.md) |
+| 089485 | [Create A Data Lineage Map — Campus Room Booking](Project_089485/README.md) |
+| 089486 | [Create A Data Lineage Map — Photography Collection](Project_089486/README.md) |
+| 089487 | [Create A Data Lineage Map — Study Planner](Project_089487/README.md) |
+| 089488 | [Create A Data Lineage Map — Plant Nursery](Project_089488/README.md) |
+| 089489 | [Create A Data Lineage Map — Makerspace Equipment](Project_089489/README.md) |
+| 089490 | [Create A Data Lineage Map — Heritage Trail](Project_089490/README.md) |
+| 089491 | [Create A Data Lineage Map — Community Workshop](Project_089491/README.md) |
+| 089492 | [Create A Data Lineage Map — Movie Review Collection](Project_089492/README.md) |
+| 089493 | [Create A Data Lineage Map — Digital Recipe Book](Project_089493/README.md) |
+| 089494 | [Create A Data Lineage Map — School Newsletter](Project_089494/README.md) |
+| 089495 | [Create A Data Lineage Map — Science Experiment Log](Project_089495/README.md) |
+| 089496 | [Create A Data Lineage Map — Fictional Retail Store](Project_089496/README.md) |
+| 089497 | [Create A Data Lineage Map — Board Game Collection](Project_089497/README.md) |
+| 089498 | [Create A Data Lineage Map — Conference Schedule](Project_089498/README.md) |
+| 089499 | [Create A Data Lineage Map — Public Datasets Catalog](Project_089499/README.md) |
+| 089500 | [Create A Data Lineage Map — Personal Knowledge Base](Project_089500/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
