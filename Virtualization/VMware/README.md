@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009458 | [VMware: Scheduled Reporting — Recovery for Small Business](Project_009458/README.md) |
 | 009459 | [VMware: Scheduled Reporting — Reporting for Small Business](Project_009459/README.md) |
 | 009460 | [VMware: Scheduled Reporting — Usability Improvement for Small Business](Project_009460/README.md) |
+| 009461 | [VMware: Scheduled Reporting — Baseline Setup for Home Development](Project_009461/README.md) |
+| 009462 | [VMware: Scheduled Reporting — Automation for Home Development](Project_009462/README.md) |
+| 009463 | [VMware: Scheduled Reporting — Recovery for Home Development](Project_009463/README.md) |
+| 009464 | [VMware: Scheduled Reporting — Reporting for Home Development](Project_009464/README.md) |
+| 009465 | [VMware: Scheduled Reporting — Usability Improvement for Home Development](Project_009465/README.md) |
+| 009466 | [VMware: Scheduled Reporting — Baseline Setup for Public Dataset](Project_009466/README.md) |
+| 009467 | [VMware: Scheduled Reporting — Automation for Public Dataset](Project_009467/README.md) |
+| 009468 | [VMware: Scheduled Reporting — Recovery for Public Dataset](Project_009468/README.md) |
+| 009469 | [VMware: Scheduled Reporting — Reporting for Public Dataset](Project_009469/README.md) |
+| 009470 | [VMware: Scheduled Reporting — Usability Improvement for Public Dataset](Project_009470/README.md) |
+| 009471 | [VMware: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_009471/README.md) |
+| 009472 | [VMware: Scheduled Reporting — Automation for Branch Office Simulator](Project_009472/README.md) |
+| 009473 | [VMware: Scheduled Reporting — Recovery for Branch Office Simulator](Project_009473/README.md) |
+| 009474 | [VMware: Scheduled Reporting — Reporting for Branch Office Simulator](Project_009474/README.md) |
+| 009475 | [VMware: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_009475/README.md) |
+| 009476 | [VMware: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_009476/README.md) |
+| 009477 | [VMware: Scheduled Reporting — Automation for Offline Classroom](Project_009477/README.md) |
+| 009478 | [VMware: Scheduled Reporting — Recovery for Offline Classroom](Project_009478/README.md) |
+| 009479 | [VMware: Scheduled Reporting — Reporting for Offline Classroom](Project_009479/README.md) |
+| 009480 | [VMware: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_009480/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
