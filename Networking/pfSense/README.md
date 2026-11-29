@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011538 | [pfSense: Access Review — Recovery for Two-Node Lab](Project_011538/README.md) |
 | 011539 | [pfSense: Access Review — Reporting for Two-Node Lab](Project_011539/README.md) |
 | 011540 | [pfSense: Access Review — Usability Improvement for Two-Node Lab](Project_011540/README.md) |
+| 011541 | [pfSense: Access Review — Baseline Setup for Help Desk](Project_011541/README.md) |
+| 011542 | [pfSense: Access Review — Automation for Help Desk](Project_011542/README.md) |
+| 011543 | [pfSense: Access Review — Recovery for Help Desk](Project_011543/README.md) |
+| 011544 | [pfSense: Access Review — Reporting for Help Desk](Project_011544/README.md) |
+| 011545 | [pfSense: Access Review — Usability Improvement for Help Desk](Project_011545/README.md) |
+| 011546 | [pfSense: Access Review — Baseline Setup for Portfolio Demo](Project_011546/README.md) |
+| 011547 | [pfSense: Access Review — Automation for Portfolio Demo](Project_011547/README.md) |
+| 011548 | [pfSense: Access Review — Recovery for Portfolio Demo](Project_011548/README.md) |
+| 011549 | [pfSense: Access Review — Reporting for Portfolio Demo](Project_011549/README.md) |
+| 011550 | [pfSense: Access Review — Usability Improvement for Portfolio Demo](Project_011550/README.md) |
+| 011551 | [pfSense: Performance Baseline — Baseline Setup for School Lab](Project_011551/README.md) |
+| 011552 | [pfSense: Performance Baseline — Automation for School Lab](Project_011552/README.md) |
+| 011553 | [pfSense: Performance Baseline — Recovery for School Lab](Project_011553/README.md) |
+| 011554 | [pfSense: Performance Baseline — Reporting for School Lab](Project_011554/README.md) |
+| 011555 | [pfSense: Performance Baseline — Usability Improvement for School Lab](Project_011555/README.md) |
+| 011556 | [pfSense: Performance Baseline — Baseline Setup for Small Business](Project_011556/README.md) |
+| 011557 | [pfSense: Performance Baseline — Automation for Small Business](Project_011557/README.md) |
+| 011558 | [pfSense: Performance Baseline — Recovery for Small Business](Project_011558/README.md) |
+| 011559 | [pfSense: Performance Baseline — Reporting for Small Business](Project_011559/README.md) |
+| 011560 | [pfSense: Performance Baseline — Usability Improvement for Small Business](Project_011560/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
