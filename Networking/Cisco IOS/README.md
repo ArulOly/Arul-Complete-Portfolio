@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007338 | [Cisco IOS: Data Export — Recovery for Two-Node Lab](Project_007338/README.md) |
 | 007339 | [Cisco IOS: Data Export — Reporting for Two-Node Lab](Project_007339/README.md) |
 | 007340 | [Cisco IOS: Data Export — Usability Improvement for Two-Node Lab](Project_007340/README.md) |
+| 007341 | [Cisco IOS: Data Export — Baseline Setup for Help Desk](Project_007341/README.md) |
+| 007342 | [Cisco IOS: Data Export — Automation for Help Desk](Project_007342/README.md) |
+| 007343 | [Cisco IOS: Data Export — Recovery for Help Desk](Project_007343/README.md) |
+| 007344 | [Cisco IOS: Data Export — Reporting for Help Desk](Project_007344/README.md) |
+| 007345 | [Cisco IOS: Data Export — Usability Improvement for Help Desk](Project_007345/README.md) |
+| 007346 | [Cisco IOS: Data Export — Baseline Setup for Portfolio Demo](Project_007346/README.md) |
+| 007347 | [Cisco IOS: Data Export — Automation for Portfolio Demo](Project_007347/README.md) |
+| 007348 | [Cisco IOS: Data Export — Recovery for Portfolio Demo](Project_007348/README.md) |
+| 007349 | [Cisco IOS: Data Export — Reporting for Portfolio Demo](Project_007349/README.md) |
+| 007350 | [Cisco IOS: Data Export — Usability Improvement for Portfolio Demo](Project_007350/README.md) |
+| 007351 | [Cisco IOS: Dashboard — Baseline Setup for School Lab](Project_007351/README.md) |
+| 007352 | [Cisco IOS: Dashboard — Automation for School Lab](Project_007352/README.md) |
+| 007353 | [Cisco IOS: Dashboard — Recovery for School Lab](Project_007353/README.md) |
+| 007354 | [Cisco IOS: Dashboard — Reporting for School Lab](Project_007354/README.md) |
+| 007355 | [Cisco IOS: Dashboard — Usability Improvement for School Lab](Project_007355/README.md) |
+| 007356 | [Cisco IOS: Dashboard — Baseline Setup for Small Business](Project_007356/README.md) |
+| 007357 | [Cisco IOS: Dashboard — Automation for Small Business](Project_007357/README.md) |
+| 007358 | [Cisco IOS: Dashboard — Recovery for Small Business](Project_007358/README.md) |
+| 007359 | [Cisco IOS: Dashboard — Reporting for Small Business](Project_007359/README.md) |
+| 007360 | [Cisco IOS: Dashboard — Usability Improvement for Small Business](Project_007360/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
