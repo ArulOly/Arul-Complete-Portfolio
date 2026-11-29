@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010598 | [Proxmox: Performance Baseline — Recovery for Portfolio Demo](Project_010598/README.md) |
 | 010599 | [Proxmox: Performance Baseline — Reporting for Portfolio Demo](Project_010599/README.md) |
 | 010600 | [Proxmox: Performance Baseline — Usability Improvement for Portfolio Demo](Project_010600/README.md) |
+| 010601 | [Proxmox: Service Check — Baseline Setup for School Lab](Project_010601/README.md) |
+| 010602 | [Proxmox: Service Check — Automation for School Lab](Project_010602/README.md) |
+| 010603 | [Proxmox: Service Check — Recovery for School Lab](Project_010603/README.md) |
+| 010604 | [Proxmox: Service Check — Reporting for School Lab](Project_010604/README.md) |
+| 010605 | [Proxmox: Service Check — Usability Improvement for School Lab](Project_010605/README.md) |
+| 010606 | [Proxmox: Service Check — Baseline Setup for Small Business](Project_010606/README.md) |
+| 010607 | [Proxmox: Service Check — Automation for Small Business](Project_010607/README.md) |
+| 010608 | [Proxmox: Service Check — Recovery for Small Business](Project_010608/README.md) |
+| 010609 | [Proxmox: Service Check — Reporting for Small Business](Project_010609/README.md) |
+| 010610 | [Proxmox: Service Check — Usability Improvement for Small Business](Project_010610/README.md) |
+| 010611 | [Proxmox: Service Check — Baseline Setup for Home Development](Project_010611/README.md) |
+| 010612 | [Proxmox: Service Check — Automation for Home Development](Project_010612/README.md) |
+| 010613 | [Proxmox: Service Check — Recovery for Home Development](Project_010613/README.md) |
+| 010614 | [Proxmox: Service Check — Reporting for Home Development](Project_010614/README.md) |
+| 010615 | [Proxmox: Service Check — Usability Improvement for Home Development](Project_010615/README.md) |
+| 010616 | [Proxmox: Service Check — Baseline Setup for Public Dataset](Project_010616/README.md) |
+| 010617 | [Proxmox: Service Check — Automation for Public Dataset](Project_010617/README.md) |
+| 010618 | [Proxmox: Service Check — Recovery for Public Dataset](Project_010618/README.md) |
+| 010619 | [Proxmox: Service Check — Reporting for Public Dataset](Project_010619/README.md) |
+| 010620 | [Proxmox: Service Check — Usability Improvement for Public Dataset](Project_010620/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
