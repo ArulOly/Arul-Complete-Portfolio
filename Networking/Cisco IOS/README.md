@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007358 | [Cisco IOS: Dashboard — Recovery for Small Business](Project_007358/README.md) |
 | 007359 | [Cisco IOS: Dashboard — Reporting for Small Business](Project_007359/README.md) |
 | 007360 | [Cisco IOS: Dashboard — Usability Improvement for Small Business](Project_007360/README.md) |
+| 007361 | [Cisco IOS: Dashboard — Baseline Setup for Home Development](Project_007361/README.md) |
+| 007362 | [Cisco IOS: Dashboard — Automation for Home Development](Project_007362/README.md) |
+| 007363 | [Cisco IOS: Dashboard — Recovery for Home Development](Project_007363/README.md) |
+| 007364 | [Cisco IOS: Dashboard — Reporting for Home Development](Project_007364/README.md) |
+| 007365 | [Cisco IOS: Dashboard — Usability Improvement for Home Development](Project_007365/README.md) |
+| 007366 | [Cisco IOS: Dashboard — Baseline Setup for Public Dataset](Project_007366/README.md) |
+| 007367 | [Cisco IOS: Dashboard — Automation for Public Dataset](Project_007367/README.md) |
+| 007368 | [Cisco IOS: Dashboard — Recovery for Public Dataset](Project_007368/README.md) |
+| 007369 | [Cisco IOS: Dashboard — Reporting for Public Dataset](Project_007369/README.md) |
+| 007370 | [Cisco IOS: Dashboard — Usability Improvement for Public Dataset](Project_007370/README.md) |
+| 007371 | [Cisco IOS: Dashboard — Baseline Setup for Branch Office Simulator](Project_007371/README.md) |
+| 007372 | [Cisco IOS: Dashboard — Automation for Branch Office Simulator](Project_007372/README.md) |
+| 007373 | [Cisco IOS: Dashboard — Recovery for Branch Office Simulator](Project_007373/README.md) |
+| 007374 | [Cisco IOS: Dashboard — Reporting for Branch Office Simulator](Project_007374/README.md) |
+| 007375 | [Cisco IOS: Dashboard — Usability Improvement for Branch Office Simulator](Project_007375/README.md) |
+| 007376 | [Cisco IOS: Dashboard — Baseline Setup for Offline Classroom](Project_007376/README.md) |
+| 007377 | [Cisco IOS: Dashboard — Automation for Offline Classroom](Project_007377/README.md) |
+| 007378 | [Cisco IOS: Dashboard — Recovery for Offline Classroom](Project_007378/README.md) |
+| 007379 | [Cisco IOS: Dashboard — Reporting for Offline Classroom](Project_007379/README.md) |
+| 007380 | [Cisco IOS: Dashboard — Usability Improvement for Offline Classroom](Project_007380/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
