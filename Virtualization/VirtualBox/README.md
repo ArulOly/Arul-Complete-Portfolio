@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 420
+**Projects documented** 440
 
 ## Technology and setup
 
@@ -434,5 +434,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008418 | [VirtualBox: Alerting — Recovery for Public Dataset](Project_008418/README.md) |
 | 008419 | [VirtualBox: Alerting — Reporting for Public Dataset](Project_008419/README.md) |
 | 008420 | [VirtualBox: Alerting — Usability Improvement for Public Dataset](Project_008420/README.md) |
+| 008421 | [VirtualBox: Alerting — Baseline Setup for Branch Office Simulator](Project_008421/README.md) |
+| 008422 | [VirtualBox: Alerting — Automation for Branch Office Simulator](Project_008422/README.md) |
+| 008423 | [VirtualBox: Alerting — Recovery for Branch Office Simulator](Project_008423/README.md) |
+| 008424 | [VirtualBox: Alerting — Reporting for Branch Office Simulator](Project_008424/README.md) |
+| 008425 | [VirtualBox: Alerting — Usability Improvement for Branch Office Simulator](Project_008425/README.md) |
+| 008426 | [VirtualBox: Alerting — Baseline Setup for Offline Classroom](Project_008426/README.md) |
+| 008427 | [VirtualBox: Alerting — Automation for Offline Classroom](Project_008427/README.md) |
+| 008428 | [VirtualBox: Alerting — Recovery for Offline Classroom](Project_008428/README.md) |
+| 008429 | [VirtualBox: Alerting — Reporting for Offline Classroom](Project_008429/README.md) |
+| 008430 | [VirtualBox: Alerting — Usability Improvement for Offline Classroom](Project_008430/README.md) |
+| 008431 | [VirtualBox: Alerting — Baseline Setup for Single-Host Lab](Project_008431/README.md) |
+| 008432 | [VirtualBox: Alerting — Automation for Single-Host Lab](Project_008432/README.md) |
+| 008433 | [VirtualBox: Alerting — Recovery for Single-Host Lab](Project_008433/README.md) |
+| 008434 | [VirtualBox: Alerting — Reporting for Single-Host Lab](Project_008434/README.md) |
+| 008435 | [VirtualBox: Alerting — Usability Improvement for Single-Host Lab](Project_008435/README.md) |
+| 008436 | [VirtualBox: Alerting — Baseline Setup for Two-Node Lab](Project_008436/README.md) |
+| 008437 | [VirtualBox: Alerting — Automation for Two-Node Lab](Project_008437/README.md) |
+| 008438 | [VirtualBox: Alerting — Recovery for Two-Node Lab](Project_008438/README.md) |
+| 008439 | [VirtualBox: Alerting — Reporting for Two-Node Lab](Project_008439/README.md) |
+| 008440 | [VirtualBox: Alerting — Usability Improvement for Two-Node Lab](Project_008440/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
