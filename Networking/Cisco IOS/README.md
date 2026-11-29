@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007298 | [Cisco IOS: Data Import — Recovery for Portfolio Demo](Project_007298/README.md) |
 | 007299 | [Cisco IOS: Data Import — Reporting for Portfolio Demo](Project_007299/README.md) |
 | 007300 | [Cisco IOS: Data Import — Usability Improvement for Portfolio Demo](Project_007300/README.md) |
+| 007301 | [Cisco IOS: Data Export — Baseline Setup for School Lab](Project_007301/README.md) |
+| 007302 | [Cisco IOS: Data Export — Automation for School Lab](Project_007302/README.md) |
+| 007303 | [Cisco IOS: Data Export — Recovery for School Lab](Project_007303/README.md) |
+| 007304 | [Cisco IOS: Data Export — Reporting for School Lab](Project_007304/README.md) |
+| 007305 | [Cisco IOS: Data Export — Usability Improvement for School Lab](Project_007305/README.md) |
+| 007306 | [Cisco IOS: Data Export — Baseline Setup for Small Business](Project_007306/README.md) |
+| 007307 | [Cisco IOS: Data Export — Automation for Small Business](Project_007307/README.md) |
+| 007308 | [Cisco IOS: Data Export — Recovery for Small Business](Project_007308/README.md) |
+| 007309 | [Cisco IOS: Data Export — Reporting for Small Business](Project_007309/README.md) |
+| 007310 | [Cisco IOS: Data Export — Usability Improvement for Small Business](Project_007310/README.md) |
+| 007311 | [Cisco IOS: Data Export — Baseline Setup for Home Development](Project_007311/README.md) |
+| 007312 | [Cisco IOS: Data Export — Automation for Home Development](Project_007312/README.md) |
+| 007313 | [Cisco IOS: Data Export — Recovery for Home Development](Project_007313/README.md) |
+| 007314 | [Cisco IOS: Data Export — Reporting for Home Development](Project_007314/README.md) |
+| 007315 | [Cisco IOS: Data Export — Usability Improvement for Home Development](Project_007315/README.md) |
+| 007316 | [Cisco IOS: Data Export — Baseline Setup for Public Dataset](Project_007316/README.md) |
+| 007317 | [Cisco IOS: Data Export — Automation for Public Dataset](Project_007317/README.md) |
+| 007318 | [Cisco IOS: Data Export — Recovery for Public Dataset](Project_007318/README.md) |
+| 007319 | [Cisco IOS: Data Export — Reporting for Public Dataset](Project_007319/README.md) |
+| 007320 | [Cisco IOS: Data Export — Usability Improvement for Public Dataset](Project_007320/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
