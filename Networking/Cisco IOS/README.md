@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007138 | [Cisco IOS: Audit — Recovery for Two-Node Lab](Project_007138/README.md) |
 | 007139 | [Cisco IOS: Audit — Reporting for Two-Node Lab](Project_007139/README.md) |
 | 007140 | [Cisco IOS: Audit — Usability Improvement for Two-Node Lab](Project_007140/README.md) |
+| 007141 | [Cisco IOS: Audit — Baseline Setup for Help Desk](Project_007141/README.md) |
+| 007142 | [Cisco IOS: Audit — Automation for Help Desk](Project_007142/README.md) |
+| 007143 | [Cisco IOS: Audit — Recovery for Help Desk](Project_007143/README.md) |
+| 007144 | [Cisco IOS: Audit — Reporting for Help Desk](Project_007144/README.md) |
+| 007145 | [Cisco IOS: Audit — Usability Improvement for Help Desk](Project_007145/README.md) |
+| 007146 | [Cisco IOS: Audit — Baseline Setup for Portfolio Demo](Project_007146/README.md) |
+| 007147 | [Cisco IOS: Audit — Automation for Portfolio Demo](Project_007147/README.md) |
+| 007148 | [Cisco IOS: Audit — Recovery for Portfolio Demo](Project_007148/README.md) |
+| 007149 | [Cisco IOS: Audit — Reporting for Portfolio Demo](Project_007149/README.md) |
+| 007150 | [Cisco IOS: Audit — Usability Improvement for Portfolio Demo](Project_007150/README.md) |
+| 007151 | [Cisco IOS: Log Analysis — Baseline Setup for School Lab](Project_007151/README.md) |
+| 007152 | [Cisco IOS: Log Analysis — Automation for School Lab](Project_007152/README.md) |
+| 007153 | [Cisco IOS: Log Analysis — Recovery for School Lab](Project_007153/README.md) |
+| 007154 | [Cisco IOS: Log Analysis — Reporting for School Lab](Project_007154/README.md) |
+| 007155 | [Cisco IOS: Log Analysis — Usability Improvement for School Lab](Project_007155/README.md) |
+| 007156 | [Cisco IOS: Log Analysis — Baseline Setup for Small Business](Project_007156/README.md) |
+| 007157 | [Cisco IOS: Log Analysis — Automation for Small Business](Project_007157/README.md) |
+| 007158 | [Cisco IOS: Log Analysis — Recovery for Small Business](Project_007158/README.md) |
+| 007159 | [Cisco IOS: Log Analysis — Reporting for Small Business](Project_007159/README.md) |
+| 007160 | [Cisco IOS: Log Analysis — Usability Improvement for Small Business](Project_007160/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
