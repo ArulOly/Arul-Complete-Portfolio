@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010278 | [Proxmox: Data Import — Recovery for Offline Classroom](Project_010278/README.md) |
 | 010279 | [Proxmox: Data Import — Reporting for Offline Classroom](Project_010279/README.md) |
 | 010280 | [Proxmox: Data Import — Usability Improvement for Offline Classroom](Project_010280/README.md) |
+| 010281 | [Proxmox: Data Import — Baseline Setup for Single-Host Lab](Project_010281/README.md) |
+| 010282 | [Proxmox: Data Import — Automation for Single-Host Lab](Project_010282/README.md) |
+| 010283 | [Proxmox: Data Import — Recovery for Single-Host Lab](Project_010283/README.md) |
+| 010284 | [Proxmox: Data Import — Reporting for Single-Host Lab](Project_010284/README.md) |
+| 010285 | [Proxmox: Data Import — Usability Improvement for Single-Host Lab](Project_010285/README.md) |
+| 010286 | [Proxmox: Data Import — Baseline Setup for Two-Node Lab](Project_010286/README.md) |
+| 010287 | [Proxmox: Data Import — Automation for Two-Node Lab](Project_010287/README.md) |
+| 010288 | [Proxmox: Data Import — Recovery for Two-Node Lab](Project_010288/README.md) |
+| 010289 | [Proxmox: Data Import — Reporting for Two-Node Lab](Project_010289/README.md) |
+| 010290 | [Proxmox: Data Import — Usability Improvement for Two-Node Lab](Project_010290/README.md) |
+| 010291 | [Proxmox: Data Import — Baseline Setup for Help Desk](Project_010291/README.md) |
+| 010292 | [Proxmox: Data Import — Automation for Help Desk](Project_010292/README.md) |
+| 010293 | [Proxmox: Data Import — Recovery for Help Desk](Project_010293/README.md) |
+| 010294 | [Proxmox: Data Import — Reporting for Help Desk](Project_010294/README.md) |
+| 010295 | [Proxmox: Data Import — Usability Improvement for Help Desk](Project_010295/README.md) |
+| 010296 | [Proxmox: Data Import — Baseline Setup for Portfolio Demo](Project_010296/README.md) |
+| 010297 | [Proxmox: Data Import — Automation for Portfolio Demo](Project_010297/README.md) |
+| 010298 | [Proxmox: Data Import — Recovery for Portfolio Demo](Project_010298/README.md) |
+| 010299 | [Proxmox: Data Import — Reporting for Portfolio Demo](Project_010299/README.md) |
+| 010300 | [Proxmox: Data Import — Usability Improvement for Portfolio Demo](Project_010300/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
