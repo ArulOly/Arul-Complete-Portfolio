@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008918 | [VirtualBox: Visual Reporting — Recovery for Public Dataset](Project_008918/README.md) |
 | 008919 | [VirtualBox: Visual Reporting — Reporting for Public Dataset](Project_008919/README.md) |
 | 008920 | [VirtualBox: Visual Reporting — Usability Improvement for Public Dataset](Project_008920/README.md) |
+| 008921 | [VirtualBox: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_008921/README.md) |
+| 008922 | [VirtualBox: Visual Reporting — Automation for Branch Office Simulator](Project_008922/README.md) |
+| 008923 | [VirtualBox: Visual Reporting — Recovery for Branch Office Simulator](Project_008923/README.md) |
+| 008924 | [VirtualBox: Visual Reporting — Reporting for Branch Office Simulator](Project_008924/README.md) |
+| 008925 | [VirtualBox: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_008925/README.md) |
+| 008926 | [VirtualBox: Visual Reporting — Baseline Setup for Offline Classroom](Project_008926/README.md) |
+| 008927 | [VirtualBox: Visual Reporting — Automation for Offline Classroom](Project_008927/README.md) |
+| 008928 | [VirtualBox: Visual Reporting — Recovery for Offline Classroom](Project_008928/README.md) |
+| 008929 | [VirtualBox: Visual Reporting — Reporting for Offline Classroom](Project_008929/README.md) |
+| 008930 | [VirtualBox: Visual Reporting — Usability Improvement for Offline Classroom](Project_008930/README.md) |
+| 008931 | [VirtualBox: Visual Reporting — Baseline Setup for Single-Host Lab](Project_008931/README.md) |
+| 008932 | [VirtualBox: Visual Reporting — Automation for Single-Host Lab](Project_008932/README.md) |
+| 008933 | [VirtualBox: Visual Reporting — Recovery for Single-Host Lab](Project_008933/README.md) |
+| 008934 | [VirtualBox: Visual Reporting — Reporting for Single-Host Lab](Project_008934/README.md) |
+| 008935 | [VirtualBox: Visual Reporting — Usability Improvement for Single-Host Lab](Project_008935/README.md) |
+| 008936 | [VirtualBox: Visual Reporting — Baseline Setup for Two-Node Lab](Project_008936/README.md) |
+| 008937 | [VirtualBox: Visual Reporting — Automation for Two-Node Lab](Project_008937/README.md) |
+| 008938 | [VirtualBox: Visual Reporting — Recovery for Two-Node Lab](Project_008938/README.md) |
+| 008939 | [VirtualBox: Visual Reporting — Reporting for Two-Node Lab](Project_008939/README.md) |
+| 008940 | [VirtualBox: Visual Reporting — Usability Improvement for Two-Node Lab](Project_008940/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
