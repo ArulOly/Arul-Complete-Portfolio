@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010378 | [Proxmox: Dashboard — Recovery for Offline Classroom](Project_010378/README.md) |
 | 010379 | [Proxmox: Dashboard — Reporting for Offline Classroom](Project_010379/README.md) |
 | 010380 | [Proxmox: Dashboard — Usability Improvement for Offline Classroom](Project_010380/README.md) |
+| 010381 | [Proxmox: Dashboard — Baseline Setup for Single-Host Lab](Project_010381/README.md) |
+| 010382 | [Proxmox: Dashboard — Automation for Single-Host Lab](Project_010382/README.md) |
+| 010383 | [Proxmox: Dashboard — Recovery for Single-Host Lab](Project_010383/README.md) |
+| 010384 | [Proxmox: Dashboard — Reporting for Single-Host Lab](Project_010384/README.md) |
+| 010385 | [Proxmox: Dashboard — Usability Improvement for Single-Host Lab](Project_010385/README.md) |
+| 010386 | [Proxmox: Dashboard — Baseline Setup for Two-Node Lab](Project_010386/README.md) |
+| 010387 | [Proxmox: Dashboard — Automation for Two-Node Lab](Project_010387/README.md) |
+| 010388 | [Proxmox: Dashboard — Recovery for Two-Node Lab](Project_010388/README.md) |
+| 010389 | [Proxmox: Dashboard — Reporting for Two-Node Lab](Project_010389/README.md) |
+| 010390 | [Proxmox: Dashboard — Usability Improvement for Two-Node Lab](Project_010390/README.md) |
+| 010391 | [Proxmox: Dashboard — Baseline Setup for Help Desk](Project_010391/README.md) |
+| 010392 | [Proxmox: Dashboard — Automation for Help Desk](Project_010392/README.md) |
+| 010393 | [Proxmox: Dashboard — Recovery for Help Desk](Project_010393/README.md) |
+| 010394 | [Proxmox: Dashboard — Reporting for Help Desk](Project_010394/README.md) |
+| 010395 | [Proxmox: Dashboard — Usability Improvement for Help Desk](Project_010395/README.md) |
+| 010396 | [Proxmox: Dashboard — Baseline Setup for Portfolio Demo](Project_010396/README.md) |
+| 010397 | [Proxmox: Dashboard — Automation for Portfolio Demo](Project_010397/README.md) |
+| 010398 | [Proxmox: Dashboard — Recovery for Portfolio Demo](Project_010398/README.md) |
+| 010399 | [Proxmox: Dashboard — Reporting for Portfolio Demo](Project_010399/README.md) |
+| 010400 | [Proxmox: Dashboard — Usability Improvement for Portfolio Demo](Project_010400/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
