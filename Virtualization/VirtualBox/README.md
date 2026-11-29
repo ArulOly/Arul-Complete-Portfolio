@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 860
+**Projects documented** 880
 
 ## Technology and setup
 
@@ -874,5 +874,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008858 | [VirtualBox: Automation — Recovery for Small Business](Project_008858/README.md) |
 | 008859 | [VirtualBox: Automation — Reporting for Small Business](Project_008859/README.md) |
 | 008860 | [VirtualBox: Automation — Usability Improvement for Small Business](Project_008860/README.md) |
+| 008861 | [VirtualBox: Automation — Baseline Setup for Home Development](Project_008861/README.md) |
+| 008862 | [VirtualBox: Automation — Automation for Home Development](Project_008862/README.md) |
+| 008863 | [VirtualBox: Automation — Recovery for Home Development](Project_008863/README.md) |
+| 008864 | [VirtualBox: Automation — Reporting for Home Development](Project_008864/README.md) |
+| 008865 | [VirtualBox: Automation — Usability Improvement for Home Development](Project_008865/README.md) |
+| 008866 | [VirtualBox: Automation — Baseline Setup for Public Dataset](Project_008866/README.md) |
+| 008867 | [VirtualBox: Automation — Automation for Public Dataset](Project_008867/README.md) |
+| 008868 | [VirtualBox: Automation — Recovery for Public Dataset](Project_008868/README.md) |
+| 008869 | [VirtualBox: Automation — Reporting for Public Dataset](Project_008869/README.md) |
+| 008870 | [VirtualBox: Automation — Usability Improvement for Public Dataset](Project_008870/README.md) |
+| 008871 | [VirtualBox: Automation — Baseline Setup for Branch Office Simulator](Project_008871/README.md) |
+| 008872 | [VirtualBox: Automation — Automation for Branch Office Simulator](Project_008872/README.md) |
+| 008873 | [VirtualBox: Automation — Recovery for Branch Office Simulator](Project_008873/README.md) |
+| 008874 | [VirtualBox: Automation — Reporting for Branch Office Simulator](Project_008874/README.md) |
+| 008875 | [VirtualBox: Automation — Usability Improvement for Branch Office Simulator](Project_008875/README.md) |
+| 008876 | [VirtualBox: Automation — Baseline Setup for Offline Classroom](Project_008876/README.md) |
+| 008877 | [VirtualBox: Automation — Automation for Offline Classroom](Project_008877/README.md) |
+| 008878 | [VirtualBox: Automation — Recovery for Offline Classroom](Project_008878/README.md) |
+| 008879 | [VirtualBox: Automation — Reporting for Offline Classroom](Project_008879/README.md) |
+| 008880 | [VirtualBox: Automation — Usability Improvement for Offline Classroom](Project_008880/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
