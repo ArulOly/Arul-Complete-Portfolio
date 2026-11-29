@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008318 | [VirtualBox: Data Export — Recovery for Public Dataset](Project_008318/README.md) |
 | 008319 | [VirtualBox: Data Export — Reporting for Public Dataset](Project_008319/README.md) |
 | 008320 | [VirtualBox: Data Export — Usability Improvement for Public Dataset](Project_008320/README.md) |
+| 008321 | [VirtualBox: Data Export — Baseline Setup for Branch Office Simulator](Project_008321/README.md) |
+| 008322 | [VirtualBox: Data Export — Automation for Branch Office Simulator](Project_008322/README.md) |
+| 008323 | [VirtualBox: Data Export — Recovery for Branch Office Simulator](Project_008323/README.md) |
+| 008324 | [VirtualBox: Data Export — Reporting for Branch Office Simulator](Project_008324/README.md) |
+| 008325 | [VirtualBox: Data Export — Usability Improvement for Branch Office Simulator](Project_008325/README.md) |
+| 008326 | [VirtualBox: Data Export — Baseline Setup for Offline Classroom](Project_008326/README.md) |
+| 008327 | [VirtualBox: Data Export — Automation for Offline Classroom](Project_008327/README.md) |
+| 008328 | [VirtualBox: Data Export — Recovery for Offline Classroom](Project_008328/README.md) |
+| 008329 | [VirtualBox: Data Export — Reporting for Offline Classroom](Project_008329/README.md) |
+| 008330 | [VirtualBox: Data Export — Usability Improvement for Offline Classroom](Project_008330/README.md) |
+| 008331 | [VirtualBox: Data Export — Baseline Setup for Single-Host Lab](Project_008331/README.md) |
+| 008332 | [VirtualBox: Data Export — Automation for Single-Host Lab](Project_008332/README.md) |
+| 008333 | [VirtualBox: Data Export — Recovery for Single-Host Lab](Project_008333/README.md) |
+| 008334 | [VirtualBox: Data Export — Reporting for Single-Host Lab](Project_008334/README.md) |
+| 008335 | [VirtualBox: Data Export — Usability Improvement for Single-Host Lab](Project_008335/README.md) |
+| 008336 | [VirtualBox: Data Export — Baseline Setup for Two-Node Lab](Project_008336/README.md) |
+| 008337 | [VirtualBox: Data Export — Automation for Two-Node Lab](Project_008337/README.md) |
+| 008338 | [VirtualBox: Data Export — Recovery for Two-Node Lab](Project_008338/README.md) |
+| 008339 | [VirtualBox: Data Export — Reporting for Two-Node Lab](Project_008339/README.md) |
+| 008340 | [VirtualBox: Data Export — Usability Improvement for Two-Node Lab](Project_008340/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
