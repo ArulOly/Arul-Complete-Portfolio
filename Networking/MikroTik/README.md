@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013078 | [MikroTik: Monitoring — Recovery for Offline Classroom](Project_013078/README.md) |
 | 013079 | [MikroTik: Monitoring — Reporting for Offline Classroom](Project_013079/README.md) |
 | 013080 | [MikroTik: Monitoring — Usability Improvement for Offline Classroom](Project_013080/README.md) |
+| 013081 | [MikroTik: Monitoring — Baseline Setup for Single-Host Lab](Project_013081/README.md) |
+| 013082 | [MikroTik: Monitoring — Automation for Single-Host Lab](Project_013082/README.md) |
+| 013083 | [MikroTik: Monitoring — Recovery for Single-Host Lab](Project_013083/README.md) |
+| 013084 | [MikroTik: Monitoring — Reporting for Single-Host Lab](Project_013084/README.md) |
+| 013085 | [MikroTik: Monitoring — Usability Improvement for Single-Host Lab](Project_013085/README.md) |
+| 013086 | [MikroTik: Monitoring — Baseline Setup for Two-Node Lab](Project_013086/README.md) |
+| 013087 | [MikroTik: Monitoring — Automation for Two-Node Lab](Project_013087/README.md) |
+| 013088 | [MikroTik: Monitoring — Recovery for Two-Node Lab](Project_013088/README.md) |
+| 013089 | [MikroTik: Monitoring — Reporting for Two-Node Lab](Project_013089/README.md) |
+| 013090 | [MikroTik: Monitoring — Usability Improvement for Two-Node Lab](Project_013090/README.md) |
+| 013091 | [MikroTik: Monitoring — Baseline Setup for Help Desk](Project_013091/README.md) |
+| 013092 | [MikroTik: Monitoring — Automation for Help Desk](Project_013092/README.md) |
+| 013093 | [MikroTik: Monitoring — Recovery for Help Desk](Project_013093/README.md) |
+| 013094 | [MikroTik: Monitoring — Reporting for Help Desk](Project_013094/README.md) |
+| 013095 | [MikroTik: Monitoring — Usability Improvement for Help Desk](Project_013095/README.md) |
+| 013096 | [MikroTik: Monitoring — Baseline Setup for Portfolio Demo](Project_013096/README.md) |
+| 013097 | [MikroTik: Monitoring — Automation for Portfolio Demo](Project_013097/README.md) |
+| 013098 | [MikroTik: Monitoring — Recovery for Portfolio Demo](Project_013098/README.md) |
+| 013099 | [MikroTik: Monitoring — Reporting for Portfolio Demo](Project_013099/README.md) |
+| 013100 | [MikroTik: Monitoring — Usability Improvement for Portfolio Demo](Project_013100/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
