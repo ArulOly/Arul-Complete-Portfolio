@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,600 of 2,000
+**Documented** 1,800 of 2,000
 
 ## Projects
 
@@ -1608,5 +1608,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 083598 | [Implement A Local Api Client — Conference Schedule](Project_083598/README.md) |
 | 083599 | [Implement A Local Api Client — Public Datasets Catalog](Project_083599/README.md) |
 | 083600 | [Implement A Local Api Client — Personal Knowledge Base](Project_083600/README.md) |
+| 083601 | [Create A Test Case Generator — School Library](Project_083601/README.md) |
+| 083602 | [Create A Test Case Generator — Community Garden](Project_083602/README.md) |
+| 083603 | [Create A Test Case Generator — Public Transport Timetable](Project_083603/README.md) |
+| 083604 | [Create A Test Case Generator — Museum Exhibit](Project_083604/README.md) |
+| 083605 | [Create A Test Case Generator — Local Weather Archive](Project_083605/README.md) |
+| 083606 | [Create A Test Case Generator — Student Club](Project_083606/README.md) |
+| 083607 | [Create A Test Case Generator — Sports Tournament](Project_083607/README.md) |
+| 083608 | [Create A Test Case Generator — Recycling Program](Project_083608/README.md) |
+| 083609 | [Create A Test Case Generator — City Tree Inventory](Project_083609/README.md) |
+| 083610 | [Create A Test Case Generator — Classroom Attendance](Project_083610/README.md) |
+| 083611 | [Create A Test Case Generator — Volunteer Roster](Project_083611/README.md) |
+| 083612 | [Create A Test Case Generator — Small Bookstore](Project_083612/README.md) |
+| 083613 | [Create A Test Case Generator — Campus Cafeteria](Project_083613/README.md) |
+| 083614 | [Create A Test Case Generator — Science Fair](Project_083614/README.md) |
+| 083615 | [Create A Test Case Generator — Animal Shelter](Project_083615/README.md) |
+| 083616 | [Create A Test Case Generator — Local History Archive](Project_083616/README.md) |
+| 083617 | [Create A Test Case Generator — Neighborhood Events](Project_083617/README.md) |
+| 083618 | [Create A Test Case Generator — Bike Share Station](Project_083618/README.md) |
+| 083619 | [Create A Test Case Generator — School Timetable](Project_083619/README.md) |
+| 083620 | [Create A Test Case Generator — Art Gallery](Project_083620/README.md) |
+| 083621 | [Create A Test Case Generator — Community Health Education](Project_083621/README.md) |
+| 083622 | [Create A Test Case Generator — Food Donation Inventory](Project_083622/README.md) |
+| 083623 | [Create A Test Case Generator — Language Learning Group](Project_083623/README.md) |
+| 083624 | [Create A Test Case Generator — Public Park Maintenance](Project_083624/README.md) |
+| 083625 | [Create A Test Case Generator — Energy Usage Sample](Project_083625/README.md) |
+| 083626 | [Create A Test Case Generator — Water Consumption Sample](Project_083626/README.md) |
+| 083627 | [Create A Test Case Generator — School Equipment Checkout](Project_083627/README.md) |
+| 083628 | [Create A Test Case Generator — Charity Fundraiser](Project_083628/README.md) |
+| 083629 | [Create A Test Case Generator — Music Practice Log](Project_083629/README.md) |
+| 083630 | [Create A Test Case Generator — Reading Challenge](Project_083630/README.md) |
+| 083631 | [Create A Test Case Generator — Online Course Catalog](Project_083631/README.md) |
+| 083632 | [Create A Test Case Generator — Farmers Market](Project_083632/README.md) |
+| 083633 | [Create A Test Case Generator — Accessible Travel Guide](Project_083633/README.md) |
+| 083634 | [Create A Test Case Generator — Wildlife Observation](Project_083634/README.md) |
+| 083635 | [Create A Test Case Generator — Campus Room Booking](Project_083635/README.md) |
+| 083636 | [Create A Test Case Generator — Photography Collection](Project_083636/README.md) |
+| 083637 | [Create A Test Case Generator — Study Planner](Project_083637/README.md) |
+| 083638 | [Create A Test Case Generator — Plant Nursery](Project_083638/README.md) |
+| 083639 | [Create A Test Case Generator — Makerspace Equipment](Project_083639/README.md) |
+| 083640 | [Create A Test Case Generator — Heritage Trail](Project_083640/README.md) |
+| 083641 | [Create A Test Case Generator — Community Workshop](Project_083641/README.md) |
+| 083642 | [Create A Test Case Generator — Movie Review Collection](Project_083642/README.md) |
+| 083643 | [Create A Test Case Generator — Digital Recipe Book](Project_083643/README.md) |
+| 083644 | [Create A Test Case Generator — School Newsletter](Project_083644/README.md) |
+| 083645 | [Create A Test Case Generator — Science Experiment Log](Project_083645/README.md) |
+| 083646 | [Create A Test Case Generator — Fictional Retail Store](Project_083646/README.md) |
+| 083647 | [Create A Test Case Generator — Board Game Collection](Project_083647/README.md) |
+| 083648 | [Create A Test Case Generator — Conference Schedule](Project_083648/README.md) |
+| 083649 | [Create A Test Case Generator — Public Datasets Catalog](Project_083649/README.md) |
+| 083650 | [Create A Test Case Generator — Personal Knowledge Base](Project_083650/README.md) |
+| 083651 | [Design A Reusable Component — School Library](Project_083651/README.md) |
+| 083652 | [Design A Reusable Component — Community Garden](Project_083652/README.md) |
+| 083653 | [Design A Reusable Component — Public Transport Timetable](Project_083653/README.md) |
+| 083654 | [Design A Reusable Component — Museum Exhibit](Project_083654/README.md) |
+| 083655 | [Design A Reusable Component — Local Weather Archive](Project_083655/README.md) |
+| 083656 | [Design A Reusable Component — Student Club](Project_083656/README.md) |
+| 083657 | [Design A Reusable Component — Sports Tournament](Project_083657/README.md) |
+| 083658 | [Design A Reusable Component — Recycling Program](Project_083658/README.md) |
+| 083659 | [Design A Reusable Component — City Tree Inventory](Project_083659/README.md) |
+| 083660 | [Design A Reusable Component — Classroom Attendance](Project_083660/README.md) |
+| 083661 | [Design A Reusable Component — Volunteer Roster](Project_083661/README.md) |
+| 083662 | [Design A Reusable Component — Small Bookstore](Project_083662/README.md) |
+| 083663 | [Design A Reusable Component — Campus Cafeteria](Project_083663/README.md) |
+| 083664 | [Design A Reusable Component — Science Fair](Project_083664/README.md) |
+| 083665 | [Design A Reusable Component — Animal Shelter](Project_083665/README.md) |
+| 083666 | [Design A Reusable Component — Local History Archive](Project_083666/README.md) |
+| 083667 | [Design A Reusable Component — Neighborhood Events](Project_083667/README.md) |
+| 083668 | [Design A Reusable Component — Bike Share Station](Project_083668/README.md) |
+| 083669 | [Design A Reusable Component — School Timetable](Project_083669/README.md) |
+| 083670 | [Design A Reusable Component — Art Gallery](Project_083670/README.md) |
+| 083671 | [Design A Reusable Component — Community Health Education](Project_083671/README.md) |
+| 083672 | [Design A Reusable Component — Food Donation Inventory](Project_083672/README.md) |
+| 083673 | [Design A Reusable Component — Language Learning Group](Project_083673/README.md) |
+| 083674 | [Design A Reusable Component — Public Park Maintenance](Project_083674/README.md) |
+| 083675 | [Design A Reusable Component — Energy Usage Sample](Project_083675/README.md) |
+| 083676 | [Design A Reusable Component — Water Consumption Sample](Project_083676/README.md) |
+| 083677 | [Design A Reusable Component — School Equipment Checkout](Project_083677/README.md) |
+| 083678 | [Design A Reusable Component — Charity Fundraiser](Project_083678/README.md) |
+| 083679 | [Design A Reusable Component — Music Practice Log](Project_083679/README.md) |
+| 083680 | [Design A Reusable Component — Reading Challenge](Project_083680/README.md) |
+| 083681 | [Design A Reusable Component — Online Course Catalog](Project_083681/README.md) |
+| 083682 | [Design A Reusable Component — Farmers Market](Project_083682/README.md) |
+| 083683 | [Design A Reusable Component — Accessible Travel Guide](Project_083683/README.md) |
+| 083684 | [Design A Reusable Component — Wildlife Observation](Project_083684/README.md) |
+| 083685 | [Design A Reusable Component — Campus Room Booking](Project_083685/README.md) |
+| 083686 | [Design A Reusable Component — Photography Collection](Project_083686/README.md) |
+| 083687 | [Design A Reusable Component — Study Planner](Project_083687/README.md) |
+| 083688 | [Design A Reusable Component — Plant Nursery](Project_083688/README.md) |
+| 083689 | [Design A Reusable Component — Makerspace Equipment](Project_083689/README.md) |
+| 083690 | [Design A Reusable Component — Heritage Trail](Project_083690/README.md) |
+| 083691 | [Design A Reusable Component — Community Workshop](Project_083691/README.md) |
+| 083692 | [Design A Reusable Component — Movie Review Collection](Project_083692/README.md) |
+| 083693 | [Design A Reusable Component — Digital Recipe Book](Project_083693/README.md) |
+| 083694 | [Design A Reusable Component — School Newsletter](Project_083694/README.md) |
+| 083695 | [Design A Reusable Component — Science Experiment Log](Project_083695/README.md) |
+| 083696 | [Design A Reusable Component — Fictional Retail Store](Project_083696/README.md) |
+| 083697 | [Design A Reusable Component — Board Game Collection](Project_083697/README.md) |
+| 083698 | [Design A Reusable Component — Conference Schedule](Project_083698/README.md) |
+| 083699 | [Design A Reusable Component — Public Datasets Catalog](Project_083699/README.md) |
+| 083700 | [Design A Reusable Component — Personal Knowledge Base](Project_083700/README.md) |
+| 083701 | [Build A Command-Line Assistant — School Library](Project_083701/README.md) |
+| 083702 | [Build A Command-Line Assistant — Community Garden](Project_083702/README.md) |
+| 083703 | [Build A Command-Line Assistant — Public Transport Timetable](Project_083703/README.md) |
+| 083704 | [Build A Command-Line Assistant — Museum Exhibit](Project_083704/README.md) |
+| 083705 | [Build A Command-Line Assistant — Local Weather Archive](Project_083705/README.md) |
+| 083706 | [Build A Command-Line Assistant — Student Club](Project_083706/README.md) |
+| 083707 | [Build A Command-Line Assistant — Sports Tournament](Project_083707/README.md) |
+| 083708 | [Build A Command-Line Assistant — Recycling Program](Project_083708/README.md) |
+| 083709 | [Build A Command-Line Assistant — City Tree Inventory](Project_083709/README.md) |
+| 083710 | [Build A Command-Line Assistant — Classroom Attendance](Project_083710/README.md) |
+| 083711 | [Build A Command-Line Assistant — Volunteer Roster](Project_083711/README.md) |
+| 083712 | [Build A Command-Line Assistant — Small Bookstore](Project_083712/README.md) |
+| 083713 | [Build A Command-Line Assistant — Campus Cafeteria](Project_083713/README.md) |
+| 083714 | [Build A Command-Line Assistant — Science Fair](Project_083714/README.md) |
+| 083715 | [Build A Command-Line Assistant — Animal Shelter](Project_083715/README.md) |
+| 083716 | [Build A Command-Line Assistant — Local History Archive](Project_083716/README.md) |
+| 083717 | [Build A Command-Line Assistant — Neighborhood Events](Project_083717/README.md) |
+| 083718 | [Build A Command-Line Assistant — Bike Share Station](Project_083718/README.md) |
+| 083719 | [Build A Command-Line Assistant — School Timetable](Project_083719/README.md) |
+| 083720 | [Build A Command-Line Assistant — Art Gallery](Project_083720/README.md) |
+| 083721 | [Build A Command-Line Assistant — Community Health Education](Project_083721/README.md) |
+| 083722 | [Build A Command-Line Assistant — Food Donation Inventory](Project_083722/README.md) |
+| 083723 | [Build A Command-Line Assistant — Language Learning Group](Project_083723/README.md) |
+| 083724 | [Build A Command-Line Assistant — Public Park Maintenance](Project_083724/README.md) |
+| 083725 | [Build A Command-Line Assistant — Energy Usage Sample](Project_083725/README.md) |
+| 083726 | [Build A Command-Line Assistant — Water Consumption Sample](Project_083726/README.md) |
+| 083727 | [Build A Command-Line Assistant — School Equipment Checkout](Project_083727/README.md) |
+| 083728 | [Build A Command-Line Assistant — Charity Fundraiser](Project_083728/README.md) |
+| 083729 | [Build A Command-Line Assistant — Music Practice Log](Project_083729/README.md) |
+| 083730 | [Build A Command-Line Assistant — Reading Challenge](Project_083730/README.md) |
+| 083731 | [Build A Command-Line Assistant — Online Course Catalog](Project_083731/README.md) |
+| 083732 | [Build A Command-Line Assistant — Farmers Market](Project_083732/README.md) |
+| 083733 | [Build A Command-Line Assistant — Accessible Travel Guide](Project_083733/README.md) |
+| 083734 | [Build A Command-Line Assistant — Wildlife Observation](Project_083734/README.md) |
+| 083735 | [Build A Command-Line Assistant — Campus Room Booking](Project_083735/README.md) |
+| 083736 | [Build A Command-Line Assistant — Photography Collection](Project_083736/README.md) |
+| 083737 | [Build A Command-Line Assistant — Study Planner](Project_083737/README.md) |
+| 083738 | [Build A Command-Line Assistant — Plant Nursery](Project_083738/README.md) |
+| 083739 | [Build A Command-Line Assistant — Makerspace Equipment](Project_083739/README.md) |
+| 083740 | [Build A Command-Line Assistant — Heritage Trail](Project_083740/README.md) |
+| 083741 | [Build A Command-Line Assistant — Community Workshop](Project_083741/README.md) |
+| 083742 | [Build A Command-Line Assistant — Movie Review Collection](Project_083742/README.md) |
+| 083743 | [Build A Command-Line Assistant — Digital Recipe Book](Project_083743/README.md) |
+| 083744 | [Build A Command-Line Assistant — School Newsletter](Project_083744/README.md) |
+| 083745 | [Build A Command-Line Assistant — Science Experiment Log](Project_083745/README.md) |
+| 083746 | [Build A Command-Line Assistant — Fictional Retail Store](Project_083746/README.md) |
+| 083747 | [Build A Command-Line Assistant — Board Game Collection](Project_083747/README.md) |
+| 083748 | [Build A Command-Line Assistant — Conference Schedule](Project_083748/README.md) |
+| 083749 | [Build A Command-Line Assistant — Public Datasets Catalog](Project_083749/README.md) |
+| 083750 | [Build A Command-Line Assistant — Personal Knowledge Base](Project_083750/README.md) |
+| 083751 | [Create A Dashboard With Drilldowns — School Library](Project_083751/README.md) |
+| 083752 | [Create A Dashboard With Drilldowns — Community Garden](Project_083752/README.md) |
+| 083753 | [Create A Dashboard With Drilldowns — Public Transport Timetable](Project_083753/README.md) |
+| 083754 | [Create A Dashboard With Drilldowns — Museum Exhibit](Project_083754/README.md) |
+| 083755 | [Create A Dashboard With Drilldowns — Local Weather Archive](Project_083755/README.md) |
+| 083756 | [Create A Dashboard With Drilldowns — Student Club](Project_083756/README.md) |
+| 083757 | [Create A Dashboard With Drilldowns — Sports Tournament](Project_083757/README.md) |
+| 083758 | [Create A Dashboard With Drilldowns — Recycling Program](Project_083758/README.md) |
+| 083759 | [Create A Dashboard With Drilldowns — City Tree Inventory](Project_083759/README.md) |
+| 083760 | [Create A Dashboard With Drilldowns — Classroom Attendance](Project_083760/README.md) |
+| 083761 | [Create A Dashboard With Drilldowns — Volunteer Roster](Project_083761/README.md) |
+| 083762 | [Create A Dashboard With Drilldowns — Small Bookstore](Project_083762/README.md) |
+| 083763 | [Create A Dashboard With Drilldowns — Campus Cafeteria](Project_083763/README.md) |
+| 083764 | [Create A Dashboard With Drilldowns — Science Fair](Project_083764/README.md) |
+| 083765 | [Create A Dashboard With Drilldowns — Animal Shelter](Project_083765/README.md) |
+| 083766 | [Create A Dashboard With Drilldowns — Local History Archive](Project_083766/README.md) |
+| 083767 | [Create A Dashboard With Drilldowns — Neighborhood Events](Project_083767/README.md) |
+| 083768 | [Create A Dashboard With Drilldowns — Bike Share Station](Project_083768/README.md) |
+| 083769 | [Create A Dashboard With Drilldowns — School Timetable](Project_083769/README.md) |
+| 083770 | [Create A Dashboard With Drilldowns — Art Gallery](Project_083770/README.md) |
+| 083771 | [Create A Dashboard With Drilldowns — Community Health Education](Project_083771/README.md) |
+| 083772 | [Create A Dashboard With Drilldowns — Food Donation Inventory](Project_083772/README.md) |
+| 083773 | [Create A Dashboard With Drilldowns — Language Learning Group](Project_083773/README.md) |
+| 083774 | [Create A Dashboard With Drilldowns — Public Park Maintenance](Project_083774/README.md) |
+| 083775 | [Create A Dashboard With Drilldowns — Energy Usage Sample](Project_083775/README.md) |
+| 083776 | [Create A Dashboard With Drilldowns — Water Consumption Sample](Project_083776/README.md) |
+| 083777 | [Create A Dashboard With Drilldowns — School Equipment Checkout](Project_083777/README.md) |
+| 083778 | [Create A Dashboard With Drilldowns — Charity Fundraiser](Project_083778/README.md) |
+| 083779 | [Create A Dashboard With Drilldowns — Music Practice Log](Project_083779/README.md) |
+| 083780 | [Create A Dashboard With Drilldowns — Reading Challenge](Project_083780/README.md) |
+| 083781 | [Create A Dashboard With Drilldowns — Online Course Catalog](Project_083781/README.md) |
+| 083782 | [Create A Dashboard With Drilldowns — Farmers Market](Project_083782/README.md) |
+| 083783 | [Create A Dashboard With Drilldowns — Accessible Travel Guide](Project_083783/README.md) |
+| 083784 | [Create A Dashboard With Drilldowns — Wildlife Observation](Project_083784/README.md) |
+| 083785 | [Create A Dashboard With Drilldowns — Campus Room Booking](Project_083785/README.md) |
+| 083786 | [Create A Dashboard With Drilldowns — Photography Collection](Project_083786/README.md) |
+| 083787 | [Create A Dashboard With Drilldowns — Study Planner](Project_083787/README.md) |
+| 083788 | [Create A Dashboard With Drilldowns — Plant Nursery](Project_083788/README.md) |
+| 083789 | [Create A Dashboard With Drilldowns — Makerspace Equipment](Project_083789/README.md) |
+| 083790 | [Create A Dashboard With Drilldowns — Heritage Trail](Project_083790/README.md) |
+| 083791 | [Create A Dashboard With Drilldowns — Community Workshop](Project_083791/README.md) |
+| 083792 | [Create A Dashboard With Drilldowns — Movie Review Collection](Project_083792/README.md) |
+| 083793 | [Create A Dashboard With Drilldowns — Digital Recipe Book](Project_083793/README.md) |
+| 083794 | [Create A Dashboard With Drilldowns — School Newsletter](Project_083794/README.md) |
+| 083795 | [Create A Dashboard With Drilldowns — Science Experiment Log](Project_083795/README.md) |
+| 083796 | [Create A Dashboard With Drilldowns — Fictional Retail Store](Project_083796/README.md) |
+| 083797 | [Create A Dashboard With Drilldowns — Board Game Collection](Project_083797/README.md) |
+| 083798 | [Create A Dashboard With Drilldowns — Conference Schedule](Project_083798/README.md) |
+| 083799 | [Create A Dashboard With Drilldowns — Public Datasets Catalog](Project_083799/README.md) |
+| 083800 | [Create A Dashboard With Drilldowns — Personal Knowledge Base](Project_083800/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
