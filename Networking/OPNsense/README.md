@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012258 | [OPNsense: Data Import — Recovery for Small Business](Project_012258/README.md) |
 | 012259 | [OPNsense: Data Import — Reporting for Small Business](Project_012259/README.md) |
 | 012260 | [OPNsense: Data Import — Usability Improvement for Small Business](Project_012260/README.md) |
+| 012261 | [OPNsense: Data Import — Baseline Setup for Home Development](Project_012261/README.md) |
+| 012262 | [OPNsense: Data Import — Automation for Home Development](Project_012262/README.md) |
+| 012263 | [OPNsense: Data Import — Recovery for Home Development](Project_012263/README.md) |
+| 012264 | [OPNsense: Data Import — Reporting for Home Development](Project_012264/README.md) |
+| 012265 | [OPNsense: Data Import — Usability Improvement for Home Development](Project_012265/README.md) |
+| 012266 | [OPNsense: Data Import — Baseline Setup for Public Dataset](Project_012266/README.md) |
+| 012267 | [OPNsense: Data Import — Automation for Public Dataset](Project_012267/README.md) |
+| 012268 | [OPNsense: Data Import — Recovery for Public Dataset](Project_012268/README.md) |
+| 012269 | [OPNsense: Data Import — Reporting for Public Dataset](Project_012269/README.md) |
+| 012270 | [OPNsense: Data Import — Usability Improvement for Public Dataset](Project_012270/README.md) |
+| 012271 | [OPNsense: Data Import — Baseline Setup for Branch Office Simulator](Project_012271/README.md) |
+| 012272 | [OPNsense: Data Import — Automation for Branch Office Simulator](Project_012272/README.md) |
+| 012273 | [OPNsense: Data Import — Recovery for Branch Office Simulator](Project_012273/README.md) |
+| 012274 | [OPNsense: Data Import — Reporting for Branch Office Simulator](Project_012274/README.md) |
+| 012275 | [OPNsense: Data Import — Usability Improvement for Branch Office Simulator](Project_012275/README.md) |
+| 012276 | [OPNsense: Data Import — Baseline Setup for Offline Classroom](Project_012276/README.md) |
+| 012277 | [OPNsense: Data Import — Automation for Offline Classroom](Project_012277/README.md) |
+| 012278 | [OPNsense: Data Import — Recovery for Offline Classroom](Project_012278/README.md) |
+| 012279 | [OPNsense: Data Import — Reporting for Offline Classroom](Project_012279/README.md) |
+| 012280 | [OPNsense: Data Import — Usability Improvement for Offline Classroom](Project_012280/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
