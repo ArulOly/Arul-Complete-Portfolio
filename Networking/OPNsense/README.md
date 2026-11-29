@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012478 | [OPNsense: Scheduled Reporting — Recovery for Offline Classroom](Project_012478/README.md) |
 | 012479 | [OPNsense: Scheduled Reporting — Reporting for Offline Classroom](Project_012479/README.md) |
 | 012480 | [OPNsense: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_012480/README.md) |
+| 012481 | [OPNsense: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_012481/README.md) |
+| 012482 | [OPNsense: Scheduled Reporting — Automation for Single-Host Lab](Project_012482/README.md) |
+| 012483 | [OPNsense: Scheduled Reporting — Recovery for Single-Host Lab](Project_012483/README.md) |
+| 012484 | [OPNsense: Scheduled Reporting — Reporting for Single-Host Lab](Project_012484/README.md) |
+| 012485 | [OPNsense: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_012485/README.md) |
+| 012486 | [OPNsense: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_012486/README.md) |
+| 012487 | [OPNsense: Scheduled Reporting — Automation for Two-Node Lab](Project_012487/README.md) |
+| 012488 | [OPNsense: Scheduled Reporting — Recovery for Two-Node Lab](Project_012488/README.md) |
+| 012489 | [OPNsense: Scheduled Reporting — Reporting for Two-Node Lab](Project_012489/README.md) |
+| 012490 | [OPNsense: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_012490/README.md) |
+| 012491 | [OPNsense: Scheduled Reporting — Baseline Setup for Help Desk](Project_012491/README.md) |
+| 012492 | [OPNsense: Scheduled Reporting — Automation for Help Desk](Project_012492/README.md) |
+| 012493 | [OPNsense: Scheduled Reporting — Recovery for Help Desk](Project_012493/README.md) |
+| 012494 | [OPNsense: Scheduled Reporting — Reporting for Help Desk](Project_012494/README.md) |
+| 012495 | [OPNsense: Scheduled Reporting — Usability Improvement for Help Desk](Project_012495/README.md) |
+| 012496 | [OPNsense: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_012496/README.md) |
+| 012497 | [OPNsense: Scheduled Reporting — Automation for Portfolio Demo](Project_012497/README.md) |
+| 012498 | [OPNsense: Scheduled Reporting — Recovery for Portfolio Demo](Project_012498/README.md) |
+| 012499 | [OPNsense: Scheduled Reporting — Reporting for Portfolio Demo](Project_012499/README.md) |
+| 012500 | [OPNsense: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_012500/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
