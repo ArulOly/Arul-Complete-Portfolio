@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013478 | [MikroTik: Scheduled Reporting — Recovery for Offline Classroom](Project_013478/README.md) |
 | 013479 | [MikroTik: Scheduled Reporting — Reporting for Offline Classroom](Project_013479/README.md) |
 | 013480 | [MikroTik: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_013480/README.md) |
+| 013481 | [MikroTik: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_013481/README.md) |
+| 013482 | [MikroTik: Scheduled Reporting — Automation for Single-Host Lab](Project_013482/README.md) |
+| 013483 | [MikroTik: Scheduled Reporting — Recovery for Single-Host Lab](Project_013483/README.md) |
+| 013484 | [MikroTik: Scheduled Reporting — Reporting for Single-Host Lab](Project_013484/README.md) |
+| 013485 | [MikroTik: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_013485/README.md) |
+| 013486 | [MikroTik: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_013486/README.md) |
+| 013487 | [MikroTik: Scheduled Reporting — Automation for Two-Node Lab](Project_013487/README.md) |
+| 013488 | [MikroTik: Scheduled Reporting — Recovery for Two-Node Lab](Project_013488/README.md) |
+| 013489 | [MikroTik: Scheduled Reporting — Reporting for Two-Node Lab](Project_013489/README.md) |
+| 013490 | [MikroTik: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_013490/README.md) |
+| 013491 | [MikroTik: Scheduled Reporting — Baseline Setup for Help Desk](Project_013491/README.md) |
+| 013492 | [MikroTik: Scheduled Reporting — Automation for Help Desk](Project_013492/README.md) |
+| 013493 | [MikroTik: Scheduled Reporting — Recovery for Help Desk](Project_013493/README.md) |
+| 013494 | [MikroTik: Scheduled Reporting — Reporting for Help Desk](Project_013494/README.md) |
+| 013495 | [MikroTik: Scheduled Reporting — Usability Improvement for Help Desk](Project_013495/README.md) |
+| 013496 | [MikroTik: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_013496/README.md) |
+| 013497 | [MikroTik: Scheduled Reporting — Automation for Portfolio Demo](Project_013497/README.md) |
+| 013498 | [MikroTik: Scheduled Reporting — Recovery for Portfolio Demo](Project_013498/README.md) |
+| 013499 | [MikroTik: Scheduled Reporting — Reporting for Portfolio Demo](Project_013499/README.md) |
+| 013500 | [MikroTik: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_013500/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
