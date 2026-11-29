@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008978 | [VirtualBox: Recovery Test — Recovery for Offline Classroom](Project_008978/README.md) |
 | 008979 | [VirtualBox: Recovery Test — Reporting for Offline Classroom](Project_008979/README.md) |
 | 008980 | [VirtualBox: Recovery Test — Usability Improvement for Offline Classroom](Project_008980/README.md) |
+| 008981 | [VirtualBox: Recovery Test — Baseline Setup for Single-Host Lab](Project_008981/README.md) |
+| 008982 | [VirtualBox: Recovery Test — Automation for Single-Host Lab](Project_008982/README.md) |
+| 008983 | [VirtualBox: Recovery Test — Recovery for Single-Host Lab](Project_008983/README.md) |
+| 008984 | [VirtualBox: Recovery Test — Reporting for Single-Host Lab](Project_008984/README.md) |
+| 008985 | [VirtualBox: Recovery Test — Usability Improvement for Single-Host Lab](Project_008985/README.md) |
+| 008986 | [VirtualBox: Recovery Test — Baseline Setup for Two-Node Lab](Project_008986/README.md) |
+| 008987 | [VirtualBox: Recovery Test — Automation for Two-Node Lab](Project_008987/README.md) |
+| 008988 | [VirtualBox: Recovery Test — Recovery for Two-Node Lab](Project_008988/README.md) |
+| 008989 | [VirtualBox: Recovery Test — Reporting for Two-Node Lab](Project_008989/README.md) |
+| 008990 | [VirtualBox: Recovery Test — Usability Improvement for Two-Node Lab](Project_008990/README.md) |
+| 008991 | [VirtualBox: Recovery Test — Baseline Setup for Help Desk](Project_008991/README.md) |
+| 008992 | [VirtualBox: Recovery Test — Automation for Help Desk](Project_008992/README.md) |
+| 008993 | [VirtualBox: Recovery Test — Recovery for Help Desk](Project_008993/README.md) |
+| 008994 | [VirtualBox: Recovery Test — Reporting for Help Desk](Project_008994/README.md) |
+| 008995 | [VirtualBox: Recovery Test — Usability Improvement for Help Desk](Project_008995/README.md) |
+| 008996 | [VirtualBox: Recovery Test — Baseline Setup for Portfolio Demo](Project_008996/README.md) |
+| 008997 | [VirtualBox: Recovery Test — Automation for Portfolio Demo](Project_008997/README.md) |
+| 008998 | [VirtualBox: Recovery Test — Recovery for Portfolio Demo](Project_008998/README.md) |
+| 008999 | [VirtualBox: Recovery Test — Reporting for Portfolio Demo](Project_008999/README.md) |
+| 009000 | [VirtualBox: Recovery Test — Usability Improvement for Portfolio Demo](Project_009000/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
