@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001058 | [Windows Server 2025: Monitoring — Recovery for Small Business](Project_001058/README.md) |
 | 001059 | [Windows Server 2025: Monitoring — Reporting for Small Business](Project_001059/README.md) |
 | 001060 | [Windows Server 2025: Monitoring — Usability Improvement for Small Business](Project_001060/README.md) |
+| 001061 | [Windows Server 2025: Monitoring — Baseline Setup for Home Development](Project_001061/README.md) |
+| 001062 | [Windows Server 2025: Monitoring — Automation for Home Development](Project_001062/README.md) |
+| 001063 | [Windows Server 2025: Monitoring — Recovery for Home Development](Project_001063/README.md) |
+| 001064 | [Windows Server 2025: Monitoring — Reporting for Home Development](Project_001064/README.md) |
+| 001065 | [Windows Server 2025: Monitoring — Usability Improvement for Home Development](Project_001065/README.md) |
+| 001066 | [Windows Server 2025: Monitoring — Baseline Setup for Public Dataset](Project_001066/README.md) |
+| 001067 | [Windows Server 2025: Monitoring — Automation for Public Dataset](Project_001067/README.md) |
+| 001068 | [Windows Server 2025: Monitoring — Recovery for Public Dataset](Project_001068/README.md) |
+| 001069 | [Windows Server 2025: Monitoring — Reporting for Public Dataset](Project_001069/README.md) |
+| 001070 | [Windows Server 2025: Monitoring — Usability Improvement for Public Dataset](Project_001070/README.md) |
+| 001071 | [Windows Server 2025: Monitoring — Baseline Setup for Branch Office Simulator](Project_001071/README.md) |
+| 001072 | [Windows Server 2025: Monitoring — Automation for Branch Office Simulator](Project_001072/README.md) |
+| 001073 | [Windows Server 2025: Monitoring — Recovery for Branch Office Simulator](Project_001073/README.md) |
+| 001074 | [Windows Server 2025: Monitoring — Reporting for Branch Office Simulator](Project_001074/README.md) |
+| 001075 | [Windows Server 2025: Monitoring — Usability Improvement for Branch Office Simulator](Project_001075/README.md) |
+| 001076 | [Windows Server 2025: Monitoring — Baseline Setup for Offline Classroom](Project_001076/README.md) |
+| 001077 | [Windows Server 2025: Monitoring — Automation for Offline Classroom](Project_001077/README.md) |
+| 001078 | [Windows Server 2025: Monitoring — Recovery for Offline Classroom](Project_001078/README.md) |
+| 001079 | [Windows Server 2025: Monitoring — Reporting for Offline Classroom](Project_001079/README.md) |
+| 001080 | [Windows Server 2025: Monitoring — Usability Improvement for Offline Classroom](Project_001080/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
