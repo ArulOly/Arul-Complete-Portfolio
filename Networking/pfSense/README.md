@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011458 | [pfSense: Scheduled Reporting — Recovery for Small Business](Project_011458/README.md) |
 | 011459 | [pfSense: Scheduled Reporting — Reporting for Small Business](Project_011459/README.md) |
 | 011460 | [pfSense: Scheduled Reporting — Usability Improvement for Small Business](Project_011460/README.md) |
+| 011461 | [pfSense: Scheduled Reporting — Baseline Setup for Home Development](Project_011461/README.md) |
+| 011462 | [pfSense: Scheduled Reporting — Automation for Home Development](Project_011462/README.md) |
+| 011463 | [pfSense: Scheduled Reporting — Recovery for Home Development](Project_011463/README.md) |
+| 011464 | [pfSense: Scheduled Reporting — Reporting for Home Development](Project_011464/README.md) |
+| 011465 | [pfSense: Scheduled Reporting — Usability Improvement for Home Development](Project_011465/README.md) |
+| 011466 | [pfSense: Scheduled Reporting — Baseline Setup for Public Dataset](Project_011466/README.md) |
+| 011467 | [pfSense: Scheduled Reporting — Automation for Public Dataset](Project_011467/README.md) |
+| 011468 | [pfSense: Scheduled Reporting — Recovery for Public Dataset](Project_011468/README.md) |
+| 011469 | [pfSense: Scheduled Reporting — Reporting for Public Dataset](Project_011469/README.md) |
+| 011470 | [pfSense: Scheduled Reporting — Usability Improvement for Public Dataset](Project_011470/README.md) |
+| 011471 | [pfSense: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_011471/README.md) |
+| 011472 | [pfSense: Scheduled Reporting — Automation for Branch Office Simulator](Project_011472/README.md) |
+| 011473 | [pfSense: Scheduled Reporting — Recovery for Branch Office Simulator](Project_011473/README.md) |
+| 011474 | [pfSense: Scheduled Reporting — Reporting for Branch Office Simulator](Project_011474/README.md) |
+| 011475 | [pfSense: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_011475/README.md) |
+| 011476 | [pfSense: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_011476/README.md) |
+| 011477 | [pfSense: Scheduled Reporting — Automation for Offline Classroom](Project_011477/README.md) |
+| 011478 | [pfSense: Scheduled Reporting — Recovery for Offline Classroom](Project_011478/README.md) |
+| 011479 | [pfSense: Scheduled Reporting — Reporting for Offline Classroom](Project_011479/README.md) |
+| 011480 | [pfSense: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_011480/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
