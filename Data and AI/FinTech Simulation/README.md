@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 300 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -308,5 +308,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 076298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_076298/README.md) |
 | 076299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_076299/README.md) |
 | 076300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_076300/README.md) |
+| 076301 | [Create An Anomaly Report — School Library](Project_076301/README.md) |
+| 076302 | [Create An Anomaly Report — Community Garden](Project_076302/README.md) |
+| 076303 | [Create An Anomaly Report — Public Transport Timetable](Project_076303/README.md) |
+| 076304 | [Create An Anomaly Report — Museum Exhibit](Project_076304/README.md) |
+| 076305 | [Create An Anomaly Report — Local Weather Archive](Project_076305/README.md) |
+| 076306 | [Create An Anomaly Report — Student Club](Project_076306/README.md) |
+| 076307 | [Create An Anomaly Report — Sports Tournament](Project_076307/README.md) |
+| 076308 | [Create An Anomaly Report — Recycling Program](Project_076308/README.md) |
+| 076309 | [Create An Anomaly Report — City Tree Inventory](Project_076309/README.md) |
+| 076310 | [Create An Anomaly Report — Classroom Attendance](Project_076310/README.md) |
+| 076311 | [Create An Anomaly Report — Volunteer Roster](Project_076311/README.md) |
+| 076312 | [Create An Anomaly Report — Small Bookstore](Project_076312/README.md) |
+| 076313 | [Create An Anomaly Report — Campus Cafeteria](Project_076313/README.md) |
+| 076314 | [Create An Anomaly Report — Science Fair](Project_076314/README.md) |
+| 076315 | [Create An Anomaly Report — Animal Shelter](Project_076315/README.md) |
+| 076316 | [Create An Anomaly Report — Local History Archive](Project_076316/README.md) |
+| 076317 | [Create An Anomaly Report — Neighborhood Events](Project_076317/README.md) |
+| 076318 | [Create An Anomaly Report — Bike Share Station](Project_076318/README.md) |
+| 076319 | [Create An Anomaly Report — School Timetable](Project_076319/README.md) |
+| 076320 | [Create An Anomaly Report — Art Gallery](Project_076320/README.md) |
+| 076321 | [Create An Anomaly Report — Community Health Education](Project_076321/README.md) |
+| 076322 | [Create An Anomaly Report — Food Donation Inventory](Project_076322/README.md) |
+| 076323 | [Create An Anomaly Report — Language Learning Group](Project_076323/README.md) |
+| 076324 | [Create An Anomaly Report — Public Park Maintenance](Project_076324/README.md) |
+| 076325 | [Create An Anomaly Report — Energy Usage Sample](Project_076325/README.md) |
+| 076326 | [Create An Anomaly Report — Water Consumption Sample](Project_076326/README.md) |
+| 076327 | [Create An Anomaly Report — School Equipment Checkout](Project_076327/README.md) |
+| 076328 | [Create An Anomaly Report — Charity Fundraiser](Project_076328/README.md) |
+| 076329 | [Create An Anomaly Report — Music Practice Log](Project_076329/README.md) |
+| 076330 | [Create An Anomaly Report — Reading Challenge](Project_076330/README.md) |
+| 076331 | [Create An Anomaly Report — Online Course Catalog](Project_076331/README.md) |
+| 076332 | [Create An Anomaly Report — Farmers Market](Project_076332/README.md) |
+| 076333 | [Create An Anomaly Report — Accessible Travel Guide](Project_076333/README.md) |
+| 076334 | [Create An Anomaly Report — Wildlife Observation](Project_076334/README.md) |
+| 076335 | [Create An Anomaly Report — Campus Room Booking](Project_076335/README.md) |
+| 076336 | [Create An Anomaly Report — Photography Collection](Project_076336/README.md) |
+| 076337 | [Create An Anomaly Report — Study Planner](Project_076337/README.md) |
+| 076338 | [Create An Anomaly Report — Plant Nursery](Project_076338/README.md) |
+| 076339 | [Create An Anomaly Report — Makerspace Equipment](Project_076339/README.md) |
+| 076340 | [Create An Anomaly Report — Heritage Trail](Project_076340/README.md) |
+| 076341 | [Create An Anomaly Report — Community Workshop](Project_076341/README.md) |
+| 076342 | [Create An Anomaly Report — Movie Review Collection](Project_076342/README.md) |
+| 076343 | [Create An Anomaly Report — Digital Recipe Book](Project_076343/README.md) |
+| 076344 | [Create An Anomaly Report — School Newsletter](Project_076344/README.md) |
+| 076345 | [Create An Anomaly Report — Science Experiment Log](Project_076345/README.md) |
+| 076346 | [Create An Anomaly Report — Fictional Retail Store](Project_076346/README.md) |
+| 076347 | [Create An Anomaly Report — Board Game Collection](Project_076347/README.md) |
+| 076348 | [Create An Anomaly Report — Conference Schedule](Project_076348/README.md) |
+| 076349 | [Create An Anomaly Report — Public Datasets Catalog](Project_076349/README.md) |
+| 076350 | [Create An Anomaly Report — Personal Knowledge Base](Project_076350/README.md) |
+| 076351 | [Design A Configurable Alert System — School Library](Project_076351/README.md) |
+| 076352 | [Design A Configurable Alert System — Community Garden](Project_076352/README.md) |
+| 076353 | [Design A Configurable Alert System — Public Transport Timetable](Project_076353/README.md) |
+| 076354 | [Design A Configurable Alert System — Museum Exhibit](Project_076354/README.md) |
+| 076355 | [Design A Configurable Alert System — Local Weather Archive](Project_076355/README.md) |
+| 076356 | [Design A Configurable Alert System — Student Club](Project_076356/README.md) |
+| 076357 | [Design A Configurable Alert System — Sports Tournament](Project_076357/README.md) |
+| 076358 | [Design A Configurable Alert System — Recycling Program](Project_076358/README.md) |
+| 076359 | [Design A Configurable Alert System — City Tree Inventory](Project_076359/README.md) |
+| 076360 | [Design A Configurable Alert System — Classroom Attendance](Project_076360/README.md) |
+| 076361 | [Design A Configurable Alert System — Volunteer Roster](Project_076361/README.md) |
+| 076362 | [Design A Configurable Alert System — Small Bookstore](Project_076362/README.md) |
+| 076363 | [Design A Configurable Alert System — Campus Cafeteria](Project_076363/README.md) |
+| 076364 | [Design A Configurable Alert System — Science Fair](Project_076364/README.md) |
+| 076365 | [Design A Configurable Alert System — Animal Shelter](Project_076365/README.md) |
+| 076366 | [Design A Configurable Alert System — Local History Archive](Project_076366/README.md) |
+| 076367 | [Design A Configurable Alert System — Neighborhood Events](Project_076367/README.md) |
+| 076368 | [Design A Configurable Alert System — Bike Share Station](Project_076368/README.md) |
+| 076369 | [Design A Configurable Alert System — School Timetable](Project_076369/README.md) |
+| 076370 | [Design A Configurable Alert System — Art Gallery](Project_076370/README.md) |
+| 076371 | [Design A Configurable Alert System — Community Health Education](Project_076371/README.md) |
+| 076372 | [Design A Configurable Alert System — Food Donation Inventory](Project_076372/README.md) |
+| 076373 | [Design A Configurable Alert System — Language Learning Group](Project_076373/README.md) |
+| 076374 | [Design A Configurable Alert System — Public Park Maintenance](Project_076374/README.md) |
+| 076375 | [Design A Configurable Alert System — Energy Usage Sample](Project_076375/README.md) |
+| 076376 | [Design A Configurable Alert System — Water Consumption Sample](Project_076376/README.md) |
+| 076377 | [Design A Configurable Alert System — School Equipment Checkout](Project_076377/README.md) |
+| 076378 | [Design A Configurable Alert System — Charity Fundraiser](Project_076378/README.md) |
+| 076379 | [Design A Configurable Alert System — Music Practice Log](Project_076379/README.md) |
+| 076380 | [Design A Configurable Alert System — Reading Challenge](Project_076380/README.md) |
+| 076381 | [Design A Configurable Alert System — Online Course Catalog](Project_076381/README.md) |
+| 076382 | [Design A Configurable Alert System — Farmers Market](Project_076382/README.md) |
+| 076383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_076383/README.md) |
+| 076384 | [Design A Configurable Alert System — Wildlife Observation](Project_076384/README.md) |
+| 076385 | [Design A Configurable Alert System — Campus Room Booking](Project_076385/README.md) |
+| 076386 | [Design A Configurable Alert System — Photography Collection](Project_076386/README.md) |
+| 076387 | [Design A Configurable Alert System — Study Planner](Project_076387/README.md) |
+| 076388 | [Design A Configurable Alert System — Plant Nursery](Project_076388/README.md) |
+| 076389 | [Design A Configurable Alert System — Makerspace Equipment](Project_076389/README.md) |
+| 076390 | [Design A Configurable Alert System — Heritage Trail](Project_076390/README.md) |
+| 076391 | [Design A Configurable Alert System — Community Workshop](Project_076391/README.md) |
+| 076392 | [Design A Configurable Alert System — Movie Review Collection](Project_076392/README.md) |
+| 076393 | [Design A Configurable Alert System — Digital Recipe Book](Project_076393/README.md) |
+| 076394 | [Design A Configurable Alert System — School Newsletter](Project_076394/README.md) |
+| 076395 | [Design A Configurable Alert System — Science Experiment Log](Project_076395/README.md) |
+| 076396 | [Design A Configurable Alert System — Fictional Retail Store](Project_076396/README.md) |
+| 076397 | [Design A Configurable Alert System — Board Game Collection](Project_076397/README.md) |
+| 076398 | [Design A Configurable Alert System — Conference Schedule](Project_076398/README.md) |
+| 076399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_076399/README.md) |
+| 076400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_076400/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
