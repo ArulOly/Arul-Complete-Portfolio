@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013298 | [MikroTik: Data Import — Recovery for Portfolio Demo](Project_013298/README.md) |
 | 013299 | [MikroTik: Data Import — Reporting for Portfolio Demo](Project_013299/README.md) |
 | 013300 | [MikroTik: Data Import — Usability Improvement for Portfolio Demo](Project_013300/README.md) |
+| 013301 | [MikroTik: Data Export — Baseline Setup for School Lab](Project_013301/README.md) |
+| 013302 | [MikroTik: Data Export — Automation for School Lab](Project_013302/README.md) |
+| 013303 | [MikroTik: Data Export — Recovery for School Lab](Project_013303/README.md) |
+| 013304 | [MikroTik: Data Export — Reporting for School Lab](Project_013304/README.md) |
+| 013305 | [MikroTik: Data Export — Usability Improvement for School Lab](Project_013305/README.md) |
+| 013306 | [MikroTik: Data Export — Baseline Setup for Small Business](Project_013306/README.md) |
+| 013307 | [MikroTik: Data Export — Automation for Small Business](Project_013307/README.md) |
+| 013308 | [MikroTik: Data Export — Recovery for Small Business](Project_013308/README.md) |
+| 013309 | [MikroTik: Data Export — Reporting for Small Business](Project_013309/README.md) |
+| 013310 | [MikroTik: Data Export — Usability Improvement for Small Business](Project_013310/README.md) |
+| 013311 | [MikroTik: Data Export — Baseline Setup for Home Development](Project_013311/README.md) |
+| 013312 | [MikroTik: Data Export — Automation for Home Development](Project_013312/README.md) |
+| 013313 | [MikroTik: Data Export — Recovery for Home Development](Project_013313/README.md) |
+| 013314 | [MikroTik: Data Export — Reporting for Home Development](Project_013314/README.md) |
+| 013315 | [MikroTik: Data Export — Usability Improvement for Home Development](Project_013315/README.md) |
+| 013316 | [MikroTik: Data Export — Baseline Setup for Public Dataset](Project_013316/README.md) |
+| 013317 | [MikroTik: Data Export — Automation for Public Dataset](Project_013317/README.md) |
+| 013318 | [MikroTik: Data Export — Recovery for Public Dataset](Project_013318/README.md) |
+| 013319 | [MikroTik: Data Export — Reporting for Public Dataset](Project_013319/README.md) |
+| 013320 | [MikroTik: Data Export — Usability Improvement for Public Dataset](Project_013320/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
