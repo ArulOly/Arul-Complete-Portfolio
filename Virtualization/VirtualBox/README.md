@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008698 | [VirtualBox: Configuration Comparison — Recovery for Portfolio Demo](Project_008698/README.md) |
 | 008699 | [VirtualBox: Configuration Comparison — Reporting for Portfolio Demo](Project_008699/README.md) |
 | 008700 | [VirtualBox: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_008700/README.md) |
+| 008701 | [VirtualBox: Error Handling — Baseline Setup for School Lab](Project_008701/README.md) |
+| 008702 | [VirtualBox: Error Handling — Automation for School Lab](Project_008702/README.md) |
+| 008703 | [VirtualBox: Error Handling — Recovery for School Lab](Project_008703/README.md) |
+| 008704 | [VirtualBox: Error Handling — Reporting for School Lab](Project_008704/README.md) |
+| 008705 | [VirtualBox: Error Handling — Usability Improvement for School Lab](Project_008705/README.md) |
+| 008706 | [VirtualBox: Error Handling — Baseline Setup for Small Business](Project_008706/README.md) |
+| 008707 | [VirtualBox: Error Handling — Automation for Small Business](Project_008707/README.md) |
+| 008708 | [VirtualBox: Error Handling — Recovery for Small Business](Project_008708/README.md) |
+| 008709 | [VirtualBox: Error Handling — Reporting for Small Business](Project_008709/README.md) |
+| 008710 | [VirtualBox: Error Handling — Usability Improvement for Small Business](Project_008710/README.md) |
+| 008711 | [VirtualBox: Error Handling — Baseline Setup for Home Development](Project_008711/README.md) |
+| 008712 | [VirtualBox: Error Handling — Automation for Home Development](Project_008712/README.md) |
+| 008713 | [VirtualBox: Error Handling — Recovery for Home Development](Project_008713/README.md) |
+| 008714 | [VirtualBox: Error Handling — Reporting for Home Development](Project_008714/README.md) |
+| 008715 | [VirtualBox: Error Handling — Usability Improvement for Home Development](Project_008715/README.md) |
+| 008716 | [VirtualBox: Error Handling — Baseline Setup for Public Dataset](Project_008716/README.md) |
+| 008717 | [VirtualBox: Error Handling — Automation for Public Dataset](Project_008717/README.md) |
+| 008718 | [VirtualBox: Error Handling — Recovery for Public Dataset](Project_008718/README.md) |
+| 008719 | [VirtualBox: Error Handling — Reporting for Public Dataset](Project_008719/README.md) |
+| 008720 | [VirtualBox: Error Handling — Usability Improvement for Public Dataset](Project_008720/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
