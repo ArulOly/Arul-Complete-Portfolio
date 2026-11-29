@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 580
+**Projects documented** 600
 
 ## Technology and setup
 
@@ -594,5 +594,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008578 | [VirtualBox: Performance Baseline — Recovery for Offline Classroom](Project_008578/README.md) |
 | 008579 | [VirtualBox: Performance Baseline — Reporting for Offline Classroom](Project_008579/README.md) |
 | 008580 | [VirtualBox: Performance Baseline — Usability Improvement for Offline Classroom](Project_008580/README.md) |
+| 008581 | [VirtualBox: Performance Baseline — Baseline Setup for Single-Host Lab](Project_008581/README.md) |
+| 008582 | [VirtualBox: Performance Baseline — Automation for Single-Host Lab](Project_008582/README.md) |
+| 008583 | [VirtualBox: Performance Baseline — Recovery for Single-Host Lab](Project_008583/README.md) |
+| 008584 | [VirtualBox: Performance Baseline — Reporting for Single-Host Lab](Project_008584/README.md) |
+| 008585 | [VirtualBox: Performance Baseline — Usability Improvement for Single-Host Lab](Project_008585/README.md) |
+| 008586 | [VirtualBox: Performance Baseline — Baseline Setup for Two-Node Lab](Project_008586/README.md) |
+| 008587 | [VirtualBox: Performance Baseline — Automation for Two-Node Lab](Project_008587/README.md) |
+| 008588 | [VirtualBox: Performance Baseline — Recovery for Two-Node Lab](Project_008588/README.md) |
+| 008589 | [VirtualBox: Performance Baseline — Reporting for Two-Node Lab](Project_008589/README.md) |
+| 008590 | [VirtualBox: Performance Baseline — Usability Improvement for Two-Node Lab](Project_008590/README.md) |
+| 008591 | [VirtualBox: Performance Baseline — Baseline Setup for Help Desk](Project_008591/README.md) |
+| 008592 | [VirtualBox: Performance Baseline — Automation for Help Desk](Project_008592/README.md) |
+| 008593 | [VirtualBox: Performance Baseline — Recovery for Help Desk](Project_008593/README.md) |
+| 008594 | [VirtualBox: Performance Baseline — Reporting for Help Desk](Project_008594/README.md) |
+| 008595 | [VirtualBox: Performance Baseline — Usability Improvement for Help Desk](Project_008595/README.md) |
+| 008596 | [VirtualBox: Performance Baseline — Baseline Setup for Portfolio Demo](Project_008596/README.md) |
+| 008597 | [VirtualBox: Performance Baseline — Automation for Portfolio Demo](Project_008597/README.md) |
+| 008598 | [VirtualBox: Performance Baseline — Recovery for Portfolio Demo](Project_008598/README.md) |
+| 008599 | [VirtualBox: Performance Baseline — Reporting for Portfolio Demo](Project_008599/README.md) |
+| 008600 | [VirtualBox: Performance Baseline — Usability Improvement for Portfolio Demo](Project_008600/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
