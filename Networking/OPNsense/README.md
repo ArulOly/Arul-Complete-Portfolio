@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012698 | [OPNsense: Configuration Comparison — Recovery for Portfolio Demo](Project_012698/README.md) |
 | 012699 | [OPNsense: Configuration Comparison — Reporting for Portfolio Demo](Project_012699/README.md) |
 | 012700 | [OPNsense: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_012700/README.md) |
+| 012701 | [OPNsense: Error Handling — Baseline Setup for School Lab](Project_012701/README.md) |
+| 012702 | [OPNsense: Error Handling — Automation for School Lab](Project_012702/README.md) |
+| 012703 | [OPNsense: Error Handling — Recovery for School Lab](Project_012703/README.md) |
+| 012704 | [OPNsense: Error Handling — Reporting for School Lab](Project_012704/README.md) |
+| 012705 | [OPNsense: Error Handling — Usability Improvement for School Lab](Project_012705/README.md) |
+| 012706 | [OPNsense: Error Handling — Baseline Setup for Small Business](Project_012706/README.md) |
+| 012707 | [OPNsense: Error Handling — Automation for Small Business](Project_012707/README.md) |
+| 012708 | [OPNsense: Error Handling — Recovery for Small Business](Project_012708/README.md) |
+| 012709 | [OPNsense: Error Handling — Reporting for Small Business](Project_012709/README.md) |
+| 012710 | [OPNsense: Error Handling — Usability Improvement for Small Business](Project_012710/README.md) |
+| 012711 | [OPNsense: Error Handling — Baseline Setup for Home Development](Project_012711/README.md) |
+| 012712 | [OPNsense: Error Handling — Automation for Home Development](Project_012712/README.md) |
+| 012713 | [OPNsense: Error Handling — Recovery for Home Development](Project_012713/README.md) |
+| 012714 | [OPNsense: Error Handling — Reporting for Home Development](Project_012714/README.md) |
+| 012715 | [OPNsense: Error Handling — Usability Improvement for Home Development](Project_012715/README.md) |
+| 012716 | [OPNsense: Error Handling — Baseline Setup for Public Dataset](Project_012716/README.md) |
+| 012717 | [OPNsense: Error Handling — Automation for Public Dataset](Project_012717/README.md) |
+| 012718 | [OPNsense: Error Handling — Recovery for Public Dataset](Project_012718/README.md) |
+| 012719 | [OPNsense: Error Handling — Reporting for Public Dataset](Project_012719/README.md) |
+| 012720 | [OPNsense: Error Handling — Usability Improvement for Public Dataset](Project_012720/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
