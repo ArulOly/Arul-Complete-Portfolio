@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 240
+**Projects documented** 260
 
 ## Technology and setup
 
@@ -254,5 +254,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006238 | [Cisco Packet Tracer: Backup Verification — Recovery for Two-Node Lab](Project_006238/README.md) |
 | 006239 | [Cisco Packet Tracer: Backup Verification — Reporting for Two-Node Lab](Project_006239/README.md) |
 | 006240 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Two-Node Lab](Project_006240/README.md) |
+| 006241 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Help Desk](Project_006241/README.md) |
+| 006242 | [Cisco Packet Tracer: Backup Verification — Automation for Help Desk](Project_006242/README.md) |
+| 006243 | [Cisco Packet Tracer: Backup Verification — Recovery for Help Desk](Project_006243/README.md) |
+| 006244 | [Cisco Packet Tracer: Backup Verification — Reporting for Help Desk](Project_006244/README.md) |
+| 006245 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Help Desk](Project_006245/README.md) |
+| 006246 | [Cisco Packet Tracer: Backup Verification — Baseline Setup for Portfolio Demo](Project_006246/README.md) |
+| 006247 | [Cisco Packet Tracer: Backup Verification — Automation for Portfolio Demo](Project_006247/README.md) |
+| 006248 | [Cisco Packet Tracer: Backup Verification — Recovery for Portfolio Demo](Project_006248/README.md) |
+| 006249 | [Cisco Packet Tracer: Backup Verification — Reporting for Portfolio Demo](Project_006249/README.md) |
+| 006250 | [Cisco Packet Tracer: Backup Verification — Usability Improvement for Portfolio Demo](Project_006250/README.md) |
+| 006251 | [Cisco Packet Tracer: Data Import — Baseline Setup for School Lab](Project_006251/README.md) |
+| 006252 | [Cisco Packet Tracer: Data Import — Automation for School Lab](Project_006252/README.md) |
+| 006253 | [Cisco Packet Tracer: Data Import — Recovery for School Lab](Project_006253/README.md) |
+| 006254 | [Cisco Packet Tracer: Data Import — Reporting for School Lab](Project_006254/README.md) |
+| 006255 | [Cisco Packet Tracer: Data Import — Usability Improvement for School Lab](Project_006255/README.md) |
+| 006256 | [Cisco Packet Tracer: Data Import — Baseline Setup for Small Business](Project_006256/README.md) |
+| 006257 | [Cisco Packet Tracer: Data Import — Automation for Small Business](Project_006257/README.md) |
+| 006258 | [Cisco Packet Tracer: Data Import — Recovery for Small Business](Project_006258/README.md) |
+| 006259 | [Cisco Packet Tracer: Data Import — Reporting for Small Business](Project_006259/README.md) |
+| 006260 | [Cisco Packet Tracer: Data Import — Usability Improvement for Small Business](Project_006260/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
