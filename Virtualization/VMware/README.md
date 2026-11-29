@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009638 | [VMware: Service Check — Recovery for Two-Node Lab](Project_009638/README.md) |
 | 009639 | [VMware: Service Check — Reporting for Two-Node Lab](Project_009639/README.md) |
 | 009640 | [VMware: Service Check — Usability Improvement for Two-Node Lab](Project_009640/README.md) |
+| 009641 | [VMware: Service Check — Baseline Setup for Help Desk](Project_009641/README.md) |
+| 009642 | [VMware: Service Check — Automation for Help Desk](Project_009642/README.md) |
+| 009643 | [VMware: Service Check — Recovery for Help Desk](Project_009643/README.md) |
+| 009644 | [VMware: Service Check — Reporting for Help Desk](Project_009644/README.md) |
+| 009645 | [VMware: Service Check — Usability Improvement for Help Desk](Project_009645/README.md) |
+| 009646 | [VMware: Service Check — Baseline Setup for Portfolio Demo](Project_009646/README.md) |
+| 009647 | [VMware: Service Check — Automation for Portfolio Demo](Project_009647/README.md) |
+| 009648 | [VMware: Service Check — Recovery for Portfolio Demo](Project_009648/README.md) |
+| 009649 | [VMware: Service Check — Reporting for Portfolio Demo](Project_009649/README.md) |
+| 009650 | [VMware: Service Check — Usability Improvement for Portfolio Demo](Project_009650/README.md) |
+| 009651 | [VMware: Configuration Comparison — Baseline Setup for School Lab](Project_009651/README.md) |
+| 009652 | [VMware: Configuration Comparison — Automation for School Lab](Project_009652/README.md) |
+| 009653 | [VMware: Configuration Comparison — Recovery for School Lab](Project_009653/README.md) |
+| 009654 | [VMware: Configuration Comparison — Reporting for School Lab](Project_009654/README.md) |
+| 009655 | [VMware: Configuration Comparison — Usability Improvement for School Lab](Project_009655/README.md) |
+| 009656 | [VMware: Configuration Comparison — Baseline Setup for Small Business](Project_009656/README.md) |
+| 009657 | [VMware: Configuration Comparison — Automation for Small Business](Project_009657/README.md) |
+| 009658 | [VMware: Configuration Comparison — Recovery for Small Business](Project_009658/README.md) |
+| 009659 | [VMware: Configuration Comparison — Reporting for Small Business](Project_009659/README.md) |
+| 009660 | [VMware: Configuration Comparison — Usability Improvement for Small Business](Project_009660/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
