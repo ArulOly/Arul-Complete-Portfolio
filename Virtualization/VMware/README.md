@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009398 | [VMware: Dashboard — Recovery for Portfolio Demo](Project_009398/README.md) |
 | 009399 | [VMware: Dashboard — Reporting for Portfolio Demo](Project_009399/README.md) |
 | 009400 | [VMware: Dashboard — Usability Improvement for Portfolio Demo](Project_009400/README.md) |
+| 009401 | [VMware: Alerting — Baseline Setup for School Lab](Project_009401/README.md) |
+| 009402 | [VMware: Alerting — Automation for School Lab](Project_009402/README.md) |
+| 009403 | [VMware: Alerting — Recovery for School Lab](Project_009403/README.md) |
+| 009404 | [VMware: Alerting — Reporting for School Lab](Project_009404/README.md) |
+| 009405 | [VMware: Alerting — Usability Improvement for School Lab](Project_009405/README.md) |
+| 009406 | [VMware: Alerting — Baseline Setup for Small Business](Project_009406/README.md) |
+| 009407 | [VMware: Alerting — Automation for Small Business](Project_009407/README.md) |
+| 009408 | [VMware: Alerting — Recovery for Small Business](Project_009408/README.md) |
+| 009409 | [VMware: Alerting — Reporting for Small Business](Project_009409/README.md) |
+| 009410 | [VMware: Alerting — Usability Improvement for Small Business](Project_009410/README.md) |
+| 009411 | [VMware: Alerting — Baseline Setup for Home Development](Project_009411/README.md) |
+| 009412 | [VMware: Alerting — Automation for Home Development](Project_009412/README.md) |
+| 009413 | [VMware: Alerting — Recovery for Home Development](Project_009413/README.md) |
+| 009414 | [VMware: Alerting — Reporting for Home Development](Project_009414/README.md) |
+| 009415 | [VMware: Alerting — Usability Improvement for Home Development](Project_009415/README.md) |
+| 009416 | [VMware: Alerting — Baseline Setup for Public Dataset](Project_009416/README.md) |
+| 009417 | [VMware: Alerting — Automation for Public Dataset](Project_009417/README.md) |
+| 009418 | [VMware: Alerting — Recovery for Public Dataset](Project_009418/README.md) |
+| 009419 | [VMware: Alerting — Reporting for Public Dataset](Project_009419/README.md) |
+| 009420 | [VMware: Alerting — Usability Improvement for Public Dataset](Project_009420/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
