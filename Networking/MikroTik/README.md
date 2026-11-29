@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013718 | [MikroTik: Error Handling — Recovery for Public Dataset](Project_013718/README.md) |
 | 013719 | [MikroTik: Error Handling — Reporting for Public Dataset](Project_013719/README.md) |
 | 013720 | [MikroTik: Error Handling — Usability Improvement for Public Dataset](Project_013720/README.md) |
+| 013721 | [MikroTik: Error Handling — Baseline Setup for Branch Office Simulator](Project_013721/README.md) |
+| 013722 | [MikroTik: Error Handling — Automation for Branch Office Simulator](Project_013722/README.md) |
+| 013723 | [MikroTik: Error Handling — Recovery for Branch Office Simulator](Project_013723/README.md) |
+| 013724 | [MikroTik: Error Handling — Reporting for Branch Office Simulator](Project_013724/README.md) |
+| 013725 | [MikroTik: Error Handling — Usability Improvement for Branch Office Simulator](Project_013725/README.md) |
+| 013726 | [MikroTik: Error Handling — Baseline Setup for Offline Classroom](Project_013726/README.md) |
+| 013727 | [MikroTik: Error Handling — Automation for Offline Classroom](Project_013727/README.md) |
+| 013728 | [MikroTik: Error Handling — Recovery for Offline Classroom](Project_013728/README.md) |
+| 013729 | [MikroTik: Error Handling — Reporting for Offline Classroom](Project_013729/README.md) |
+| 013730 | [MikroTik: Error Handling — Usability Improvement for Offline Classroom](Project_013730/README.md) |
+| 013731 | [MikroTik: Error Handling — Baseline Setup for Single-Host Lab](Project_013731/README.md) |
+| 013732 | [MikroTik: Error Handling — Automation for Single-Host Lab](Project_013732/README.md) |
+| 013733 | [MikroTik: Error Handling — Recovery for Single-Host Lab](Project_013733/README.md) |
+| 013734 | [MikroTik: Error Handling — Reporting for Single-Host Lab](Project_013734/README.md) |
+| 013735 | [MikroTik: Error Handling — Usability Improvement for Single-Host Lab](Project_013735/README.md) |
+| 013736 | [MikroTik: Error Handling — Baseline Setup for Two-Node Lab](Project_013736/README.md) |
+| 013737 | [MikroTik: Error Handling — Automation for Two-Node Lab](Project_013737/README.md) |
+| 013738 | [MikroTik: Error Handling — Recovery for Two-Node Lab](Project_013738/README.md) |
+| 013739 | [MikroTik: Error Handling — Reporting for Two-Node Lab](Project_013739/README.md) |
+| 013740 | [MikroTik: Error Handling — Usability Improvement for Two-Node Lab](Project_013740/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
