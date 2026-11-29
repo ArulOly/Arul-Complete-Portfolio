@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000938 | [Windows 11: Visual Reporting — Recovery for Two-Node Lab](Project_000938/README.md) |
 | 000939 | [Windows 11: Visual Reporting — Reporting for Two-Node Lab](Project_000939/README.md) |
 | 000940 | [Windows 11: Visual Reporting — Usability Improvement for Two-Node Lab](Project_000940/README.md) |
+| 000941 | [Windows 11: Visual Reporting — Baseline Setup for Help Desk](Project_000941/README.md) |
+| 000942 | [Windows 11: Visual Reporting — Automation for Help Desk](Project_000942/README.md) |
+| 000943 | [Windows 11: Visual Reporting — Recovery for Help Desk](Project_000943/README.md) |
+| 000944 | [Windows 11: Visual Reporting — Reporting for Help Desk](Project_000944/README.md) |
+| 000945 | [Windows 11: Visual Reporting — Usability Improvement for Help Desk](Project_000945/README.md) |
+| 000946 | [Windows 11: Visual Reporting — Baseline Setup for Portfolio Demo](Project_000946/README.md) |
+| 000947 | [Windows 11: Visual Reporting — Automation for Portfolio Demo](Project_000947/README.md) |
+| 000948 | [Windows 11: Visual Reporting — Recovery for Portfolio Demo](Project_000948/README.md) |
+| 000949 | [Windows 11: Visual Reporting — Reporting for Portfolio Demo](Project_000949/README.md) |
+| 000950 | [Windows 11: Visual Reporting — Usability Improvement for Portfolio Demo](Project_000950/README.md) |
+| 000951 | [Windows 11: Recovery Test — Baseline Setup for School Lab](Project_000951/README.md) |
+| 000952 | [Windows 11: Recovery Test — Automation for School Lab](Project_000952/README.md) |
+| 000953 | [Windows 11: Recovery Test — Recovery for School Lab](Project_000953/README.md) |
+| 000954 | [Windows 11: Recovery Test — Reporting for School Lab](Project_000954/README.md) |
+| 000955 | [Windows 11: Recovery Test — Usability Improvement for School Lab](Project_000955/README.md) |
+| 000956 | [Windows 11: Recovery Test — Baseline Setup for Small Business](Project_000956/README.md) |
+| 000957 | [Windows 11: Recovery Test — Automation for Small Business](Project_000957/README.md) |
+| 000958 | [Windows 11: Recovery Test — Recovery for Small Business](Project_000958/README.md) |
+| 000959 | [Windows 11: Recovery Test — Reporting for Small Business](Project_000959/README.md) |
+| 000960 | [Windows 11: Recovery Test — Usability Improvement for Small Business](Project_000960/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
