@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008718 | [VirtualBox: Error Handling — Recovery for Public Dataset](Project_008718/README.md) |
 | 008719 | [VirtualBox: Error Handling — Reporting for Public Dataset](Project_008719/README.md) |
 | 008720 | [VirtualBox: Error Handling — Usability Improvement for Public Dataset](Project_008720/README.md) |
+| 008721 | [VirtualBox: Error Handling — Baseline Setup for Branch Office Simulator](Project_008721/README.md) |
+| 008722 | [VirtualBox: Error Handling — Automation for Branch Office Simulator](Project_008722/README.md) |
+| 008723 | [VirtualBox: Error Handling — Recovery for Branch Office Simulator](Project_008723/README.md) |
+| 008724 | [VirtualBox: Error Handling — Reporting for Branch Office Simulator](Project_008724/README.md) |
+| 008725 | [VirtualBox: Error Handling — Usability Improvement for Branch Office Simulator](Project_008725/README.md) |
+| 008726 | [VirtualBox: Error Handling — Baseline Setup for Offline Classroom](Project_008726/README.md) |
+| 008727 | [VirtualBox: Error Handling — Automation for Offline Classroom](Project_008727/README.md) |
+| 008728 | [VirtualBox: Error Handling — Recovery for Offline Classroom](Project_008728/README.md) |
+| 008729 | [VirtualBox: Error Handling — Reporting for Offline Classroom](Project_008729/README.md) |
+| 008730 | [VirtualBox: Error Handling — Usability Improvement for Offline Classroom](Project_008730/README.md) |
+| 008731 | [VirtualBox: Error Handling — Baseline Setup for Single-Host Lab](Project_008731/README.md) |
+| 008732 | [VirtualBox: Error Handling — Automation for Single-Host Lab](Project_008732/README.md) |
+| 008733 | [VirtualBox: Error Handling — Recovery for Single-Host Lab](Project_008733/README.md) |
+| 008734 | [VirtualBox: Error Handling — Reporting for Single-Host Lab](Project_008734/README.md) |
+| 008735 | [VirtualBox: Error Handling — Usability Improvement for Single-Host Lab](Project_008735/README.md) |
+| 008736 | [VirtualBox: Error Handling — Baseline Setup for Two-Node Lab](Project_008736/README.md) |
+| 008737 | [VirtualBox: Error Handling — Automation for Two-Node Lab](Project_008737/README.md) |
+| 008738 | [VirtualBox: Error Handling — Recovery for Two-Node Lab](Project_008738/README.md) |
+| 008739 | [VirtualBox: Error Handling — Reporting for Two-Node Lab](Project_008739/README.md) |
+| 008740 | [VirtualBox: Error Handling — Usability Improvement for Two-Node Lab](Project_008740/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
