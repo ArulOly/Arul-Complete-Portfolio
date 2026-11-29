@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008338 | [VirtualBox: Data Export — Recovery for Two-Node Lab](Project_008338/README.md) |
 | 008339 | [VirtualBox: Data Export — Reporting for Two-Node Lab](Project_008339/README.md) |
 | 008340 | [VirtualBox: Data Export — Usability Improvement for Two-Node Lab](Project_008340/README.md) |
+| 008341 | [VirtualBox: Data Export — Baseline Setup for Help Desk](Project_008341/README.md) |
+| 008342 | [VirtualBox: Data Export — Automation for Help Desk](Project_008342/README.md) |
+| 008343 | [VirtualBox: Data Export — Recovery for Help Desk](Project_008343/README.md) |
+| 008344 | [VirtualBox: Data Export — Reporting for Help Desk](Project_008344/README.md) |
+| 008345 | [VirtualBox: Data Export — Usability Improvement for Help Desk](Project_008345/README.md) |
+| 008346 | [VirtualBox: Data Export — Baseline Setup for Portfolio Demo](Project_008346/README.md) |
+| 008347 | [VirtualBox: Data Export — Automation for Portfolio Demo](Project_008347/README.md) |
+| 008348 | [VirtualBox: Data Export — Recovery for Portfolio Demo](Project_008348/README.md) |
+| 008349 | [VirtualBox: Data Export — Reporting for Portfolio Demo](Project_008349/README.md) |
+| 008350 | [VirtualBox: Data Export — Usability Improvement for Portfolio Demo](Project_008350/README.md) |
+| 008351 | [VirtualBox: Dashboard — Baseline Setup for School Lab](Project_008351/README.md) |
+| 008352 | [VirtualBox: Dashboard — Automation for School Lab](Project_008352/README.md) |
+| 008353 | [VirtualBox: Dashboard — Recovery for School Lab](Project_008353/README.md) |
+| 008354 | [VirtualBox: Dashboard — Reporting for School Lab](Project_008354/README.md) |
+| 008355 | [VirtualBox: Dashboard — Usability Improvement for School Lab](Project_008355/README.md) |
+| 008356 | [VirtualBox: Dashboard — Baseline Setup for Small Business](Project_008356/README.md) |
+| 008357 | [VirtualBox: Dashboard — Automation for Small Business](Project_008357/README.md) |
+| 008358 | [VirtualBox: Dashboard — Recovery for Small Business](Project_008358/README.md) |
+| 008359 | [VirtualBox: Dashboard — Reporting for Small Business](Project_008359/README.md) |
+| 008360 | [VirtualBox: Dashboard — Usability Improvement for Small Business](Project_008360/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
