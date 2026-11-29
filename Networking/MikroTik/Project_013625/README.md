@@ -104,8 +104,8 @@ In an isolated RouterOS practice session, paste the block into the terminal to c
 ```text
 {
   :local flagged 0
-  :if (2 < 3) do={ :set flagged (\$flagged + 1) }
-  :put ("project=013625 flagged=" . \$flagged)
+  :if (2 < 3) do={ :set flagged ($flagged + 1) }
+  :put ("project=013625 flagged=" . $flagged)
 }
 ```
 
