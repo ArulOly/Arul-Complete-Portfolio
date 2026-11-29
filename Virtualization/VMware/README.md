@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 900
+**Projects documented** 920
 
 ## Technology and setup
 
@@ -914,5 +914,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009898 | [VMware: Automation — Recovery for Portfolio Demo](Project_009898/README.md) |
 | 009899 | [VMware: Automation — Reporting for Portfolio Demo](Project_009899/README.md) |
 | 009900 | [VMware: Automation — Usability Improvement for Portfolio Demo](Project_009900/README.md) |
+| 009901 | [VMware: Visual Reporting — Baseline Setup for School Lab](Project_009901/README.md) |
+| 009902 | [VMware: Visual Reporting — Automation for School Lab](Project_009902/README.md) |
+| 009903 | [VMware: Visual Reporting — Recovery for School Lab](Project_009903/README.md) |
+| 009904 | [VMware: Visual Reporting — Reporting for School Lab](Project_009904/README.md) |
+| 009905 | [VMware: Visual Reporting — Usability Improvement for School Lab](Project_009905/README.md) |
+| 009906 | [VMware: Visual Reporting — Baseline Setup for Small Business](Project_009906/README.md) |
+| 009907 | [VMware: Visual Reporting — Automation for Small Business](Project_009907/README.md) |
+| 009908 | [VMware: Visual Reporting — Recovery for Small Business](Project_009908/README.md) |
+| 009909 | [VMware: Visual Reporting — Reporting for Small Business](Project_009909/README.md) |
+| 009910 | [VMware: Visual Reporting — Usability Improvement for Small Business](Project_009910/README.md) |
+| 009911 | [VMware: Visual Reporting — Baseline Setup for Home Development](Project_009911/README.md) |
+| 009912 | [VMware: Visual Reporting — Automation for Home Development](Project_009912/README.md) |
+| 009913 | [VMware: Visual Reporting — Recovery for Home Development](Project_009913/README.md) |
+| 009914 | [VMware: Visual Reporting — Reporting for Home Development](Project_009914/README.md) |
+| 009915 | [VMware: Visual Reporting — Usability Improvement for Home Development](Project_009915/README.md) |
+| 009916 | [VMware: Visual Reporting — Baseline Setup for Public Dataset](Project_009916/README.md) |
+| 009917 | [VMware: Visual Reporting — Automation for Public Dataset](Project_009917/README.md) |
+| 009918 | [VMware: Visual Reporting — Recovery for Public Dataset](Project_009918/README.md) |
+| 009919 | [VMware: Visual Reporting — Reporting for Public Dataset](Project_009919/README.md) |
+| 009920 | [VMware: Visual Reporting — Usability Improvement for Public Dataset](Project_009920/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
