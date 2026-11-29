@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 400 of 2,000
+**Documented** 600 of 2,000
 
 ## Projects
 
@@ -408,5 +408,205 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 066398 | [Design A Configurable Alert System — Conference Schedule](Project_066398/README.md) |
 | 066399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_066399/README.md) |
 | 066400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_066400/README.md) |
+| 066401 | [Build An Interactive Explainer — School Library](Project_066401/README.md) |
+| 066402 | [Build An Interactive Explainer — Community Garden](Project_066402/README.md) |
+| 066403 | [Build An Interactive Explainer — Public Transport Timetable](Project_066403/README.md) |
+| 066404 | [Build An Interactive Explainer — Museum Exhibit](Project_066404/README.md) |
+| 066405 | [Build An Interactive Explainer — Local Weather Archive](Project_066405/README.md) |
+| 066406 | [Build An Interactive Explainer — Student Club](Project_066406/README.md) |
+| 066407 | [Build An Interactive Explainer — Sports Tournament](Project_066407/README.md) |
+| 066408 | [Build An Interactive Explainer — Recycling Program](Project_066408/README.md) |
+| 066409 | [Build An Interactive Explainer — City Tree Inventory](Project_066409/README.md) |
+| 066410 | [Build An Interactive Explainer — Classroom Attendance](Project_066410/README.md) |
+| 066411 | [Build An Interactive Explainer — Volunteer Roster](Project_066411/README.md) |
+| 066412 | [Build An Interactive Explainer — Small Bookstore](Project_066412/README.md) |
+| 066413 | [Build An Interactive Explainer — Campus Cafeteria](Project_066413/README.md) |
+| 066414 | [Build An Interactive Explainer — Science Fair](Project_066414/README.md) |
+| 066415 | [Build An Interactive Explainer — Animal Shelter](Project_066415/README.md) |
+| 066416 | [Build An Interactive Explainer — Local History Archive](Project_066416/README.md) |
+| 066417 | [Build An Interactive Explainer — Neighborhood Events](Project_066417/README.md) |
+| 066418 | [Build An Interactive Explainer — Bike Share Station](Project_066418/README.md) |
+| 066419 | [Build An Interactive Explainer — School Timetable](Project_066419/README.md) |
+| 066420 | [Build An Interactive Explainer — Art Gallery](Project_066420/README.md) |
+| 066421 | [Build An Interactive Explainer — Community Health Education](Project_066421/README.md) |
+| 066422 | [Build An Interactive Explainer — Food Donation Inventory](Project_066422/README.md) |
+| 066423 | [Build An Interactive Explainer — Language Learning Group](Project_066423/README.md) |
+| 066424 | [Build An Interactive Explainer — Public Park Maintenance](Project_066424/README.md) |
+| 066425 | [Build An Interactive Explainer — Energy Usage Sample](Project_066425/README.md) |
+| 066426 | [Build An Interactive Explainer — Water Consumption Sample](Project_066426/README.md) |
+| 066427 | [Build An Interactive Explainer — School Equipment Checkout](Project_066427/README.md) |
+| 066428 | [Build An Interactive Explainer — Charity Fundraiser](Project_066428/README.md) |
+| 066429 | [Build An Interactive Explainer — Music Practice Log](Project_066429/README.md) |
+| 066430 | [Build An Interactive Explainer — Reading Challenge](Project_066430/README.md) |
+| 066431 | [Build An Interactive Explainer — Online Course Catalog](Project_066431/README.md) |
+| 066432 | [Build An Interactive Explainer — Farmers Market](Project_066432/README.md) |
+| 066433 | [Build An Interactive Explainer — Accessible Travel Guide](Project_066433/README.md) |
+| 066434 | [Build An Interactive Explainer — Wildlife Observation](Project_066434/README.md) |
+| 066435 | [Build An Interactive Explainer — Campus Room Booking](Project_066435/README.md) |
+| 066436 | [Build An Interactive Explainer — Photography Collection](Project_066436/README.md) |
+| 066437 | [Build An Interactive Explainer — Study Planner](Project_066437/README.md) |
+| 066438 | [Build An Interactive Explainer — Plant Nursery](Project_066438/README.md) |
+| 066439 | [Build An Interactive Explainer — Makerspace Equipment](Project_066439/README.md) |
+| 066440 | [Build An Interactive Explainer — Heritage Trail](Project_066440/README.md) |
+| 066441 | [Build An Interactive Explainer — Community Workshop](Project_066441/README.md) |
+| 066442 | [Build An Interactive Explainer — Movie Review Collection](Project_066442/README.md) |
+| 066443 | [Build An Interactive Explainer — Digital Recipe Book](Project_066443/README.md) |
+| 066444 | [Build An Interactive Explainer — School Newsletter](Project_066444/README.md) |
+| 066445 | [Build An Interactive Explainer — Science Experiment Log](Project_066445/README.md) |
+| 066446 | [Build An Interactive Explainer — Fictional Retail Store](Project_066446/README.md) |
+| 066447 | [Build An Interactive Explainer — Board Game Collection](Project_066447/README.md) |
+| 066448 | [Build An Interactive Explainer — Conference Schedule](Project_066448/README.md) |
+| 066449 | [Build An Interactive Explainer — Public Datasets Catalog](Project_066449/README.md) |
+| 066450 | [Build An Interactive Explainer — Personal Knowledge Base](Project_066450/README.md) |
+| 066451 | [Create A Visual Trend Analyzer — School Library](Project_066451/README.md) |
+| 066452 | [Create A Visual Trend Analyzer — Community Garden](Project_066452/README.md) |
+| 066453 | [Create A Visual Trend Analyzer — Public Transport Timetable](Project_066453/README.md) |
+| 066454 | [Create A Visual Trend Analyzer — Museum Exhibit](Project_066454/README.md) |
+| 066455 | [Create A Visual Trend Analyzer — Local Weather Archive](Project_066455/README.md) |
+| 066456 | [Create A Visual Trend Analyzer — Student Club](Project_066456/README.md) |
+| 066457 | [Create A Visual Trend Analyzer — Sports Tournament](Project_066457/README.md) |
+| 066458 | [Create A Visual Trend Analyzer — Recycling Program](Project_066458/README.md) |
+| 066459 | [Create A Visual Trend Analyzer — City Tree Inventory](Project_066459/README.md) |
+| 066460 | [Create A Visual Trend Analyzer — Classroom Attendance](Project_066460/README.md) |
+| 066461 | [Create A Visual Trend Analyzer — Volunteer Roster](Project_066461/README.md) |
+| 066462 | [Create A Visual Trend Analyzer — Small Bookstore](Project_066462/README.md) |
+| 066463 | [Create A Visual Trend Analyzer — Campus Cafeteria](Project_066463/README.md) |
+| 066464 | [Create A Visual Trend Analyzer — Science Fair](Project_066464/README.md) |
+| 066465 | [Create A Visual Trend Analyzer — Animal Shelter](Project_066465/README.md) |
+| 066466 | [Create A Visual Trend Analyzer — Local History Archive](Project_066466/README.md) |
+| 066467 | [Create A Visual Trend Analyzer — Neighborhood Events](Project_066467/README.md) |
+| 066468 | [Create A Visual Trend Analyzer — Bike Share Station](Project_066468/README.md) |
+| 066469 | [Create A Visual Trend Analyzer — School Timetable](Project_066469/README.md) |
+| 066470 | [Create A Visual Trend Analyzer — Art Gallery](Project_066470/README.md) |
+| 066471 | [Create A Visual Trend Analyzer — Community Health Education](Project_066471/README.md) |
+| 066472 | [Create A Visual Trend Analyzer — Food Donation Inventory](Project_066472/README.md) |
+| 066473 | [Create A Visual Trend Analyzer — Language Learning Group](Project_066473/README.md) |
+| 066474 | [Create A Visual Trend Analyzer — Public Park Maintenance](Project_066474/README.md) |
+| 066475 | [Create A Visual Trend Analyzer — Energy Usage Sample](Project_066475/README.md) |
+| 066476 | [Create A Visual Trend Analyzer — Water Consumption Sample](Project_066476/README.md) |
+| 066477 | [Create A Visual Trend Analyzer — School Equipment Checkout](Project_066477/README.md) |
+| 066478 | [Create A Visual Trend Analyzer — Charity Fundraiser](Project_066478/README.md) |
+| 066479 | [Create A Visual Trend Analyzer — Music Practice Log](Project_066479/README.md) |
+| 066480 | [Create A Visual Trend Analyzer — Reading Challenge](Project_066480/README.md) |
+| 066481 | [Create A Visual Trend Analyzer — Online Course Catalog](Project_066481/README.md) |
+| 066482 | [Create A Visual Trend Analyzer — Farmers Market](Project_066482/README.md) |
+| 066483 | [Create A Visual Trend Analyzer — Accessible Travel Guide](Project_066483/README.md) |
+| 066484 | [Create A Visual Trend Analyzer — Wildlife Observation](Project_066484/README.md) |
+| 066485 | [Create A Visual Trend Analyzer — Campus Room Booking](Project_066485/README.md) |
+| 066486 | [Create A Visual Trend Analyzer — Photography Collection](Project_066486/README.md) |
+| 066487 | [Create A Visual Trend Analyzer — Study Planner](Project_066487/README.md) |
+| 066488 | [Create A Visual Trend Analyzer — Plant Nursery](Project_066488/README.md) |
+| 066489 | [Create A Visual Trend Analyzer — Makerspace Equipment](Project_066489/README.md) |
+| 066490 | [Create A Visual Trend Analyzer — Heritage Trail](Project_066490/README.md) |
+| 066491 | [Create A Visual Trend Analyzer — Community Workshop](Project_066491/README.md) |
+| 066492 | [Create A Visual Trend Analyzer — Movie Review Collection](Project_066492/README.md) |
+| 066493 | [Create A Visual Trend Analyzer — Digital Recipe Book](Project_066493/README.md) |
+| 066494 | [Create A Visual Trend Analyzer — School Newsletter](Project_066494/README.md) |
+| 066495 | [Create A Visual Trend Analyzer — Science Experiment Log](Project_066495/README.md) |
+| 066496 | [Create A Visual Trend Analyzer — Fictional Retail Store](Project_066496/README.md) |
+| 066497 | [Create A Visual Trend Analyzer — Board Game Collection](Project_066497/README.md) |
+| 066498 | [Create A Visual Trend Analyzer — Conference Schedule](Project_066498/README.md) |
+| 066499 | [Create A Visual Trend Analyzer — Public Datasets Catalog](Project_066499/README.md) |
+| 066500 | [Create A Visual Trend Analyzer — Personal Knowledge Base](Project_066500/README.md) |
+| 066501 | [Develop A Quality Checklist Tool — School Library](Project_066501/README.md) |
+| 066502 | [Develop A Quality Checklist Tool — Community Garden](Project_066502/README.md) |
+| 066503 | [Develop A Quality Checklist Tool — Public Transport Timetable](Project_066503/README.md) |
+| 066504 | [Develop A Quality Checklist Tool — Museum Exhibit](Project_066504/README.md) |
+| 066505 | [Develop A Quality Checklist Tool — Local Weather Archive](Project_066505/README.md) |
+| 066506 | [Develop A Quality Checklist Tool — Student Club](Project_066506/README.md) |
+| 066507 | [Develop A Quality Checklist Tool — Sports Tournament](Project_066507/README.md) |
+| 066508 | [Develop A Quality Checklist Tool — Recycling Program](Project_066508/README.md) |
+| 066509 | [Develop A Quality Checklist Tool — City Tree Inventory](Project_066509/README.md) |
+| 066510 | [Develop A Quality Checklist Tool — Classroom Attendance](Project_066510/README.md) |
+| 066511 | [Develop A Quality Checklist Tool — Volunteer Roster](Project_066511/README.md) |
+| 066512 | [Develop A Quality Checklist Tool — Small Bookstore](Project_066512/README.md) |
+| 066513 | [Develop A Quality Checklist Tool — Campus Cafeteria](Project_066513/README.md) |
+| 066514 | [Develop A Quality Checklist Tool — Science Fair](Project_066514/README.md) |
+| 066515 | [Develop A Quality Checklist Tool — Animal Shelter](Project_066515/README.md) |
+| 066516 | [Develop A Quality Checklist Tool — Local History Archive](Project_066516/README.md) |
+| 066517 | [Develop A Quality Checklist Tool — Neighborhood Events](Project_066517/README.md) |
+| 066518 | [Develop A Quality Checklist Tool — Bike Share Station](Project_066518/README.md) |
+| 066519 | [Develop A Quality Checklist Tool — School Timetable](Project_066519/README.md) |
+| 066520 | [Develop A Quality Checklist Tool — Art Gallery](Project_066520/README.md) |
+| 066521 | [Develop A Quality Checklist Tool — Community Health Education](Project_066521/README.md) |
+| 066522 | [Develop A Quality Checklist Tool — Food Donation Inventory](Project_066522/README.md) |
+| 066523 | [Develop A Quality Checklist Tool — Language Learning Group](Project_066523/README.md) |
+| 066524 | [Develop A Quality Checklist Tool — Public Park Maintenance](Project_066524/README.md) |
+| 066525 | [Develop A Quality Checklist Tool — Energy Usage Sample](Project_066525/README.md) |
+| 066526 | [Develop A Quality Checklist Tool — Water Consumption Sample](Project_066526/README.md) |
+| 066527 | [Develop A Quality Checklist Tool — School Equipment Checkout](Project_066527/README.md) |
+| 066528 | [Develop A Quality Checklist Tool — Charity Fundraiser](Project_066528/README.md) |
+| 066529 | [Develop A Quality Checklist Tool — Music Practice Log](Project_066529/README.md) |
+| 066530 | [Develop A Quality Checklist Tool — Reading Challenge](Project_066530/README.md) |
+| 066531 | [Develop A Quality Checklist Tool — Online Course Catalog](Project_066531/README.md) |
+| 066532 | [Develop A Quality Checklist Tool — Farmers Market](Project_066532/README.md) |
+| 066533 | [Develop A Quality Checklist Tool — Accessible Travel Guide](Project_066533/README.md) |
+| 066534 | [Develop A Quality Checklist Tool — Wildlife Observation](Project_066534/README.md) |
+| 066535 | [Develop A Quality Checklist Tool — Campus Room Booking](Project_066535/README.md) |
+| 066536 | [Develop A Quality Checklist Tool — Photography Collection](Project_066536/README.md) |
+| 066537 | [Develop A Quality Checklist Tool — Study Planner](Project_066537/README.md) |
+| 066538 | [Develop A Quality Checklist Tool — Plant Nursery](Project_066538/README.md) |
+| 066539 | [Develop A Quality Checklist Tool — Makerspace Equipment](Project_066539/README.md) |
+| 066540 | [Develop A Quality Checklist Tool — Heritage Trail](Project_066540/README.md) |
+| 066541 | [Develop A Quality Checklist Tool — Community Workshop](Project_066541/README.md) |
+| 066542 | [Develop A Quality Checklist Tool — Movie Review Collection](Project_066542/README.md) |
+| 066543 | [Develop A Quality Checklist Tool — Digital Recipe Book](Project_066543/README.md) |
+| 066544 | [Develop A Quality Checklist Tool — School Newsletter](Project_066544/README.md) |
+| 066545 | [Develop A Quality Checklist Tool — Science Experiment Log](Project_066545/README.md) |
+| 066546 | [Develop A Quality Checklist Tool — Fictional Retail Store](Project_066546/README.md) |
+| 066547 | [Develop A Quality Checklist Tool — Board Game Collection](Project_066547/README.md) |
+| 066548 | [Develop A Quality Checklist Tool — Conference Schedule](Project_066548/README.md) |
+| 066549 | [Develop A Quality Checklist Tool — Public Datasets Catalog](Project_066549/README.md) |
+| 066550 | [Develop A Quality Checklist Tool — Personal Knowledge Base](Project_066550/README.md) |
+| 066551 | [Implement An Import-Export Utility — School Library](Project_066551/README.md) |
+| 066552 | [Implement An Import-Export Utility — Community Garden](Project_066552/README.md) |
+| 066553 | [Implement An Import-Export Utility — Public Transport Timetable](Project_066553/README.md) |
+| 066554 | [Implement An Import-Export Utility — Museum Exhibit](Project_066554/README.md) |
+| 066555 | [Implement An Import-Export Utility — Local Weather Archive](Project_066555/README.md) |
+| 066556 | [Implement An Import-Export Utility — Student Club](Project_066556/README.md) |
+| 066557 | [Implement An Import-Export Utility — Sports Tournament](Project_066557/README.md) |
+| 066558 | [Implement An Import-Export Utility — Recycling Program](Project_066558/README.md) |
+| 066559 | [Implement An Import-Export Utility — City Tree Inventory](Project_066559/README.md) |
+| 066560 | [Implement An Import-Export Utility — Classroom Attendance](Project_066560/README.md) |
+| 066561 | [Implement An Import-Export Utility — Volunteer Roster](Project_066561/README.md) |
+| 066562 | [Implement An Import-Export Utility — Small Bookstore](Project_066562/README.md) |
+| 066563 | [Implement An Import-Export Utility — Campus Cafeteria](Project_066563/README.md) |
+| 066564 | [Implement An Import-Export Utility — Science Fair](Project_066564/README.md) |
+| 066565 | [Implement An Import-Export Utility — Animal Shelter](Project_066565/README.md) |
+| 066566 | [Implement An Import-Export Utility — Local History Archive](Project_066566/README.md) |
+| 066567 | [Implement An Import-Export Utility — Neighborhood Events](Project_066567/README.md) |
+| 066568 | [Implement An Import-Export Utility — Bike Share Station](Project_066568/README.md) |
+| 066569 | [Implement An Import-Export Utility — School Timetable](Project_066569/README.md) |
+| 066570 | [Implement An Import-Export Utility — Art Gallery](Project_066570/README.md) |
+| 066571 | [Implement An Import-Export Utility — Community Health Education](Project_066571/README.md) |
+| 066572 | [Implement An Import-Export Utility — Food Donation Inventory](Project_066572/README.md) |
+| 066573 | [Implement An Import-Export Utility — Language Learning Group](Project_066573/README.md) |
+| 066574 | [Implement An Import-Export Utility — Public Park Maintenance](Project_066574/README.md) |
+| 066575 | [Implement An Import-Export Utility — Energy Usage Sample](Project_066575/README.md) |
+| 066576 | [Implement An Import-Export Utility — Water Consumption Sample](Project_066576/README.md) |
+| 066577 | [Implement An Import-Export Utility — School Equipment Checkout](Project_066577/README.md) |
+| 066578 | [Implement An Import-Export Utility — Charity Fundraiser](Project_066578/README.md) |
+| 066579 | [Implement An Import-Export Utility — Music Practice Log](Project_066579/README.md) |
+| 066580 | [Implement An Import-Export Utility — Reading Challenge](Project_066580/README.md) |
+| 066581 | [Implement An Import-Export Utility — Online Course Catalog](Project_066581/README.md) |
+| 066582 | [Implement An Import-Export Utility — Farmers Market](Project_066582/README.md) |
+| 066583 | [Implement An Import-Export Utility — Accessible Travel Guide](Project_066583/README.md) |
+| 066584 | [Implement An Import-Export Utility — Wildlife Observation](Project_066584/README.md) |
+| 066585 | [Implement An Import-Export Utility — Campus Room Booking](Project_066585/README.md) |
+| 066586 | [Implement An Import-Export Utility — Photography Collection](Project_066586/README.md) |
+| 066587 | [Implement An Import-Export Utility — Study Planner](Project_066587/README.md) |
+| 066588 | [Implement An Import-Export Utility — Plant Nursery](Project_066588/README.md) |
+| 066589 | [Implement An Import-Export Utility — Makerspace Equipment](Project_066589/README.md) |
+| 066590 | [Implement An Import-Export Utility — Heritage Trail](Project_066590/README.md) |
+| 066591 | [Implement An Import-Export Utility — Community Workshop](Project_066591/README.md) |
+| 066592 | [Implement An Import-Export Utility — Movie Review Collection](Project_066592/README.md) |
+| 066593 | [Implement An Import-Export Utility — Digital Recipe Book](Project_066593/README.md) |
+| 066594 | [Implement An Import-Export Utility — School Newsletter](Project_066594/README.md) |
+| 066595 | [Implement An Import-Export Utility — Science Experiment Log](Project_066595/README.md) |
+| 066596 | [Implement An Import-Export Utility — Fictional Retail Store](Project_066596/README.md) |
+| 066597 | [Implement An Import-Export Utility — Board Game Collection](Project_066597/README.md) |
+| 066598 | [Implement An Import-Export Utility — Conference Schedule](Project_066598/README.md) |
+| 066599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_066599/README.md) |
+| 066600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_066600/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
