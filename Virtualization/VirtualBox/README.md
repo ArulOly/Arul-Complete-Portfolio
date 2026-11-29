@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 960
+**Projects documented** 980
 
 ## Technology and setup
 
@@ -974,5 +974,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008958 | [VirtualBox: Recovery Test — Recovery for Small Business](Project_008958/README.md) |
 | 008959 | [VirtualBox: Recovery Test — Reporting for Small Business](Project_008959/README.md) |
 | 008960 | [VirtualBox: Recovery Test — Usability Improvement for Small Business](Project_008960/README.md) |
+| 008961 | [VirtualBox: Recovery Test — Baseline Setup for Home Development](Project_008961/README.md) |
+| 008962 | [VirtualBox: Recovery Test — Automation for Home Development](Project_008962/README.md) |
+| 008963 | [VirtualBox: Recovery Test — Recovery for Home Development](Project_008963/README.md) |
+| 008964 | [VirtualBox: Recovery Test — Reporting for Home Development](Project_008964/README.md) |
+| 008965 | [VirtualBox: Recovery Test — Usability Improvement for Home Development](Project_008965/README.md) |
+| 008966 | [VirtualBox: Recovery Test — Baseline Setup for Public Dataset](Project_008966/README.md) |
+| 008967 | [VirtualBox: Recovery Test — Automation for Public Dataset](Project_008967/README.md) |
+| 008968 | [VirtualBox: Recovery Test — Recovery for Public Dataset](Project_008968/README.md) |
+| 008969 | [VirtualBox: Recovery Test — Reporting for Public Dataset](Project_008969/README.md) |
+| 008970 | [VirtualBox: Recovery Test — Usability Improvement for Public Dataset](Project_008970/README.md) |
+| 008971 | [VirtualBox: Recovery Test — Baseline Setup for Branch Office Simulator](Project_008971/README.md) |
+| 008972 | [VirtualBox: Recovery Test — Automation for Branch Office Simulator](Project_008972/README.md) |
+| 008973 | [VirtualBox: Recovery Test — Recovery for Branch Office Simulator](Project_008973/README.md) |
+| 008974 | [VirtualBox: Recovery Test — Reporting for Branch Office Simulator](Project_008974/README.md) |
+| 008975 | [VirtualBox: Recovery Test — Usability Improvement for Branch Office Simulator](Project_008975/README.md) |
+| 008976 | [VirtualBox: Recovery Test — Baseline Setup for Offline Classroom](Project_008976/README.md) |
+| 008977 | [VirtualBox: Recovery Test — Automation for Offline Classroom](Project_008977/README.md) |
+| 008978 | [VirtualBox: Recovery Test — Recovery for Offline Classroom](Project_008978/README.md) |
+| 008979 | [VirtualBox: Recovery Test — Reporting for Offline Classroom](Project_008979/README.md) |
+| 008980 | [VirtualBox: Recovery Test — Usability Improvement for Offline Classroom](Project_008980/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
