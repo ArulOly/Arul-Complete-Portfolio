@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013438 | [MikroTik: Alerting — Recovery for Two-Node Lab](Project_013438/README.md) |
 | 013439 | [MikroTik: Alerting — Reporting for Two-Node Lab](Project_013439/README.md) |
 | 013440 | [MikroTik: Alerting — Usability Improvement for Two-Node Lab](Project_013440/README.md) |
+| 013441 | [MikroTik: Alerting — Baseline Setup for Help Desk](Project_013441/README.md) |
+| 013442 | [MikroTik: Alerting — Automation for Help Desk](Project_013442/README.md) |
+| 013443 | [MikroTik: Alerting — Recovery for Help Desk](Project_013443/README.md) |
+| 013444 | [MikroTik: Alerting — Reporting for Help Desk](Project_013444/README.md) |
+| 013445 | [MikroTik: Alerting — Usability Improvement for Help Desk](Project_013445/README.md) |
+| 013446 | [MikroTik: Alerting — Baseline Setup for Portfolio Demo](Project_013446/README.md) |
+| 013447 | [MikroTik: Alerting — Automation for Portfolio Demo](Project_013447/README.md) |
+| 013448 | [MikroTik: Alerting — Recovery for Portfolio Demo](Project_013448/README.md) |
+| 013449 | [MikroTik: Alerting — Reporting for Portfolio Demo](Project_013449/README.md) |
+| 013450 | [MikroTik: Alerting — Usability Improvement for Portfolio Demo](Project_013450/README.md) |
+| 013451 | [MikroTik: Scheduled Reporting — Baseline Setup for School Lab](Project_013451/README.md) |
+| 013452 | [MikroTik: Scheduled Reporting — Automation for School Lab](Project_013452/README.md) |
+| 013453 | [MikroTik: Scheduled Reporting — Recovery for School Lab](Project_013453/README.md) |
+| 013454 | [MikroTik: Scheduled Reporting — Reporting for School Lab](Project_013454/README.md) |
+| 013455 | [MikroTik: Scheduled Reporting — Usability Improvement for School Lab](Project_013455/README.md) |
+| 013456 | [MikroTik: Scheduled Reporting — Baseline Setup for Small Business](Project_013456/README.md) |
+| 013457 | [MikroTik: Scheduled Reporting — Automation for Small Business](Project_013457/README.md) |
+| 013458 | [MikroTik: Scheduled Reporting — Recovery for Small Business](Project_013458/README.md) |
+| 013459 | [MikroTik: Scheduled Reporting — Reporting for Small Business](Project_013459/README.md) |
+| 013460 | [MikroTik: Scheduled Reporting — Usability Improvement for Small Business](Project_013460/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
