@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012538 | [OPNsense: Access Review — Recovery for Two-Node Lab](Project_012538/README.md) |
 | 012539 | [OPNsense: Access Review — Reporting for Two-Node Lab](Project_012539/README.md) |
 | 012540 | [OPNsense: Access Review — Usability Improvement for Two-Node Lab](Project_012540/README.md) |
+| 012541 | [OPNsense: Access Review — Baseline Setup for Help Desk](Project_012541/README.md) |
+| 012542 | [OPNsense: Access Review — Automation for Help Desk](Project_012542/README.md) |
+| 012543 | [OPNsense: Access Review — Recovery for Help Desk](Project_012543/README.md) |
+| 012544 | [OPNsense: Access Review — Reporting for Help Desk](Project_012544/README.md) |
+| 012545 | [OPNsense: Access Review — Usability Improvement for Help Desk](Project_012545/README.md) |
+| 012546 | [OPNsense: Access Review — Baseline Setup for Portfolio Demo](Project_012546/README.md) |
+| 012547 | [OPNsense: Access Review — Automation for Portfolio Demo](Project_012547/README.md) |
+| 012548 | [OPNsense: Access Review — Recovery for Portfolio Demo](Project_012548/README.md) |
+| 012549 | [OPNsense: Access Review — Reporting for Portfolio Demo](Project_012549/README.md) |
+| 012550 | [OPNsense: Access Review — Usability Improvement for Portfolio Demo](Project_012550/README.md) |
+| 012551 | [OPNsense: Performance Baseline — Baseline Setup for School Lab](Project_012551/README.md) |
+| 012552 | [OPNsense: Performance Baseline — Automation for School Lab](Project_012552/README.md) |
+| 012553 | [OPNsense: Performance Baseline — Recovery for School Lab](Project_012553/README.md) |
+| 012554 | [OPNsense: Performance Baseline — Reporting for School Lab](Project_012554/README.md) |
+| 012555 | [OPNsense: Performance Baseline — Usability Improvement for School Lab](Project_012555/README.md) |
+| 012556 | [OPNsense: Performance Baseline — Baseline Setup for Small Business](Project_012556/README.md) |
+| 012557 | [OPNsense: Performance Baseline — Automation for Small Business](Project_012557/README.md) |
+| 012558 | [OPNsense: Performance Baseline — Recovery for Small Business](Project_012558/README.md) |
+| 012559 | [OPNsense: Performance Baseline — Reporting for Small Business](Project_012559/README.md) |
+| 012560 | [OPNsense: Performance Baseline — Usability Improvement for Small Business](Project_012560/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
