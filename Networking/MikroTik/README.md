@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013938 | [MikroTik: Visual Reporting — Recovery for Two-Node Lab](Project_013938/README.md) |
 | 013939 | [MikroTik: Visual Reporting — Reporting for Two-Node Lab](Project_013939/README.md) |
 | 013940 | [MikroTik: Visual Reporting — Usability Improvement for Two-Node Lab](Project_013940/README.md) |
+| 013941 | [MikroTik: Visual Reporting — Baseline Setup for Help Desk](Project_013941/README.md) |
+| 013942 | [MikroTik: Visual Reporting — Automation for Help Desk](Project_013942/README.md) |
+| 013943 | [MikroTik: Visual Reporting — Recovery for Help Desk](Project_013943/README.md) |
+| 013944 | [MikroTik: Visual Reporting — Reporting for Help Desk](Project_013944/README.md) |
+| 013945 | [MikroTik: Visual Reporting — Usability Improvement for Help Desk](Project_013945/README.md) |
+| 013946 | [MikroTik: Visual Reporting — Baseline Setup for Portfolio Demo](Project_013946/README.md) |
+| 013947 | [MikroTik: Visual Reporting — Automation for Portfolio Demo](Project_013947/README.md) |
+| 013948 | [MikroTik: Visual Reporting — Recovery for Portfolio Demo](Project_013948/README.md) |
+| 013949 | [MikroTik: Visual Reporting — Reporting for Portfolio Demo](Project_013949/README.md) |
+| 013950 | [MikroTik: Visual Reporting — Usability Improvement for Portfolio Demo](Project_013950/README.md) |
+| 013951 | [MikroTik: Recovery Test — Baseline Setup for School Lab](Project_013951/README.md) |
+| 013952 | [MikroTik: Recovery Test — Automation for School Lab](Project_013952/README.md) |
+| 013953 | [MikroTik: Recovery Test — Recovery for School Lab](Project_013953/README.md) |
+| 013954 | [MikroTik: Recovery Test — Reporting for School Lab](Project_013954/README.md) |
+| 013955 | [MikroTik: Recovery Test — Usability Improvement for School Lab](Project_013955/README.md) |
+| 013956 | [MikroTik: Recovery Test — Baseline Setup for Small Business](Project_013956/README.md) |
+| 013957 | [MikroTik: Recovery Test — Automation for Small Business](Project_013957/README.md) |
+| 013958 | [MikroTik: Recovery Test — Recovery for Small Business](Project_013958/README.md) |
+| 013959 | [MikroTik: Recovery Test — Reporting for Small Business](Project_013959/README.md) |
+| 013960 | [MikroTik: Recovery Test — Usability Improvement for Small Business](Project_013960/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
