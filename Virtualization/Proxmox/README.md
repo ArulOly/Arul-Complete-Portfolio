@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010758 | [Proxmox: Data Validation — Recovery for Small Business](Project_010758/README.md) |
 | 010759 | [Proxmox: Data Validation — Reporting for Small Business](Project_010759/README.md) |
 | 010760 | [Proxmox: Data Validation — Usability Improvement for Small Business](Project_010760/README.md) |
+| 010761 | [Proxmox: Data Validation — Baseline Setup for Home Development](Project_010761/README.md) |
+| 010762 | [Proxmox: Data Validation — Automation for Home Development](Project_010762/README.md) |
+| 010763 | [Proxmox: Data Validation — Recovery for Home Development](Project_010763/README.md) |
+| 010764 | [Proxmox: Data Validation — Reporting for Home Development](Project_010764/README.md) |
+| 010765 | [Proxmox: Data Validation — Usability Improvement for Home Development](Project_010765/README.md) |
+| 010766 | [Proxmox: Data Validation — Baseline Setup for Public Dataset](Project_010766/README.md) |
+| 010767 | [Proxmox: Data Validation — Automation for Public Dataset](Project_010767/README.md) |
+| 010768 | [Proxmox: Data Validation — Recovery for Public Dataset](Project_010768/README.md) |
+| 010769 | [Proxmox: Data Validation — Reporting for Public Dataset](Project_010769/README.md) |
+| 010770 | [Proxmox: Data Validation — Usability Improvement for Public Dataset](Project_010770/README.md) |
+| 010771 | [Proxmox: Data Validation — Baseline Setup for Branch Office Simulator](Project_010771/README.md) |
+| 010772 | [Proxmox: Data Validation — Automation for Branch Office Simulator](Project_010772/README.md) |
+| 010773 | [Proxmox: Data Validation — Recovery for Branch Office Simulator](Project_010773/README.md) |
+| 010774 | [Proxmox: Data Validation — Reporting for Branch Office Simulator](Project_010774/README.md) |
+| 010775 | [Proxmox: Data Validation — Usability Improvement for Branch Office Simulator](Project_010775/README.md) |
+| 010776 | [Proxmox: Data Validation — Baseline Setup for Offline Classroom](Project_010776/README.md) |
+| 010777 | [Proxmox: Data Validation — Automation for Offline Classroom](Project_010777/README.md) |
+| 010778 | [Proxmox: Data Validation — Recovery for Offline Classroom](Project_010778/README.md) |
+| 010779 | [Proxmox: Data Validation — Reporting for Offline Classroom](Project_010779/README.md) |
+| 010780 | [Proxmox: Data Validation — Usability Improvement for Offline Classroom](Project_010780/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
