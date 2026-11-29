@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009818 | [VMware: Documentation Generation — Recovery for Public Dataset](Project_009818/README.md) |
 | 009819 | [VMware: Documentation Generation — Reporting for Public Dataset](Project_009819/README.md) |
 | 009820 | [VMware: Documentation Generation — Usability Improvement for Public Dataset](Project_009820/README.md) |
+| 009821 | [VMware: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_009821/README.md) |
+| 009822 | [VMware: Documentation Generation — Automation for Branch Office Simulator](Project_009822/README.md) |
+| 009823 | [VMware: Documentation Generation — Recovery for Branch Office Simulator](Project_009823/README.md) |
+| 009824 | [VMware: Documentation Generation — Reporting for Branch Office Simulator](Project_009824/README.md) |
+| 009825 | [VMware: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_009825/README.md) |
+| 009826 | [VMware: Documentation Generation — Baseline Setup for Offline Classroom](Project_009826/README.md) |
+| 009827 | [VMware: Documentation Generation — Automation for Offline Classroom](Project_009827/README.md) |
+| 009828 | [VMware: Documentation Generation — Recovery for Offline Classroom](Project_009828/README.md) |
+| 009829 | [VMware: Documentation Generation — Reporting for Offline Classroom](Project_009829/README.md) |
+| 009830 | [VMware: Documentation Generation — Usability Improvement for Offline Classroom](Project_009830/README.md) |
+| 009831 | [VMware: Documentation Generation — Baseline Setup for Single-Host Lab](Project_009831/README.md) |
+| 009832 | [VMware: Documentation Generation — Automation for Single-Host Lab](Project_009832/README.md) |
+| 009833 | [VMware: Documentation Generation — Recovery for Single-Host Lab](Project_009833/README.md) |
+| 009834 | [VMware: Documentation Generation — Reporting for Single-Host Lab](Project_009834/README.md) |
+| 009835 | [VMware: Documentation Generation — Usability Improvement for Single-Host Lab](Project_009835/README.md) |
+| 009836 | [VMware: Documentation Generation — Baseline Setup for Two-Node Lab](Project_009836/README.md) |
+| 009837 | [VMware: Documentation Generation — Automation for Two-Node Lab](Project_009837/README.md) |
+| 009838 | [VMware: Documentation Generation — Recovery for Two-Node Lab](Project_009838/README.md) |
+| 009839 | [VMware: Documentation Generation — Reporting for Two-Node Lab](Project_009839/README.md) |
+| 009840 | [VMware: Documentation Generation — Usability Improvement for Two-Node Lab](Project_009840/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
