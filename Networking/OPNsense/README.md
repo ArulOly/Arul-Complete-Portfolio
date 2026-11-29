@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 740
+**Projects documented** 760
 
 ## Technology and setup
 
@@ -754,5 +754,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012738 | [OPNsense: Error Handling — Recovery for Two-Node Lab](Project_012738/README.md) |
 | 012739 | [OPNsense: Error Handling — Reporting for Two-Node Lab](Project_012739/README.md) |
 | 012740 | [OPNsense: Error Handling — Usability Improvement for Two-Node Lab](Project_012740/README.md) |
+| 012741 | [OPNsense: Error Handling — Baseline Setup for Help Desk](Project_012741/README.md) |
+| 012742 | [OPNsense: Error Handling — Automation for Help Desk](Project_012742/README.md) |
+| 012743 | [OPNsense: Error Handling — Recovery for Help Desk](Project_012743/README.md) |
+| 012744 | [OPNsense: Error Handling — Reporting for Help Desk](Project_012744/README.md) |
+| 012745 | [OPNsense: Error Handling — Usability Improvement for Help Desk](Project_012745/README.md) |
+| 012746 | [OPNsense: Error Handling — Baseline Setup for Portfolio Demo](Project_012746/README.md) |
+| 012747 | [OPNsense: Error Handling — Automation for Portfolio Demo](Project_012747/README.md) |
+| 012748 | [OPNsense: Error Handling — Recovery for Portfolio Demo](Project_012748/README.md) |
+| 012749 | [OPNsense: Error Handling — Reporting for Portfolio Demo](Project_012749/README.md) |
+| 012750 | [OPNsense: Error Handling — Usability Improvement for Portfolio Demo](Project_012750/README.md) |
+| 012751 | [OPNsense: Data Validation — Baseline Setup for School Lab](Project_012751/README.md) |
+| 012752 | [OPNsense: Data Validation — Automation for School Lab](Project_012752/README.md) |
+| 012753 | [OPNsense: Data Validation — Recovery for School Lab](Project_012753/README.md) |
+| 012754 | [OPNsense: Data Validation — Reporting for School Lab](Project_012754/README.md) |
+| 012755 | [OPNsense: Data Validation — Usability Improvement for School Lab](Project_012755/README.md) |
+| 012756 | [OPNsense: Data Validation — Baseline Setup for Small Business](Project_012756/README.md) |
+| 012757 | [OPNsense: Data Validation — Automation for Small Business](Project_012757/README.md) |
+| 012758 | [OPNsense: Data Validation — Recovery for Small Business](Project_012758/README.md) |
+| 012759 | [OPNsense: Data Validation — Reporting for Small Business](Project_012759/README.md) |
+| 012760 | [OPNsense: Data Validation — Usability Improvement for Small Business](Project_012760/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
