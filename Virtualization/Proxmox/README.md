@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 220
+**Projects documented** 240
 
 ## Technology and setup
 
@@ -234,5 +234,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010218 | [Proxmox: Backup Verification — Recovery for Public Dataset](Project_010218/README.md) |
 | 010219 | [Proxmox: Backup Verification — Reporting for Public Dataset](Project_010219/README.md) |
 | 010220 | [Proxmox: Backup Verification — Usability Improvement for Public Dataset](Project_010220/README.md) |
+| 010221 | [Proxmox: Backup Verification — Baseline Setup for Branch Office Simulator](Project_010221/README.md) |
+| 010222 | [Proxmox: Backup Verification — Automation for Branch Office Simulator](Project_010222/README.md) |
+| 010223 | [Proxmox: Backup Verification — Recovery for Branch Office Simulator](Project_010223/README.md) |
+| 010224 | [Proxmox: Backup Verification — Reporting for Branch Office Simulator](Project_010224/README.md) |
+| 010225 | [Proxmox: Backup Verification — Usability Improvement for Branch Office Simulator](Project_010225/README.md) |
+| 010226 | [Proxmox: Backup Verification — Baseline Setup for Offline Classroom](Project_010226/README.md) |
+| 010227 | [Proxmox: Backup Verification — Automation for Offline Classroom](Project_010227/README.md) |
+| 010228 | [Proxmox: Backup Verification — Recovery for Offline Classroom](Project_010228/README.md) |
+| 010229 | [Proxmox: Backup Verification — Reporting for Offline Classroom](Project_010229/README.md) |
+| 010230 | [Proxmox: Backup Verification — Usability Improvement for Offline Classroom](Project_010230/README.md) |
+| 010231 | [Proxmox: Backup Verification — Baseline Setup for Single-Host Lab](Project_010231/README.md) |
+| 010232 | [Proxmox: Backup Verification — Automation for Single-Host Lab](Project_010232/README.md) |
+| 010233 | [Proxmox: Backup Verification — Recovery for Single-Host Lab](Project_010233/README.md) |
+| 010234 | [Proxmox: Backup Verification — Reporting for Single-Host Lab](Project_010234/README.md) |
+| 010235 | [Proxmox: Backup Verification — Usability Improvement for Single-Host Lab](Project_010235/README.md) |
+| 010236 | [Proxmox: Backup Verification — Baseline Setup for Two-Node Lab](Project_010236/README.md) |
+| 010237 | [Proxmox: Backup Verification — Automation for Two-Node Lab](Project_010237/README.md) |
+| 010238 | [Proxmox: Backup Verification — Recovery for Two-Node Lab](Project_010238/README.md) |
+| 010239 | [Proxmox: Backup Verification — Reporting for Two-Node Lab](Project_010239/README.md) |
+| 010240 | [Proxmox: Backup Verification — Usability Improvement for Two-Node Lab](Project_010240/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
