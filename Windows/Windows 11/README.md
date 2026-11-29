@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000318 | [Windows 11: Data Export — Recovery for Public Dataset](Project_000318/README.md) |
 | 000319 | [Windows 11: Data Export — Reporting for Public Dataset](Project_000319/README.md) |
 | 000320 | [Windows 11: Data Export — Usability Improvement for Public Dataset](Project_000320/README.md) |
+| 000321 | [Windows 11: Data Export — Baseline Setup for Branch Office Simulator](Project_000321/README.md) |
+| 000322 | [Windows 11: Data Export — Automation for Branch Office Simulator](Project_000322/README.md) |
+| 000323 | [Windows 11: Data Export — Recovery for Branch Office Simulator](Project_000323/README.md) |
+| 000324 | [Windows 11: Data Export — Reporting for Branch Office Simulator](Project_000324/README.md) |
+| 000325 | [Windows 11: Data Export — Usability Improvement for Branch Office Simulator](Project_000325/README.md) |
+| 000326 | [Windows 11: Data Export — Baseline Setup for Offline Classroom](Project_000326/README.md) |
+| 000327 | [Windows 11: Data Export — Automation for Offline Classroom](Project_000327/README.md) |
+| 000328 | [Windows 11: Data Export — Recovery for Offline Classroom](Project_000328/README.md) |
+| 000329 | [Windows 11: Data Export — Reporting for Offline Classroom](Project_000329/README.md) |
+| 000330 | [Windows 11: Data Export — Usability Improvement for Offline Classroom](Project_000330/README.md) |
+| 000331 | [Windows 11: Data Export — Baseline Setup for Single-Host Lab](Project_000331/README.md) |
+| 000332 | [Windows 11: Data Export — Automation for Single-Host Lab](Project_000332/README.md) |
+| 000333 | [Windows 11: Data Export — Recovery for Single-Host Lab](Project_000333/README.md) |
+| 000334 | [Windows 11: Data Export — Reporting for Single-Host Lab](Project_000334/README.md) |
+| 000335 | [Windows 11: Data Export — Usability Improvement for Single-Host Lab](Project_000335/README.md) |
+| 000336 | [Windows 11: Data Export — Baseline Setup for Two-Node Lab](Project_000336/README.md) |
+| 000337 | [Windows 11: Data Export — Automation for Two-Node Lab](Project_000337/README.md) |
+| 000338 | [Windows 11: Data Export — Recovery for Two-Node Lab](Project_000338/README.md) |
+| 000339 | [Windows 11: Data Export — Reporting for Two-Node Lab](Project_000339/README.md) |
+| 000340 | [Windows 11: Data Export — Usability Improvement for Two-Node Lab](Project_000340/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
