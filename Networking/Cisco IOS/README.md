@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007718 | [Cisco IOS: Error Handling — Recovery for Public Dataset](Project_007718/README.md) |
 | 007719 | [Cisco IOS: Error Handling — Reporting for Public Dataset](Project_007719/README.md) |
 | 007720 | [Cisco IOS: Error Handling — Usability Improvement for Public Dataset](Project_007720/README.md) |
+| 007721 | [Cisco IOS: Error Handling — Baseline Setup for Branch Office Simulator](Project_007721/README.md) |
+| 007722 | [Cisco IOS: Error Handling — Automation for Branch Office Simulator](Project_007722/README.md) |
+| 007723 | [Cisco IOS: Error Handling — Recovery for Branch Office Simulator](Project_007723/README.md) |
+| 007724 | [Cisco IOS: Error Handling — Reporting for Branch Office Simulator](Project_007724/README.md) |
+| 007725 | [Cisco IOS: Error Handling — Usability Improvement for Branch Office Simulator](Project_007725/README.md) |
+| 007726 | [Cisco IOS: Error Handling — Baseline Setup for Offline Classroom](Project_007726/README.md) |
+| 007727 | [Cisco IOS: Error Handling — Automation for Offline Classroom](Project_007727/README.md) |
+| 007728 | [Cisco IOS: Error Handling — Recovery for Offline Classroom](Project_007728/README.md) |
+| 007729 | [Cisco IOS: Error Handling — Reporting for Offline Classroom](Project_007729/README.md) |
+| 007730 | [Cisco IOS: Error Handling — Usability Improvement for Offline Classroom](Project_007730/README.md) |
+| 007731 | [Cisco IOS: Error Handling — Baseline Setup for Single-Host Lab](Project_007731/README.md) |
+| 007732 | [Cisco IOS: Error Handling — Automation for Single-Host Lab](Project_007732/README.md) |
+| 007733 | [Cisco IOS: Error Handling — Recovery for Single-Host Lab](Project_007733/README.md) |
+| 007734 | [Cisco IOS: Error Handling — Reporting for Single-Host Lab](Project_007734/README.md) |
+| 007735 | [Cisco IOS: Error Handling — Usability Improvement for Single-Host Lab](Project_007735/README.md) |
+| 007736 | [Cisco IOS: Error Handling — Baseline Setup for Two-Node Lab](Project_007736/README.md) |
+| 007737 | [Cisco IOS: Error Handling — Automation for Two-Node Lab](Project_007737/README.md) |
+| 007738 | [Cisco IOS: Error Handling — Recovery for Two-Node Lab](Project_007738/README.md) |
+| 007739 | [Cisco IOS: Error Handling — Reporting for Two-Node Lab](Project_007739/README.md) |
+| 007740 | [Cisco IOS: Error Handling — Usability Improvement for Two-Node Lab](Project_007740/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
