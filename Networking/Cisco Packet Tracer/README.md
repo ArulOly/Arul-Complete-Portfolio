@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 120
+**Projects documented** 140
 
 ## Technology and setup
 
@@ -134,5 +134,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006118 | [Cisco Packet Tracer: Audit — Recovery for Public Dataset](Project_006118/README.md) |
 | 006119 | [Cisco Packet Tracer: Audit — Reporting for Public Dataset](Project_006119/README.md) |
 | 006120 | [Cisco Packet Tracer: Audit — Usability Improvement for Public Dataset](Project_006120/README.md) |
+| 006121 | [Cisco Packet Tracer: Audit — Baseline Setup for Branch Office Simulator](Project_006121/README.md) |
+| 006122 | [Cisco Packet Tracer: Audit — Automation for Branch Office Simulator](Project_006122/README.md) |
+| 006123 | [Cisco Packet Tracer: Audit — Recovery for Branch Office Simulator](Project_006123/README.md) |
+| 006124 | [Cisco Packet Tracer: Audit — Reporting for Branch Office Simulator](Project_006124/README.md) |
+| 006125 | [Cisco Packet Tracer: Audit — Usability Improvement for Branch Office Simulator](Project_006125/README.md) |
+| 006126 | [Cisco Packet Tracer: Audit — Baseline Setup for Offline Classroom](Project_006126/README.md) |
+| 006127 | [Cisco Packet Tracer: Audit — Automation for Offline Classroom](Project_006127/README.md) |
+| 006128 | [Cisco Packet Tracer: Audit — Recovery for Offline Classroom](Project_006128/README.md) |
+| 006129 | [Cisco Packet Tracer: Audit — Reporting for Offline Classroom](Project_006129/README.md) |
+| 006130 | [Cisco Packet Tracer: Audit — Usability Improvement for Offline Classroom](Project_006130/README.md) |
+| 006131 | [Cisco Packet Tracer: Audit — Baseline Setup for Single-Host Lab](Project_006131/README.md) |
+| 006132 | [Cisco Packet Tracer: Audit — Automation for Single-Host Lab](Project_006132/README.md) |
+| 006133 | [Cisco Packet Tracer: Audit — Recovery for Single-Host Lab](Project_006133/README.md) |
+| 006134 | [Cisco Packet Tracer: Audit — Reporting for Single-Host Lab](Project_006134/README.md) |
+| 006135 | [Cisco Packet Tracer: Audit — Usability Improvement for Single-Host Lab](Project_006135/README.md) |
+| 006136 | [Cisco Packet Tracer: Audit — Baseline Setup for Two-Node Lab](Project_006136/README.md) |
+| 006137 | [Cisco Packet Tracer: Audit — Automation for Two-Node Lab](Project_006137/README.md) |
+| 006138 | [Cisco Packet Tracer: Audit — Recovery for Two-Node Lab](Project_006138/README.md) |
+| 006139 | [Cisco Packet Tracer: Audit — Reporting for Two-Node Lab](Project_006139/README.md) |
+| 006140 | [Cisco Packet Tracer: Audit — Usability Improvement for Two-Node Lab](Project_006140/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
