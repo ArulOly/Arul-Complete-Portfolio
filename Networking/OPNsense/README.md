@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012078 | [OPNsense: Monitoring — Recovery for Offline Classroom](Project_012078/README.md) |
 | 012079 | [OPNsense: Monitoring — Reporting for Offline Classroom](Project_012079/README.md) |
 | 012080 | [OPNsense: Monitoring — Usability Improvement for Offline Classroom](Project_012080/README.md) |
+| 012081 | [OPNsense: Monitoring — Baseline Setup for Single-Host Lab](Project_012081/README.md) |
+| 012082 | [OPNsense: Monitoring — Automation for Single-Host Lab](Project_012082/README.md) |
+| 012083 | [OPNsense: Monitoring — Recovery for Single-Host Lab](Project_012083/README.md) |
+| 012084 | [OPNsense: Monitoring — Reporting for Single-Host Lab](Project_012084/README.md) |
+| 012085 | [OPNsense: Monitoring — Usability Improvement for Single-Host Lab](Project_012085/README.md) |
+| 012086 | [OPNsense: Monitoring — Baseline Setup for Two-Node Lab](Project_012086/README.md) |
+| 012087 | [OPNsense: Monitoring — Automation for Two-Node Lab](Project_012087/README.md) |
+| 012088 | [OPNsense: Monitoring — Recovery for Two-Node Lab](Project_012088/README.md) |
+| 012089 | [OPNsense: Monitoring — Reporting for Two-Node Lab](Project_012089/README.md) |
+| 012090 | [OPNsense: Monitoring — Usability Improvement for Two-Node Lab](Project_012090/README.md) |
+| 012091 | [OPNsense: Monitoring — Baseline Setup for Help Desk](Project_012091/README.md) |
+| 012092 | [OPNsense: Monitoring — Automation for Help Desk](Project_012092/README.md) |
+| 012093 | [OPNsense: Monitoring — Recovery for Help Desk](Project_012093/README.md) |
+| 012094 | [OPNsense: Monitoring — Reporting for Help Desk](Project_012094/README.md) |
+| 012095 | [OPNsense: Monitoring — Usability Improvement for Help Desk](Project_012095/README.md) |
+| 012096 | [OPNsense: Monitoring — Baseline Setup for Portfolio Demo](Project_012096/README.md) |
+| 012097 | [OPNsense: Monitoring — Automation for Portfolio Demo](Project_012097/README.md) |
+| 012098 | [OPNsense: Monitoring — Recovery for Portfolio Demo](Project_012098/README.md) |
+| 012099 | [OPNsense: Monitoring — Reporting for Portfolio Demo](Project_012099/README.md) |
+| 012100 | [OPNsense: Monitoring — Usability Improvement for Portfolio Demo](Project_012100/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
