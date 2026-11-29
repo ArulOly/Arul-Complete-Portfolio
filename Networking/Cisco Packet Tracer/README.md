@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006638 | [Cisco Packet Tracer: Service Check — Recovery for Two-Node Lab](Project_006638/README.md) |
 | 006639 | [Cisco Packet Tracer: Service Check — Reporting for Two-Node Lab](Project_006639/README.md) |
 | 006640 | [Cisco Packet Tracer: Service Check — Usability Improvement for Two-Node Lab](Project_006640/README.md) |
+| 006641 | [Cisco Packet Tracer: Service Check — Baseline Setup for Help Desk](Project_006641/README.md) |
+| 006642 | [Cisco Packet Tracer: Service Check — Automation for Help Desk](Project_006642/README.md) |
+| 006643 | [Cisco Packet Tracer: Service Check — Recovery for Help Desk](Project_006643/README.md) |
+| 006644 | [Cisco Packet Tracer: Service Check — Reporting for Help Desk](Project_006644/README.md) |
+| 006645 | [Cisco Packet Tracer: Service Check — Usability Improvement for Help Desk](Project_006645/README.md) |
+| 006646 | [Cisco Packet Tracer: Service Check — Baseline Setup for Portfolio Demo](Project_006646/README.md) |
+| 006647 | [Cisco Packet Tracer: Service Check — Automation for Portfolio Demo](Project_006647/README.md) |
+| 006648 | [Cisco Packet Tracer: Service Check — Recovery for Portfolio Demo](Project_006648/README.md) |
+| 006649 | [Cisco Packet Tracer: Service Check — Reporting for Portfolio Demo](Project_006649/README.md) |
+| 006650 | [Cisco Packet Tracer: Service Check — Usability Improvement for Portfolio Demo](Project_006650/README.md) |
+| 006651 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for School Lab](Project_006651/README.md) |
+| 006652 | [Cisco Packet Tracer: Configuration Comparison — Automation for School Lab](Project_006652/README.md) |
+| 006653 | [Cisco Packet Tracer: Configuration Comparison — Recovery for School Lab](Project_006653/README.md) |
+| 006654 | [Cisco Packet Tracer: Configuration Comparison — Reporting for School Lab](Project_006654/README.md) |
+| 006655 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for School Lab](Project_006655/README.md) |
+| 006656 | [Cisco Packet Tracer: Configuration Comparison — Baseline Setup for Small Business](Project_006656/README.md) |
+| 006657 | [Cisco Packet Tracer: Configuration Comparison — Automation for Small Business](Project_006657/README.md) |
+| 006658 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Small Business](Project_006658/README.md) |
+| 006659 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Small Business](Project_006659/README.md) |
+| 006660 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Small Business](Project_006660/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
