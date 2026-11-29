@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001298 | [Windows Server 2025: Data Import — Recovery for Portfolio Demo](Project_001298/README.md) |
 | 001299 | [Windows Server 2025: Data Import — Reporting for Portfolio Demo](Project_001299/README.md) |
 | 001300 | [Windows Server 2025: Data Import — Usability Improvement for Portfolio Demo](Project_001300/README.md) |
+| 001301 | [Windows Server 2025: Data Export — Baseline Setup for School Lab](Project_001301/README.md) |
+| 001302 | [Windows Server 2025: Data Export — Automation for School Lab](Project_001302/README.md) |
+| 001303 | [Windows Server 2025: Data Export — Recovery for School Lab](Project_001303/README.md) |
+| 001304 | [Windows Server 2025: Data Export — Reporting for School Lab](Project_001304/README.md) |
+| 001305 | [Windows Server 2025: Data Export — Usability Improvement for School Lab](Project_001305/README.md) |
+| 001306 | [Windows Server 2025: Data Export — Baseline Setup for Small Business](Project_001306/README.md) |
+| 001307 | [Windows Server 2025: Data Export — Automation for Small Business](Project_001307/README.md) |
+| 001308 | [Windows Server 2025: Data Export — Recovery for Small Business](Project_001308/README.md) |
+| 001309 | [Windows Server 2025: Data Export — Reporting for Small Business](Project_001309/README.md) |
+| 001310 | [Windows Server 2025: Data Export — Usability Improvement for Small Business](Project_001310/README.md) |
+| 001311 | [Windows Server 2025: Data Export — Baseline Setup for Home Development](Project_001311/README.md) |
+| 001312 | [Windows Server 2025: Data Export — Automation for Home Development](Project_001312/README.md) |
+| 001313 | [Windows Server 2025: Data Export — Recovery for Home Development](Project_001313/README.md) |
+| 001314 | [Windows Server 2025: Data Export — Reporting for Home Development](Project_001314/README.md) |
+| 001315 | [Windows Server 2025: Data Export — Usability Improvement for Home Development](Project_001315/README.md) |
+| 001316 | [Windows Server 2025: Data Export — Baseline Setup for Public Dataset](Project_001316/README.md) |
+| 001317 | [Windows Server 2025: Data Export — Automation for Public Dataset](Project_001317/README.md) |
+| 001318 | [Windows Server 2025: Data Export — Recovery for Public Dataset](Project_001318/README.md) |
+| 001319 | [Windows Server 2025: Data Export — Reporting for Public Dataset](Project_001319/README.md) |
+| 001320 | [Windows Server 2025: Data Export — Usability Improvement for Public Dataset](Project_001320/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
