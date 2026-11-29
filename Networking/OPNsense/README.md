@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 940
+**Projects documented** 960
 
 ## Technology and setup
 
@@ -954,5 +954,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012938 | [OPNsense: Visual Reporting — Recovery for Two-Node Lab](Project_012938/README.md) |
 | 012939 | [OPNsense: Visual Reporting — Reporting for Two-Node Lab](Project_012939/README.md) |
 | 012940 | [OPNsense: Visual Reporting — Usability Improvement for Two-Node Lab](Project_012940/README.md) |
+| 012941 | [OPNsense: Visual Reporting — Baseline Setup for Help Desk](Project_012941/README.md) |
+| 012942 | [OPNsense: Visual Reporting — Automation for Help Desk](Project_012942/README.md) |
+| 012943 | [OPNsense: Visual Reporting — Recovery for Help Desk](Project_012943/README.md) |
+| 012944 | [OPNsense: Visual Reporting — Reporting for Help Desk](Project_012944/README.md) |
+| 012945 | [OPNsense: Visual Reporting — Usability Improvement for Help Desk](Project_012945/README.md) |
+| 012946 | [OPNsense: Visual Reporting — Baseline Setup for Portfolio Demo](Project_012946/README.md) |
+| 012947 | [OPNsense: Visual Reporting — Automation for Portfolio Demo](Project_012947/README.md) |
+| 012948 | [OPNsense: Visual Reporting — Recovery for Portfolio Demo](Project_012948/README.md) |
+| 012949 | [OPNsense: Visual Reporting — Reporting for Portfolio Demo](Project_012949/README.md) |
+| 012950 | [OPNsense: Visual Reporting — Usability Improvement for Portfolio Demo](Project_012950/README.md) |
+| 012951 | [OPNsense: Recovery Test — Baseline Setup for School Lab](Project_012951/README.md) |
+| 012952 | [OPNsense: Recovery Test — Automation for School Lab](Project_012952/README.md) |
+| 012953 | [OPNsense: Recovery Test — Recovery for School Lab](Project_012953/README.md) |
+| 012954 | [OPNsense: Recovery Test — Reporting for School Lab](Project_012954/README.md) |
+| 012955 | [OPNsense: Recovery Test — Usability Improvement for School Lab](Project_012955/README.md) |
+| 012956 | [OPNsense: Recovery Test — Baseline Setup for Small Business](Project_012956/README.md) |
+| 012957 | [OPNsense: Recovery Test — Automation for Small Business](Project_012957/README.md) |
+| 012958 | [OPNsense: Recovery Test — Recovery for Small Business](Project_012958/README.md) |
+| 012959 | [OPNsense: Recovery Test — Reporting for Small Business](Project_012959/README.md) |
+| 012960 | [OPNsense: Recovery Test — Usability Improvement for Small Business](Project_012960/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
