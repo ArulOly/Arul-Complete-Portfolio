@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000538 | [Windows 11: Access Review — Recovery for Two-Node Lab](Project_000538/README.md) |
 | 000539 | [Windows 11: Access Review — Reporting for Two-Node Lab](Project_000539/README.md) |
 | 000540 | [Windows 11: Access Review — Usability Improvement for Two-Node Lab](Project_000540/README.md) |
+| 000541 | [Windows 11: Access Review — Baseline Setup for Help Desk](Project_000541/README.md) |
+| 000542 | [Windows 11: Access Review — Automation for Help Desk](Project_000542/README.md) |
+| 000543 | [Windows 11: Access Review — Recovery for Help Desk](Project_000543/README.md) |
+| 000544 | [Windows 11: Access Review — Reporting for Help Desk](Project_000544/README.md) |
+| 000545 | [Windows 11: Access Review — Usability Improvement for Help Desk](Project_000545/README.md) |
+| 000546 | [Windows 11: Access Review — Baseline Setup for Portfolio Demo](Project_000546/README.md) |
+| 000547 | [Windows 11: Access Review — Automation for Portfolio Demo](Project_000547/README.md) |
+| 000548 | [Windows 11: Access Review — Recovery for Portfolio Demo](Project_000548/README.md) |
+| 000549 | [Windows 11: Access Review — Reporting for Portfolio Demo](Project_000549/README.md) |
+| 000550 | [Windows 11: Access Review — Usability Improvement for Portfolio Demo](Project_000550/README.md) |
+| 000551 | [Windows 11: Performance Baseline — Baseline Setup for School Lab](Project_000551/README.md) |
+| 000552 | [Windows 11: Performance Baseline — Automation for School Lab](Project_000552/README.md) |
+| 000553 | [Windows 11: Performance Baseline — Recovery for School Lab](Project_000553/README.md) |
+| 000554 | [Windows 11: Performance Baseline — Reporting for School Lab](Project_000554/README.md) |
+| 000555 | [Windows 11: Performance Baseline — Usability Improvement for School Lab](Project_000555/README.md) |
+| 000556 | [Windows 11: Performance Baseline — Baseline Setup for Small Business](Project_000556/README.md) |
+| 000557 | [Windows 11: Performance Baseline — Automation for Small Business](Project_000557/README.md) |
+| 000558 | [Windows 11: Performance Baseline — Recovery for Small Business](Project_000558/README.md) |
+| 000559 | [Windows 11: Performance Baseline — Reporting for Small Business](Project_000559/README.md) |
+| 000560 | [Windows 11: Performance Baseline — Usability Improvement for Small Business](Project_000560/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
