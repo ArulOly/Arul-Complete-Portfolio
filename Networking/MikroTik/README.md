@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013678 | [MikroTik: Configuration Comparison — Recovery for Offline Classroom](Project_013678/README.md) |
 | 013679 | [MikroTik: Configuration Comparison — Reporting for Offline Classroom](Project_013679/README.md) |
 | 013680 | [MikroTik: Configuration Comparison — Usability Improvement for Offline Classroom](Project_013680/README.md) |
+| 013681 | [MikroTik: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_013681/README.md) |
+| 013682 | [MikroTik: Configuration Comparison — Automation for Single-Host Lab](Project_013682/README.md) |
+| 013683 | [MikroTik: Configuration Comparison — Recovery for Single-Host Lab](Project_013683/README.md) |
+| 013684 | [MikroTik: Configuration Comparison — Reporting for Single-Host Lab](Project_013684/README.md) |
+| 013685 | [MikroTik: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_013685/README.md) |
+| 013686 | [MikroTik: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_013686/README.md) |
+| 013687 | [MikroTik: Configuration Comparison — Automation for Two-Node Lab](Project_013687/README.md) |
+| 013688 | [MikroTik: Configuration Comparison — Recovery for Two-Node Lab](Project_013688/README.md) |
+| 013689 | [MikroTik: Configuration Comparison — Reporting for Two-Node Lab](Project_013689/README.md) |
+| 013690 | [MikroTik: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_013690/README.md) |
+| 013691 | [MikroTik: Configuration Comparison — Baseline Setup for Help Desk](Project_013691/README.md) |
+| 013692 | [MikroTik: Configuration Comparison — Automation for Help Desk](Project_013692/README.md) |
+| 013693 | [MikroTik: Configuration Comparison — Recovery for Help Desk](Project_013693/README.md) |
+| 013694 | [MikroTik: Configuration Comparison — Reporting for Help Desk](Project_013694/README.md) |
+| 013695 | [MikroTik: Configuration Comparison — Usability Improvement for Help Desk](Project_013695/README.md) |
+| 013696 | [MikroTik: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_013696/README.md) |
+| 013697 | [MikroTik: Configuration Comparison — Automation for Portfolio Demo](Project_013697/README.md) |
+| 013698 | [MikroTik: Configuration Comparison — Recovery for Portfolio Demo](Project_013698/README.md) |
+| 013699 | [MikroTik: Configuration Comparison — Reporting for Portfolio Demo](Project_013699/README.md) |
+| 013700 | [MikroTik: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_013700/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
