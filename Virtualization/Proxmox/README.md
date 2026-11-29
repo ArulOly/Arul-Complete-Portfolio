@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010458 | [Proxmox: Scheduled Reporting — Recovery for Small Business](Project_010458/README.md) |
 | 010459 | [Proxmox: Scheduled Reporting — Reporting for Small Business](Project_010459/README.md) |
 | 010460 | [Proxmox: Scheduled Reporting — Usability Improvement for Small Business](Project_010460/README.md) |
+| 010461 | [Proxmox: Scheduled Reporting — Baseline Setup for Home Development](Project_010461/README.md) |
+| 010462 | [Proxmox: Scheduled Reporting — Automation for Home Development](Project_010462/README.md) |
+| 010463 | [Proxmox: Scheduled Reporting — Recovery for Home Development](Project_010463/README.md) |
+| 010464 | [Proxmox: Scheduled Reporting — Reporting for Home Development](Project_010464/README.md) |
+| 010465 | [Proxmox: Scheduled Reporting — Usability Improvement for Home Development](Project_010465/README.md) |
+| 010466 | [Proxmox: Scheduled Reporting — Baseline Setup for Public Dataset](Project_010466/README.md) |
+| 010467 | [Proxmox: Scheduled Reporting — Automation for Public Dataset](Project_010467/README.md) |
+| 010468 | [Proxmox: Scheduled Reporting — Recovery for Public Dataset](Project_010468/README.md) |
+| 010469 | [Proxmox: Scheduled Reporting — Reporting for Public Dataset](Project_010469/README.md) |
+| 010470 | [Proxmox: Scheduled Reporting — Usability Improvement for Public Dataset](Project_010470/README.md) |
+| 010471 | [Proxmox: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_010471/README.md) |
+| 010472 | [Proxmox: Scheduled Reporting — Automation for Branch Office Simulator](Project_010472/README.md) |
+| 010473 | [Proxmox: Scheduled Reporting — Recovery for Branch Office Simulator](Project_010473/README.md) |
+| 010474 | [Proxmox: Scheduled Reporting — Reporting for Branch Office Simulator](Project_010474/README.md) |
+| 010475 | [Proxmox: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_010475/README.md) |
+| 010476 | [Proxmox: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_010476/README.md) |
+| 010477 | [Proxmox: Scheduled Reporting — Automation for Offline Classroom](Project_010477/README.md) |
+| 010478 | [Proxmox: Scheduled Reporting — Recovery for Offline Classroom](Project_010478/README.md) |
+| 010479 | [Proxmox: Scheduled Reporting — Reporting for Offline Classroom](Project_010479/README.md) |
+| 010480 | [Proxmox: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_010480/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
