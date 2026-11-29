@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 760
+**Projects documented** 780
 
 ## Technology and setup
 
@@ -774,5 +774,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011758 | [pfSense: Data Validation — Recovery for Small Business](Project_011758/README.md) |
 | 011759 | [pfSense: Data Validation — Reporting for Small Business](Project_011759/README.md) |
 | 011760 | [pfSense: Data Validation — Usability Improvement for Small Business](Project_011760/README.md) |
+| 011761 | [pfSense: Data Validation — Baseline Setup for Home Development](Project_011761/README.md) |
+| 011762 | [pfSense: Data Validation — Automation for Home Development](Project_011762/README.md) |
+| 011763 | [pfSense: Data Validation — Recovery for Home Development](Project_011763/README.md) |
+| 011764 | [pfSense: Data Validation — Reporting for Home Development](Project_011764/README.md) |
+| 011765 | [pfSense: Data Validation — Usability Improvement for Home Development](Project_011765/README.md) |
+| 011766 | [pfSense: Data Validation — Baseline Setup for Public Dataset](Project_011766/README.md) |
+| 011767 | [pfSense: Data Validation — Automation for Public Dataset](Project_011767/README.md) |
+| 011768 | [pfSense: Data Validation — Recovery for Public Dataset](Project_011768/README.md) |
+| 011769 | [pfSense: Data Validation — Reporting for Public Dataset](Project_011769/README.md) |
+| 011770 | [pfSense: Data Validation — Usability Improvement for Public Dataset](Project_011770/README.md) |
+| 011771 | [pfSense: Data Validation — Baseline Setup for Branch Office Simulator](Project_011771/README.md) |
+| 011772 | [pfSense: Data Validation — Automation for Branch Office Simulator](Project_011772/README.md) |
+| 011773 | [pfSense: Data Validation — Recovery for Branch Office Simulator](Project_011773/README.md) |
+| 011774 | [pfSense: Data Validation — Reporting for Branch Office Simulator](Project_011774/README.md) |
+| 011775 | [pfSense: Data Validation — Usability Improvement for Branch Office Simulator](Project_011775/README.md) |
+| 011776 | [pfSense: Data Validation — Baseline Setup for Offline Classroom](Project_011776/README.md) |
+| 011777 | [pfSense: Data Validation — Automation for Offline Classroom](Project_011777/README.md) |
+| 011778 | [pfSense: Data Validation — Recovery for Offline Classroom](Project_011778/README.md) |
+| 011779 | [pfSense: Data Validation — Reporting for Offline Classroom](Project_011779/README.md) |
+| 011780 | [pfSense: Data Validation — Usability Improvement for Offline Classroom](Project_011780/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
