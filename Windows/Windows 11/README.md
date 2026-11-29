@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 280
+**Projects documented** 300
 
 ## Technology and setup
 
@@ -294,5 +294,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000278 | [Windows 11: Data Import — Recovery for Offline Classroom](Project_000278/README.md) |
 | 000279 | [Windows 11: Data Import — Reporting for Offline Classroom](Project_000279/README.md) |
 | 000280 | [Windows 11: Data Import — Usability Improvement for Offline Classroom](Project_000280/README.md) |
+| 000281 | [Windows 11: Data Import — Baseline Setup for Single-Host Lab](Project_000281/README.md) |
+| 000282 | [Windows 11: Data Import — Automation for Single-Host Lab](Project_000282/README.md) |
+| 000283 | [Windows 11: Data Import — Recovery for Single-Host Lab](Project_000283/README.md) |
+| 000284 | [Windows 11: Data Import — Reporting for Single-Host Lab](Project_000284/README.md) |
+| 000285 | [Windows 11: Data Import — Usability Improvement for Single-Host Lab](Project_000285/README.md) |
+| 000286 | [Windows 11: Data Import — Baseline Setup for Two-Node Lab](Project_000286/README.md) |
+| 000287 | [Windows 11: Data Import — Automation for Two-Node Lab](Project_000287/README.md) |
+| 000288 | [Windows 11: Data Import — Recovery for Two-Node Lab](Project_000288/README.md) |
+| 000289 | [Windows 11: Data Import — Reporting for Two-Node Lab](Project_000289/README.md) |
+| 000290 | [Windows 11: Data Import — Usability Improvement for Two-Node Lab](Project_000290/README.md) |
+| 000291 | [Windows 11: Data Import — Baseline Setup for Help Desk](Project_000291/README.md) |
+| 000292 | [Windows 11: Data Import — Automation for Help Desk](Project_000292/README.md) |
+| 000293 | [Windows 11: Data Import — Recovery for Help Desk](Project_000293/README.md) |
+| 000294 | [Windows 11: Data Import — Reporting for Help Desk](Project_000294/README.md) |
+| 000295 | [Windows 11: Data Import — Usability Improvement for Help Desk](Project_000295/README.md) |
+| 000296 | [Windows 11: Data Import — Baseline Setup for Portfolio Demo](Project_000296/README.md) |
+| 000297 | [Windows 11: Data Import — Automation for Portfolio Demo](Project_000297/README.md) |
+| 000298 | [Windows 11: Data Import — Recovery for Portfolio Demo](Project_000298/README.md) |
+| 000299 | [Windows 11: Data Import — Reporting for Portfolio Demo](Project_000299/README.md) |
+| 000300 | [Windows 11: Data Import — Usability Improvement for Portfolio Demo](Project_000300/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
