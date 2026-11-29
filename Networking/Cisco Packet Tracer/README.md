@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 440
+**Projects documented** 460
 
 ## Technology and setup
 
@@ -454,5 +454,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006438 | [Cisco Packet Tracer: Alerting — Recovery for Two-Node Lab](Project_006438/README.md) |
 | 006439 | [Cisco Packet Tracer: Alerting — Reporting for Two-Node Lab](Project_006439/README.md) |
 | 006440 | [Cisco Packet Tracer: Alerting — Usability Improvement for Two-Node Lab](Project_006440/README.md) |
+| 006441 | [Cisco Packet Tracer: Alerting — Baseline Setup for Help Desk](Project_006441/README.md) |
+| 006442 | [Cisco Packet Tracer: Alerting — Automation for Help Desk](Project_006442/README.md) |
+| 006443 | [Cisco Packet Tracer: Alerting — Recovery for Help Desk](Project_006443/README.md) |
+| 006444 | [Cisco Packet Tracer: Alerting — Reporting for Help Desk](Project_006444/README.md) |
+| 006445 | [Cisco Packet Tracer: Alerting — Usability Improvement for Help Desk](Project_006445/README.md) |
+| 006446 | [Cisco Packet Tracer: Alerting — Baseline Setup for Portfolio Demo](Project_006446/README.md) |
+| 006447 | [Cisco Packet Tracer: Alerting — Automation for Portfolio Demo](Project_006447/README.md) |
+| 006448 | [Cisco Packet Tracer: Alerting — Recovery for Portfolio Demo](Project_006448/README.md) |
+| 006449 | [Cisco Packet Tracer: Alerting — Reporting for Portfolio Demo](Project_006449/README.md) |
+| 006450 | [Cisco Packet Tracer: Alerting — Usability Improvement for Portfolio Demo](Project_006450/README.md) |
+| 006451 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for School Lab](Project_006451/README.md) |
+| 006452 | [Cisco Packet Tracer: Scheduled Reporting — Automation for School Lab](Project_006452/README.md) |
+| 006453 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for School Lab](Project_006453/README.md) |
+| 006454 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for School Lab](Project_006454/README.md) |
+| 006455 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for School Lab](Project_006455/README.md) |
+| 006456 | [Cisco Packet Tracer: Scheduled Reporting — Baseline Setup for Small Business](Project_006456/README.md) |
+| 006457 | [Cisco Packet Tracer: Scheduled Reporting — Automation for Small Business](Project_006457/README.md) |
+| 006458 | [Cisco Packet Tracer: Scheduled Reporting — Recovery for Small Business](Project_006458/README.md) |
+| 006459 | [Cisco Packet Tracer: Scheduled Reporting — Reporting for Small Business](Project_006459/README.md) |
+| 006460 | [Cisco Packet Tracer: Scheduled Reporting — Usability Improvement for Small Business](Project_006460/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
