@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 380
+**Projects documented** 400
 
 ## Technology and setup
 
@@ -394,5 +394,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012378 | [OPNsense: Dashboard — Recovery for Offline Classroom](Project_012378/README.md) |
 | 012379 | [OPNsense: Dashboard — Reporting for Offline Classroom](Project_012379/README.md) |
 | 012380 | [OPNsense: Dashboard — Usability Improvement for Offline Classroom](Project_012380/README.md) |
+| 012381 | [OPNsense: Dashboard — Baseline Setup for Single-Host Lab](Project_012381/README.md) |
+| 012382 | [OPNsense: Dashboard — Automation for Single-Host Lab](Project_012382/README.md) |
+| 012383 | [OPNsense: Dashboard — Recovery for Single-Host Lab](Project_012383/README.md) |
+| 012384 | [OPNsense: Dashboard — Reporting for Single-Host Lab](Project_012384/README.md) |
+| 012385 | [OPNsense: Dashboard — Usability Improvement for Single-Host Lab](Project_012385/README.md) |
+| 012386 | [OPNsense: Dashboard — Baseline Setup for Two-Node Lab](Project_012386/README.md) |
+| 012387 | [OPNsense: Dashboard — Automation for Two-Node Lab](Project_012387/README.md) |
+| 012388 | [OPNsense: Dashboard — Recovery for Two-Node Lab](Project_012388/README.md) |
+| 012389 | [OPNsense: Dashboard — Reporting for Two-Node Lab](Project_012389/README.md) |
+| 012390 | [OPNsense: Dashboard — Usability Improvement for Two-Node Lab](Project_012390/README.md) |
+| 012391 | [OPNsense: Dashboard — Baseline Setup for Help Desk](Project_012391/README.md) |
+| 012392 | [OPNsense: Dashboard — Automation for Help Desk](Project_012392/README.md) |
+| 012393 | [OPNsense: Dashboard — Recovery for Help Desk](Project_012393/README.md) |
+| 012394 | [OPNsense: Dashboard — Reporting for Help Desk](Project_012394/README.md) |
+| 012395 | [OPNsense: Dashboard — Usability Improvement for Help Desk](Project_012395/README.md) |
+| 012396 | [OPNsense: Dashboard — Baseline Setup for Portfolio Demo](Project_012396/README.md) |
+| 012397 | [OPNsense: Dashboard — Automation for Portfolio Demo](Project_012397/README.md) |
+| 012398 | [OPNsense: Dashboard — Recovery for Portfolio Demo](Project_012398/README.md) |
+| 012399 | [OPNsense: Dashboard — Reporting for Portfolio Demo](Project_012399/README.md) |
+| 012400 | [OPNsense: Dashboard — Usability Improvement for Portfolio Demo](Project_012400/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
