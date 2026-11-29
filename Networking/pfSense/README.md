@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 20
+**Projects documented** 40
 
 ## Technology and setup
 
@@ -34,5 +34,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011018 | [pfSense: Inventory — Recovery for Public Dataset](Project_011018/README.md) |
 | 011019 | [pfSense: Inventory — Reporting for Public Dataset](Project_011019/README.md) |
 | 011020 | [pfSense: Inventory — Usability Improvement for Public Dataset](Project_011020/README.md) |
+| 011021 | [pfSense: Inventory — Baseline Setup for Branch Office Simulator](Project_011021/README.md) |
+| 011022 | [pfSense: Inventory — Automation for Branch Office Simulator](Project_011022/README.md) |
+| 011023 | [pfSense: Inventory — Recovery for Branch Office Simulator](Project_011023/README.md) |
+| 011024 | [pfSense: Inventory — Reporting for Branch Office Simulator](Project_011024/README.md) |
+| 011025 | [pfSense: Inventory — Usability Improvement for Branch Office Simulator](Project_011025/README.md) |
+| 011026 | [pfSense: Inventory — Baseline Setup for Offline Classroom](Project_011026/README.md) |
+| 011027 | [pfSense: Inventory — Automation for Offline Classroom](Project_011027/README.md) |
+| 011028 | [pfSense: Inventory — Recovery for Offline Classroom](Project_011028/README.md) |
+| 011029 | [pfSense: Inventory — Reporting for Offline Classroom](Project_011029/README.md) |
+| 011030 | [pfSense: Inventory — Usability Improvement for Offline Classroom](Project_011030/README.md) |
+| 011031 | [pfSense: Inventory — Baseline Setup for Single-Host Lab](Project_011031/README.md) |
+| 011032 | [pfSense: Inventory — Automation for Single-Host Lab](Project_011032/README.md) |
+| 011033 | [pfSense: Inventory — Recovery for Single-Host Lab](Project_011033/README.md) |
+| 011034 | [pfSense: Inventory — Reporting for Single-Host Lab](Project_011034/README.md) |
+| 011035 | [pfSense: Inventory — Usability Improvement for Single-Host Lab](Project_011035/README.md) |
+| 011036 | [pfSense: Inventory — Baseline Setup for Two-Node Lab](Project_011036/README.md) |
+| 011037 | [pfSense: Inventory — Automation for Two-Node Lab](Project_011037/README.md) |
+| 011038 | [pfSense: Inventory — Recovery for Two-Node Lab](Project_011038/README.md) |
+| 011039 | [pfSense: Inventory — Reporting for Two-Node Lab](Project_011039/README.md) |
+| 011040 | [pfSense: Inventory — Usability Improvement for Two-Node Lab](Project_011040/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
