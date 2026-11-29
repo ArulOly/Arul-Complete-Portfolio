@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,300 of 2,000
+**Documented** 1,400 of 2,000
 
 ## Projects
 
@@ -1308,5 +1308,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 069298 | [Develop A Chart Export Tool — Conference Schedule](Project_069298/README.md) |
 | 069299 | [Develop A Chart Export Tool — Public Datasets Catalog](Project_069299/README.md) |
 | 069300 | [Develop A Chart Export Tool — Personal Knowledge Base](Project_069300/README.md) |
+| 069301 | [Create A Form Validation Assistant — School Library](Project_069301/README.md) |
+| 069302 | [Create A Form Validation Assistant — Community Garden](Project_069302/README.md) |
+| 069303 | [Create A Form Validation Assistant — Public Transport Timetable](Project_069303/README.md) |
+| 069304 | [Create A Form Validation Assistant — Museum Exhibit](Project_069304/README.md) |
+| 069305 | [Create A Form Validation Assistant — Local Weather Archive](Project_069305/README.md) |
+| 069306 | [Create A Form Validation Assistant — Student Club](Project_069306/README.md) |
+| 069307 | [Create A Form Validation Assistant — Sports Tournament](Project_069307/README.md) |
+| 069308 | [Create A Form Validation Assistant — Recycling Program](Project_069308/README.md) |
+| 069309 | [Create A Form Validation Assistant — City Tree Inventory](Project_069309/README.md) |
+| 069310 | [Create A Form Validation Assistant — Classroom Attendance](Project_069310/README.md) |
+| 069311 | [Create A Form Validation Assistant — Volunteer Roster](Project_069311/README.md) |
+| 069312 | [Create A Form Validation Assistant — Small Bookstore](Project_069312/README.md) |
+| 069313 | [Create A Form Validation Assistant — Campus Cafeteria](Project_069313/README.md) |
+| 069314 | [Create A Form Validation Assistant — Science Fair](Project_069314/README.md) |
+| 069315 | [Create A Form Validation Assistant — Animal Shelter](Project_069315/README.md) |
+| 069316 | [Create A Form Validation Assistant — Local History Archive](Project_069316/README.md) |
+| 069317 | [Create A Form Validation Assistant — Neighborhood Events](Project_069317/README.md) |
+| 069318 | [Create A Form Validation Assistant — Bike Share Station](Project_069318/README.md) |
+| 069319 | [Create A Form Validation Assistant — School Timetable](Project_069319/README.md) |
+| 069320 | [Create A Form Validation Assistant — Art Gallery](Project_069320/README.md) |
+| 069321 | [Create A Form Validation Assistant — Community Health Education](Project_069321/README.md) |
+| 069322 | [Create A Form Validation Assistant — Food Donation Inventory](Project_069322/README.md) |
+| 069323 | [Create A Form Validation Assistant — Language Learning Group](Project_069323/README.md) |
+| 069324 | [Create A Form Validation Assistant — Public Park Maintenance](Project_069324/README.md) |
+| 069325 | [Create A Form Validation Assistant — Energy Usage Sample](Project_069325/README.md) |
+| 069326 | [Create A Form Validation Assistant — Water Consumption Sample](Project_069326/README.md) |
+| 069327 | [Create A Form Validation Assistant — School Equipment Checkout](Project_069327/README.md) |
+| 069328 | [Create A Form Validation Assistant — Charity Fundraiser](Project_069328/README.md) |
+| 069329 | [Create A Form Validation Assistant — Music Practice Log](Project_069329/README.md) |
+| 069330 | [Create A Form Validation Assistant — Reading Challenge](Project_069330/README.md) |
+| 069331 | [Create A Form Validation Assistant — Online Course Catalog](Project_069331/README.md) |
+| 069332 | [Create A Form Validation Assistant — Farmers Market](Project_069332/README.md) |
+| 069333 | [Create A Form Validation Assistant — Accessible Travel Guide](Project_069333/README.md) |
+| 069334 | [Create A Form Validation Assistant — Wildlife Observation](Project_069334/README.md) |
+| 069335 | [Create A Form Validation Assistant — Campus Room Booking](Project_069335/README.md) |
+| 069336 | [Create A Form Validation Assistant — Photography Collection](Project_069336/README.md) |
+| 069337 | [Create A Form Validation Assistant — Study Planner](Project_069337/README.md) |
+| 069338 | [Create A Form Validation Assistant — Plant Nursery](Project_069338/README.md) |
+| 069339 | [Create A Form Validation Assistant — Makerspace Equipment](Project_069339/README.md) |
+| 069340 | [Create A Form Validation Assistant — Heritage Trail](Project_069340/README.md) |
+| 069341 | [Create A Form Validation Assistant — Community Workshop](Project_069341/README.md) |
+| 069342 | [Create A Form Validation Assistant — Movie Review Collection](Project_069342/README.md) |
+| 069343 | [Create A Form Validation Assistant — Digital Recipe Book](Project_069343/README.md) |
+| 069344 | [Create A Form Validation Assistant — School Newsletter](Project_069344/README.md) |
+| 069345 | [Create A Form Validation Assistant — Science Experiment Log](Project_069345/README.md) |
+| 069346 | [Create A Form Validation Assistant — Fictional Retail Store](Project_069346/README.md) |
+| 069347 | [Create A Form Validation Assistant — Board Game Collection](Project_069347/README.md) |
+| 069348 | [Create A Form Validation Assistant — Conference Schedule](Project_069348/README.md) |
+| 069349 | [Create A Form Validation Assistant — Public Datasets Catalog](Project_069349/README.md) |
+| 069350 | [Create A Form Validation Assistant — Personal Knowledge Base](Project_069350/README.md) |
+| 069351 | [Build A Summarization Baseline — School Library](Project_069351/README.md) |
+| 069352 | [Build A Summarization Baseline — Community Garden](Project_069352/README.md) |
+| 069353 | [Build A Summarization Baseline — Public Transport Timetable](Project_069353/README.md) |
+| 069354 | [Build A Summarization Baseline — Museum Exhibit](Project_069354/README.md) |
+| 069355 | [Build A Summarization Baseline — Local Weather Archive](Project_069355/README.md) |
+| 069356 | [Build A Summarization Baseline — Student Club](Project_069356/README.md) |
+| 069357 | [Build A Summarization Baseline — Sports Tournament](Project_069357/README.md) |
+| 069358 | [Build A Summarization Baseline — Recycling Program](Project_069358/README.md) |
+| 069359 | [Build A Summarization Baseline — City Tree Inventory](Project_069359/README.md) |
+| 069360 | [Build A Summarization Baseline — Classroom Attendance](Project_069360/README.md) |
+| 069361 | [Build A Summarization Baseline — Volunteer Roster](Project_069361/README.md) |
+| 069362 | [Build A Summarization Baseline — Small Bookstore](Project_069362/README.md) |
+| 069363 | [Build A Summarization Baseline — Campus Cafeteria](Project_069363/README.md) |
+| 069364 | [Build A Summarization Baseline — Science Fair](Project_069364/README.md) |
+| 069365 | [Build A Summarization Baseline — Animal Shelter](Project_069365/README.md) |
+| 069366 | [Build A Summarization Baseline — Local History Archive](Project_069366/README.md) |
+| 069367 | [Build A Summarization Baseline — Neighborhood Events](Project_069367/README.md) |
+| 069368 | [Build A Summarization Baseline — Bike Share Station](Project_069368/README.md) |
+| 069369 | [Build A Summarization Baseline — School Timetable](Project_069369/README.md) |
+| 069370 | [Build A Summarization Baseline — Art Gallery](Project_069370/README.md) |
+| 069371 | [Build A Summarization Baseline — Community Health Education](Project_069371/README.md) |
+| 069372 | [Build A Summarization Baseline — Food Donation Inventory](Project_069372/README.md) |
+| 069373 | [Build A Summarization Baseline — Language Learning Group](Project_069373/README.md) |
+| 069374 | [Build A Summarization Baseline — Public Park Maintenance](Project_069374/README.md) |
+| 069375 | [Build A Summarization Baseline — Energy Usage Sample](Project_069375/README.md) |
+| 069376 | [Build A Summarization Baseline — Water Consumption Sample](Project_069376/README.md) |
+| 069377 | [Build A Summarization Baseline — School Equipment Checkout](Project_069377/README.md) |
+| 069378 | [Build A Summarization Baseline — Charity Fundraiser](Project_069378/README.md) |
+| 069379 | [Build A Summarization Baseline — Music Practice Log](Project_069379/README.md) |
+| 069380 | [Build A Summarization Baseline — Reading Challenge](Project_069380/README.md) |
+| 069381 | [Build A Summarization Baseline — Online Course Catalog](Project_069381/README.md) |
+| 069382 | [Build A Summarization Baseline — Farmers Market](Project_069382/README.md) |
+| 069383 | [Build A Summarization Baseline — Accessible Travel Guide](Project_069383/README.md) |
+| 069384 | [Build A Summarization Baseline — Wildlife Observation](Project_069384/README.md) |
+| 069385 | [Build A Summarization Baseline — Campus Room Booking](Project_069385/README.md) |
+| 069386 | [Build A Summarization Baseline — Photography Collection](Project_069386/README.md) |
+| 069387 | [Build A Summarization Baseline — Study Planner](Project_069387/README.md) |
+| 069388 | [Build A Summarization Baseline — Plant Nursery](Project_069388/README.md) |
+| 069389 | [Build A Summarization Baseline — Makerspace Equipment](Project_069389/README.md) |
+| 069390 | [Build A Summarization Baseline — Heritage Trail](Project_069390/README.md) |
+| 069391 | [Build A Summarization Baseline — Community Workshop](Project_069391/README.md) |
+| 069392 | [Build A Summarization Baseline — Movie Review Collection](Project_069392/README.md) |
+| 069393 | [Build A Summarization Baseline — Digital Recipe Book](Project_069393/README.md) |
+| 069394 | [Build A Summarization Baseline — School Newsletter](Project_069394/README.md) |
+| 069395 | [Build A Summarization Baseline — Science Experiment Log](Project_069395/README.md) |
+| 069396 | [Build A Summarization Baseline — Fictional Retail Store](Project_069396/README.md) |
+| 069397 | [Build A Summarization Baseline — Board Game Collection](Project_069397/README.md) |
+| 069398 | [Build A Summarization Baseline — Conference Schedule](Project_069398/README.md) |
+| 069399 | [Build A Summarization Baseline — Public Datasets Catalog](Project_069399/README.md) |
+| 069400 | [Build A Summarization Baseline — Personal Knowledge Base](Project_069400/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
