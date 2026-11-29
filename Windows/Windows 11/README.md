@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000818 | [Windows 11: Documentation Generation — Recovery for Public Dataset](Project_000818/README.md) |
 | 000819 | [Windows 11: Documentation Generation — Reporting for Public Dataset](Project_000819/README.md) |
 | 000820 | [Windows 11: Documentation Generation — Usability Improvement for Public Dataset](Project_000820/README.md) |
+| 000821 | [Windows 11: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_000821/README.md) |
+| 000822 | [Windows 11: Documentation Generation — Automation for Branch Office Simulator](Project_000822/README.md) |
+| 000823 | [Windows 11: Documentation Generation — Recovery for Branch Office Simulator](Project_000823/README.md) |
+| 000824 | [Windows 11: Documentation Generation — Reporting for Branch Office Simulator](Project_000824/README.md) |
+| 000825 | [Windows 11: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_000825/README.md) |
+| 000826 | [Windows 11: Documentation Generation — Baseline Setup for Offline Classroom](Project_000826/README.md) |
+| 000827 | [Windows 11: Documentation Generation — Automation for Offline Classroom](Project_000827/README.md) |
+| 000828 | [Windows 11: Documentation Generation — Recovery for Offline Classroom](Project_000828/README.md) |
+| 000829 | [Windows 11: Documentation Generation — Reporting for Offline Classroom](Project_000829/README.md) |
+| 000830 | [Windows 11: Documentation Generation — Usability Improvement for Offline Classroom](Project_000830/README.md) |
+| 000831 | [Windows 11: Documentation Generation — Baseline Setup for Single-Host Lab](Project_000831/README.md) |
+| 000832 | [Windows 11: Documentation Generation — Automation for Single-Host Lab](Project_000832/README.md) |
+| 000833 | [Windows 11: Documentation Generation — Recovery for Single-Host Lab](Project_000833/README.md) |
+| 000834 | [Windows 11: Documentation Generation — Reporting for Single-Host Lab](Project_000834/README.md) |
+| 000835 | [Windows 11: Documentation Generation — Usability Improvement for Single-Host Lab](Project_000835/README.md) |
+| 000836 | [Windows 11: Documentation Generation — Baseline Setup for Two-Node Lab](Project_000836/README.md) |
+| 000837 | [Windows 11: Documentation Generation — Automation for Two-Node Lab](Project_000837/README.md) |
+| 000838 | [Windows 11: Documentation Generation — Recovery for Two-Node Lab](Project_000838/README.md) |
+| 000839 | [Windows 11: Documentation Generation — Reporting for Two-Node Lab](Project_000839/README.md) |
+| 000840 | [Windows 11: Documentation Generation — Usability Improvement for Two-Node Lab](Project_000840/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
