@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 720
+**Projects documented** 740
 
 ## Technology and setup
 
@@ -734,5 +734,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009718 | [VMware: Error Handling — Recovery for Public Dataset](Project_009718/README.md) |
 | 009719 | [VMware: Error Handling — Reporting for Public Dataset](Project_009719/README.md) |
 | 009720 | [VMware: Error Handling — Usability Improvement for Public Dataset](Project_009720/README.md) |
+| 009721 | [VMware: Error Handling — Baseline Setup for Branch Office Simulator](Project_009721/README.md) |
+| 009722 | [VMware: Error Handling — Automation for Branch Office Simulator](Project_009722/README.md) |
+| 009723 | [VMware: Error Handling — Recovery for Branch Office Simulator](Project_009723/README.md) |
+| 009724 | [VMware: Error Handling — Reporting for Branch Office Simulator](Project_009724/README.md) |
+| 009725 | [VMware: Error Handling — Usability Improvement for Branch Office Simulator](Project_009725/README.md) |
+| 009726 | [VMware: Error Handling — Baseline Setup for Offline Classroom](Project_009726/README.md) |
+| 009727 | [VMware: Error Handling — Automation for Offline Classroom](Project_009727/README.md) |
+| 009728 | [VMware: Error Handling — Recovery for Offline Classroom](Project_009728/README.md) |
+| 009729 | [VMware: Error Handling — Reporting for Offline Classroom](Project_009729/README.md) |
+| 009730 | [VMware: Error Handling — Usability Improvement for Offline Classroom](Project_009730/README.md) |
+| 009731 | [VMware: Error Handling — Baseline Setup for Single-Host Lab](Project_009731/README.md) |
+| 009732 | [VMware: Error Handling — Automation for Single-Host Lab](Project_009732/README.md) |
+| 009733 | [VMware: Error Handling — Recovery for Single-Host Lab](Project_009733/README.md) |
+| 009734 | [VMware: Error Handling — Reporting for Single-Host Lab](Project_009734/README.md) |
+| 009735 | [VMware: Error Handling — Usability Improvement for Single-Host Lab](Project_009735/README.md) |
+| 009736 | [VMware: Error Handling — Baseline Setup for Two-Node Lab](Project_009736/README.md) |
+| 009737 | [VMware: Error Handling — Automation for Two-Node Lab](Project_009737/README.md) |
+| 009738 | [VMware: Error Handling — Recovery for Two-Node Lab](Project_009738/README.md) |
+| 009739 | [VMware: Error Handling — Reporting for Two-Node Lab](Project_009739/README.md) |
+| 009740 | [VMware: Error Handling — Usability Improvement for Two-Node Lab](Project_009740/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
