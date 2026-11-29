@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,800 of 2,000
+**Documented** 1,900 of 2,000
 
 ## Projects
 
@@ -1808,5 +1808,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 057798 | [Create A Dashboard With Drilldowns — Conference Schedule](Project_057798/README.md) |
 | 057799 | [Create A Dashboard With Drilldowns — Public Datasets Catalog](Project_057799/README.md) |
 | 057800 | [Create A Dashboard With Drilldowns — Personal Knowledge Base](Project_057800/README.md) |
+| 057801 | [Implement A Schema Checker — School Library](Project_057801/README.md) |
+| 057802 | [Implement A Schema Checker — Community Garden](Project_057802/README.md) |
+| 057803 | [Implement A Schema Checker — Public Transport Timetable](Project_057803/README.md) |
+| 057804 | [Implement A Schema Checker — Museum Exhibit](Project_057804/README.md) |
+| 057805 | [Implement A Schema Checker — Local Weather Archive](Project_057805/README.md) |
+| 057806 | [Implement A Schema Checker — Student Club](Project_057806/README.md) |
+| 057807 | [Implement A Schema Checker — Sports Tournament](Project_057807/README.md) |
+| 057808 | [Implement A Schema Checker — Recycling Program](Project_057808/README.md) |
+| 057809 | [Implement A Schema Checker — City Tree Inventory](Project_057809/README.md) |
+| 057810 | [Implement A Schema Checker — Classroom Attendance](Project_057810/README.md) |
+| 057811 | [Implement A Schema Checker — Volunteer Roster](Project_057811/README.md) |
+| 057812 | [Implement A Schema Checker — Small Bookstore](Project_057812/README.md) |
+| 057813 | [Implement A Schema Checker — Campus Cafeteria](Project_057813/README.md) |
+| 057814 | [Implement A Schema Checker — Science Fair](Project_057814/README.md) |
+| 057815 | [Implement A Schema Checker — Animal Shelter](Project_057815/README.md) |
+| 057816 | [Implement A Schema Checker — Local History Archive](Project_057816/README.md) |
+| 057817 | [Implement A Schema Checker — Neighborhood Events](Project_057817/README.md) |
+| 057818 | [Implement A Schema Checker — Bike Share Station](Project_057818/README.md) |
+| 057819 | [Implement A Schema Checker — School Timetable](Project_057819/README.md) |
+| 057820 | [Implement A Schema Checker — Art Gallery](Project_057820/README.md) |
+| 057821 | [Implement A Schema Checker — Community Health Education](Project_057821/README.md) |
+| 057822 | [Implement A Schema Checker — Food Donation Inventory](Project_057822/README.md) |
+| 057823 | [Implement A Schema Checker — Language Learning Group](Project_057823/README.md) |
+| 057824 | [Implement A Schema Checker — Public Park Maintenance](Project_057824/README.md) |
+| 057825 | [Implement A Schema Checker — Energy Usage Sample](Project_057825/README.md) |
+| 057826 | [Implement A Schema Checker — Water Consumption Sample](Project_057826/README.md) |
+| 057827 | [Implement A Schema Checker — School Equipment Checkout](Project_057827/README.md) |
+| 057828 | [Implement A Schema Checker — Charity Fundraiser](Project_057828/README.md) |
+| 057829 | [Implement A Schema Checker — Music Practice Log](Project_057829/README.md) |
+| 057830 | [Implement A Schema Checker — Reading Challenge](Project_057830/README.md) |
+| 057831 | [Implement A Schema Checker — Online Course Catalog](Project_057831/README.md) |
+| 057832 | [Implement A Schema Checker — Farmers Market](Project_057832/README.md) |
+| 057833 | [Implement A Schema Checker — Accessible Travel Guide](Project_057833/README.md) |
+| 057834 | [Implement A Schema Checker — Wildlife Observation](Project_057834/README.md) |
+| 057835 | [Implement A Schema Checker — Campus Room Booking](Project_057835/README.md) |
+| 057836 | [Implement A Schema Checker — Photography Collection](Project_057836/README.md) |
+| 057837 | [Implement A Schema Checker — Study Planner](Project_057837/README.md) |
+| 057838 | [Implement A Schema Checker — Plant Nursery](Project_057838/README.md) |
+| 057839 | [Implement A Schema Checker — Makerspace Equipment](Project_057839/README.md) |
+| 057840 | [Implement A Schema Checker — Heritage Trail](Project_057840/README.md) |
+| 057841 | [Implement A Schema Checker — Community Workshop](Project_057841/README.md) |
+| 057842 | [Implement A Schema Checker — Movie Review Collection](Project_057842/README.md) |
+| 057843 | [Implement A Schema Checker — Digital Recipe Book](Project_057843/README.md) |
+| 057844 | [Implement A Schema Checker — School Newsletter](Project_057844/README.md) |
+| 057845 | [Implement A Schema Checker — Science Experiment Log](Project_057845/README.md) |
+| 057846 | [Implement A Schema Checker — Fictional Retail Store](Project_057846/README.md) |
+| 057847 | [Implement A Schema Checker — Board Game Collection](Project_057847/README.md) |
+| 057848 | [Implement A Schema Checker — Conference Schedule](Project_057848/README.md) |
+| 057849 | [Implement A Schema Checker — Public Datasets Catalog](Project_057849/README.md) |
+| 057850 | [Implement A Schema Checker — Personal Knowledge Base](Project_057850/README.md) |
+| 057851 | [Build A Report Scheduling Simulator — School Library](Project_057851/README.md) |
+| 057852 | [Build A Report Scheduling Simulator — Community Garden](Project_057852/README.md) |
+| 057853 | [Build A Report Scheduling Simulator — Public Transport Timetable](Project_057853/README.md) |
+| 057854 | [Build A Report Scheduling Simulator — Museum Exhibit](Project_057854/README.md) |
+| 057855 | [Build A Report Scheduling Simulator — Local Weather Archive](Project_057855/README.md) |
+| 057856 | [Build A Report Scheduling Simulator — Student Club](Project_057856/README.md) |
+| 057857 | [Build A Report Scheduling Simulator — Sports Tournament](Project_057857/README.md) |
+| 057858 | [Build A Report Scheduling Simulator — Recycling Program](Project_057858/README.md) |
+| 057859 | [Build A Report Scheduling Simulator — City Tree Inventory](Project_057859/README.md) |
+| 057860 | [Build A Report Scheduling Simulator — Classroom Attendance](Project_057860/README.md) |
+| 057861 | [Build A Report Scheduling Simulator — Volunteer Roster](Project_057861/README.md) |
+| 057862 | [Build A Report Scheduling Simulator — Small Bookstore](Project_057862/README.md) |
+| 057863 | [Build A Report Scheduling Simulator — Campus Cafeteria](Project_057863/README.md) |
+| 057864 | [Build A Report Scheduling Simulator — Science Fair](Project_057864/README.md) |
+| 057865 | [Build A Report Scheduling Simulator — Animal Shelter](Project_057865/README.md) |
+| 057866 | [Build A Report Scheduling Simulator — Local History Archive](Project_057866/README.md) |
+| 057867 | [Build A Report Scheduling Simulator — Neighborhood Events](Project_057867/README.md) |
+| 057868 | [Build A Report Scheduling Simulator — Bike Share Station](Project_057868/README.md) |
+| 057869 | [Build A Report Scheduling Simulator — School Timetable](Project_057869/README.md) |
+| 057870 | [Build A Report Scheduling Simulator — Art Gallery](Project_057870/README.md) |
+| 057871 | [Build A Report Scheduling Simulator — Community Health Education](Project_057871/README.md) |
+| 057872 | [Build A Report Scheduling Simulator — Food Donation Inventory](Project_057872/README.md) |
+| 057873 | [Build A Report Scheduling Simulator — Language Learning Group](Project_057873/README.md) |
+| 057874 | [Build A Report Scheduling Simulator — Public Park Maintenance](Project_057874/README.md) |
+| 057875 | [Build A Report Scheduling Simulator — Energy Usage Sample](Project_057875/README.md) |
+| 057876 | [Build A Report Scheduling Simulator — Water Consumption Sample](Project_057876/README.md) |
+| 057877 | [Build A Report Scheduling Simulator — School Equipment Checkout](Project_057877/README.md) |
+| 057878 | [Build A Report Scheduling Simulator — Charity Fundraiser](Project_057878/README.md) |
+| 057879 | [Build A Report Scheduling Simulator — Music Practice Log](Project_057879/README.md) |
+| 057880 | [Build A Report Scheduling Simulator — Reading Challenge](Project_057880/README.md) |
+| 057881 | [Build A Report Scheduling Simulator — Online Course Catalog](Project_057881/README.md) |
+| 057882 | [Build A Report Scheduling Simulator — Farmers Market](Project_057882/README.md) |
+| 057883 | [Build A Report Scheduling Simulator — Accessible Travel Guide](Project_057883/README.md) |
+| 057884 | [Build A Report Scheduling Simulator — Wildlife Observation](Project_057884/README.md) |
+| 057885 | [Build A Report Scheduling Simulator — Campus Room Booking](Project_057885/README.md) |
+| 057886 | [Build A Report Scheduling Simulator — Photography Collection](Project_057886/README.md) |
+| 057887 | [Build A Report Scheduling Simulator — Study Planner](Project_057887/README.md) |
+| 057888 | [Build A Report Scheduling Simulator — Plant Nursery](Project_057888/README.md) |
+| 057889 | [Build A Report Scheduling Simulator — Makerspace Equipment](Project_057889/README.md) |
+| 057890 | [Build A Report Scheduling Simulator — Heritage Trail](Project_057890/README.md) |
+| 057891 | [Build A Report Scheduling Simulator — Community Workshop](Project_057891/README.md) |
+| 057892 | [Build A Report Scheduling Simulator — Movie Review Collection](Project_057892/README.md) |
+| 057893 | [Build A Report Scheduling Simulator — Digital Recipe Book](Project_057893/README.md) |
+| 057894 | [Build A Report Scheduling Simulator — School Newsletter](Project_057894/README.md) |
+| 057895 | [Build A Report Scheduling Simulator — Science Experiment Log](Project_057895/README.md) |
+| 057896 | [Build A Report Scheduling Simulator — Fictional Retail Store](Project_057896/README.md) |
+| 057897 | [Build A Report Scheduling Simulator — Board Game Collection](Project_057897/README.md) |
+| 057898 | [Build A Report Scheduling Simulator — Conference Schedule](Project_057898/README.md) |
+| 057899 | [Build A Report Scheduling Simulator — Public Datasets Catalog](Project_057899/README.md) |
+| 057900 | [Build A Report Scheduling Simulator — Personal Knowledge Base](Project_057900/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
