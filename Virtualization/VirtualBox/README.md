@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008798 | [VirtualBox: Data Validation — Recovery for Portfolio Demo](Project_008798/README.md) |
 | 008799 | [VirtualBox: Data Validation — Reporting for Portfolio Demo](Project_008799/README.md) |
 | 008800 | [VirtualBox: Data Validation — Usability Improvement for Portfolio Demo](Project_008800/README.md) |
+| 008801 | [VirtualBox: Documentation Generation — Baseline Setup for School Lab](Project_008801/README.md) |
+| 008802 | [VirtualBox: Documentation Generation — Automation for School Lab](Project_008802/README.md) |
+| 008803 | [VirtualBox: Documentation Generation — Recovery for School Lab](Project_008803/README.md) |
+| 008804 | [VirtualBox: Documentation Generation — Reporting for School Lab](Project_008804/README.md) |
+| 008805 | [VirtualBox: Documentation Generation — Usability Improvement for School Lab](Project_008805/README.md) |
+| 008806 | [VirtualBox: Documentation Generation — Baseline Setup for Small Business](Project_008806/README.md) |
+| 008807 | [VirtualBox: Documentation Generation — Automation for Small Business](Project_008807/README.md) |
+| 008808 | [VirtualBox: Documentation Generation — Recovery for Small Business](Project_008808/README.md) |
+| 008809 | [VirtualBox: Documentation Generation — Reporting for Small Business](Project_008809/README.md) |
+| 008810 | [VirtualBox: Documentation Generation — Usability Improvement for Small Business](Project_008810/README.md) |
+| 008811 | [VirtualBox: Documentation Generation — Baseline Setup for Home Development](Project_008811/README.md) |
+| 008812 | [VirtualBox: Documentation Generation — Automation for Home Development](Project_008812/README.md) |
+| 008813 | [VirtualBox: Documentation Generation — Recovery for Home Development](Project_008813/README.md) |
+| 008814 | [VirtualBox: Documentation Generation — Reporting for Home Development](Project_008814/README.md) |
+| 008815 | [VirtualBox: Documentation Generation — Usability Improvement for Home Development](Project_008815/README.md) |
+| 008816 | [VirtualBox: Documentation Generation — Baseline Setup for Public Dataset](Project_008816/README.md) |
+| 008817 | [VirtualBox: Documentation Generation — Automation for Public Dataset](Project_008817/README.md) |
+| 008818 | [VirtualBox: Documentation Generation — Recovery for Public Dataset](Project_008818/README.md) |
+| 008819 | [VirtualBox: Documentation Generation — Reporting for Public Dataset](Project_008819/README.md) |
+| 008820 | [VirtualBox: Documentation Generation — Usability Improvement for Public Dataset](Project_008820/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
