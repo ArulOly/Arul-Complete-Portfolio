@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 400
+**Projects documented** 420
 
 ## Technology and setup
 
@@ -414,5 +414,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007398 | [Cisco IOS: Dashboard — Recovery for Portfolio Demo](Project_007398/README.md) |
 | 007399 | [Cisco IOS: Dashboard — Reporting for Portfolio Demo](Project_007399/README.md) |
 | 007400 | [Cisco IOS: Dashboard — Usability Improvement for Portfolio Demo](Project_007400/README.md) |
+| 007401 | [Cisco IOS: Alerting — Baseline Setup for School Lab](Project_007401/README.md) |
+| 007402 | [Cisco IOS: Alerting — Automation for School Lab](Project_007402/README.md) |
+| 007403 | [Cisco IOS: Alerting — Recovery for School Lab](Project_007403/README.md) |
+| 007404 | [Cisco IOS: Alerting — Reporting for School Lab](Project_007404/README.md) |
+| 007405 | [Cisco IOS: Alerting — Usability Improvement for School Lab](Project_007405/README.md) |
+| 007406 | [Cisco IOS: Alerting — Baseline Setup for Small Business](Project_007406/README.md) |
+| 007407 | [Cisco IOS: Alerting — Automation for Small Business](Project_007407/README.md) |
+| 007408 | [Cisco IOS: Alerting — Recovery for Small Business](Project_007408/README.md) |
+| 007409 | [Cisco IOS: Alerting — Reporting for Small Business](Project_007409/README.md) |
+| 007410 | [Cisco IOS: Alerting — Usability Improvement for Small Business](Project_007410/README.md) |
+| 007411 | [Cisco IOS: Alerting — Baseline Setup for Home Development](Project_007411/README.md) |
+| 007412 | [Cisco IOS: Alerting — Automation for Home Development](Project_007412/README.md) |
+| 007413 | [Cisco IOS: Alerting — Recovery for Home Development](Project_007413/README.md) |
+| 007414 | [Cisco IOS: Alerting — Reporting for Home Development](Project_007414/README.md) |
+| 007415 | [Cisco IOS: Alerting — Usability Improvement for Home Development](Project_007415/README.md) |
+| 007416 | [Cisco IOS: Alerting — Baseline Setup for Public Dataset](Project_007416/README.md) |
+| 007417 | [Cisco IOS: Alerting — Automation for Public Dataset](Project_007417/README.md) |
+| 007418 | [Cisco IOS: Alerting — Recovery for Public Dataset](Project_007418/README.md) |
+| 007419 | [Cisco IOS: Alerting — Reporting for Public Dataset](Project_007419/README.md) |
+| 007420 | [Cisco IOS: Alerting — Usability Improvement for Public Dataset](Project_007420/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
