@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000358 | [Windows 11: Dashboard — Recovery for Small Business](Project_000358/README.md) |
 | 000359 | [Windows 11: Dashboard — Reporting for Small Business](Project_000359/README.md) |
 | 000360 | [Windows 11: Dashboard — Usability Improvement for Small Business](Project_000360/README.md) |
+| 000361 | [Windows 11: Dashboard — Baseline Setup for Home Development](Project_000361/README.md) |
+| 000362 | [Windows 11: Dashboard — Automation for Home Development](Project_000362/README.md) |
+| 000363 | [Windows 11: Dashboard — Recovery for Home Development](Project_000363/README.md) |
+| 000364 | [Windows 11: Dashboard — Reporting for Home Development](Project_000364/README.md) |
+| 000365 | [Windows 11: Dashboard — Usability Improvement for Home Development](Project_000365/README.md) |
+| 000366 | [Windows 11: Dashboard — Baseline Setup for Public Dataset](Project_000366/README.md) |
+| 000367 | [Windows 11: Dashboard — Automation for Public Dataset](Project_000367/README.md) |
+| 000368 | [Windows 11: Dashboard — Recovery for Public Dataset](Project_000368/README.md) |
+| 000369 | [Windows 11: Dashboard — Reporting for Public Dataset](Project_000369/README.md) |
+| 000370 | [Windows 11: Dashboard — Usability Improvement for Public Dataset](Project_000370/README.md) |
+| 000371 | [Windows 11: Dashboard — Baseline Setup for Branch Office Simulator](Project_000371/README.md) |
+| 000372 | [Windows 11: Dashboard — Automation for Branch Office Simulator](Project_000372/README.md) |
+| 000373 | [Windows 11: Dashboard — Recovery for Branch Office Simulator](Project_000373/README.md) |
+| 000374 | [Windows 11: Dashboard — Reporting for Branch Office Simulator](Project_000374/README.md) |
+| 000375 | [Windows 11: Dashboard — Usability Improvement for Branch Office Simulator](Project_000375/README.md) |
+| 000376 | [Windows 11: Dashboard — Baseline Setup for Offline Classroom](Project_000376/README.md) |
+| 000377 | [Windows 11: Dashboard — Automation for Offline Classroom](Project_000377/README.md) |
+| 000378 | [Windows 11: Dashboard — Recovery for Offline Classroom](Project_000378/README.md) |
+| 000379 | [Windows 11: Dashboard — Reporting for Offline Classroom](Project_000379/README.md) |
+| 000380 | [Windows 11: Dashboard — Usability Improvement for Offline Classroom](Project_000380/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
