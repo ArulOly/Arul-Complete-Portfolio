@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010798 | [Proxmox: Data Validation — Recovery for Portfolio Demo](Project_010798/README.md) |
 | 010799 | [Proxmox: Data Validation — Reporting for Portfolio Demo](Project_010799/README.md) |
 | 010800 | [Proxmox: Data Validation — Usability Improvement for Portfolio Demo](Project_010800/README.md) |
+| 010801 | [Proxmox: Documentation Generation — Baseline Setup for School Lab](Project_010801/README.md) |
+| 010802 | [Proxmox: Documentation Generation — Automation for School Lab](Project_010802/README.md) |
+| 010803 | [Proxmox: Documentation Generation — Recovery for School Lab](Project_010803/README.md) |
+| 010804 | [Proxmox: Documentation Generation — Reporting for School Lab](Project_010804/README.md) |
+| 010805 | [Proxmox: Documentation Generation — Usability Improvement for School Lab](Project_010805/README.md) |
+| 010806 | [Proxmox: Documentation Generation — Baseline Setup for Small Business](Project_010806/README.md) |
+| 010807 | [Proxmox: Documentation Generation — Automation for Small Business](Project_010807/README.md) |
+| 010808 | [Proxmox: Documentation Generation — Recovery for Small Business](Project_010808/README.md) |
+| 010809 | [Proxmox: Documentation Generation — Reporting for Small Business](Project_010809/README.md) |
+| 010810 | [Proxmox: Documentation Generation — Usability Improvement for Small Business](Project_010810/README.md) |
+| 010811 | [Proxmox: Documentation Generation — Baseline Setup for Home Development](Project_010811/README.md) |
+| 010812 | [Proxmox: Documentation Generation — Automation for Home Development](Project_010812/README.md) |
+| 010813 | [Proxmox: Documentation Generation — Recovery for Home Development](Project_010813/README.md) |
+| 010814 | [Proxmox: Documentation Generation — Reporting for Home Development](Project_010814/README.md) |
+| 010815 | [Proxmox: Documentation Generation — Usability Improvement for Home Development](Project_010815/README.md) |
+| 010816 | [Proxmox: Documentation Generation — Baseline Setup for Public Dataset](Project_010816/README.md) |
+| 010817 | [Proxmox: Documentation Generation — Automation for Public Dataset](Project_010817/README.md) |
+| 010818 | [Proxmox: Documentation Generation — Recovery for Public Dataset](Project_010818/README.md) |
+| 010819 | [Proxmox: Documentation Generation — Reporting for Public Dataset](Project_010819/README.md) |
+| 010820 | [Proxmox: Documentation Generation — Usability Improvement for Public Dataset](Project_010820/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
