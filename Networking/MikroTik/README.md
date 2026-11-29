@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013778 | [MikroTik: Data Validation — Recovery for Offline Classroom](Project_013778/README.md) |
 | 013779 | [MikroTik: Data Validation — Reporting for Offline Classroom](Project_013779/README.md) |
 | 013780 | [MikroTik: Data Validation — Usability Improvement for Offline Classroom](Project_013780/README.md) |
+| 013781 | [MikroTik: Data Validation — Baseline Setup for Single-Host Lab](Project_013781/README.md) |
+| 013782 | [MikroTik: Data Validation — Automation for Single-Host Lab](Project_013782/README.md) |
+| 013783 | [MikroTik: Data Validation — Recovery for Single-Host Lab](Project_013783/README.md) |
+| 013784 | [MikroTik: Data Validation — Reporting for Single-Host Lab](Project_013784/README.md) |
+| 013785 | [MikroTik: Data Validation — Usability Improvement for Single-Host Lab](Project_013785/README.md) |
+| 013786 | [MikroTik: Data Validation — Baseline Setup for Two-Node Lab](Project_013786/README.md) |
+| 013787 | [MikroTik: Data Validation — Automation for Two-Node Lab](Project_013787/README.md) |
+| 013788 | [MikroTik: Data Validation — Recovery for Two-Node Lab](Project_013788/README.md) |
+| 013789 | [MikroTik: Data Validation — Reporting for Two-Node Lab](Project_013789/README.md) |
+| 013790 | [MikroTik: Data Validation — Usability Improvement for Two-Node Lab](Project_013790/README.md) |
+| 013791 | [MikroTik: Data Validation — Baseline Setup for Help Desk](Project_013791/README.md) |
+| 013792 | [MikroTik: Data Validation — Automation for Help Desk](Project_013792/README.md) |
+| 013793 | [MikroTik: Data Validation — Recovery for Help Desk](Project_013793/README.md) |
+| 013794 | [MikroTik: Data Validation — Reporting for Help Desk](Project_013794/README.md) |
+| 013795 | [MikroTik: Data Validation — Usability Improvement for Help Desk](Project_013795/README.md) |
+| 013796 | [MikroTik: Data Validation — Baseline Setup for Portfolio Demo](Project_013796/README.md) |
+| 013797 | [MikroTik: Data Validation — Automation for Portfolio Demo](Project_013797/README.md) |
+| 013798 | [MikroTik: Data Validation — Recovery for Portfolio Demo](Project_013798/README.md) |
+| 013799 | [MikroTik: Data Validation — Reporting for Portfolio Demo](Project_013799/README.md) |
+| 013800 | [MikroTik: Data Validation — Usability Improvement for Portfolio Demo](Project_013800/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
