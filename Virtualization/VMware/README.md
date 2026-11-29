@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 300
+**Projects documented** 320
 
 ## Technology and setup
 
@@ -314,5 +314,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009298 | [VMware: Data Import — Recovery for Portfolio Demo](Project_009298/README.md) |
 | 009299 | [VMware: Data Import — Reporting for Portfolio Demo](Project_009299/README.md) |
 | 009300 | [VMware: Data Import — Usability Improvement for Portfolio Demo](Project_009300/README.md) |
+| 009301 | [VMware: Data Export — Baseline Setup for School Lab](Project_009301/README.md) |
+| 009302 | [VMware: Data Export — Automation for School Lab](Project_009302/README.md) |
+| 009303 | [VMware: Data Export — Recovery for School Lab](Project_009303/README.md) |
+| 009304 | [VMware: Data Export — Reporting for School Lab](Project_009304/README.md) |
+| 009305 | [VMware: Data Export — Usability Improvement for School Lab](Project_009305/README.md) |
+| 009306 | [VMware: Data Export — Baseline Setup for Small Business](Project_009306/README.md) |
+| 009307 | [VMware: Data Export — Automation for Small Business](Project_009307/README.md) |
+| 009308 | [VMware: Data Export — Recovery for Small Business](Project_009308/README.md) |
+| 009309 | [VMware: Data Export — Reporting for Small Business](Project_009309/README.md) |
+| 009310 | [VMware: Data Export — Usability Improvement for Small Business](Project_009310/README.md) |
+| 009311 | [VMware: Data Export — Baseline Setup for Home Development](Project_009311/README.md) |
+| 009312 | [VMware: Data Export — Automation for Home Development](Project_009312/README.md) |
+| 009313 | [VMware: Data Export — Recovery for Home Development](Project_009313/README.md) |
+| 009314 | [VMware: Data Export — Reporting for Home Development](Project_009314/README.md) |
+| 009315 | [VMware: Data Export — Usability Improvement for Home Development](Project_009315/README.md) |
+| 009316 | [VMware: Data Export — Baseline Setup for Public Dataset](Project_009316/README.md) |
+| 009317 | [VMware: Data Export — Automation for Public Dataset](Project_009317/README.md) |
+| 009318 | [VMware: Data Export — Recovery for Public Dataset](Project_009318/README.md) |
+| 009319 | [VMware: Data Export — Reporting for Public Dataset](Project_009319/README.md) |
+| 009320 | [VMware: Data Export — Usability Improvement for Public Dataset](Project_009320/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
