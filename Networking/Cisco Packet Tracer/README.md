@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 560
+**Projects documented** 580
 
 ## Technology and setup
 
@@ -574,5 +574,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006558 | [Cisco Packet Tracer: Performance Baseline — Recovery for Small Business](Project_006558/README.md) |
 | 006559 | [Cisco Packet Tracer: Performance Baseline — Reporting for Small Business](Project_006559/README.md) |
 | 006560 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Small Business](Project_006560/README.md) |
+| 006561 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Home Development](Project_006561/README.md) |
+| 006562 | [Cisco Packet Tracer: Performance Baseline — Automation for Home Development](Project_006562/README.md) |
+| 006563 | [Cisco Packet Tracer: Performance Baseline — Recovery for Home Development](Project_006563/README.md) |
+| 006564 | [Cisco Packet Tracer: Performance Baseline — Reporting for Home Development](Project_006564/README.md) |
+| 006565 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Home Development](Project_006565/README.md) |
+| 006566 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Public Dataset](Project_006566/README.md) |
+| 006567 | [Cisco Packet Tracer: Performance Baseline — Automation for Public Dataset](Project_006567/README.md) |
+| 006568 | [Cisco Packet Tracer: Performance Baseline — Recovery for Public Dataset](Project_006568/README.md) |
+| 006569 | [Cisco Packet Tracer: Performance Baseline — Reporting for Public Dataset](Project_006569/README.md) |
+| 006570 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Public Dataset](Project_006570/README.md) |
+| 006571 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Branch Office Simulator](Project_006571/README.md) |
+| 006572 | [Cisco Packet Tracer: Performance Baseline — Automation for Branch Office Simulator](Project_006572/README.md) |
+| 006573 | [Cisco Packet Tracer: Performance Baseline — Recovery for Branch Office Simulator](Project_006573/README.md) |
+| 006574 | [Cisco Packet Tracer: Performance Baseline — Reporting for Branch Office Simulator](Project_006574/README.md) |
+| 006575 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Branch Office Simulator](Project_006575/README.md) |
+| 006576 | [Cisco Packet Tracer: Performance Baseline — Baseline Setup for Offline Classroom](Project_006576/README.md) |
+| 006577 | [Cisco Packet Tracer: Performance Baseline — Automation for Offline Classroom](Project_006577/README.md) |
+| 006578 | [Cisco Packet Tracer: Performance Baseline — Recovery for Offline Classroom](Project_006578/README.md) |
+| 006579 | [Cisco Packet Tracer: Performance Baseline — Reporting for Offline Classroom](Project_006579/README.md) |
+| 006580 | [Cisco Packet Tracer: Performance Baseline — Usability Improvement for Offline Classroom](Project_006580/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
