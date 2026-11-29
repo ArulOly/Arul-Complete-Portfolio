@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 980
+**Projects documented** 1000
 
 ## Technology and setup
 
@@ -994,5 +994,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013978 | [MikroTik: Recovery Test — Recovery for Offline Classroom](Project_013978/README.md) |
 | 013979 | [MikroTik: Recovery Test — Reporting for Offline Classroom](Project_013979/README.md) |
 | 013980 | [MikroTik: Recovery Test — Usability Improvement for Offline Classroom](Project_013980/README.md) |
+| 013981 | [MikroTik: Recovery Test — Baseline Setup for Single-Host Lab](Project_013981/README.md) |
+| 013982 | [MikroTik: Recovery Test — Automation for Single-Host Lab](Project_013982/README.md) |
+| 013983 | [MikroTik: Recovery Test — Recovery for Single-Host Lab](Project_013983/README.md) |
+| 013984 | [MikroTik: Recovery Test — Reporting for Single-Host Lab](Project_013984/README.md) |
+| 013985 | [MikroTik: Recovery Test — Usability Improvement for Single-Host Lab](Project_013985/README.md) |
+| 013986 | [MikroTik: Recovery Test — Baseline Setup for Two-Node Lab](Project_013986/README.md) |
+| 013987 | [MikroTik: Recovery Test — Automation for Two-Node Lab](Project_013987/README.md) |
+| 013988 | [MikroTik: Recovery Test — Recovery for Two-Node Lab](Project_013988/README.md) |
+| 013989 | [MikroTik: Recovery Test — Reporting for Two-Node Lab](Project_013989/README.md) |
+| 013990 | [MikroTik: Recovery Test — Usability Improvement for Two-Node Lab](Project_013990/README.md) |
+| 013991 | [MikroTik: Recovery Test — Baseline Setup for Help Desk](Project_013991/README.md) |
+| 013992 | [MikroTik: Recovery Test — Automation for Help Desk](Project_013992/README.md) |
+| 013993 | [MikroTik: Recovery Test — Recovery for Help Desk](Project_013993/README.md) |
+| 013994 | [MikroTik: Recovery Test — Reporting for Help Desk](Project_013994/README.md) |
+| 013995 | [MikroTik: Recovery Test — Usability Improvement for Help Desk](Project_013995/README.md) |
+| 013996 | [MikroTik: Recovery Test — Baseline Setup for Portfolio Demo](Project_013996/README.md) |
+| 013997 | [MikroTik: Recovery Test — Automation for Portfolio Demo](Project_013997/README.md) |
+| 013998 | [MikroTik: Recovery Test — Recovery for Portfolio Demo](Project_013998/README.md) |
+| 013999 | [MikroTik: Recovery Test — Reporting for Portfolio Demo](Project_013999/README.md) |
+| 014000 | [MikroTik: Recovery Test — Usability Improvement for Portfolio Demo](Project_014000/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
