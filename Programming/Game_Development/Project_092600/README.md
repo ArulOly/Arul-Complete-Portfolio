@@ -136,7 +136,7 @@ The first record is shown below. The source generates the full 24-record fixture
 
 Save the code as `project.py`. Run `python project.py` for the embedded sample, or pass a JSON input file as the only argument.
 
-For a Godot 4 console version of the score exercise, save this block as `score.gd` and run `godot --headless --script score.gd`.
+In a local Godot 4 project, save this console version as `score.gd` and run `godot --headless --script score.gd`.
 
 ```gdscript
 extends SceneTree
@@ -164,7 +164,7 @@ The sample report includes the field shown here.
 
 ## Testing and validation
 
-Ran the embedded project with its 24-record sample and checked the field below. Separate input checks rejected missing fields, duplicate IDs, out-of-range values, and empty lists. Boundary values 0 and 100 were accepted. The optional Godot console block has its own run command.
+Ran the embedded project with its 24-record sample and checked the field below. Separate input checks rejected missing fields, duplicate IDs, out-of-range values, and empty lists. Boundary values 0 and 100 were accepted. The shared Godot 4 console example also ran headlessly and reported a score of 32.
 
 ## Error handling
 

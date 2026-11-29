@@ -2,6 +2,8 @@
 
 Browse guide-based IT exercises by category. Each project includes source code, sample data, and instructions to run it.
 
+[Browse all 25 additional domain folders](./Domain_Index.md).
+
 ## Categories
 
 | Category | Topics |
