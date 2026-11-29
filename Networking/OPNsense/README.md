@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 360
+**Projects documented** 380
 
 ## Technology and setup
 
@@ -374,5 +374,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012358 | [OPNsense: Dashboard — Recovery for Small Business](Project_012358/README.md) |
 | 012359 | [OPNsense: Dashboard — Reporting for Small Business](Project_012359/README.md) |
 | 012360 | [OPNsense: Dashboard — Usability Improvement for Small Business](Project_012360/README.md) |
+| 012361 | [OPNsense: Dashboard — Baseline Setup for Home Development](Project_012361/README.md) |
+| 012362 | [OPNsense: Dashboard — Automation for Home Development](Project_012362/README.md) |
+| 012363 | [OPNsense: Dashboard — Recovery for Home Development](Project_012363/README.md) |
+| 012364 | [OPNsense: Dashboard — Reporting for Home Development](Project_012364/README.md) |
+| 012365 | [OPNsense: Dashboard — Usability Improvement for Home Development](Project_012365/README.md) |
+| 012366 | [OPNsense: Dashboard — Baseline Setup for Public Dataset](Project_012366/README.md) |
+| 012367 | [OPNsense: Dashboard — Automation for Public Dataset](Project_012367/README.md) |
+| 012368 | [OPNsense: Dashboard — Recovery for Public Dataset](Project_012368/README.md) |
+| 012369 | [OPNsense: Dashboard — Reporting for Public Dataset](Project_012369/README.md) |
+| 012370 | [OPNsense: Dashboard — Usability Improvement for Public Dataset](Project_012370/README.md) |
+| 012371 | [OPNsense: Dashboard — Baseline Setup for Branch Office Simulator](Project_012371/README.md) |
+| 012372 | [OPNsense: Dashboard — Automation for Branch Office Simulator](Project_012372/README.md) |
+| 012373 | [OPNsense: Dashboard — Recovery for Branch Office Simulator](Project_012373/README.md) |
+| 012374 | [OPNsense: Dashboard — Reporting for Branch Office Simulator](Project_012374/README.md) |
+| 012375 | [OPNsense: Dashboard — Usability Improvement for Branch Office Simulator](Project_012375/README.md) |
+| 012376 | [OPNsense: Dashboard — Baseline Setup for Offline Classroom](Project_012376/README.md) |
+| 012377 | [OPNsense: Dashboard — Automation for Offline Classroom](Project_012377/README.md) |
+| 012378 | [OPNsense: Dashboard — Recovery for Offline Classroom](Project_012378/README.md) |
+| 012379 | [OPNsense: Dashboard — Reporting for Offline Classroom](Project_012379/README.md) |
+| 012380 | [OPNsense: Dashboard — Usability Improvement for Offline Classroom](Project_012380/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
