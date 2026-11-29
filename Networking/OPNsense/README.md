@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 680
+**Projects documented** 700
 
 ## Technology and setup
 
@@ -694,5 +694,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012678 | [OPNsense: Configuration Comparison — Recovery for Offline Classroom](Project_012678/README.md) |
 | 012679 | [OPNsense: Configuration Comparison — Reporting for Offline Classroom](Project_012679/README.md) |
 | 012680 | [OPNsense: Configuration Comparison — Usability Improvement for Offline Classroom](Project_012680/README.md) |
+| 012681 | [OPNsense: Configuration Comparison — Baseline Setup for Single-Host Lab](Project_012681/README.md) |
+| 012682 | [OPNsense: Configuration Comparison — Automation for Single-Host Lab](Project_012682/README.md) |
+| 012683 | [OPNsense: Configuration Comparison — Recovery for Single-Host Lab](Project_012683/README.md) |
+| 012684 | [OPNsense: Configuration Comparison — Reporting for Single-Host Lab](Project_012684/README.md) |
+| 012685 | [OPNsense: Configuration Comparison — Usability Improvement for Single-Host Lab](Project_012685/README.md) |
+| 012686 | [OPNsense: Configuration Comparison — Baseline Setup for Two-Node Lab](Project_012686/README.md) |
+| 012687 | [OPNsense: Configuration Comparison — Automation for Two-Node Lab](Project_012687/README.md) |
+| 012688 | [OPNsense: Configuration Comparison — Recovery for Two-Node Lab](Project_012688/README.md) |
+| 012689 | [OPNsense: Configuration Comparison — Reporting for Two-Node Lab](Project_012689/README.md) |
+| 012690 | [OPNsense: Configuration Comparison — Usability Improvement for Two-Node Lab](Project_012690/README.md) |
+| 012691 | [OPNsense: Configuration Comparison — Baseline Setup for Help Desk](Project_012691/README.md) |
+| 012692 | [OPNsense: Configuration Comparison — Automation for Help Desk](Project_012692/README.md) |
+| 012693 | [OPNsense: Configuration Comparison — Recovery for Help Desk](Project_012693/README.md) |
+| 012694 | [OPNsense: Configuration Comparison — Reporting for Help Desk](Project_012694/README.md) |
+| 012695 | [OPNsense: Configuration Comparison — Usability Improvement for Help Desk](Project_012695/README.md) |
+| 012696 | [OPNsense: Configuration Comparison — Baseline Setup for Portfolio Demo](Project_012696/README.md) |
+| 012697 | [OPNsense: Configuration Comparison — Automation for Portfolio Demo](Project_012697/README.md) |
+| 012698 | [OPNsense: Configuration Comparison — Recovery for Portfolio Demo](Project_012698/README.md) |
+| 012699 | [OPNsense: Configuration Comparison — Reporting for Portfolio Demo](Project_012699/README.md) |
+| 012700 | [OPNsense: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_012700/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
