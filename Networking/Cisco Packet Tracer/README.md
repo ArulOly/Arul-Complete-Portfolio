@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 140
+**Projects documented** 160
 
 ## Technology and setup
 
@@ -154,5 +154,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006138 | [Cisco Packet Tracer: Audit — Recovery for Two-Node Lab](Project_006138/README.md) |
 | 006139 | [Cisco Packet Tracer: Audit — Reporting for Two-Node Lab](Project_006139/README.md) |
 | 006140 | [Cisco Packet Tracer: Audit — Usability Improvement for Two-Node Lab](Project_006140/README.md) |
+| 006141 | [Cisco Packet Tracer: Audit — Baseline Setup for Help Desk](Project_006141/README.md) |
+| 006142 | [Cisco Packet Tracer: Audit — Automation for Help Desk](Project_006142/README.md) |
+| 006143 | [Cisco Packet Tracer: Audit — Recovery for Help Desk](Project_006143/README.md) |
+| 006144 | [Cisco Packet Tracer: Audit — Reporting for Help Desk](Project_006144/README.md) |
+| 006145 | [Cisco Packet Tracer: Audit — Usability Improvement for Help Desk](Project_006145/README.md) |
+| 006146 | [Cisco Packet Tracer: Audit — Baseline Setup for Portfolio Demo](Project_006146/README.md) |
+| 006147 | [Cisco Packet Tracer: Audit — Automation for Portfolio Demo](Project_006147/README.md) |
+| 006148 | [Cisco Packet Tracer: Audit — Recovery for Portfolio Demo](Project_006148/README.md) |
+| 006149 | [Cisco Packet Tracer: Audit — Reporting for Portfolio Demo](Project_006149/README.md) |
+| 006150 | [Cisco Packet Tracer: Audit — Usability Improvement for Portfolio Demo](Project_006150/README.md) |
+| 006151 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for School Lab](Project_006151/README.md) |
+| 006152 | [Cisco Packet Tracer: Log Analysis — Automation for School Lab](Project_006152/README.md) |
+| 006153 | [Cisco Packet Tracer: Log Analysis — Recovery for School Lab](Project_006153/README.md) |
+| 006154 | [Cisco Packet Tracer: Log Analysis — Reporting for School Lab](Project_006154/README.md) |
+| 006155 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for School Lab](Project_006155/README.md) |
+| 006156 | [Cisco Packet Tracer: Log Analysis — Baseline Setup for Small Business](Project_006156/README.md) |
+| 006157 | [Cisco Packet Tracer: Log Analysis — Automation for Small Business](Project_006157/README.md) |
+| 006158 | [Cisco Packet Tracer: Log Analysis — Recovery for Small Business](Project_006158/README.md) |
+| 006159 | [Cisco Packet Tracer: Log Analysis — Reporting for Small Business](Project_006159/README.md) |
+| 006160 | [Cisco Packet Tracer: Log Analysis — Usability Improvement for Small Business](Project_006160/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
