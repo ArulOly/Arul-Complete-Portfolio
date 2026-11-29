@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 520
+**Projects documented** 540
 
 ## Technology and setup
 
@@ -534,5 +534,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001518 | [Windows Server 2025: Access Review — Recovery for Public Dataset](Project_001518/README.md) |
 | 001519 | [Windows Server 2025: Access Review — Reporting for Public Dataset](Project_001519/README.md) |
 | 001520 | [Windows Server 2025: Access Review — Usability Improvement for Public Dataset](Project_001520/README.md) |
+| 001521 | [Windows Server 2025: Access Review — Baseline Setup for Branch Office Simulator](Project_001521/README.md) |
+| 001522 | [Windows Server 2025: Access Review — Automation for Branch Office Simulator](Project_001522/README.md) |
+| 001523 | [Windows Server 2025: Access Review — Recovery for Branch Office Simulator](Project_001523/README.md) |
+| 001524 | [Windows Server 2025: Access Review — Reporting for Branch Office Simulator](Project_001524/README.md) |
+| 001525 | [Windows Server 2025: Access Review — Usability Improvement for Branch Office Simulator](Project_001525/README.md) |
+| 001526 | [Windows Server 2025: Access Review — Baseline Setup for Offline Classroom](Project_001526/README.md) |
+| 001527 | [Windows Server 2025: Access Review — Automation for Offline Classroom](Project_001527/README.md) |
+| 001528 | [Windows Server 2025: Access Review — Recovery for Offline Classroom](Project_001528/README.md) |
+| 001529 | [Windows Server 2025: Access Review — Reporting for Offline Classroom](Project_001529/README.md) |
+| 001530 | [Windows Server 2025: Access Review — Usability Improvement for Offline Classroom](Project_001530/README.md) |
+| 001531 | [Windows Server 2025: Access Review — Baseline Setup for Single-Host Lab](Project_001531/README.md) |
+| 001532 | [Windows Server 2025: Access Review — Automation for Single-Host Lab](Project_001532/README.md) |
+| 001533 | [Windows Server 2025: Access Review — Recovery for Single-Host Lab](Project_001533/README.md) |
+| 001534 | [Windows Server 2025: Access Review — Reporting for Single-Host Lab](Project_001534/README.md) |
+| 001535 | [Windows Server 2025: Access Review — Usability Improvement for Single-Host Lab](Project_001535/README.md) |
+| 001536 | [Windows Server 2025: Access Review — Baseline Setup for Two-Node Lab](Project_001536/README.md) |
+| 001537 | [Windows Server 2025: Access Review — Automation for Two-Node Lab](Project_001537/README.md) |
+| 001538 | [Windows Server 2025: Access Review — Recovery for Two-Node Lab](Project_001538/README.md) |
+| 001539 | [Windows Server 2025: Access Review — Reporting for Two-Node Lab](Project_001539/README.md) |
+| 001540 | [Windows Server 2025: Access Review — Usability Improvement for Two-Node Lab](Project_001540/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
