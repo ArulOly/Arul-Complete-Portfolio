@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008618 | [VirtualBox: Service Check — Recovery for Public Dataset](Project_008618/README.md) |
 | 008619 | [VirtualBox: Service Check — Reporting for Public Dataset](Project_008619/README.md) |
 | 008620 | [VirtualBox: Service Check — Usability Improvement for Public Dataset](Project_008620/README.md) |
+| 008621 | [VirtualBox: Service Check — Baseline Setup for Branch Office Simulator](Project_008621/README.md) |
+| 008622 | [VirtualBox: Service Check — Automation for Branch Office Simulator](Project_008622/README.md) |
+| 008623 | [VirtualBox: Service Check — Recovery for Branch Office Simulator](Project_008623/README.md) |
+| 008624 | [VirtualBox: Service Check — Reporting for Branch Office Simulator](Project_008624/README.md) |
+| 008625 | [VirtualBox: Service Check — Usability Improvement for Branch Office Simulator](Project_008625/README.md) |
+| 008626 | [VirtualBox: Service Check — Baseline Setup for Offline Classroom](Project_008626/README.md) |
+| 008627 | [VirtualBox: Service Check — Automation for Offline Classroom](Project_008627/README.md) |
+| 008628 | [VirtualBox: Service Check — Recovery for Offline Classroom](Project_008628/README.md) |
+| 008629 | [VirtualBox: Service Check — Reporting for Offline Classroom](Project_008629/README.md) |
+| 008630 | [VirtualBox: Service Check — Usability Improvement for Offline Classroom](Project_008630/README.md) |
+| 008631 | [VirtualBox: Service Check — Baseline Setup for Single-Host Lab](Project_008631/README.md) |
+| 008632 | [VirtualBox: Service Check — Automation for Single-Host Lab](Project_008632/README.md) |
+| 008633 | [VirtualBox: Service Check — Recovery for Single-Host Lab](Project_008633/README.md) |
+| 008634 | [VirtualBox: Service Check — Reporting for Single-Host Lab](Project_008634/README.md) |
+| 008635 | [VirtualBox: Service Check — Usability Improvement for Single-Host Lab](Project_008635/README.md) |
+| 008636 | [VirtualBox: Service Check — Baseline Setup for Two-Node Lab](Project_008636/README.md) |
+| 008637 | [VirtualBox: Service Check — Automation for Two-Node Lab](Project_008637/README.md) |
+| 008638 | [VirtualBox: Service Check — Recovery for Two-Node Lab](Project_008638/README.md) |
+| 008639 | [VirtualBox: Service Check — Reporting for Two-Node Lab](Project_008639/README.md) |
+| 008640 | [VirtualBox: Service Check — Usability Improvement for Two-Node Lab](Project_008640/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
