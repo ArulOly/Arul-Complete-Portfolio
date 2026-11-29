@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012038 | [OPNsense: Inventory — Recovery for Two-Node Lab](Project_012038/README.md) |
 | 012039 | [OPNsense: Inventory — Reporting for Two-Node Lab](Project_012039/README.md) |
 | 012040 | [OPNsense: Inventory — Usability Improvement for Two-Node Lab](Project_012040/README.md) |
+| 012041 | [OPNsense: Inventory — Baseline Setup for Help Desk](Project_012041/README.md) |
+| 012042 | [OPNsense: Inventory — Automation for Help Desk](Project_012042/README.md) |
+| 012043 | [OPNsense: Inventory — Recovery for Help Desk](Project_012043/README.md) |
+| 012044 | [OPNsense: Inventory — Reporting for Help Desk](Project_012044/README.md) |
+| 012045 | [OPNsense: Inventory — Usability Improvement for Help Desk](Project_012045/README.md) |
+| 012046 | [OPNsense: Inventory — Baseline Setup for Portfolio Demo](Project_012046/README.md) |
+| 012047 | [OPNsense: Inventory — Automation for Portfolio Demo](Project_012047/README.md) |
+| 012048 | [OPNsense: Inventory — Recovery for Portfolio Demo](Project_012048/README.md) |
+| 012049 | [OPNsense: Inventory — Reporting for Portfolio Demo](Project_012049/README.md) |
+| 012050 | [OPNsense: Inventory — Usability Improvement for Portfolio Demo](Project_012050/README.md) |
+| 012051 | [OPNsense: Monitoring — Baseline Setup for School Lab](Project_012051/README.md) |
+| 012052 | [OPNsense: Monitoring — Automation for School Lab](Project_012052/README.md) |
+| 012053 | [OPNsense: Monitoring — Recovery for School Lab](Project_012053/README.md) |
+| 012054 | [OPNsense: Monitoring — Reporting for School Lab](Project_012054/README.md) |
+| 012055 | [OPNsense: Monitoring — Usability Improvement for School Lab](Project_012055/README.md) |
+| 012056 | [OPNsense: Monitoring — Baseline Setup for Small Business](Project_012056/README.md) |
+| 012057 | [OPNsense: Monitoring — Automation for Small Business](Project_012057/README.md) |
+| 012058 | [OPNsense: Monitoring — Recovery for Small Business](Project_012058/README.md) |
+| 012059 | [OPNsense: Monitoring — Reporting for Small Business](Project_012059/README.md) |
+| 012060 | [OPNsense: Monitoring — Usability Improvement for Small Business](Project_012060/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
