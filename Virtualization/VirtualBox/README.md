@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 480
+**Projects documented** 500
 
 ## Technology and setup
 
@@ -494,5 +494,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008478 | [VirtualBox: Scheduled Reporting — Recovery for Offline Classroom](Project_008478/README.md) |
 | 008479 | [VirtualBox: Scheduled Reporting — Reporting for Offline Classroom](Project_008479/README.md) |
 | 008480 | [VirtualBox: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_008480/README.md) |
+| 008481 | [VirtualBox: Scheduled Reporting — Baseline Setup for Single-Host Lab](Project_008481/README.md) |
+| 008482 | [VirtualBox: Scheduled Reporting — Automation for Single-Host Lab](Project_008482/README.md) |
+| 008483 | [VirtualBox: Scheduled Reporting — Recovery for Single-Host Lab](Project_008483/README.md) |
+| 008484 | [VirtualBox: Scheduled Reporting — Reporting for Single-Host Lab](Project_008484/README.md) |
+| 008485 | [VirtualBox: Scheduled Reporting — Usability Improvement for Single-Host Lab](Project_008485/README.md) |
+| 008486 | [VirtualBox: Scheduled Reporting — Baseline Setup for Two-Node Lab](Project_008486/README.md) |
+| 008487 | [VirtualBox: Scheduled Reporting — Automation for Two-Node Lab](Project_008487/README.md) |
+| 008488 | [VirtualBox: Scheduled Reporting — Recovery for Two-Node Lab](Project_008488/README.md) |
+| 008489 | [VirtualBox: Scheduled Reporting — Reporting for Two-Node Lab](Project_008489/README.md) |
+| 008490 | [VirtualBox: Scheduled Reporting — Usability Improvement for Two-Node Lab](Project_008490/README.md) |
+| 008491 | [VirtualBox: Scheduled Reporting — Baseline Setup for Help Desk](Project_008491/README.md) |
+| 008492 | [VirtualBox: Scheduled Reporting — Automation for Help Desk](Project_008492/README.md) |
+| 008493 | [VirtualBox: Scheduled Reporting — Recovery for Help Desk](Project_008493/README.md) |
+| 008494 | [VirtualBox: Scheduled Reporting — Reporting for Help Desk](Project_008494/README.md) |
+| 008495 | [VirtualBox: Scheduled Reporting — Usability Improvement for Help Desk](Project_008495/README.md) |
+| 008496 | [VirtualBox: Scheduled Reporting — Baseline Setup for Portfolio Demo](Project_008496/README.md) |
+| 008497 | [VirtualBox: Scheduled Reporting — Automation for Portfolio Demo](Project_008497/README.md) |
+| 008498 | [VirtualBox: Scheduled Reporting — Recovery for Portfolio Demo](Project_008498/README.md) |
+| 008499 | [VirtualBox: Scheduled Reporting — Reporting for Portfolio Demo](Project_008499/README.md) |
+| 008500 | [VirtualBox: Scheduled Reporting — Usability Improvement for Portfolio Demo](Project_008500/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
