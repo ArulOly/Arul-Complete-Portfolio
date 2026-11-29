@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013798 | [MikroTik: Data Validation — Recovery for Portfolio Demo](Project_013798/README.md) |
 | 013799 | [MikroTik: Data Validation — Reporting for Portfolio Demo](Project_013799/README.md) |
 | 013800 | [MikroTik: Data Validation — Usability Improvement for Portfolio Demo](Project_013800/README.md) |
+| 013801 | [MikroTik: Documentation Generation — Baseline Setup for School Lab](Project_013801/README.md) |
+| 013802 | [MikroTik: Documentation Generation — Automation for School Lab](Project_013802/README.md) |
+| 013803 | [MikroTik: Documentation Generation — Recovery for School Lab](Project_013803/README.md) |
+| 013804 | [MikroTik: Documentation Generation — Reporting for School Lab](Project_013804/README.md) |
+| 013805 | [MikroTik: Documentation Generation — Usability Improvement for School Lab](Project_013805/README.md) |
+| 013806 | [MikroTik: Documentation Generation — Baseline Setup for Small Business](Project_013806/README.md) |
+| 013807 | [MikroTik: Documentation Generation — Automation for Small Business](Project_013807/README.md) |
+| 013808 | [MikroTik: Documentation Generation — Recovery for Small Business](Project_013808/README.md) |
+| 013809 | [MikroTik: Documentation Generation — Reporting for Small Business](Project_013809/README.md) |
+| 013810 | [MikroTik: Documentation Generation — Usability Improvement for Small Business](Project_013810/README.md) |
+| 013811 | [MikroTik: Documentation Generation — Baseline Setup for Home Development](Project_013811/README.md) |
+| 013812 | [MikroTik: Documentation Generation — Automation for Home Development](Project_013812/README.md) |
+| 013813 | [MikroTik: Documentation Generation — Recovery for Home Development](Project_013813/README.md) |
+| 013814 | [MikroTik: Documentation Generation — Reporting for Home Development](Project_013814/README.md) |
+| 013815 | [MikroTik: Documentation Generation — Usability Improvement for Home Development](Project_013815/README.md) |
+| 013816 | [MikroTik: Documentation Generation — Baseline Setup for Public Dataset](Project_013816/README.md) |
+| 013817 | [MikroTik: Documentation Generation — Automation for Public Dataset](Project_013817/README.md) |
+| 013818 | [MikroTik: Documentation Generation — Recovery for Public Dataset](Project_013818/README.md) |
+| 013819 | [MikroTik: Documentation Generation — Reporting for Public Dataset](Project_013819/README.md) |
+| 013820 | [MikroTik: Documentation Generation — Usability Improvement for Public Dataset](Project_013820/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
