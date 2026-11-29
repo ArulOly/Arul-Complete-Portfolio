@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000038 | [Windows 11: Inventory — Recovery for Two-Node Lab](Project_000038/README.md) |
 | 000039 | [Windows 11: Inventory — Reporting for Two-Node Lab](Project_000039/README.md) |
 | 000040 | [Windows 11: Inventory — Usability Improvement for Two-Node Lab](Project_000040/README.md) |
+| 000041 | [Windows 11: Inventory — Baseline Setup for Help Desk](Project_000041/README.md) |
+| 000042 | [Windows 11: Inventory — Automation for Help Desk](Project_000042/README.md) |
+| 000043 | [Windows 11: Inventory — Recovery for Help Desk](Project_000043/README.md) |
+| 000044 | [Windows 11: Inventory — Reporting for Help Desk](Project_000044/README.md) |
+| 000045 | [Windows 11: Inventory — Usability Improvement for Help Desk](Project_000045/README.md) |
+| 000046 | [Windows 11: Inventory — Baseline Setup for Portfolio Demo](Project_000046/README.md) |
+| 000047 | [Windows 11: Inventory — Automation for Portfolio Demo](Project_000047/README.md) |
+| 000048 | [Windows 11: Inventory — Recovery for Portfolio Demo](Project_000048/README.md) |
+| 000049 | [Windows 11: Inventory — Reporting for Portfolio Demo](Project_000049/README.md) |
+| 000050 | [Windows 11: Inventory — Usability Improvement for Portfolio Demo](Project_000050/README.md) |
+| 000051 | [Windows 11: Monitoring — Baseline Setup for School Lab](Project_000051/README.md) |
+| 000052 | [Windows 11: Monitoring — Automation for School Lab](Project_000052/README.md) |
+| 000053 | [Windows 11: Monitoring — Recovery for School Lab](Project_000053/README.md) |
+| 000054 | [Windows 11: Monitoring — Reporting for School Lab](Project_000054/README.md) |
+| 000055 | [Windows 11: Monitoring — Usability Improvement for School Lab](Project_000055/README.md) |
+| 000056 | [Windows 11: Monitoring — Baseline Setup for Small Business](Project_000056/README.md) |
+| 000057 | [Windows 11: Monitoring — Automation for Small Business](Project_000057/README.md) |
+| 000058 | [Windows 11: Monitoring — Recovery for Small Business](Project_000058/README.md) |
+| 000059 | [Windows 11: Monitoring — Reporting for Small Business](Project_000059/README.md) |
+| 000060 | [Windows 11: Monitoring — Usability Improvement for Small Business](Project_000060/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
