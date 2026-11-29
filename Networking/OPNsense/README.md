@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012458 | [OPNsense: Scheduled Reporting — Recovery for Small Business](Project_012458/README.md) |
 | 012459 | [OPNsense: Scheduled Reporting — Reporting for Small Business](Project_012459/README.md) |
 | 012460 | [OPNsense: Scheduled Reporting — Usability Improvement for Small Business](Project_012460/README.md) |
+| 012461 | [OPNsense: Scheduled Reporting — Baseline Setup for Home Development](Project_012461/README.md) |
+| 012462 | [OPNsense: Scheduled Reporting — Automation for Home Development](Project_012462/README.md) |
+| 012463 | [OPNsense: Scheduled Reporting — Recovery for Home Development](Project_012463/README.md) |
+| 012464 | [OPNsense: Scheduled Reporting — Reporting for Home Development](Project_012464/README.md) |
+| 012465 | [OPNsense: Scheduled Reporting — Usability Improvement for Home Development](Project_012465/README.md) |
+| 012466 | [OPNsense: Scheduled Reporting — Baseline Setup for Public Dataset](Project_012466/README.md) |
+| 012467 | [OPNsense: Scheduled Reporting — Automation for Public Dataset](Project_012467/README.md) |
+| 012468 | [OPNsense: Scheduled Reporting — Recovery for Public Dataset](Project_012468/README.md) |
+| 012469 | [OPNsense: Scheduled Reporting — Reporting for Public Dataset](Project_012469/README.md) |
+| 012470 | [OPNsense: Scheduled Reporting — Usability Improvement for Public Dataset](Project_012470/README.md) |
+| 012471 | [OPNsense: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_012471/README.md) |
+| 012472 | [OPNsense: Scheduled Reporting — Automation for Branch Office Simulator](Project_012472/README.md) |
+| 012473 | [OPNsense: Scheduled Reporting — Recovery for Branch Office Simulator](Project_012473/README.md) |
+| 012474 | [OPNsense: Scheduled Reporting — Reporting for Branch Office Simulator](Project_012474/README.md) |
+| 012475 | [OPNsense: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_012475/README.md) |
+| 012476 | [OPNsense: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_012476/README.md) |
+| 012477 | [OPNsense: Scheduled Reporting — Automation for Offline Classroom](Project_012477/README.md) |
+| 012478 | [OPNsense: Scheduled Reporting — Recovery for Offline Classroom](Project_012478/README.md) |
+| 012479 | [OPNsense: Scheduled Reporting — Reporting for Offline Classroom](Project_012479/README.md) |
+| 012480 | [OPNsense: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_012480/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
