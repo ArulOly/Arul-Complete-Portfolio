@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011058 | [pfSense: Monitoring — Recovery for Small Business](Project_011058/README.md) |
 | 011059 | [pfSense: Monitoring — Reporting for Small Business](Project_011059/README.md) |
 | 011060 | [pfSense: Monitoring — Usability Improvement for Small Business](Project_011060/README.md) |
+| 011061 | [pfSense: Monitoring — Baseline Setup for Home Development](Project_011061/README.md) |
+| 011062 | [pfSense: Monitoring — Automation for Home Development](Project_011062/README.md) |
+| 011063 | [pfSense: Monitoring — Recovery for Home Development](Project_011063/README.md) |
+| 011064 | [pfSense: Monitoring — Reporting for Home Development](Project_011064/README.md) |
+| 011065 | [pfSense: Monitoring — Usability Improvement for Home Development](Project_011065/README.md) |
+| 011066 | [pfSense: Monitoring — Baseline Setup for Public Dataset](Project_011066/README.md) |
+| 011067 | [pfSense: Monitoring — Automation for Public Dataset](Project_011067/README.md) |
+| 011068 | [pfSense: Monitoring — Recovery for Public Dataset](Project_011068/README.md) |
+| 011069 | [pfSense: Monitoring — Reporting for Public Dataset](Project_011069/README.md) |
+| 011070 | [pfSense: Monitoring — Usability Improvement for Public Dataset](Project_011070/README.md) |
+| 011071 | [pfSense: Monitoring — Baseline Setup for Branch Office Simulator](Project_011071/README.md) |
+| 011072 | [pfSense: Monitoring — Automation for Branch Office Simulator](Project_011072/README.md) |
+| 011073 | [pfSense: Monitoring — Recovery for Branch Office Simulator](Project_011073/README.md) |
+| 011074 | [pfSense: Monitoring — Reporting for Branch Office Simulator](Project_011074/README.md) |
+| 011075 | [pfSense: Monitoring — Usability Improvement for Branch Office Simulator](Project_011075/README.md) |
+| 011076 | [pfSense: Monitoring — Baseline Setup for Offline Classroom](Project_011076/README.md) |
+| 011077 | [pfSense: Monitoring — Automation for Offline Classroom](Project_011077/README.md) |
+| 011078 | [pfSense: Monitoring — Recovery for Offline Classroom](Project_011078/README.md) |
+| 011079 | [pfSense: Monitoring — Reporting for Offline Classroom](Project_011079/README.md) |
+| 011080 | [pfSense: Monitoring — Usability Improvement for Offline Classroom](Project_011080/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
