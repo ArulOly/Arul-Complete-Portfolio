@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 60
+**Projects documented** 80
 
 ## Technology and setup
 
@@ -74,5 +74,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000058 | [Windows 11: Monitoring — Recovery for Small Business](Project_000058/README.md) |
 | 000059 | [Windows 11: Monitoring — Reporting for Small Business](Project_000059/README.md) |
 | 000060 | [Windows 11: Monitoring — Usability Improvement for Small Business](Project_000060/README.md) |
+| 000061 | [Windows 11: Monitoring — Baseline Setup for Home Development](Project_000061/README.md) |
+| 000062 | [Windows 11: Monitoring — Automation for Home Development](Project_000062/README.md) |
+| 000063 | [Windows 11: Monitoring — Recovery for Home Development](Project_000063/README.md) |
+| 000064 | [Windows 11: Monitoring — Reporting for Home Development](Project_000064/README.md) |
+| 000065 | [Windows 11: Monitoring — Usability Improvement for Home Development](Project_000065/README.md) |
+| 000066 | [Windows 11: Monitoring — Baseline Setup for Public Dataset](Project_000066/README.md) |
+| 000067 | [Windows 11: Monitoring — Automation for Public Dataset](Project_000067/README.md) |
+| 000068 | [Windows 11: Monitoring — Recovery for Public Dataset](Project_000068/README.md) |
+| 000069 | [Windows 11: Monitoring — Reporting for Public Dataset](Project_000069/README.md) |
+| 000070 | [Windows 11: Monitoring — Usability Improvement for Public Dataset](Project_000070/README.md) |
+| 000071 | [Windows 11: Monitoring — Baseline Setup for Branch Office Simulator](Project_000071/README.md) |
+| 000072 | [Windows 11: Monitoring — Automation for Branch Office Simulator](Project_000072/README.md) |
+| 000073 | [Windows 11: Monitoring — Recovery for Branch Office Simulator](Project_000073/README.md) |
+| 000074 | [Windows 11: Monitoring — Reporting for Branch Office Simulator](Project_000074/README.md) |
+| 000075 | [Windows 11: Monitoring — Usability Improvement for Branch Office Simulator](Project_000075/README.md) |
+| 000076 | [Windows 11: Monitoring — Baseline Setup for Offline Classroom](Project_000076/README.md) |
+| 000077 | [Windows 11: Monitoring — Automation for Offline Classroom](Project_000077/README.md) |
+| 000078 | [Windows 11: Monitoring — Recovery for Offline Classroom](Project_000078/README.md) |
+| 000079 | [Windows 11: Monitoring — Reporting for Offline Classroom](Project_000079/README.md) |
+| 000080 | [Windows 11: Monitoring — Usability Improvement for Offline Classroom](Project_000080/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
