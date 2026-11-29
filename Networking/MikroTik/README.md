@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013098 | [MikroTik: Monitoring — Recovery for Portfolio Demo](Project_013098/README.md) |
 | 013099 | [MikroTik: Monitoring — Reporting for Portfolio Demo](Project_013099/README.md) |
 | 013100 | [MikroTik: Monitoring — Usability Improvement for Portfolio Demo](Project_013100/README.md) |
+| 013101 | [MikroTik: Audit — Baseline Setup for School Lab](Project_013101/README.md) |
+| 013102 | [MikroTik: Audit — Automation for School Lab](Project_013102/README.md) |
+| 013103 | [MikroTik: Audit — Recovery for School Lab](Project_013103/README.md) |
+| 013104 | [MikroTik: Audit — Reporting for School Lab](Project_013104/README.md) |
+| 013105 | [MikroTik: Audit — Usability Improvement for School Lab](Project_013105/README.md) |
+| 013106 | [MikroTik: Audit — Baseline Setup for Small Business](Project_013106/README.md) |
+| 013107 | [MikroTik: Audit — Automation for Small Business](Project_013107/README.md) |
+| 013108 | [MikroTik: Audit — Recovery for Small Business](Project_013108/README.md) |
+| 013109 | [MikroTik: Audit — Reporting for Small Business](Project_013109/README.md) |
+| 013110 | [MikroTik: Audit — Usability Improvement for Small Business](Project_013110/README.md) |
+| 013111 | [MikroTik: Audit — Baseline Setup for Home Development](Project_013111/README.md) |
+| 013112 | [MikroTik: Audit — Automation for Home Development](Project_013112/README.md) |
+| 013113 | [MikroTik: Audit — Recovery for Home Development](Project_013113/README.md) |
+| 013114 | [MikroTik: Audit — Reporting for Home Development](Project_013114/README.md) |
+| 013115 | [MikroTik: Audit — Usability Improvement for Home Development](Project_013115/README.md) |
+| 013116 | [MikroTik: Audit — Baseline Setup for Public Dataset](Project_013116/README.md) |
+| 013117 | [MikroTik: Audit — Automation for Public Dataset](Project_013117/README.md) |
+| 013118 | [MikroTik: Audit — Recovery for Public Dataset](Project_013118/README.md) |
+| 013119 | [MikroTik: Audit — Reporting for Public Dataset](Project_013119/README.md) |
+| 013120 | [MikroTik: Audit — Usability Improvement for Public Dataset](Project_013120/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
