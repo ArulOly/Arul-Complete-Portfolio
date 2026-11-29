@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001838 | [Windows Server 2025: Documentation Generation — Recovery for Two-Node Lab](Project_001838/README.md) |
 | 001839 | [Windows Server 2025: Documentation Generation — Reporting for Two-Node Lab](Project_001839/README.md) |
 | 001840 | [Windows Server 2025: Documentation Generation — Usability Improvement for Two-Node Lab](Project_001840/README.md) |
+| 001841 | [Windows Server 2025: Documentation Generation — Baseline Setup for Help Desk](Project_001841/README.md) |
+| 001842 | [Windows Server 2025: Documentation Generation — Automation for Help Desk](Project_001842/README.md) |
+| 001843 | [Windows Server 2025: Documentation Generation — Recovery for Help Desk](Project_001843/README.md) |
+| 001844 | [Windows Server 2025: Documentation Generation — Reporting for Help Desk](Project_001844/README.md) |
+| 001845 | [Windows Server 2025: Documentation Generation — Usability Improvement for Help Desk](Project_001845/README.md) |
+| 001846 | [Windows Server 2025: Documentation Generation — Baseline Setup for Portfolio Demo](Project_001846/README.md) |
+| 001847 | [Windows Server 2025: Documentation Generation — Automation for Portfolio Demo](Project_001847/README.md) |
+| 001848 | [Windows Server 2025: Documentation Generation — Recovery for Portfolio Demo](Project_001848/README.md) |
+| 001849 | [Windows Server 2025: Documentation Generation — Reporting for Portfolio Demo](Project_001849/README.md) |
+| 001850 | [Windows Server 2025: Documentation Generation — Usability Improvement for Portfolio Demo](Project_001850/README.md) |
+| 001851 | [Windows Server 2025: Automation — Baseline Setup for School Lab](Project_001851/README.md) |
+| 001852 | [Windows Server 2025: Automation — Automation for School Lab](Project_001852/README.md) |
+| 001853 | [Windows Server 2025: Automation — Recovery for School Lab](Project_001853/README.md) |
+| 001854 | [Windows Server 2025: Automation — Reporting for School Lab](Project_001854/README.md) |
+| 001855 | [Windows Server 2025: Automation — Usability Improvement for School Lab](Project_001855/README.md) |
+| 001856 | [Windows Server 2025: Automation — Baseline Setup for Small Business](Project_001856/README.md) |
+| 001857 | [Windows Server 2025: Automation — Automation for Small Business](Project_001857/README.md) |
+| 001858 | [Windows Server 2025: Automation — Recovery for Small Business](Project_001858/README.md) |
+| 001859 | [Windows Server 2025: Automation — Reporting for Small Business](Project_001859/README.md) |
+| 001860 | [Windows Server 2025: Automation — Usability Improvement for Small Business](Project_001860/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
