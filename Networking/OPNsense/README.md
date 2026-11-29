@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 800
+**Projects documented** 820
 
 ## Technology and setup
 
@@ -814,5 +814,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012798 | [OPNsense: Data Validation — Recovery for Portfolio Demo](Project_012798/README.md) |
 | 012799 | [OPNsense: Data Validation — Reporting for Portfolio Demo](Project_012799/README.md) |
 | 012800 | [OPNsense: Data Validation — Usability Improvement for Portfolio Demo](Project_012800/README.md) |
+| 012801 | [OPNsense: Documentation Generation — Baseline Setup for School Lab](Project_012801/README.md) |
+| 012802 | [OPNsense: Documentation Generation — Automation for School Lab](Project_012802/README.md) |
+| 012803 | [OPNsense: Documentation Generation — Recovery for School Lab](Project_012803/README.md) |
+| 012804 | [OPNsense: Documentation Generation — Reporting for School Lab](Project_012804/README.md) |
+| 012805 | [OPNsense: Documentation Generation — Usability Improvement for School Lab](Project_012805/README.md) |
+| 012806 | [OPNsense: Documentation Generation — Baseline Setup for Small Business](Project_012806/README.md) |
+| 012807 | [OPNsense: Documentation Generation — Automation for Small Business](Project_012807/README.md) |
+| 012808 | [OPNsense: Documentation Generation — Recovery for Small Business](Project_012808/README.md) |
+| 012809 | [OPNsense: Documentation Generation — Reporting for Small Business](Project_012809/README.md) |
+| 012810 | [OPNsense: Documentation Generation — Usability Improvement for Small Business](Project_012810/README.md) |
+| 012811 | [OPNsense: Documentation Generation — Baseline Setup for Home Development](Project_012811/README.md) |
+| 012812 | [OPNsense: Documentation Generation — Automation for Home Development](Project_012812/README.md) |
+| 012813 | [OPNsense: Documentation Generation — Recovery for Home Development](Project_012813/README.md) |
+| 012814 | [OPNsense: Documentation Generation — Reporting for Home Development](Project_012814/README.md) |
+| 012815 | [OPNsense: Documentation Generation — Usability Improvement for Home Development](Project_012815/README.md) |
+| 012816 | [OPNsense: Documentation Generation — Baseline Setup for Public Dataset](Project_012816/README.md) |
+| 012817 | [OPNsense: Documentation Generation — Automation for Public Dataset](Project_012817/README.md) |
+| 012818 | [OPNsense: Documentation Generation — Recovery for Public Dataset](Project_012818/README.md) |
+| 012819 | [OPNsense: Documentation Generation — Reporting for Public Dataset](Project_012819/README.md) |
+| 012820 | [OPNsense: Documentation Generation — Usability Improvement for Public Dataset](Project_012820/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
