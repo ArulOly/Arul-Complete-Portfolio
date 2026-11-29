@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011158 | [pfSense: Log Analysis — Recovery for Small Business](Project_011158/README.md) |
 | 011159 | [pfSense: Log Analysis — Reporting for Small Business](Project_011159/README.md) |
 | 011160 | [pfSense: Log Analysis — Usability Improvement for Small Business](Project_011160/README.md) |
+| 011161 | [pfSense: Log Analysis — Baseline Setup for Home Development](Project_011161/README.md) |
+| 011162 | [pfSense: Log Analysis — Automation for Home Development](Project_011162/README.md) |
+| 011163 | [pfSense: Log Analysis — Recovery for Home Development](Project_011163/README.md) |
+| 011164 | [pfSense: Log Analysis — Reporting for Home Development](Project_011164/README.md) |
+| 011165 | [pfSense: Log Analysis — Usability Improvement for Home Development](Project_011165/README.md) |
+| 011166 | [pfSense: Log Analysis — Baseline Setup for Public Dataset](Project_011166/README.md) |
+| 011167 | [pfSense: Log Analysis — Automation for Public Dataset](Project_011167/README.md) |
+| 011168 | [pfSense: Log Analysis — Recovery for Public Dataset](Project_011168/README.md) |
+| 011169 | [pfSense: Log Analysis — Reporting for Public Dataset](Project_011169/README.md) |
+| 011170 | [pfSense: Log Analysis — Usability Improvement for Public Dataset](Project_011170/README.md) |
+| 011171 | [pfSense: Log Analysis — Baseline Setup for Branch Office Simulator](Project_011171/README.md) |
+| 011172 | [pfSense: Log Analysis — Automation for Branch Office Simulator](Project_011172/README.md) |
+| 011173 | [pfSense: Log Analysis — Recovery for Branch Office Simulator](Project_011173/README.md) |
+| 011174 | [pfSense: Log Analysis — Reporting for Branch Office Simulator](Project_011174/README.md) |
+| 011175 | [pfSense: Log Analysis — Usability Improvement for Branch Office Simulator](Project_011175/README.md) |
+| 011176 | [pfSense: Log Analysis — Baseline Setup for Offline Classroom](Project_011176/README.md) |
+| 011177 | [pfSense: Log Analysis — Automation for Offline Classroom](Project_011177/README.md) |
+| 011178 | [pfSense: Log Analysis — Recovery for Offline Classroom](Project_011178/README.md) |
+| 011179 | [pfSense: Log Analysis — Reporting for Offline Classroom](Project_011179/README.md) |
+| 011180 | [pfSense: Log Analysis — Usability Improvement for Offline Classroom](Project_011180/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
