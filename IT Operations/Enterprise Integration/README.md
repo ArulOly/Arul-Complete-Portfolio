@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 800 of 2,000
+**Documented** 900 of 2,000
 
 ## Projects
 
@@ -808,5 +808,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 098798 | [Build A Synthetic Dataset Generator — Conference Schedule](Project_098798/README.md) |
 | 098799 | [Build A Synthetic Dataset Generator — Public Datasets Catalog](Project_098799/README.md) |
 | 098800 | [Build A Synthetic Dataset Generator — Personal Knowledge Base](Project_098800/README.md) |
+| 098801 | [Implement A Version Comparison Report — School Library](Project_098801/README.md) |
+| 098802 | [Implement A Version Comparison Report — Community Garden](Project_098802/README.md) |
+| 098803 | [Implement A Version Comparison Report — Public Transport Timetable](Project_098803/README.md) |
+| 098804 | [Implement A Version Comparison Report — Museum Exhibit](Project_098804/README.md) |
+| 098805 | [Implement A Version Comparison Report — Local Weather Archive](Project_098805/README.md) |
+| 098806 | [Implement A Version Comparison Report — Student Club](Project_098806/README.md) |
+| 098807 | [Implement A Version Comparison Report — Sports Tournament](Project_098807/README.md) |
+| 098808 | [Implement A Version Comparison Report — Recycling Program](Project_098808/README.md) |
+| 098809 | [Implement A Version Comparison Report — City Tree Inventory](Project_098809/README.md) |
+| 098810 | [Implement A Version Comparison Report — Classroom Attendance](Project_098810/README.md) |
+| 098811 | [Implement A Version Comparison Report — Volunteer Roster](Project_098811/README.md) |
+| 098812 | [Implement A Version Comparison Report — Small Bookstore](Project_098812/README.md) |
+| 098813 | [Implement A Version Comparison Report — Campus Cafeteria](Project_098813/README.md) |
+| 098814 | [Implement A Version Comparison Report — Science Fair](Project_098814/README.md) |
+| 098815 | [Implement A Version Comparison Report — Animal Shelter](Project_098815/README.md) |
+| 098816 | [Implement A Version Comparison Report — Local History Archive](Project_098816/README.md) |
+| 098817 | [Implement A Version Comparison Report — Neighborhood Events](Project_098817/README.md) |
+| 098818 | [Implement A Version Comparison Report — Bike Share Station](Project_098818/README.md) |
+| 098819 | [Implement A Version Comparison Report — School Timetable](Project_098819/README.md) |
+| 098820 | [Implement A Version Comparison Report — Art Gallery](Project_098820/README.md) |
+| 098821 | [Implement A Version Comparison Report — Community Health Education](Project_098821/README.md) |
+| 098822 | [Implement A Version Comparison Report — Food Donation Inventory](Project_098822/README.md) |
+| 098823 | [Implement A Version Comparison Report — Language Learning Group](Project_098823/README.md) |
+| 098824 | [Implement A Version Comparison Report — Public Park Maintenance](Project_098824/README.md) |
+| 098825 | [Implement A Version Comparison Report — Energy Usage Sample](Project_098825/README.md) |
+| 098826 | [Implement A Version Comparison Report — Water Consumption Sample](Project_098826/README.md) |
+| 098827 | [Implement A Version Comparison Report — School Equipment Checkout](Project_098827/README.md) |
+| 098828 | [Implement A Version Comparison Report — Charity Fundraiser](Project_098828/README.md) |
+| 098829 | [Implement A Version Comparison Report — Music Practice Log](Project_098829/README.md) |
+| 098830 | [Implement A Version Comparison Report — Reading Challenge](Project_098830/README.md) |
+| 098831 | [Implement A Version Comparison Report — Online Course Catalog](Project_098831/README.md) |
+| 098832 | [Implement A Version Comparison Report — Farmers Market](Project_098832/README.md) |
+| 098833 | [Implement A Version Comparison Report — Accessible Travel Guide](Project_098833/README.md) |
+| 098834 | [Implement A Version Comparison Report — Wildlife Observation](Project_098834/README.md) |
+| 098835 | [Implement A Version Comparison Report — Campus Room Booking](Project_098835/README.md) |
+| 098836 | [Implement A Version Comparison Report — Photography Collection](Project_098836/README.md) |
+| 098837 | [Implement A Version Comparison Report — Study Planner](Project_098837/README.md) |
+| 098838 | [Implement A Version Comparison Report — Plant Nursery](Project_098838/README.md) |
+| 098839 | [Implement A Version Comparison Report — Makerspace Equipment](Project_098839/README.md) |
+| 098840 | [Implement A Version Comparison Report — Heritage Trail](Project_098840/README.md) |
+| 098841 | [Implement A Version Comparison Report — Community Workshop](Project_098841/README.md) |
+| 098842 | [Implement A Version Comparison Report — Movie Review Collection](Project_098842/README.md) |
+| 098843 | [Implement A Version Comparison Report — Digital Recipe Book](Project_098843/README.md) |
+| 098844 | [Implement A Version Comparison Report — School Newsletter](Project_098844/README.md) |
+| 098845 | [Implement A Version Comparison Report — Science Experiment Log](Project_098845/README.md) |
+| 098846 | [Implement A Version Comparison Report — Fictional Retail Store](Project_098846/README.md) |
+| 098847 | [Implement A Version Comparison Report — Board Game Collection](Project_098847/README.md) |
+| 098848 | [Implement A Version Comparison Report — Conference Schedule](Project_098848/README.md) |
+| 098849 | [Implement A Version Comparison Report — Public Datasets Catalog](Project_098849/README.md) |
+| 098850 | [Implement A Version Comparison Report — Personal Knowledge Base](Project_098850/README.md) |
+| 098851 | [Create A Performance Benchmark — School Library](Project_098851/README.md) |
+| 098852 | [Create A Performance Benchmark — Community Garden](Project_098852/README.md) |
+| 098853 | [Create A Performance Benchmark — Public Transport Timetable](Project_098853/README.md) |
+| 098854 | [Create A Performance Benchmark — Museum Exhibit](Project_098854/README.md) |
+| 098855 | [Create A Performance Benchmark — Local Weather Archive](Project_098855/README.md) |
+| 098856 | [Create A Performance Benchmark — Student Club](Project_098856/README.md) |
+| 098857 | [Create A Performance Benchmark — Sports Tournament](Project_098857/README.md) |
+| 098858 | [Create A Performance Benchmark — Recycling Program](Project_098858/README.md) |
+| 098859 | [Create A Performance Benchmark — City Tree Inventory](Project_098859/README.md) |
+| 098860 | [Create A Performance Benchmark — Classroom Attendance](Project_098860/README.md) |
+| 098861 | [Create A Performance Benchmark — Volunteer Roster](Project_098861/README.md) |
+| 098862 | [Create A Performance Benchmark — Small Bookstore](Project_098862/README.md) |
+| 098863 | [Create A Performance Benchmark — Campus Cafeteria](Project_098863/README.md) |
+| 098864 | [Create A Performance Benchmark — Science Fair](Project_098864/README.md) |
+| 098865 | [Create A Performance Benchmark — Animal Shelter](Project_098865/README.md) |
+| 098866 | [Create A Performance Benchmark — Local History Archive](Project_098866/README.md) |
+| 098867 | [Create A Performance Benchmark — Neighborhood Events](Project_098867/README.md) |
+| 098868 | [Create A Performance Benchmark — Bike Share Station](Project_098868/README.md) |
+| 098869 | [Create A Performance Benchmark — School Timetable](Project_098869/README.md) |
+| 098870 | [Create A Performance Benchmark — Art Gallery](Project_098870/README.md) |
+| 098871 | [Create A Performance Benchmark — Community Health Education](Project_098871/README.md) |
+| 098872 | [Create A Performance Benchmark — Food Donation Inventory](Project_098872/README.md) |
+| 098873 | [Create A Performance Benchmark — Language Learning Group](Project_098873/README.md) |
+| 098874 | [Create A Performance Benchmark — Public Park Maintenance](Project_098874/README.md) |
+| 098875 | [Create A Performance Benchmark — Energy Usage Sample](Project_098875/README.md) |
+| 098876 | [Create A Performance Benchmark — Water Consumption Sample](Project_098876/README.md) |
+| 098877 | [Create A Performance Benchmark — School Equipment Checkout](Project_098877/README.md) |
+| 098878 | [Create A Performance Benchmark — Charity Fundraiser](Project_098878/README.md) |
+| 098879 | [Create A Performance Benchmark — Music Practice Log](Project_098879/README.md) |
+| 098880 | [Create A Performance Benchmark — Reading Challenge](Project_098880/README.md) |
+| 098881 | [Create A Performance Benchmark — Online Course Catalog](Project_098881/README.md) |
+| 098882 | [Create A Performance Benchmark — Farmers Market](Project_098882/README.md) |
+| 098883 | [Create A Performance Benchmark — Accessible Travel Guide](Project_098883/README.md) |
+| 098884 | [Create A Performance Benchmark — Wildlife Observation](Project_098884/README.md) |
+| 098885 | [Create A Performance Benchmark — Campus Room Booking](Project_098885/README.md) |
+| 098886 | [Create A Performance Benchmark — Photography Collection](Project_098886/README.md) |
+| 098887 | [Create A Performance Benchmark — Study Planner](Project_098887/README.md) |
+| 098888 | [Create A Performance Benchmark — Plant Nursery](Project_098888/README.md) |
+| 098889 | [Create A Performance Benchmark — Makerspace Equipment](Project_098889/README.md) |
+| 098890 | [Create A Performance Benchmark — Heritage Trail](Project_098890/README.md) |
+| 098891 | [Create A Performance Benchmark — Community Workshop](Project_098891/README.md) |
+| 098892 | [Create A Performance Benchmark — Movie Review Collection](Project_098892/README.md) |
+| 098893 | [Create A Performance Benchmark — Digital Recipe Book](Project_098893/README.md) |
+| 098894 | [Create A Performance Benchmark — School Newsletter](Project_098894/README.md) |
+| 098895 | [Create A Performance Benchmark — Science Experiment Log](Project_098895/README.md) |
+| 098896 | [Create A Performance Benchmark — Fictional Retail Store](Project_098896/README.md) |
+| 098897 | [Create A Performance Benchmark — Board Game Collection](Project_098897/README.md) |
+| 098898 | [Create A Performance Benchmark — Conference Schedule](Project_098898/README.md) |
+| 098899 | [Create A Performance Benchmark — Public Datasets Catalog](Project_098899/README.md) |
+| 098900 | [Create A Performance Benchmark — Personal Knowledge Base](Project_098900/README.md) |
 
 [Browse IT Operations](../README.md) · [Portfolio home](../../README.md)
