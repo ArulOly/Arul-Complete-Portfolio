@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 620
+**Projects documented** 640
 
 ## Technology and setup
 
@@ -634,5 +634,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007618 | [Cisco IOS: Service Check — Recovery for Public Dataset](Project_007618/README.md) |
 | 007619 | [Cisco IOS: Service Check — Reporting for Public Dataset](Project_007619/README.md) |
 | 007620 | [Cisco IOS: Service Check — Usability Improvement for Public Dataset](Project_007620/README.md) |
+| 007621 | [Cisco IOS: Service Check — Baseline Setup for Branch Office Simulator](Project_007621/README.md) |
+| 007622 | [Cisco IOS: Service Check — Automation for Branch Office Simulator](Project_007622/README.md) |
+| 007623 | [Cisco IOS: Service Check — Recovery for Branch Office Simulator](Project_007623/README.md) |
+| 007624 | [Cisco IOS: Service Check — Reporting for Branch Office Simulator](Project_007624/README.md) |
+| 007625 | [Cisco IOS: Service Check — Usability Improvement for Branch Office Simulator](Project_007625/README.md) |
+| 007626 | [Cisco IOS: Service Check — Baseline Setup for Offline Classroom](Project_007626/README.md) |
+| 007627 | [Cisco IOS: Service Check — Automation for Offline Classroom](Project_007627/README.md) |
+| 007628 | [Cisco IOS: Service Check — Recovery for Offline Classroom](Project_007628/README.md) |
+| 007629 | [Cisco IOS: Service Check — Reporting for Offline Classroom](Project_007629/README.md) |
+| 007630 | [Cisco IOS: Service Check — Usability Improvement for Offline Classroom](Project_007630/README.md) |
+| 007631 | [Cisco IOS: Service Check — Baseline Setup for Single-Host Lab](Project_007631/README.md) |
+| 007632 | [Cisco IOS: Service Check — Automation for Single-Host Lab](Project_007632/README.md) |
+| 007633 | [Cisco IOS: Service Check — Recovery for Single-Host Lab](Project_007633/README.md) |
+| 007634 | [Cisco IOS: Service Check — Reporting for Single-Host Lab](Project_007634/README.md) |
+| 007635 | [Cisco IOS: Service Check — Usability Improvement for Single-Host Lab](Project_007635/README.md) |
+| 007636 | [Cisco IOS: Service Check — Baseline Setup for Two-Node Lab](Project_007636/README.md) |
+| 007637 | [Cisco IOS: Service Check — Automation for Two-Node Lab](Project_007637/README.md) |
+| 007638 | [Cisco IOS: Service Check — Recovery for Two-Node Lab](Project_007638/README.md) |
+| 007639 | [Cisco IOS: Service Check — Reporting for Two-Node Lab](Project_007639/README.md) |
+| 007640 | [Cisco IOS: Service Check — Usability Improvement for Two-Node Lab](Project_007640/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
