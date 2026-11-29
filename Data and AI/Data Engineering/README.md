@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,200 of 2,000
+**Documented** 1,300 of 2,000
 
 ## Projects
 
@@ -1208,5 +1208,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 059198 | [Create A File Consistency Checker — Conference Schedule](Project_059198/README.md) |
 | 059199 | [Create A File Consistency Checker — Public Datasets Catalog](Project_059199/README.md) |
 | 059200 | [Create A File Consistency Checker — Personal Knowledge Base](Project_059200/README.md) |
+| 059201 | [Implement A Searchable Faq — School Library](Project_059201/README.md) |
+| 059202 | [Implement A Searchable Faq — Community Garden](Project_059202/README.md) |
+| 059203 | [Implement A Searchable Faq — Public Transport Timetable](Project_059203/README.md) |
+| 059204 | [Implement A Searchable Faq — Museum Exhibit](Project_059204/README.md) |
+| 059205 | [Implement A Searchable Faq — Local Weather Archive](Project_059205/README.md) |
+| 059206 | [Implement A Searchable Faq — Student Club](Project_059206/README.md) |
+| 059207 | [Implement A Searchable Faq — Sports Tournament](Project_059207/README.md) |
+| 059208 | [Implement A Searchable Faq — Recycling Program](Project_059208/README.md) |
+| 059209 | [Implement A Searchable Faq — City Tree Inventory](Project_059209/README.md) |
+| 059210 | [Implement A Searchable Faq — Classroom Attendance](Project_059210/README.md) |
+| 059211 | [Implement A Searchable Faq — Volunteer Roster](Project_059211/README.md) |
+| 059212 | [Implement A Searchable Faq — Small Bookstore](Project_059212/README.md) |
+| 059213 | [Implement A Searchable Faq — Campus Cafeteria](Project_059213/README.md) |
+| 059214 | [Implement A Searchable Faq — Science Fair](Project_059214/README.md) |
+| 059215 | [Implement A Searchable Faq — Animal Shelter](Project_059215/README.md) |
+| 059216 | [Implement A Searchable Faq — Local History Archive](Project_059216/README.md) |
+| 059217 | [Implement A Searchable Faq — Neighborhood Events](Project_059217/README.md) |
+| 059218 | [Implement A Searchable Faq — Bike Share Station](Project_059218/README.md) |
+| 059219 | [Implement A Searchable Faq — School Timetable](Project_059219/README.md) |
+| 059220 | [Implement A Searchable Faq — Art Gallery](Project_059220/README.md) |
+| 059221 | [Implement A Searchable Faq — Community Health Education](Project_059221/README.md) |
+| 059222 | [Implement A Searchable Faq — Food Donation Inventory](Project_059222/README.md) |
+| 059223 | [Implement A Searchable Faq — Language Learning Group](Project_059223/README.md) |
+| 059224 | [Implement A Searchable Faq — Public Park Maintenance](Project_059224/README.md) |
+| 059225 | [Implement A Searchable Faq — Energy Usage Sample](Project_059225/README.md) |
+| 059226 | [Implement A Searchable Faq — Water Consumption Sample](Project_059226/README.md) |
+| 059227 | [Implement A Searchable Faq — School Equipment Checkout](Project_059227/README.md) |
+| 059228 | [Implement A Searchable Faq — Charity Fundraiser](Project_059228/README.md) |
+| 059229 | [Implement A Searchable Faq — Music Practice Log](Project_059229/README.md) |
+| 059230 | [Implement A Searchable Faq — Reading Challenge](Project_059230/README.md) |
+| 059231 | [Implement A Searchable Faq — Online Course Catalog](Project_059231/README.md) |
+| 059232 | [Implement A Searchable Faq — Farmers Market](Project_059232/README.md) |
+| 059233 | [Implement A Searchable Faq — Accessible Travel Guide](Project_059233/README.md) |
+| 059234 | [Implement A Searchable Faq — Wildlife Observation](Project_059234/README.md) |
+| 059235 | [Implement A Searchable Faq — Campus Room Booking](Project_059235/README.md) |
+| 059236 | [Implement A Searchable Faq — Photography Collection](Project_059236/README.md) |
+| 059237 | [Implement A Searchable Faq — Study Planner](Project_059237/README.md) |
+| 059238 | [Implement A Searchable Faq — Plant Nursery](Project_059238/README.md) |
+| 059239 | [Implement A Searchable Faq — Makerspace Equipment](Project_059239/README.md) |
+| 059240 | [Implement A Searchable Faq — Heritage Trail](Project_059240/README.md) |
+| 059241 | [Implement A Searchable Faq — Community Workshop](Project_059241/README.md) |
+| 059242 | [Implement A Searchable Faq — Movie Review Collection](Project_059242/README.md) |
+| 059243 | [Implement A Searchable Faq — Digital Recipe Book](Project_059243/README.md) |
+| 059244 | [Implement A Searchable Faq — School Newsletter](Project_059244/README.md) |
+| 059245 | [Implement A Searchable Faq — Science Experiment Log](Project_059245/README.md) |
+| 059246 | [Implement A Searchable Faq — Fictional Retail Store](Project_059246/README.md) |
+| 059247 | [Implement A Searchable Faq — Board Game Collection](Project_059247/README.md) |
+| 059248 | [Implement A Searchable Faq — Conference Schedule](Project_059248/README.md) |
+| 059249 | [Implement A Searchable Faq — Public Datasets Catalog](Project_059249/README.md) |
+| 059250 | [Implement A Searchable Faq — Personal Knowledge Base](Project_059250/README.md) |
+| 059251 | [Develop A Chart Export Tool — School Library](Project_059251/README.md) |
+| 059252 | [Develop A Chart Export Tool — Community Garden](Project_059252/README.md) |
+| 059253 | [Develop A Chart Export Tool — Public Transport Timetable](Project_059253/README.md) |
+| 059254 | [Develop A Chart Export Tool — Museum Exhibit](Project_059254/README.md) |
+| 059255 | [Develop A Chart Export Tool — Local Weather Archive](Project_059255/README.md) |
+| 059256 | [Develop A Chart Export Tool — Student Club](Project_059256/README.md) |
+| 059257 | [Develop A Chart Export Tool — Sports Tournament](Project_059257/README.md) |
+| 059258 | [Develop A Chart Export Tool — Recycling Program](Project_059258/README.md) |
+| 059259 | [Develop A Chart Export Tool — City Tree Inventory](Project_059259/README.md) |
+| 059260 | [Develop A Chart Export Tool — Classroom Attendance](Project_059260/README.md) |
+| 059261 | [Develop A Chart Export Tool — Volunteer Roster](Project_059261/README.md) |
+| 059262 | [Develop A Chart Export Tool — Small Bookstore](Project_059262/README.md) |
+| 059263 | [Develop A Chart Export Tool — Campus Cafeteria](Project_059263/README.md) |
+| 059264 | [Develop A Chart Export Tool — Science Fair](Project_059264/README.md) |
+| 059265 | [Develop A Chart Export Tool — Animal Shelter](Project_059265/README.md) |
+| 059266 | [Develop A Chart Export Tool — Local History Archive](Project_059266/README.md) |
+| 059267 | [Develop A Chart Export Tool — Neighborhood Events](Project_059267/README.md) |
+| 059268 | [Develop A Chart Export Tool — Bike Share Station](Project_059268/README.md) |
+| 059269 | [Develop A Chart Export Tool — School Timetable](Project_059269/README.md) |
+| 059270 | [Develop A Chart Export Tool — Art Gallery](Project_059270/README.md) |
+| 059271 | [Develop A Chart Export Tool — Community Health Education](Project_059271/README.md) |
+| 059272 | [Develop A Chart Export Tool — Food Donation Inventory](Project_059272/README.md) |
+| 059273 | [Develop A Chart Export Tool — Language Learning Group](Project_059273/README.md) |
+| 059274 | [Develop A Chart Export Tool — Public Park Maintenance](Project_059274/README.md) |
+| 059275 | [Develop A Chart Export Tool — Energy Usage Sample](Project_059275/README.md) |
+| 059276 | [Develop A Chart Export Tool — Water Consumption Sample](Project_059276/README.md) |
+| 059277 | [Develop A Chart Export Tool — School Equipment Checkout](Project_059277/README.md) |
+| 059278 | [Develop A Chart Export Tool — Charity Fundraiser](Project_059278/README.md) |
+| 059279 | [Develop A Chart Export Tool — Music Practice Log](Project_059279/README.md) |
+| 059280 | [Develop A Chart Export Tool — Reading Challenge](Project_059280/README.md) |
+| 059281 | [Develop A Chart Export Tool — Online Course Catalog](Project_059281/README.md) |
+| 059282 | [Develop A Chart Export Tool — Farmers Market](Project_059282/README.md) |
+| 059283 | [Develop A Chart Export Tool — Accessible Travel Guide](Project_059283/README.md) |
+| 059284 | [Develop A Chart Export Tool — Wildlife Observation](Project_059284/README.md) |
+| 059285 | [Develop A Chart Export Tool — Campus Room Booking](Project_059285/README.md) |
+| 059286 | [Develop A Chart Export Tool — Photography Collection](Project_059286/README.md) |
+| 059287 | [Develop A Chart Export Tool — Study Planner](Project_059287/README.md) |
+| 059288 | [Develop A Chart Export Tool — Plant Nursery](Project_059288/README.md) |
+| 059289 | [Develop A Chart Export Tool — Makerspace Equipment](Project_059289/README.md) |
+| 059290 | [Develop A Chart Export Tool — Heritage Trail](Project_059290/README.md) |
+| 059291 | [Develop A Chart Export Tool — Community Workshop](Project_059291/README.md) |
+| 059292 | [Develop A Chart Export Tool — Movie Review Collection](Project_059292/README.md) |
+| 059293 | [Develop A Chart Export Tool — Digital Recipe Book](Project_059293/README.md) |
+| 059294 | [Develop A Chart Export Tool — School Newsletter](Project_059294/README.md) |
+| 059295 | [Develop A Chart Export Tool — Science Experiment Log](Project_059295/README.md) |
+| 059296 | [Develop A Chart Export Tool — Fictional Retail Store](Project_059296/README.md) |
+| 059297 | [Develop A Chart Export Tool — Board Game Collection](Project_059297/README.md) |
+| 059298 | [Develop A Chart Export Tool — Conference Schedule](Project_059298/README.md) |
+| 059299 | [Develop A Chart Export Tool — Public Datasets Catalog](Project_059299/README.md) |
+| 059300 | [Develop A Chart Export Tool — Personal Knowledge Base](Project_059300/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
