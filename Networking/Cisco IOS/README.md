@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007078 | [Cisco IOS: Monitoring — Recovery for Offline Classroom](Project_007078/README.md) |
 | 007079 | [Cisco IOS: Monitoring — Reporting for Offline Classroom](Project_007079/README.md) |
 | 007080 | [Cisco IOS: Monitoring — Usability Improvement for Offline Classroom](Project_007080/README.md) |
+| 007081 | [Cisco IOS: Monitoring — Baseline Setup for Single-Host Lab](Project_007081/README.md) |
+| 007082 | [Cisco IOS: Monitoring — Automation for Single-Host Lab](Project_007082/README.md) |
+| 007083 | [Cisco IOS: Monitoring — Recovery for Single-Host Lab](Project_007083/README.md) |
+| 007084 | [Cisco IOS: Monitoring — Reporting for Single-Host Lab](Project_007084/README.md) |
+| 007085 | [Cisco IOS: Monitoring — Usability Improvement for Single-Host Lab](Project_007085/README.md) |
+| 007086 | [Cisco IOS: Monitoring — Baseline Setup for Two-Node Lab](Project_007086/README.md) |
+| 007087 | [Cisco IOS: Monitoring — Automation for Two-Node Lab](Project_007087/README.md) |
+| 007088 | [Cisco IOS: Monitoring — Recovery for Two-Node Lab](Project_007088/README.md) |
+| 007089 | [Cisco IOS: Monitoring — Reporting for Two-Node Lab](Project_007089/README.md) |
+| 007090 | [Cisco IOS: Monitoring — Usability Improvement for Two-Node Lab](Project_007090/README.md) |
+| 007091 | [Cisco IOS: Monitoring — Baseline Setup for Help Desk](Project_007091/README.md) |
+| 007092 | [Cisco IOS: Monitoring — Automation for Help Desk](Project_007092/README.md) |
+| 007093 | [Cisco IOS: Monitoring — Recovery for Help Desk](Project_007093/README.md) |
+| 007094 | [Cisco IOS: Monitoring — Reporting for Help Desk](Project_007094/README.md) |
+| 007095 | [Cisco IOS: Monitoring — Usability Improvement for Help Desk](Project_007095/README.md) |
+| 007096 | [Cisco IOS: Monitoring — Baseline Setup for Portfolio Demo](Project_007096/README.md) |
+| 007097 | [Cisco IOS: Monitoring — Automation for Portfolio Demo](Project_007097/README.md) |
+| 007098 | [Cisco IOS: Monitoring — Recovery for Portfolio Demo](Project_007098/README.md) |
+| 007099 | [Cisco IOS: Monitoring — Reporting for Portfolio Demo](Project_007099/README.md) |
+| 007100 | [Cisco IOS: Monitoring — Usability Improvement for Portfolio Demo](Project_007100/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
