@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 260
+**Projects documented** 280
 
 ## Technology and setup
 
@@ -274,5 +274,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008258 | [VirtualBox: Data Import — Recovery for Small Business](Project_008258/README.md) |
 | 008259 | [VirtualBox: Data Import — Reporting for Small Business](Project_008259/README.md) |
 | 008260 | [VirtualBox: Data Import — Usability Improvement for Small Business](Project_008260/README.md) |
+| 008261 | [VirtualBox: Data Import — Baseline Setup for Home Development](Project_008261/README.md) |
+| 008262 | [VirtualBox: Data Import — Automation for Home Development](Project_008262/README.md) |
+| 008263 | [VirtualBox: Data Import — Recovery for Home Development](Project_008263/README.md) |
+| 008264 | [VirtualBox: Data Import — Reporting for Home Development](Project_008264/README.md) |
+| 008265 | [VirtualBox: Data Import — Usability Improvement for Home Development](Project_008265/README.md) |
+| 008266 | [VirtualBox: Data Import — Baseline Setup for Public Dataset](Project_008266/README.md) |
+| 008267 | [VirtualBox: Data Import — Automation for Public Dataset](Project_008267/README.md) |
+| 008268 | [VirtualBox: Data Import — Recovery for Public Dataset](Project_008268/README.md) |
+| 008269 | [VirtualBox: Data Import — Reporting for Public Dataset](Project_008269/README.md) |
+| 008270 | [VirtualBox: Data Import — Usability Improvement for Public Dataset](Project_008270/README.md) |
+| 008271 | [VirtualBox: Data Import — Baseline Setup for Branch Office Simulator](Project_008271/README.md) |
+| 008272 | [VirtualBox: Data Import — Automation for Branch Office Simulator](Project_008272/README.md) |
+| 008273 | [VirtualBox: Data Import — Recovery for Branch Office Simulator](Project_008273/README.md) |
+| 008274 | [VirtualBox: Data Import — Reporting for Branch Office Simulator](Project_008274/README.md) |
+| 008275 | [VirtualBox: Data Import — Usability Improvement for Branch Office Simulator](Project_008275/README.md) |
+| 008276 | [VirtualBox: Data Import — Baseline Setup for Offline Classroom](Project_008276/README.md) |
+| 008277 | [VirtualBox: Data Import — Automation for Offline Classroom](Project_008277/README.md) |
+| 008278 | [VirtualBox: Data Import — Recovery for Offline Classroom](Project_008278/README.md) |
+| 008279 | [VirtualBox: Data Import — Reporting for Offline Classroom](Project_008279/README.md) |
+| 008280 | [VirtualBox: Data Import — Usability Improvement for Offline Classroom](Project_008280/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
