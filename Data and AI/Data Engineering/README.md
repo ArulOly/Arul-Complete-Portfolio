@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 1,900 of 2,000
+**Documented** 2,000 of 2,000
 
 ## Projects
 
@@ -1908,5 +1908,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 059898 | [Build A Report Scheduling Simulator — Conference Schedule](Project_059898/README.md) |
 | 059899 | [Build A Report Scheduling Simulator — Public Datasets Catalog](Project_059899/README.md) |
 | 059900 | [Build A Report Scheduling Simulator — Personal Knowledge Base](Project_059900/README.md) |
+| 059901 | [Design A Tutorial Walkthrough — School Library](Project_059901/README.md) |
+| 059902 | [Design A Tutorial Walkthrough — Community Garden](Project_059902/README.md) |
+| 059903 | [Design A Tutorial Walkthrough — Public Transport Timetable](Project_059903/README.md) |
+| 059904 | [Design A Tutorial Walkthrough — Museum Exhibit](Project_059904/README.md) |
+| 059905 | [Design A Tutorial Walkthrough — Local Weather Archive](Project_059905/README.md) |
+| 059906 | [Design A Tutorial Walkthrough — Student Club](Project_059906/README.md) |
+| 059907 | [Design A Tutorial Walkthrough — Sports Tournament](Project_059907/README.md) |
+| 059908 | [Design A Tutorial Walkthrough — Recycling Program](Project_059908/README.md) |
+| 059909 | [Design A Tutorial Walkthrough — City Tree Inventory](Project_059909/README.md) |
+| 059910 | [Design A Tutorial Walkthrough — Classroom Attendance](Project_059910/README.md) |
+| 059911 | [Design A Tutorial Walkthrough — Volunteer Roster](Project_059911/README.md) |
+| 059912 | [Design A Tutorial Walkthrough — Small Bookstore](Project_059912/README.md) |
+| 059913 | [Design A Tutorial Walkthrough — Campus Cafeteria](Project_059913/README.md) |
+| 059914 | [Design A Tutorial Walkthrough — Science Fair](Project_059914/README.md) |
+| 059915 | [Design A Tutorial Walkthrough — Animal Shelter](Project_059915/README.md) |
+| 059916 | [Design A Tutorial Walkthrough — Local History Archive](Project_059916/README.md) |
+| 059917 | [Design A Tutorial Walkthrough — Neighborhood Events](Project_059917/README.md) |
+| 059918 | [Design A Tutorial Walkthrough — Bike Share Station](Project_059918/README.md) |
+| 059919 | [Design A Tutorial Walkthrough — School Timetable](Project_059919/README.md) |
+| 059920 | [Design A Tutorial Walkthrough — Art Gallery](Project_059920/README.md) |
+| 059921 | [Design A Tutorial Walkthrough — Community Health Education](Project_059921/README.md) |
+| 059922 | [Design A Tutorial Walkthrough — Food Donation Inventory](Project_059922/README.md) |
+| 059923 | [Design A Tutorial Walkthrough — Language Learning Group](Project_059923/README.md) |
+| 059924 | [Design A Tutorial Walkthrough — Public Park Maintenance](Project_059924/README.md) |
+| 059925 | [Design A Tutorial Walkthrough — Energy Usage Sample](Project_059925/README.md) |
+| 059926 | [Design A Tutorial Walkthrough — Water Consumption Sample](Project_059926/README.md) |
+| 059927 | [Design A Tutorial Walkthrough — School Equipment Checkout](Project_059927/README.md) |
+| 059928 | [Design A Tutorial Walkthrough — Charity Fundraiser](Project_059928/README.md) |
+| 059929 | [Design A Tutorial Walkthrough — Music Practice Log](Project_059929/README.md) |
+| 059930 | [Design A Tutorial Walkthrough — Reading Challenge](Project_059930/README.md) |
+| 059931 | [Design A Tutorial Walkthrough — Online Course Catalog](Project_059931/README.md) |
+| 059932 | [Design A Tutorial Walkthrough — Farmers Market](Project_059932/README.md) |
+| 059933 | [Design A Tutorial Walkthrough — Accessible Travel Guide](Project_059933/README.md) |
+| 059934 | [Design A Tutorial Walkthrough — Wildlife Observation](Project_059934/README.md) |
+| 059935 | [Design A Tutorial Walkthrough — Campus Room Booking](Project_059935/README.md) |
+| 059936 | [Design A Tutorial Walkthrough — Photography Collection](Project_059936/README.md) |
+| 059937 | [Design A Tutorial Walkthrough — Study Planner](Project_059937/README.md) |
+| 059938 | [Design A Tutorial Walkthrough — Plant Nursery](Project_059938/README.md) |
+| 059939 | [Design A Tutorial Walkthrough — Makerspace Equipment](Project_059939/README.md) |
+| 059940 | [Design A Tutorial Walkthrough — Heritage Trail](Project_059940/README.md) |
+| 059941 | [Design A Tutorial Walkthrough — Community Workshop](Project_059941/README.md) |
+| 059942 | [Design A Tutorial Walkthrough — Movie Review Collection](Project_059942/README.md) |
+| 059943 | [Design A Tutorial Walkthrough — Digital Recipe Book](Project_059943/README.md) |
+| 059944 | [Design A Tutorial Walkthrough — School Newsletter](Project_059944/README.md) |
+| 059945 | [Design A Tutorial Walkthrough — Science Experiment Log](Project_059945/README.md) |
+| 059946 | [Design A Tutorial Walkthrough — Fictional Retail Store](Project_059946/README.md) |
+| 059947 | [Design A Tutorial Walkthrough — Board Game Collection](Project_059947/README.md) |
+| 059948 | [Design A Tutorial Walkthrough — Conference Schedule](Project_059948/README.md) |
+| 059949 | [Design A Tutorial Walkthrough — Public Datasets Catalog](Project_059949/README.md) |
+| 059950 | [Design A Tutorial Walkthrough — Personal Knowledge Base](Project_059950/README.md) |
+| 059951 | [Create A Project Handover Pack — School Library](Project_059951/README.md) |
+| 059952 | [Create A Project Handover Pack — Community Garden](Project_059952/README.md) |
+| 059953 | [Create A Project Handover Pack — Public Transport Timetable](Project_059953/README.md) |
+| 059954 | [Create A Project Handover Pack — Museum Exhibit](Project_059954/README.md) |
+| 059955 | [Create A Project Handover Pack — Local Weather Archive](Project_059955/README.md) |
+| 059956 | [Create A Project Handover Pack — Student Club](Project_059956/README.md) |
+| 059957 | [Create A Project Handover Pack — Sports Tournament](Project_059957/README.md) |
+| 059958 | [Create A Project Handover Pack — Recycling Program](Project_059958/README.md) |
+| 059959 | [Create A Project Handover Pack — City Tree Inventory](Project_059959/README.md) |
+| 059960 | [Create A Project Handover Pack — Classroom Attendance](Project_059960/README.md) |
+| 059961 | [Create A Project Handover Pack — Volunteer Roster](Project_059961/README.md) |
+| 059962 | [Create A Project Handover Pack — Small Bookstore](Project_059962/README.md) |
+| 059963 | [Create A Project Handover Pack — Campus Cafeteria](Project_059963/README.md) |
+| 059964 | [Create A Project Handover Pack — Science Fair](Project_059964/README.md) |
+| 059965 | [Create A Project Handover Pack — Animal Shelter](Project_059965/README.md) |
+| 059966 | [Create A Project Handover Pack — Local History Archive](Project_059966/README.md) |
+| 059967 | [Create A Project Handover Pack — Neighborhood Events](Project_059967/README.md) |
+| 059968 | [Create A Project Handover Pack — Bike Share Station](Project_059968/README.md) |
+| 059969 | [Create A Project Handover Pack — School Timetable](Project_059969/README.md) |
+| 059970 | [Create A Project Handover Pack — Art Gallery](Project_059970/README.md) |
+| 059971 | [Create A Project Handover Pack — Community Health Education](Project_059971/README.md) |
+| 059972 | [Create A Project Handover Pack — Food Donation Inventory](Project_059972/README.md) |
+| 059973 | [Create A Project Handover Pack — Language Learning Group](Project_059973/README.md) |
+| 059974 | [Create A Project Handover Pack — Public Park Maintenance](Project_059974/README.md) |
+| 059975 | [Create A Project Handover Pack — Energy Usage Sample](Project_059975/README.md) |
+| 059976 | [Create A Project Handover Pack — Water Consumption Sample](Project_059976/README.md) |
+| 059977 | [Create A Project Handover Pack — School Equipment Checkout](Project_059977/README.md) |
+| 059978 | [Create A Project Handover Pack — Charity Fundraiser](Project_059978/README.md) |
+| 059979 | [Create A Project Handover Pack — Music Practice Log](Project_059979/README.md) |
+| 059980 | [Create A Project Handover Pack — Reading Challenge](Project_059980/README.md) |
+| 059981 | [Create A Project Handover Pack — Online Course Catalog](Project_059981/README.md) |
+| 059982 | [Create A Project Handover Pack — Farmers Market](Project_059982/README.md) |
+| 059983 | [Create A Project Handover Pack — Accessible Travel Guide](Project_059983/README.md) |
+| 059984 | [Create A Project Handover Pack — Wildlife Observation](Project_059984/README.md) |
+| 059985 | [Create A Project Handover Pack — Campus Room Booking](Project_059985/README.md) |
+| 059986 | [Create A Project Handover Pack — Photography Collection](Project_059986/README.md) |
+| 059987 | [Create A Project Handover Pack — Study Planner](Project_059987/README.md) |
+| 059988 | [Create A Project Handover Pack — Plant Nursery](Project_059988/README.md) |
+| 059989 | [Create A Project Handover Pack — Makerspace Equipment](Project_059989/README.md) |
+| 059990 | [Create A Project Handover Pack — Heritage Trail](Project_059990/README.md) |
+| 059991 | [Create A Project Handover Pack — Community Workshop](Project_059991/README.md) |
+| 059992 | [Create A Project Handover Pack — Movie Review Collection](Project_059992/README.md) |
+| 059993 | [Create A Project Handover Pack — Digital Recipe Book](Project_059993/README.md) |
+| 059994 | [Create A Project Handover Pack — School Newsletter](Project_059994/README.md) |
+| 059995 | [Create A Project Handover Pack — Science Experiment Log](Project_059995/README.md) |
+| 059996 | [Create A Project Handover Pack — Fictional Retail Store](Project_059996/README.md) |
+| 059997 | [Create A Project Handover Pack — Board Game Collection](Project_059997/README.md) |
+| 059998 | [Create A Project Handover Pack — Conference Schedule](Project_059998/README.md) |
+| 059999 | [Create A Project Handover Pack — Public Datasets Catalog](Project_059999/README.md) |
+| 060000 | [Create A Project Handover Pack — Personal Knowledge Base](Project_060000/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
