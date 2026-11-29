@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007458 | [Cisco IOS: Scheduled Reporting — Recovery for Small Business](Project_007458/README.md) |
 | 007459 | [Cisco IOS: Scheduled Reporting — Reporting for Small Business](Project_007459/README.md) |
 | 007460 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Small Business](Project_007460/README.md) |
+| 007461 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Home Development](Project_007461/README.md) |
+| 007462 | [Cisco IOS: Scheduled Reporting — Automation for Home Development](Project_007462/README.md) |
+| 007463 | [Cisco IOS: Scheduled Reporting — Recovery for Home Development](Project_007463/README.md) |
+| 007464 | [Cisco IOS: Scheduled Reporting — Reporting for Home Development](Project_007464/README.md) |
+| 007465 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Home Development](Project_007465/README.md) |
+| 007466 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Public Dataset](Project_007466/README.md) |
+| 007467 | [Cisco IOS: Scheduled Reporting — Automation for Public Dataset](Project_007467/README.md) |
+| 007468 | [Cisco IOS: Scheduled Reporting — Recovery for Public Dataset](Project_007468/README.md) |
+| 007469 | [Cisco IOS: Scheduled Reporting — Reporting for Public Dataset](Project_007469/README.md) |
+| 007470 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Public Dataset](Project_007470/README.md) |
+| 007471 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_007471/README.md) |
+| 007472 | [Cisco IOS: Scheduled Reporting — Automation for Branch Office Simulator](Project_007472/README.md) |
+| 007473 | [Cisco IOS: Scheduled Reporting — Recovery for Branch Office Simulator](Project_007473/README.md) |
+| 007474 | [Cisco IOS: Scheduled Reporting — Reporting for Branch Office Simulator](Project_007474/README.md) |
+| 007475 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_007475/README.md) |
+| 007476 | [Cisco IOS: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_007476/README.md) |
+| 007477 | [Cisco IOS: Scheduled Reporting — Automation for Offline Classroom](Project_007477/README.md) |
+| 007478 | [Cisco IOS: Scheduled Reporting — Recovery for Offline Classroom](Project_007478/README.md) |
+| 007479 | [Cisco IOS: Scheduled Reporting — Reporting for Offline Classroom](Project_007479/README.md) |
+| 007480 | [Cisco IOS: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_007480/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
