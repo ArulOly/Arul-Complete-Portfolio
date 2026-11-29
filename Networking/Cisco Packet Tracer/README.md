@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 780
+**Projects documented** 800
 
 ## Technology and setup
 
@@ -794,5 +794,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006778 | [Cisco Packet Tracer: Data Validation — Recovery for Offline Classroom](Project_006778/README.md) |
 | 006779 | [Cisco Packet Tracer: Data Validation — Reporting for Offline Classroom](Project_006779/README.md) |
 | 006780 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Offline Classroom](Project_006780/README.md) |
+| 006781 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Single-Host Lab](Project_006781/README.md) |
+| 006782 | [Cisco Packet Tracer: Data Validation — Automation for Single-Host Lab](Project_006782/README.md) |
+| 006783 | [Cisco Packet Tracer: Data Validation — Recovery for Single-Host Lab](Project_006783/README.md) |
+| 006784 | [Cisco Packet Tracer: Data Validation — Reporting for Single-Host Lab](Project_006784/README.md) |
+| 006785 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Single-Host Lab](Project_006785/README.md) |
+| 006786 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Two-Node Lab](Project_006786/README.md) |
+| 006787 | [Cisco Packet Tracer: Data Validation — Automation for Two-Node Lab](Project_006787/README.md) |
+| 006788 | [Cisco Packet Tracer: Data Validation — Recovery for Two-Node Lab](Project_006788/README.md) |
+| 006789 | [Cisco Packet Tracer: Data Validation — Reporting for Two-Node Lab](Project_006789/README.md) |
+| 006790 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Two-Node Lab](Project_006790/README.md) |
+| 006791 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Help Desk](Project_006791/README.md) |
+| 006792 | [Cisco Packet Tracer: Data Validation — Automation for Help Desk](Project_006792/README.md) |
+| 006793 | [Cisco Packet Tracer: Data Validation — Recovery for Help Desk](Project_006793/README.md) |
+| 006794 | [Cisco Packet Tracer: Data Validation — Reporting for Help Desk](Project_006794/README.md) |
+| 006795 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Help Desk](Project_006795/README.md) |
+| 006796 | [Cisco Packet Tracer: Data Validation — Baseline Setup for Portfolio Demo](Project_006796/README.md) |
+| 006797 | [Cisco Packet Tracer: Data Validation — Automation for Portfolio Demo](Project_006797/README.md) |
+| 006798 | [Cisco Packet Tracer: Data Validation — Recovery for Portfolio Demo](Project_006798/README.md) |
+| 006799 | [Cisco Packet Tracer: Data Validation — Reporting for Portfolio Demo](Project_006799/README.md) |
+| 006800 | [Cisco Packet Tracer: Data Validation — Usability Improvement for Portfolio Demo](Project_006800/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
