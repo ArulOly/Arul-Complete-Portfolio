@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012918 | [OPNsense: Visual Reporting — Recovery for Public Dataset](Project_012918/README.md) |
 | 012919 | [OPNsense: Visual Reporting — Reporting for Public Dataset](Project_012919/README.md) |
 | 012920 | [OPNsense: Visual Reporting — Usability Improvement for Public Dataset](Project_012920/README.md) |
+| 012921 | [OPNsense: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_012921/README.md) |
+| 012922 | [OPNsense: Visual Reporting — Automation for Branch Office Simulator](Project_012922/README.md) |
+| 012923 | [OPNsense: Visual Reporting — Recovery for Branch Office Simulator](Project_012923/README.md) |
+| 012924 | [OPNsense: Visual Reporting — Reporting for Branch Office Simulator](Project_012924/README.md) |
+| 012925 | [OPNsense: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_012925/README.md) |
+| 012926 | [OPNsense: Visual Reporting — Baseline Setup for Offline Classroom](Project_012926/README.md) |
+| 012927 | [OPNsense: Visual Reporting — Automation for Offline Classroom](Project_012927/README.md) |
+| 012928 | [OPNsense: Visual Reporting — Recovery for Offline Classroom](Project_012928/README.md) |
+| 012929 | [OPNsense: Visual Reporting — Reporting for Offline Classroom](Project_012929/README.md) |
+| 012930 | [OPNsense: Visual Reporting — Usability Improvement for Offline Classroom](Project_012930/README.md) |
+| 012931 | [OPNsense: Visual Reporting — Baseline Setup for Single-Host Lab](Project_012931/README.md) |
+| 012932 | [OPNsense: Visual Reporting — Automation for Single-Host Lab](Project_012932/README.md) |
+| 012933 | [OPNsense: Visual Reporting — Recovery for Single-Host Lab](Project_012933/README.md) |
+| 012934 | [OPNsense: Visual Reporting — Reporting for Single-Host Lab](Project_012934/README.md) |
+| 012935 | [OPNsense: Visual Reporting — Usability Improvement for Single-Host Lab](Project_012935/README.md) |
+| 012936 | [OPNsense: Visual Reporting — Baseline Setup for Two-Node Lab](Project_012936/README.md) |
+| 012937 | [OPNsense: Visual Reporting — Automation for Two-Node Lab](Project_012937/README.md) |
+| 012938 | [OPNsense: Visual Reporting — Recovery for Two-Node Lab](Project_012938/README.md) |
+| 012939 | [OPNsense: Visual Reporting — Reporting for Two-Node Lab](Project_012939/README.md) |
+| 012940 | [OPNsense: Visual Reporting — Usability Improvement for Two-Node Lab](Project_012940/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
