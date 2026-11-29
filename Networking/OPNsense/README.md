@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 880
+**Projects documented** 900
 
 ## Technology and setup
 
@@ -894,5 +894,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012878 | [OPNsense: Automation — Recovery for Offline Classroom](Project_012878/README.md) |
 | 012879 | [OPNsense: Automation — Reporting for Offline Classroom](Project_012879/README.md) |
 | 012880 | [OPNsense: Automation — Usability Improvement for Offline Classroom](Project_012880/README.md) |
+| 012881 | [OPNsense: Automation — Baseline Setup for Single-Host Lab](Project_012881/README.md) |
+| 012882 | [OPNsense: Automation — Automation for Single-Host Lab](Project_012882/README.md) |
+| 012883 | [OPNsense: Automation — Recovery for Single-Host Lab](Project_012883/README.md) |
+| 012884 | [OPNsense: Automation — Reporting for Single-Host Lab](Project_012884/README.md) |
+| 012885 | [OPNsense: Automation — Usability Improvement for Single-Host Lab](Project_012885/README.md) |
+| 012886 | [OPNsense: Automation — Baseline Setup for Two-Node Lab](Project_012886/README.md) |
+| 012887 | [OPNsense: Automation — Automation for Two-Node Lab](Project_012887/README.md) |
+| 012888 | [OPNsense: Automation — Recovery for Two-Node Lab](Project_012888/README.md) |
+| 012889 | [OPNsense: Automation — Reporting for Two-Node Lab](Project_012889/README.md) |
+| 012890 | [OPNsense: Automation — Usability Improvement for Two-Node Lab](Project_012890/README.md) |
+| 012891 | [OPNsense: Automation — Baseline Setup for Help Desk](Project_012891/README.md) |
+| 012892 | [OPNsense: Automation — Automation for Help Desk](Project_012892/README.md) |
+| 012893 | [OPNsense: Automation — Recovery for Help Desk](Project_012893/README.md) |
+| 012894 | [OPNsense: Automation — Reporting for Help Desk](Project_012894/README.md) |
+| 012895 | [OPNsense: Automation — Usability Improvement for Help Desk](Project_012895/README.md) |
+| 012896 | [OPNsense: Automation — Baseline Setup for Portfolio Demo](Project_012896/README.md) |
+| 012897 | [OPNsense: Automation — Automation for Portfolio Demo](Project_012897/README.md) |
+| 012898 | [OPNsense: Automation — Recovery for Portfolio Demo](Project_012898/README.md) |
+| 012899 | [OPNsense: Automation — Reporting for Portfolio Demo](Project_012899/README.md) |
+| 012900 | [OPNsense: Automation — Usability Improvement for Portfolio Demo](Project_012900/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
