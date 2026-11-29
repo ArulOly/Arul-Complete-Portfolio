@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008098 | [VirtualBox: Monitoring — Recovery for Portfolio Demo](Project_008098/README.md) |
 | 008099 | [VirtualBox: Monitoring — Reporting for Portfolio Demo](Project_008099/README.md) |
 | 008100 | [VirtualBox: Monitoring — Usability Improvement for Portfolio Demo](Project_008100/README.md) |
+| 008101 | [VirtualBox: Audit — Baseline Setup for School Lab](Project_008101/README.md) |
+| 008102 | [VirtualBox: Audit — Automation for School Lab](Project_008102/README.md) |
+| 008103 | [VirtualBox: Audit — Recovery for School Lab](Project_008103/README.md) |
+| 008104 | [VirtualBox: Audit — Reporting for School Lab](Project_008104/README.md) |
+| 008105 | [VirtualBox: Audit — Usability Improvement for School Lab](Project_008105/README.md) |
+| 008106 | [VirtualBox: Audit — Baseline Setup for Small Business](Project_008106/README.md) |
+| 008107 | [VirtualBox: Audit — Automation for Small Business](Project_008107/README.md) |
+| 008108 | [VirtualBox: Audit — Recovery for Small Business](Project_008108/README.md) |
+| 008109 | [VirtualBox: Audit — Reporting for Small Business](Project_008109/README.md) |
+| 008110 | [VirtualBox: Audit — Usability Improvement for Small Business](Project_008110/README.md) |
+| 008111 | [VirtualBox: Audit — Baseline Setup for Home Development](Project_008111/README.md) |
+| 008112 | [VirtualBox: Audit — Automation for Home Development](Project_008112/README.md) |
+| 008113 | [VirtualBox: Audit — Recovery for Home Development](Project_008113/README.md) |
+| 008114 | [VirtualBox: Audit — Reporting for Home Development](Project_008114/README.md) |
+| 008115 | [VirtualBox: Audit — Usability Improvement for Home Development](Project_008115/README.md) |
+| 008116 | [VirtualBox: Audit — Baseline Setup for Public Dataset](Project_008116/README.md) |
+| 008117 | [VirtualBox: Audit — Automation for Public Dataset](Project_008117/README.md) |
+| 008118 | [VirtualBox: Audit — Recovery for Public Dataset](Project_008118/README.md) |
+| 008119 | [VirtualBox: Audit — Reporting for Public Dataset](Project_008119/README.md) |
+| 008120 | [VirtualBox: Audit — Usability Improvement for Public Dataset](Project_008120/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
