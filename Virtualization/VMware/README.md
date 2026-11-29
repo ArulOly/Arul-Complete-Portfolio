@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VMware. Each project includes
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ VMware practice commands and a portable shell check for synthetic observations. 
 | 009158 | [VMware: Log Analysis — Recovery for Small Business](Project_009158/README.md) |
 | 009159 | [VMware: Log Analysis — Reporting for Small Business](Project_009159/README.md) |
 | 009160 | [VMware: Log Analysis — Usability Improvement for Small Business](Project_009160/README.md) |
+| 009161 | [VMware: Log Analysis — Baseline Setup for Home Development](Project_009161/README.md) |
+| 009162 | [VMware: Log Analysis — Automation for Home Development](Project_009162/README.md) |
+| 009163 | [VMware: Log Analysis — Recovery for Home Development](Project_009163/README.md) |
+| 009164 | [VMware: Log Analysis — Reporting for Home Development](Project_009164/README.md) |
+| 009165 | [VMware: Log Analysis — Usability Improvement for Home Development](Project_009165/README.md) |
+| 009166 | [VMware: Log Analysis — Baseline Setup for Public Dataset](Project_009166/README.md) |
+| 009167 | [VMware: Log Analysis — Automation for Public Dataset](Project_009167/README.md) |
+| 009168 | [VMware: Log Analysis — Recovery for Public Dataset](Project_009168/README.md) |
+| 009169 | [VMware: Log Analysis — Reporting for Public Dataset](Project_009169/README.md) |
+| 009170 | [VMware: Log Analysis — Usability Improvement for Public Dataset](Project_009170/README.md) |
+| 009171 | [VMware: Log Analysis — Baseline Setup for Branch Office Simulator](Project_009171/README.md) |
+| 009172 | [VMware: Log Analysis — Automation for Branch Office Simulator](Project_009172/README.md) |
+| 009173 | [VMware: Log Analysis — Recovery for Branch Office Simulator](Project_009173/README.md) |
+| 009174 | [VMware: Log Analysis — Reporting for Branch Office Simulator](Project_009174/README.md) |
+| 009175 | [VMware: Log Analysis — Usability Improvement for Branch Office Simulator](Project_009175/README.md) |
+| 009176 | [VMware: Log Analysis — Baseline Setup for Offline Classroom](Project_009176/README.md) |
+| 009177 | [VMware: Log Analysis — Automation for Offline Classroom](Project_009177/README.md) |
+| 009178 | [VMware: Log Analysis — Recovery for Offline Classroom](Project_009178/README.md) |
+| 009179 | [VMware: Log Analysis — Reporting for Offline Classroom](Project_009179/README.md) |
+| 009180 | [VMware: Log Analysis — Usability Improvement for Offline Classroom](Project_009180/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
