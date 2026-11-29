@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 40
+**Projects documented** 60
 
 ## Technology and setup
 
@@ -54,5 +54,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001038 | [Windows Server 2025: Inventory — Recovery for Two-Node Lab](Project_001038/README.md) |
 | 001039 | [Windows Server 2025: Inventory — Reporting for Two-Node Lab](Project_001039/README.md) |
 | 001040 | [Windows Server 2025: Inventory — Usability Improvement for Two-Node Lab](Project_001040/README.md) |
+| 001041 | [Windows Server 2025: Inventory — Baseline Setup for Help Desk](Project_001041/README.md) |
+| 001042 | [Windows Server 2025: Inventory — Automation for Help Desk](Project_001042/README.md) |
+| 001043 | [Windows Server 2025: Inventory — Recovery for Help Desk](Project_001043/README.md) |
+| 001044 | [Windows Server 2025: Inventory — Reporting for Help Desk](Project_001044/README.md) |
+| 001045 | [Windows Server 2025: Inventory — Usability Improvement for Help Desk](Project_001045/README.md) |
+| 001046 | [Windows Server 2025: Inventory — Baseline Setup for Portfolio Demo](Project_001046/README.md) |
+| 001047 | [Windows Server 2025: Inventory — Automation for Portfolio Demo](Project_001047/README.md) |
+| 001048 | [Windows Server 2025: Inventory — Recovery for Portfolio Demo](Project_001048/README.md) |
+| 001049 | [Windows Server 2025: Inventory — Reporting for Portfolio Demo](Project_001049/README.md) |
+| 001050 | [Windows Server 2025: Inventory — Usability Improvement for Portfolio Demo](Project_001050/README.md) |
+| 001051 | [Windows Server 2025: Monitoring — Baseline Setup for School Lab](Project_001051/README.md) |
+| 001052 | [Windows Server 2025: Monitoring — Automation for School Lab](Project_001052/README.md) |
+| 001053 | [Windows Server 2025: Monitoring — Recovery for School Lab](Project_001053/README.md) |
+| 001054 | [Windows Server 2025: Monitoring — Reporting for School Lab](Project_001054/README.md) |
+| 001055 | [Windows Server 2025: Monitoring — Usability Improvement for School Lab](Project_001055/README.md) |
+| 001056 | [Windows Server 2025: Monitoring — Baseline Setup for Small Business](Project_001056/README.md) |
+| 001057 | [Windows Server 2025: Monitoring — Automation for Small Business](Project_001057/README.md) |
+| 001058 | [Windows Server 2025: Monitoring — Recovery for Small Business](Project_001058/README.md) |
+| 001059 | [Windows Server 2025: Monitoring — Reporting for Small Business](Project_001059/README.md) |
+| 001060 | [Windows Server 2025: Monitoring — Usability Improvement for Small Business](Project_001060/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
