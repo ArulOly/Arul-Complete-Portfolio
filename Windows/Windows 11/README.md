@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 340
+**Projects documented** 360
 
 ## Technology and setup
 
@@ -354,5 +354,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000338 | [Windows 11: Data Export — Recovery for Two-Node Lab](Project_000338/README.md) |
 | 000339 | [Windows 11: Data Export — Reporting for Two-Node Lab](Project_000339/README.md) |
 | 000340 | [Windows 11: Data Export — Usability Improvement for Two-Node Lab](Project_000340/README.md) |
+| 000341 | [Windows 11: Data Export — Baseline Setup for Help Desk](Project_000341/README.md) |
+| 000342 | [Windows 11: Data Export — Automation for Help Desk](Project_000342/README.md) |
+| 000343 | [Windows 11: Data Export — Recovery for Help Desk](Project_000343/README.md) |
+| 000344 | [Windows 11: Data Export — Reporting for Help Desk](Project_000344/README.md) |
+| 000345 | [Windows 11: Data Export — Usability Improvement for Help Desk](Project_000345/README.md) |
+| 000346 | [Windows 11: Data Export — Baseline Setup for Portfolio Demo](Project_000346/README.md) |
+| 000347 | [Windows 11: Data Export — Automation for Portfolio Demo](Project_000347/README.md) |
+| 000348 | [Windows 11: Data Export — Recovery for Portfolio Demo](Project_000348/README.md) |
+| 000349 | [Windows 11: Data Export — Reporting for Portfolio Demo](Project_000349/README.md) |
+| 000350 | [Windows 11: Data Export — Usability Improvement for Portfolio Demo](Project_000350/README.md) |
+| 000351 | [Windows 11: Dashboard — Baseline Setup for School Lab](Project_000351/README.md) |
+| 000352 | [Windows 11: Dashboard — Automation for School Lab](Project_000352/README.md) |
+| 000353 | [Windows 11: Dashboard — Recovery for School Lab](Project_000353/README.md) |
+| 000354 | [Windows 11: Dashboard — Reporting for School Lab](Project_000354/README.md) |
+| 000355 | [Windows 11: Dashboard — Usability Improvement for School Lab](Project_000355/README.md) |
+| 000356 | [Windows 11: Dashboard — Baseline Setup for Small Business](Project_000356/README.md) |
+| 000357 | [Windows 11: Dashboard — Automation for Small Business](Project_000357/README.md) |
+| 000358 | [Windows 11: Dashboard — Recovery for Small Business](Project_000358/README.md) |
+| 000359 | [Windows 11: Dashboard — Reporting for Small Business](Project_000359/README.md) |
+| 000360 | [Windows 11: Dashboard — Usability Improvement for Small Business](Project_000360/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
