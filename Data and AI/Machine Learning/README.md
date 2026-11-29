@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 700 of 2,000
+**Documented** 800 of 2,000
 
 ## Projects
 
@@ -708,5 +708,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 050698 | [Create A Batch-Processing Workflow — Conference Schedule](Project_050698/README.md) |
 | 050699 | [Create A Batch-Processing Workflow — Public Datasets Catalog](Project_050699/README.md) |
 | 050700 | [Create A Batch-Processing Workflow — Personal Knowledge Base](Project_050700/README.md) |
+| 050701 | [Design A Feedback Collection Tool — School Library](Project_050701/README.md) |
+| 050702 | [Design A Feedback Collection Tool — Community Garden](Project_050702/README.md) |
+| 050703 | [Design A Feedback Collection Tool — Public Transport Timetable](Project_050703/README.md) |
+| 050704 | [Design A Feedback Collection Tool — Museum Exhibit](Project_050704/README.md) |
+| 050705 | [Design A Feedback Collection Tool — Local Weather Archive](Project_050705/README.md) |
+| 050706 | [Design A Feedback Collection Tool — Student Club](Project_050706/README.md) |
+| 050707 | [Design A Feedback Collection Tool — Sports Tournament](Project_050707/README.md) |
+| 050708 | [Design A Feedback Collection Tool — Recycling Program](Project_050708/README.md) |
+| 050709 | [Design A Feedback Collection Tool — City Tree Inventory](Project_050709/README.md) |
+| 050710 | [Design A Feedback Collection Tool — Classroom Attendance](Project_050710/README.md) |
+| 050711 | [Design A Feedback Collection Tool — Volunteer Roster](Project_050711/README.md) |
+| 050712 | [Design A Feedback Collection Tool — Small Bookstore](Project_050712/README.md) |
+| 050713 | [Design A Feedback Collection Tool — Campus Cafeteria](Project_050713/README.md) |
+| 050714 | [Design A Feedback Collection Tool — Science Fair](Project_050714/README.md) |
+| 050715 | [Design A Feedback Collection Tool — Animal Shelter](Project_050715/README.md) |
+| 050716 | [Design A Feedback Collection Tool — Local History Archive](Project_050716/README.md) |
+| 050717 | [Design A Feedback Collection Tool — Neighborhood Events](Project_050717/README.md) |
+| 050718 | [Design A Feedback Collection Tool — Bike Share Station](Project_050718/README.md) |
+| 050719 | [Design A Feedback Collection Tool — School Timetable](Project_050719/README.md) |
+| 050720 | [Design A Feedback Collection Tool — Art Gallery](Project_050720/README.md) |
+| 050721 | [Design A Feedback Collection Tool — Community Health Education](Project_050721/README.md) |
+| 050722 | [Design A Feedback Collection Tool — Food Donation Inventory](Project_050722/README.md) |
+| 050723 | [Design A Feedback Collection Tool — Language Learning Group](Project_050723/README.md) |
+| 050724 | [Design A Feedback Collection Tool — Public Park Maintenance](Project_050724/README.md) |
+| 050725 | [Design A Feedback Collection Tool — Energy Usage Sample](Project_050725/README.md) |
+| 050726 | [Design A Feedback Collection Tool — Water Consumption Sample](Project_050726/README.md) |
+| 050727 | [Design A Feedback Collection Tool — School Equipment Checkout](Project_050727/README.md) |
+| 050728 | [Design A Feedback Collection Tool — Charity Fundraiser](Project_050728/README.md) |
+| 050729 | [Design A Feedback Collection Tool — Music Practice Log](Project_050729/README.md) |
+| 050730 | [Design A Feedback Collection Tool — Reading Challenge](Project_050730/README.md) |
+| 050731 | [Design A Feedback Collection Tool — Online Course Catalog](Project_050731/README.md) |
+| 050732 | [Design A Feedback Collection Tool — Farmers Market](Project_050732/README.md) |
+| 050733 | [Design A Feedback Collection Tool — Accessible Travel Guide](Project_050733/README.md) |
+| 050734 | [Design A Feedback Collection Tool — Wildlife Observation](Project_050734/README.md) |
+| 050735 | [Design A Feedback Collection Tool — Campus Room Booking](Project_050735/README.md) |
+| 050736 | [Design A Feedback Collection Tool — Photography Collection](Project_050736/README.md) |
+| 050737 | [Design A Feedback Collection Tool — Study Planner](Project_050737/README.md) |
+| 050738 | [Design A Feedback Collection Tool — Plant Nursery](Project_050738/README.md) |
+| 050739 | [Design A Feedback Collection Tool — Makerspace Equipment](Project_050739/README.md) |
+| 050740 | [Design A Feedback Collection Tool — Heritage Trail](Project_050740/README.md) |
+| 050741 | [Design A Feedback Collection Tool — Community Workshop](Project_050741/README.md) |
+| 050742 | [Design A Feedback Collection Tool — Movie Review Collection](Project_050742/README.md) |
+| 050743 | [Design A Feedback Collection Tool — Digital Recipe Book](Project_050743/README.md) |
+| 050744 | [Design A Feedback Collection Tool — School Newsletter](Project_050744/README.md) |
+| 050745 | [Design A Feedback Collection Tool — Science Experiment Log](Project_050745/README.md) |
+| 050746 | [Design A Feedback Collection Tool — Fictional Retail Store](Project_050746/README.md) |
+| 050747 | [Design A Feedback Collection Tool — Board Game Collection](Project_050747/README.md) |
+| 050748 | [Design A Feedback Collection Tool — Conference Schedule](Project_050748/README.md) |
+| 050749 | [Design A Feedback Collection Tool — Public Datasets Catalog](Project_050749/README.md) |
+| 050750 | [Design A Feedback Collection Tool — Personal Knowledge Base](Project_050750/README.md) |
+| 050751 | [Build A Synthetic Dataset Generator — School Library](Project_050751/README.md) |
+| 050752 | [Build A Synthetic Dataset Generator — Community Garden](Project_050752/README.md) |
+| 050753 | [Build A Synthetic Dataset Generator — Public Transport Timetable](Project_050753/README.md) |
+| 050754 | [Build A Synthetic Dataset Generator — Museum Exhibit](Project_050754/README.md) |
+| 050755 | [Build A Synthetic Dataset Generator — Local Weather Archive](Project_050755/README.md) |
+| 050756 | [Build A Synthetic Dataset Generator — Student Club](Project_050756/README.md) |
+| 050757 | [Build A Synthetic Dataset Generator — Sports Tournament](Project_050757/README.md) |
+| 050758 | [Build A Synthetic Dataset Generator — Recycling Program](Project_050758/README.md) |
+| 050759 | [Build A Synthetic Dataset Generator — City Tree Inventory](Project_050759/README.md) |
+| 050760 | [Build A Synthetic Dataset Generator — Classroom Attendance](Project_050760/README.md) |
+| 050761 | [Build A Synthetic Dataset Generator — Volunteer Roster](Project_050761/README.md) |
+| 050762 | [Build A Synthetic Dataset Generator — Small Bookstore](Project_050762/README.md) |
+| 050763 | [Build A Synthetic Dataset Generator — Campus Cafeteria](Project_050763/README.md) |
+| 050764 | [Build A Synthetic Dataset Generator — Science Fair](Project_050764/README.md) |
+| 050765 | [Build A Synthetic Dataset Generator — Animal Shelter](Project_050765/README.md) |
+| 050766 | [Build A Synthetic Dataset Generator — Local History Archive](Project_050766/README.md) |
+| 050767 | [Build A Synthetic Dataset Generator — Neighborhood Events](Project_050767/README.md) |
+| 050768 | [Build A Synthetic Dataset Generator — Bike Share Station](Project_050768/README.md) |
+| 050769 | [Build A Synthetic Dataset Generator — School Timetable](Project_050769/README.md) |
+| 050770 | [Build A Synthetic Dataset Generator — Art Gallery](Project_050770/README.md) |
+| 050771 | [Build A Synthetic Dataset Generator — Community Health Education](Project_050771/README.md) |
+| 050772 | [Build A Synthetic Dataset Generator — Food Donation Inventory](Project_050772/README.md) |
+| 050773 | [Build A Synthetic Dataset Generator — Language Learning Group](Project_050773/README.md) |
+| 050774 | [Build A Synthetic Dataset Generator — Public Park Maintenance](Project_050774/README.md) |
+| 050775 | [Build A Synthetic Dataset Generator — Energy Usage Sample](Project_050775/README.md) |
+| 050776 | [Build A Synthetic Dataset Generator — Water Consumption Sample](Project_050776/README.md) |
+| 050777 | [Build A Synthetic Dataset Generator — School Equipment Checkout](Project_050777/README.md) |
+| 050778 | [Build A Synthetic Dataset Generator — Charity Fundraiser](Project_050778/README.md) |
+| 050779 | [Build A Synthetic Dataset Generator — Music Practice Log](Project_050779/README.md) |
+| 050780 | [Build A Synthetic Dataset Generator — Reading Challenge](Project_050780/README.md) |
+| 050781 | [Build A Synthetic Dataset Generator — Online Course Catalog](Project_050781/README.md) |
+| 050782 | [Build A Synthetic Dataset Generator — Farmers Market](Project_050782/README.md) |
+| 050783 | [Build A Synthetic Dataset Generator — Accessible Travel Guide](Project_050783/README.md) |
+| 050784 | [Build A Synthetic Dataset Generator — Wildlife Observation](Project_050784/README.md) |
+| 050785 | [Build A Synthetic Dataset Generator — Campus Room Booking](Project_050785/README.md) |
+| 050786 | [Build A Synthetic Dataset Generator — Photography Collection](Project_050786/README.md) |
+| 050787 | [Build A Synthetic Dataset Generator — Study Planner](Project_050787/README.md) |
+| 050788 | [Build A Synthetic Dataset Generator — Plant Nursery](Project_050788/README.md) |
+| 050789 | [Build A Synthetic Dataset Generator — Makerspace Equipment](Project_050789/README.md) |
+| 050790 | [Build A Synthetic Dataset Generator — Heritage Trail](Project_050790/README.md) |
+| 050791 | [Build A Synthetic Dataset Generator — Community Workshop](Project_050791/README.md) |
+| 050792 | [Build A Synthetic Dataset Generator — Movie Review Collection](Project_050792/README.md) |
+| 050793 | [Build A Synthetic Dataset Generator — Digital Recipe Book](Project_050793/README.md) |
+| 050794 | [Build A Synthetic Dataset Generator — School Newsletter](Project_050794/README.md) |
+| 050795 | [Build A Synthetic Dataset Generator — Science Experiment Log](Project_050795/README.md) |
+| 050796 | [Build A Synthetic Dataset Generator — Fictional Retail Store](Project_050796/README.md) |
+| 050797 | [Build A Synthetic Dataset Generator — Board Game Collection](Project_050797/README.md) |
+| 050798 | [Build A Synthetic Dataset Generator — Conference Schedule](Project_050798/README.md) |
+| 050799 | [Build A Synthetic Dataset Generator — Public Datasets Catalog](Project_050799/README.md) |
+| 050800 | [Build A Synthetic Dataset Generator — Personal Knowledge Base](Project_050800/README.md) |
 
 [Browse Data and AI](../README.md) · [Portfolio home](../../README.md)
