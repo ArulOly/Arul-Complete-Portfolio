@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco IOS. Each project inclu
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ Cisco IOS practice commands and a portable shell check for synthetic observation
 | 007598 | [Cisco IOS: Performance Baseline — Recovery for Portfolio Demo](Project_007598/README.md) |
 | 007599 | [Cisco IOS: Performance Baseline — Reporting for Portfolio Demo](Project_007599/README.md) |
 | 007600 | [Cisco IOS: Performance Baseline — Usability Improvement for Portfolio Demo](Project_007600/README.md) |
+| 007601 | [Cisco IOS: Service Check — Baseline Setup for School Lab](Project_007601/README.md) |
+| 007602 | [Cisco IOS: Service Check — Automation for School Lab](Project_007602/README.md) |
+| 007603 | [Cisco IOS: Service Check — Recovery for School Lab](Project_007603/README.md) |
+| 007604 | [Cisco IOS: Service Check — Reporting for School Lab](Project_007604/README.md) |
+| 007605 | [Cisco IOS: Service Check — Usability Improvement for School Lab](Project_007605/README.md) |
+| 007606 | [Cisco IOS: Service Check — Baseline Setup for Small Business](Project_007606/README.md) |
+| 007607 | [Cisco IOS: Service Check — Automation for Small Business](Project_007607/README.md) |
+| 007608 | [Cisco IOS: Service Check — Recovery for Small Business](Project_007608/README.md) |
+| 007609 | [Cisco IOS: Service Check — Reporting for Small Business](Project_007609/README.md) |
+| 007610 | [Cisco IOS: Service Check — Usability Improvement for Small Business](Project_007610/README.md) |
+| 007611 | [Cisco IOS: Service Check — Baseline Setup for Home Development](Project_007611/README.md) |
+| 007612 | [Cisco IOS: Service Check — Automation for Home Development](Project_007612/README.md) |
+| 007613 | [Cisco IOS: Service Check — Recovery for Home Development](Project_007613/README.md) |
+| 007614 | [Cisco IOS: Service Check — Reporting for Home Development](Project_007614/README.md) |
+| 007615 | [Cisco IOS: Service Check — Usability Improvement for Home Development](Project_007615/README.md) |
+| 007616 | [Cisco IOS: Service Check — Baseline Setup for Public Dataset](Project_007616/README.md) |
+| 007617 | [Cisco IOS: Service Check — Automation for Public Dataset](Project_007617/README.md) |
+| 007618 | [Cisco IOS: Service Check — Recovery for Public Dataset](Project_007618/README.md) |
+| 007619 | [Cisco IOS: Service Check — Reporting for Public Dataset](Project_007619/README.md) |
+| 007620 | [Cisco IOS: Service Check — Usability Improvement for Public Dataset](Project_007620/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
