@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 500 of 2,000
+**Documented** 600 of 2,000
 
 ## Projects
 
@@ -508,5 +508,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 064498 | [Create A Visual Trend Analyzer — Conference Schedule](Project_064498/README.md) |
 | 064499 | [Create A Visual Trend Analyzer — Public Datasets Catalog](Project_064499/README.md) |
 | 064500 | [Create A Visual Trend Analyzer — Personal Knowledge Base](Project_064500/README.md) |
+| 064501 | [Develop A Quality Checklist Tool — School Library](Project_064501/README.md) |
+| 064502 | [Develop A Quality Checklist Tool — Community Garden](Project_064502/README.md) |
+| 064503 | [Develop A Quality Checklist Tool — Public Transport Timetable](Project_064503/README.md) |
+| 064504 | [Develop A Quality Checklist Tool — Museum Exhibit](Project_064504/README.md) |
+| 064505 | [Develop A Quality Checklist Tool — Local Weather Archive](Project_064505/README.md) |
+| 064506 | [Develop A Quality Checklist Tool — Student Club](Project_064506/README.md) |
+| 064507 | [Develop A Quality Checklist Tool — Sports Tournament](Project_064507/README.md) |
+| 064508 | [Develop A Quality Checklist Tool — Recycling Program](Project_064508/README.md) |
+| 064509 | [Develop A Quality Checklist Tool — City Tree Inventory](Project_064509/README.md) |
+| 064510 | [Develop A Quality Checklist Tool — Classroom Attendance](Project_064510/README.md) |
+| 064511 | [Develop A Quality Checklist Tool — Volunteer Roster](Project_064511/README.md) |
+| 064512 | [Develop A Quality Checklist Tool — Small Bookstore](Project_064512/README.md) |
+| 064513 | [Develop A Quality Checklist Tool — Campus Cafeteria](Project_064513/README.md) |
+| 064514 | [Develop A Quality Checklist Tool — Science Fair](Project_064514/README.md) |
+| 064515 | [Develop A Quality Checklist Tool — Animal Shelter](Project_064515/README.md) |
+| 064516 | [Develop A Quality Checklist Tool — Local History Archive](Project_064516/README.md) |
+| 064517 | [Develop A Quality Checklist Tool — Neighborhood Events](Project_064517/README.md) |
+| 064518 | [Develop A Quality Checklist Tool — Bike Share Station](Project_064518/README.md) |
+| 064519 | [Develop A Quality Checklist Tool — School Timetable](Project_064519/README.md) |
+| 064520 | [Develop A Quality Checklist Tool — Art Gallery](Project_064520/README.md) |
+| 064521 | [Develop A Quality Checklist Tool — Community Health Education](Project_064521/README.md) |
+| 064522 | [Develop A Quality Checklist Tool — Food Donation Inventory](Project_064522/README.md) |
+| 064523 | [Develop A Quality Checklist Tool — Language Learning Group](Project_064523/README.md) |
+| 064524 | [Develop A Quality Checklist Tool — Public Park Maintenance](Project_064524/README.md) |
+| 064525 | [Develop A Quality Checklist Tool — Energy Usage Sample](Project_064525/README.md) |
+| 064526 | [Develop A Quality Checklist Tool — Water Consumption Sample](Project_064526/README.md) |
+| 064527 | [Develop A Quality Checklist Tool — School Equipment Checkout](Project_064527/README.md) |
+| 064528 | [Develop A Quality Checklist Tool — Charity Fundraiser](Project_064528/README.md) |
+| 064529 | [Develop A Quality Checklist Tool — Music Practice Log](Project_064529/README.md) |
+| 064530 | [Develop A Quality Checklist Tool — Reading Challenge](Project_064530/README.md) |
+| 064531 | [Develop A Quality Checklist Tool — Online Course Catalog](Project_064531/README.md) |
+| 064532 | [Develop A Quality Checklist Tool — Farmers Market](Project_064532/README.md) |
+| 064533 | [Develop A Quality Checklist Tool — Accessible Travel Guide](Project_064533/README.md) |
+| 064534 | [Develop A Quality Checklist Tool — Wildlife Observation](Project_064534/README.md) |
+| 064535 | [Develop A Quality Checklist Tool — Campus Room Booking](Project_064535/README.md) |
+| 064536 | [Develop A Quality Checklist Tool — Photography Collection](Project_064536/README.md) |
+| 064537 | [Develop A Quality Checklist Tool — Study Planner](Project_064537/README.md) |
+| 064538 | [Develop A Quality Checklist Tool — Plant Nursery](Project_064538/README.md) |
+| 064539 | [Develop A Quality Checklist Tool — Makerspace Equipment](Project_064539/README.md) |
+| 064540 | [Develop A Quality Checklist Tool — Heritage Trail](Project_064540/README.md) |
+| 064541 | [Develop A Quality Checklist Tool — Community Workshop](Project_064541/README.md) |
+| 064542 | [Develop A Quality Checklist Tool — Movie Review Collection](Project_064542/README.md) |
+| 064543 | [Develop A Quality Checklist Tool — Digital Recipe Book](Project_064543/README.md) |
+| 064544 | [Develop A Quality Checklist Tool — School Newsletter](Project_064544/README.md) |
+| 064545 | [Develop A Quality Checklist Tool — Science Experiment Log](Project_064545/README.md) |
+| 064546 | [Develop A Quality Checklist Tool — Fictional Retail Store](Project_064546/README.md) |
+| 064547 | [Develop A Quality Checklist Tool — Board Game Collection](Project_064547/README.md) |
+| 064548 | [Develop A Quality Checklist Tool — Conference Schedule](Project_064548/README.md) |
+| 064549 | [Develop A Quality Checklist Tool — Public Datasets Catalog](Project_064549/README.md) |
+| 064550 | [Develop A Quality Checklist Tool — Personal Knowledge Base](Project_064550/README.md) |
+| 064551 | [Implement An Import-Export Utility — School Library](Project_064551/README.md) |
+| 064552 | [Implement An Import-Export Utility — Community Garden](Project_064552/README.md) |
+| 064553 | [Implement An Import-Export Utility — Public Transport Timetable](Project_064553/README.md) |
+| 064554 | [Implement An Import-Export Utility — Museum Exhibit](Project_064554/README.md) |
+| 064555 | [Implement An Import-Export Utility — Local Weather Archive](Project_064555/README.md) |
+| 064556 | [Implement An Import-Export Utility — Student Club](Project_064556/README.md) |
+| 064557 | [Implement An Import-Export Utility — Sports Tournament](Project_064557/README.md) |
+| 064558 | [Implement An Import-Export Utility — Recycling Program](Project_064558/README.md) |
+| 064559 | [Implement An Import-Export Utility — City Tree Inventory](Project_064559/README.md) |
+| 064560 | [Implement An Import-Export Utility — Classroom Attendance](Project_064560/README.md) |
+| 064561 | [Implement An Import-Export Utility — Volunteer Roster](Project_064561/README.md) |
+| 064562 | [Implement An Import-Export Utility — Small Bookstore](Project_064562/README.md) |
+| 064563 | [Implement An Import-Export Utility — Campus Cafeteria](Project_064563/README.md) |
+| 064564 | [Implement An Import-Export Utility — Science Fair](Project_064564/README.md) |
+| 064565 | [Implement An Import-Export Utility — Animal Shelter](Project_064565/README.md) |
+| 064566 | [Implement An Import-Export Utility — Local History Archive](Project_064566/README.md) |
+| 064567 | [Implement An Import-Export Utility — Neighborhood Events](Project_064567/README.md) |
+| 064568 | [Implement An Import-Export Utility — Bike Share Station](Project_064568/README.md) |
+| 064569 | [Implement An Import-Export Utility — School Timetable](Project_064569/README.md) |
+| 064570 | [Implement An Import-Export Utility — Art Gallery](Project_064570/README.md) |
+| 064571 | [Implement An Import-Export Utility — Community Health Education](Project_064571/README.md) |
+| 064572 | [Implement An Import-Export Utility — Food Donation Inventory](Project_064572/README.md) |
+| 064573 | [Implement An Import-Export Utility — Language Learning Group](Project_064573/README.md) |
+| 064574 | [Implement An Import-Export Utility — Public Park Maintenance](Project_064574/README.md) |
+| 064575 | [Implement An Import-Export Utility — Energy Usage Sample](Project_064575/README.md) |
+| 064576 | [Implement An Import-Export Utility — Water Consumption Sample](Project_064576/README.md) |
+| 064577 | [Implement An Import-Export Utility — School Equipment Checkout](Project_064577/README.md) |
+| 064578 | [Implement An Import-Export Utility — Charity Fundraiser](Project_064578/README.md) |
+| 064579 | [Implement An Import-Export Utility — Music Practice Log](Project_064579/README.md) |
+| 064580 | [Implement An Import-Export Utility — Reading Challenge](Project_064580/README.md) |
+| 064581 | [Implement An Import-Export Utility — Online Course Catalog](Project_064581/README.md) |
+| 064582 | [Implement An Import-Export Utility — Farmers Market](Project_064582/README.md) |
+| 064583 | [Implement An Import-Export Utility — Accessible Travel Guide](Project_064583/README.md) |
+| 064584 | [Implement An Import-Export Utility — Wildlife Observation](Project_064584/README.md) |
+| 064585 | [Implement An Import-Export Utility — Campus Room Booking](Project_064585/README.md) |
+| 064586 | [Implement An Import-Export Utility — Photography Collection](Project_064586/README.md) |
+| 064587 | [Implement An Import-Export Utility — Study Planner](Project_064587/README.md) |
+| 064588 | [Implement An Import-Export Utility — Plant Nursery](Project_064588/README.md) |
+| 064589 | [Implement An Import-Export Utility — Makerspace Equipment](Project_064589/README.md) |
+| 064590 | [Implement An Import-Export Utility — Heritage Trail](Project_064590/README.md) |
+| 064591 | [Implement An Import-Export Utility — Community Workshop](Project_064591/README.md) |
+| 064592 | [Implement An Import-Export Utility — Movie Review Collection](Project_064592/README.md) |
+| 064593 | [Implement An Import-Export Utility — Digital Recipe Book](Project_064593/README.md) |
+| 064594 | [Implement An Import-Export Utility — School Newsletter](Project_064594/README.md) |
+| 064595 | [Implement An Import-Export Utility — Science Experiment Log](Project_064595/README.md) |
+| 064596 | [Implement An Import-Export Utility — Fictional Retail Store](Project_064596/README.md) |
+| 064597 | [Implement An Import-Export Utility — Board Game Collection](Project_064597/README.md) |
+| 064598 | [Implement An Import-Export Utility — Conference Schedule](Project_064598/README.md) |
+| 064599 | [Implement An Import-Export Utility — Public Datasets Catalog](Project_064599/README.md) |
+| 064600 | [Implement An Import-Export Utility — Personal Knowledge Base](Project_064600/README.md) |
 
 [Browse IoT and Embedded](../README.md) · [Portfolio home](../../README.md)
