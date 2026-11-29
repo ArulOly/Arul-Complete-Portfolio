@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 100
+**Projects documented** 120
 
 ## Technology and setup
 
@@ -114,5 +114,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000098 | [Windows 11: Monitoring — Recovery for Portfolio Demo](Project_000098/README.md) |
 | 000099 | [Windows 11: Monitoring — Reporting for Portfolio Demo](Project_000099/README.md) |
 | 000100 | [Windows 11: Monitoring — Usability Improvement for Portfolio Demo](Project_000100/README.md) |
+| 000101 | [Windows 11: Audit — Baseline Setup for School Lab](Project_000101/README.md) |
+| 000102 | [Windows 11: Audit — Automation for School Lab](Project_000102/README.md) |
+| 000103 | [Windows 11: Audit — Recovery for School Lab](Project_000103/README.md) |
+| 000104 | [Windows 11: Audit — Reporting for School Lab](Project_000104/README.md) |
+| 000105 | [Windows 11: Audit — Usability Improvement for School Lab](Project_000105/README.md) |
+| 000106 | [Windows 11: Audit — Baseline Setup for Small Business](Project_000106/README.md) |
+| 000107 | [Windows 11: Audit — Automation for Small Business](Project_000107/README.md) |
+| 000108 | [Windows 11: Audit — Recovery for Small Business](Project_000108/README.md) |
+| 000109 | [Windows 11: Audit — Reporting for Small Business](Project_000109/README.md) |
+| 000110 | [Windows 11: Audit — Usability Improvement for Small Business](Project_000110/README.md) |
+| 000111 | [Windows 11: Audit — Baseline Setup for Home Development](Project_000111/README.md) |
+| 000112 | [Windows 11: Audit — Automation for Home Development](Project_000112/README.md) |
+| 000113 | [Windows 11: Audit — Recovery for Home Development](Project_000113/README.md) |
+| 000114 | [Windows 11: Audit — Reporting for Home Development](Project_000114/README.md) |
+| 000115 | [Windows 11: Audit — Usability Improvement for Home Development](Project_000115/README.md) |
+| 000116 | [Windows 11: Audit — Baseline Setup for Public Dataset](Project_000116/README.md) |
+| 000117 | [Windows 11: Audit — Automation for Public Dataset](Project_000117/README.md) |
+| 000118 | [Windows 11: Audit — Recovery for Public Dataset](Project_000118/README.md) |
+| 000119 | [Windows 11: Audit — Reporting for Public Dataset](Project_000119/README.md) |
+| 000120 | [Windows 11: Audit — Usability Improvement for Public Dataset](Project_000120/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
