@@ -4,7 +4,7 @@ This collection contains guide-based exercises for pfSense. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 660
+**Projects documented** 680
 
 ## Technology and setup
 
@@ -674,5 +674,25 @@ pfSense practice commands and a portable shell check for synthetic observations.
 | 011658 | [pfSense: Configuration Comparison — Recovery for Small Business](Project_011658/README.md) |
 | 011659 | [pfSense: Configuration Comparison — Reporting for Small Business](Project_011659/README.md) |
 | 011660 | [pfSense: Configuration Comparison — Usability Improvement for Small Business](Project_011660/README.md) |
+| 011661 | [pfSense: Configuration Comparison — Baseline Setup for Home Development](Project_011661/README.md) |
+| 011662 | [pfSense: Configuration Comparison — Automation for Home Development](Project_011662/README.md) |
+| 011663 | [pfSense: Configuration Comparison — Recovery for Home Development](Project_011663/README.md) |
+| 011664 | [pfSense: Configuration Comparison — Reporting for Home Development](Project_011664/README.md) |
+| 011665 | [pfSense: Configuration Comparison — Usability Improvement for Home Development](Project_011665/README.md) |
+| 011666 | [pfSense: Configuration Comparison — Baseline Setup for Public Dataset](Project_011666/README.md) |
+| 011667 | [pfSense: Configuration Comparison — Automation for Public Dataset](Project_011667/README.md) |
+| 011668 | [pfSense: Configuration Comparison — Recovery for Public Dataset](Project_011668/README.md) |
+| 011669 | [pfSense: Configuration Comparison — Reporting for Public Dataset](Project_011669/README.md) |
+| 011670 | [pfSense: Configuration Comparison — Usability Improvement for Public Dataset](Project_011670/README.md) |
+| 011671 | [pfSense: Configuration Comparison — Baseline Setup for Branch Office Simulator](Project_011671/README.md) |
+| 011672 | [pfSense: Configuration Comparison — Automation for Branch Office Simulator](Project_011672/README.md) |
+| 011673 | [pfSense: Configuration Comparison — Recovery for Branch Office Simulator](Project_011673/README.md) |
+| 011674 | [pfSense: Configuration Comparison — Reporting for Branch Office Simulator](Project_011674/README.md) |
+| 011675 | [pfSense: Configuration Comparison — Usability Improvement for Branch Office Simulator](Project_011675/README.md) |
+| 011676 | [pfSense: Configuration Comparison — Baseline Setup for Offline Classroom](Project_011676/README.md) |
+| 011677 | [pfSense: Configuration Comparison — Automation for Offline Classroom](Project_011677/README.md) |
+| 011678 | [pfSense: Configuration Comparison — Recovery for Offline Classroom](Project_011678/README.md) |
+| 011679 | [pfSense: Configuration Comparison — Reporting for Offline Classroom](Project_011679/README.md) |
+| 011680 | [pfSense: Configuration Comparison — Usability Improvement for Offline Classroom](Project_011680/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
