@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 600
+**Projects documented** 620
 
 ## Technology and setup
 
@@ -614,5 +614,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008598 | [VirtualBox: Performance Baseline — Recovery for Portfolio Demo](Project_008598/README.md) |
 | 008599 | [VirtualBox: Performance Baseline — Reporting for Portfolio Demo](Project_008599/README.md) |
 | 008600 | [VirtualBox: Performance Baseline — Usability Improvement for Portfolio Demo](Project_008600/README.md) |
+| 008601 | [VirtualBox: Service Check — Baseline Setup for School Lab](Project_008601/README.md) |
+| 008602 | [VirtualBox: Service Check — Automation for School Lab](Project_008602/README.md) |
+| 008603 | [VirtualBox: Service Check — Recovery for School Lab](Project_008603/README.md) |
+| 008604 | [VirtualBox: Service Check — Reporting for School Lab](Project_008604/README.md) |
+| 008605 | [VirtualBox: Service Check — Usability Improvement for School Lab](Project_008605/README.md) |
+| 008606 | [VirtualBox: Service Check — Baseline Setup for Small Business](Project_008606/README.md) |
+| 008607 | [VirtualBox: Service Check — Automation for Small Business](Project_008607/README.md) |
+| 008608 | [VirtualBox: Service Check — Recovery for Small Business](Project_008608/README.md) |
+| 008609 | [VirtualBox: Service Check — Reporting for Small Business](Project_008609/README.md) |
+| 008610 | [VirtualBox: Service Check — Usability Improvement for Small Business](Project_008610/README.md) |
+| 008611 | [VirtualBox: Service Check — Baseline Setup for Home Development](Project_008611/README.md) |
+| 008612 | [VirtualBox: Service Check — Automation for Home Development](Project_008612/README.md) |
+| 008613 | [VirtualBox: Service Check — Recovery for Home Development](Project_008613/README.md) |
+| 008614 | [VirtualBox: Service Check — Reporting for Home Development](Project_008614/README.md) |
+| 008615 | [VirtualBox: Service Check — Usability Improvement for Home Development](Project_008615/README.md) |
+| 008616 | [VirtualBox: Service Check — Baseline Setup for Public Dataset](Project_008616/README.md) |
+| 008617 | [VirtualBox: Service Check — Automation for Public Dataset](Project_008617/README.md) |
+| 008618 | [VirtualBox: Service Check — Recovery for Public Dataset](Project_008618/README.md) |
+| 008619 | [VirtualBox: Service Check — Reporting for Public Dataset](Project_008619/README.md) |
+| 008620 | [VirtualBox: Service Check — Usability Improvement for Public Dataset](Project_008620/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
