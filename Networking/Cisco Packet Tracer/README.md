@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 80
+**Projects documented** 100
 
 ## Technology and setup
 
@@ -94,5 +94,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006078 | [Cisco Packet Tracer: Monitoring — Recovery for Offline Classroom](Project_006078/README.md) |
 | 006079 | [Cisco Packet Tracer: Monitoring — Reporting for Offline Classroom](Project_006079/README.md) |
 | 006080 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Offline Classroom](Project_006080/README.md) |
+| 006081 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Single-Host Lab](Project_006081/README.md) |
+| 006082 | [Cisco Packet Tracer: Monitoring — Automation for Single-Host Lab](Project_006082/README.md) |
+| 006083 | [Cisco Packet Tracer: Monitoring — Recovery for Single-Host Lab](Project_006083/README.md) |
+| 006084 | [Cisco Packet Tracer: Monitoring — Reporting for Single-Host Lab](Project_006084/README.md) |
+| 006085 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Single-Host Lab](Project_006085/README.md) |
+| 006086 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Two-Node Lab](Project_006086/README.md) |
+| 006087 | [Cisco Packet Tracer: Monitoring — Automation for Two-Node Lab](Project_006087/README.md) |
+| 006088 | [Cisco Packet Tracer: Monitoring — Recovery for Two-Node Lab](Project_006088/README.md) |
+| 006089 | [Cisco Packet Tracer: Monitoring — Reporting for Two-Node Lab](Project_006089/README.md) |
+| 006090 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Two-Node Lab](Project_006090/README.md) |
+| 006091 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Help Desk](Project_006091/README.md) |
+| 006092 | [Cisco Packet Tracer: Monitoring — Automation for Help Desk](Project_006092/README.md) |
+| 006093 | [Cisco Packet Tracer: Monitoring — Recovery for Help Desk](Project_006093/README.md) |
+| 006094 | [Cisco Packet Tracer: Monitoring — Reporting for Help Desk](Project_006094/README.md) |
+| 006095 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Help Desk](Project_006095/README.md) |
+| 006096 | [Cisco Packet Tracer: Monitoring — Baseline Setup for Portfolio Demo](Project_006096/README.md) |
+| 006097 | [Cisco Packet Tracer: Monitoring — Automation for Portfolio Demo](Project_006097/README.md) |
+| 006098 | [Cisco Packet Tracer: Monitoring — Recovery for Portfolio Demo](Project_006098/README.md) |
+| 006099 | [Cisco Packet Tracer: Monitoring — Reporting for Portfolio Demo](Project_006099/README.md) |
+| 006100 | [Cisco Packet Tracer: Monitoring — Usability Improvement for Portfolio Demo](Project_006100/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
