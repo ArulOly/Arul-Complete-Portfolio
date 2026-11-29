@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 820
+**Projects documented** 840
 
 ## Technology and setup
 
@@ -834,5 +834,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008818 | [VirtualBox: Documentation Generation — Recovery for Public Dataset](Project_008818/README.md) |
 | 008819 | [VirtualBox: Documentation Generation — Reporting for Public Dataset](Project_008819/README.md) |
 | 008820 | [VirtualBox: Documentation Generation — Usability Improvement for Public Dataset](Project_008820/README.md) |
+| 008821 | [VirtualBox: Documentation Generation — Baseline Setup for Branch Office Simulator](Project_008821/README.md) |
+| 008822 | [VirtualBox: Documentation Generation — Automation for Branch Office Simulator](Project_008822/README.md) |
+| 008823 | [VirtualBox: Documentation Generation — Recovery for Branch Office Simulator](Project_008823/README.md) |
+| 008824 | [VirtualBox: Documentation Generation — Reporting for Branch Office Simulator](Project_008824/README.md) |
+| 008825 | [VirtualBox: Documentation Generation — Usability Improvement for Branch Office Simulator](Project_008825/README.md) |
+| 008826 | [VirtualBox: Documentation Generation — Baseline Setup for Offline Classroom](Project_008826/README.md) |
+| 008827 | [VirtualBox: Documentation Generation — Automation for Offline Classroom](Project_008827/README.md) |
+| 008828 | [VirtualBox: Documentation Generation — Recovery for Offline Classroom](Project_008828/README.md) |
+| 008829 | [VirtualBox: Documentation Generation — Reporting for Offline Classroom](Project_008829/README.md) |
+| 008830 | [VirtualBox: Documentation Generation — Usability Improvement for Offline Classroom](Project_008830/README.md) |
+| 008831 | [VirtualBox: Documentation Generation — Baseline Setup for Single-Host Lab](Project_008831/README.md) |
+| 008832 | [VirtualBox: Documentation Generation — Automation for Single-Host Lab](Project_008832/README.md) |
+| 008833 | [VirtualBox: Documentation Generation — Recovery for Single-Host Lab](Project_008833/README.md) |
+| 008834 | [VirtualBox: Documentation Generation — Reporting for Single-Host Lab](Project_008834/README.md) |
+| 008835 | [VirtualBox: Documentation Generation — Usability Improvement for Single-Host Lab](Project_008835/README.md) |
+| 008836 | [VirtualBox: Documentation Generation — Baseline Setup for Two-Node Lab](Project_008836/README.md) |
+| 008837 | [VirtualBox: Documentation Generation — Automation for Two-Node Lab](Project_008837/README.md) |
+| 008838 | [VirtualBox: Documentation Generation — Recovery for Two-Node Lab](Project_008838/README.md) |
+| 008839 | [VirtualBox: Documentation Generation — Reporting for Two-Node Lab](Project_008839/README.md) |
+| 008840 | [VirtualBox: Documentation Generation — Usability Improvement for Two-Node Lab](Project_008840/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
