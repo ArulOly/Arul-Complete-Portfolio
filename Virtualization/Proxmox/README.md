@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 540
+**Projects documented** 560
 
 ## Technology and setup
 
@@ -554,5 +554,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010538 | [Proxmox: Access Review — Recovery for Two-Node Lab](Project_010538/README.md) |
 | 010539 | [Proxmox: Access Review — Reporting for Two-Node Lab](Project_010539/README.md) |
 | 010540 | [Proxmox: Access Review — Usability Improvement for Two-Node Lab](Project_010540/README.md) |
+| 010541 | [Proxmox: Access Review — Baseline Setup for Help Desk](Project_010541/README.md) |
+| 010542 | [Proxmox: Access Review — Automation for Help Desk](Project_010542/README.md) |
+| 010543 | [Proxmox: Access Review — Recovery for Help Desk](Project_010543/README.md) |
+| 010544 | [Proxmox: Access Review — Reporting for Help Desk](Project_010544/README.md) |
+| 010545 | [Proxmox: Access Review — Usability Improvement for Help Desk](Project_010545/README.md) |
+| 010546 | [Proxmox: Access Review — Baseline Setup for Portfolio Demo](Project_010546/README.md) |
+| 010547 | [Proxmox: Access Review — Automation for Portfolio Demo](Project_010547/README.md) |
+| 010548 | [Proxmox: Access Review — Recovery for Portfolio Demo](Project_010548/README.md) |
+| 010549 | [Proxmox: Access Review — Reporting for Portfolio Demo](Project_010549/README.md) |
+| 010550 | [Proxmox: Access Review — Usability Improvement for Portfolio Demo](Project_010550/README.md) |
+| 010551 | [Proxmox: Performance Baseline — Baseline Setup for School Lab](Project_010551/README.md) |
+| 010552 | [Proxmox: Performance Baseline — Automation for School Lab](Project_010552/README.md) |
+| 010553 | [Proxmox: Performance Baseline — Recovery for School Lab](Project_010553/README.md) |
+| 010554 | [Proxmox: Performance Baseline — Reporting for School Lab](Project_010554/README.md) |
+| 010555 | [Proxmox: Performance Baseline — Usability Improvement for School Lab](Project_010555/README.md) |
+| 010556 | [Proxmox: Performance Baseline — Baseline Setup for Small Business](Project_010556/README.md) |
+| 010557 | [Proxmox: Performance Baseline — Automation for Small Business](Project_010557/README.md) |
+| 010558 | [Proxmox: Performance Baseline — Recovery for Small Business](Project_010558/README.md) |
+| 010559 | [Proxmox: Performance Baseline — Reporting for Small Business](Project_010559/README.md) |
+| 010560 | [Proxmox: Performance Baseline — Usability Improvement for Small Business](Project_010560/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
