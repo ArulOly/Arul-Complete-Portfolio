@@ -2,7 +2,7 @@
 
 Guide-based projects with source code, synthetic data, run instructions, and observed checks.
 
-**Documented** 300 of 2,000
+**Documented** 400 of 2,000
 
 ## Projects
 
@@ -308,5 +308,105 @@ Guide-based projects with source code, synthetic data, run instructions, and obs
 | 088298 | [Build A Data-Cleaning Utility — Conference Schedule](Project_088298/README.md) |
 | 088299 | [Build A Data-Cleaning Utility — Public Datasets Catalog](Project_088299/README.md) |
 | 088300 | [Build A Data-Cleaning Utility — Personal Knowledge Base](Project_088300/README.md) |
+| 088301 | [Create An Anomaly Report — School Library](Project_088301/README.md) |
+| 088302 | [Create An Anomaly Report — Community Garden](Project_088302/README.md) |
+| 088303 | [Create An Anomaly Report — Public Transport Timetable](Project_088303/README.md) |
+| 088304 | [Create An Anomaly Report — Museum Exhibit](Project_088304/README.md) |
+| 088305 | [Create An Anomaly Report — Local Weather Archive](Project_088305/README.md) |
+| 088306 | [Create An Anomaly Report — Student Club](Project_088306/README.md) |
+| 088307 | [Create An Anomaly Report — Sports Tournament](Project_088307/README.md) |
+| 088308 | [Create An Anomaly Report — Recycling Program](Project_088308/README.md) |
+| 088309 | [Create An Anomaly Report — City Tree Inventory](Project_088309/README.md) |
+| 088310 | [Create An Anomaly Report — Classroom Attendance](Project_088310/README.md) |
+| 088311 | [Create An Anomaly Report — Volunteer Roster](Project_088311/README.md) |
+| 088312 | [Create An Anomaly Report — Small Bookstore](Project_088312/README.md) |
+| 088313 | [Create An Anomaly Report — Campus Cafeteria](Project_088313/README.md) |
+| 088314 | [Create An Anomaly Report — Science Fair](Project_088314/README.md) |
+| 088315 | [Create An Anomaly Report — Animal Shelter](Project_088315/README.md) |
+| 088316 | [Create An Anomaly Report — Local History Archive](Project_088316/README.md) |
+| 088317 | [Create An Anomaly Report — Neighborhood Events](Project_088317/README.md) |
+| 088318 | [Create An Anomaly Report — Bike Share Station](Project_088318/README.md) |
+| 088319 | [Create An Anomaly Report — School Timetable](Project_088319/README.md) |
+| 088320 | [Create An Anomaly Report — Art Gallery](Project_088320/README.md) |
+| 088321 | [Create An Anomaly Report — Community Health Education](Project_088321/README.md) |
+| 088322 | [Create An Anomaly Report — Food Donation Inventory](Project_088322/README.md) |
+| 088323 | [Create An Anomaly Report — Language Learning Group](Project_088323/README.md) |
+| 088324 | [Create An Anomaly Report — Public Park Maintenance](Project_088324/README.md) |
+| 088325 | [Create An Anomaly Report — Energy Usage Sample](Project_088325/README.md) |
+| 088326 | [Create An Anomaly Report — Water Consumption Sample](Project_088326/README.md) |
+| 088327 | [Create An Anomaly Report — School Equipment Checkout](Project_088327/README.md) |
+| 088328 | [Create An Anomaly Report — Charity Fundraiser](Project_088328/README.md) |
+| 088329 | [Create An Anomaly Report — Music Practice Log](Project_088329/README.md) |
+| 088330 | [Create An Anomaly Report — Reading Challenge](Project_088330/README.md) |
+| 088331 | [Create An Anomaly Report — Online Course Catalog](Project_088331/README.md) |
+| 088332 | [Create An Anomaly Report — Farmers Market](Project_088332/README.md) |
+| 088333 | [Create An Anomaly Report — Accessible Travel Guide](Project_088333/README.md) |
+| 088334 | [Create An Anomaly Report — Wildlife Observation](Project_088334/README.md) |
+| 088335 | [Create An Anomaly Report — Campus Room Booking](Project_088335/README.md) |
+| 088336 | [Create An Anomaly Report — Photography Collection](Project_088336/README.md) |
+| 088337 | [Create An Anomaly Report — Study Planner](Project_088337/README.md) |
+| 088338 | [Create An Anomaly Report — Plant Nursery](Project_088338/README.md) |
+| 088339 | [Create An Anomaly Report — Makerspace Equipment](Project_088339/README.md) |
+| 088340 | [Create An Anomaly Report — Heritage Trail](Project_088340/README.md) |
+| 088341 | [Create An Anomaly Report — Community Workshop](Project_088341/README.md) |
+| 088342 | [Create An Anomaly Report — Movie Review Collection](Project_088342/README.md) |
+| 088343 | [Create An Anomaly Report — Digital Recipe Book](Project_088343/README.md) |
+| 088344 | [Create An Anomaly Report — School Newsletter](Project_088344/README.md) |
+| 088345 | [Create An Anomaly Report — Science Experiment Log](Project_088345/README.md) |
+| 088346 | [Create An Anomaly Report — Fictional Retail Store](Project_088346/README.md) |
+| 088347 | [Create An Anomaly Report — Board Game Collection](Project_088347/README.md) |
+| 088348 | [Create An Anomaly Report — Conference Schedule](Project_088348/README.md) |
+| 088349 | [Create An Anomaly Report — Public Datasets Catalog](Project_088349/README.md) |
+| 088350 | [Create An Anomaly Report — Personal Knowledge Base](Project_088350/README.md) |
+| 088351 | [Design A Configurable Alert System — School Library](Project_088351/README.md) |
+| 088352 | [Design A Configurable Alert System — Community Garden](Project_088352/README.md) |
+| 088353 | [Design A Configurable Alert System — Public Transport Timetable](Project_088353/README.md) |
+| 088354 | [Design A Configurable Alert System — Museum Exhibit](Project_088354/README.md) |
+| 088355 | [Design A Configurable Alert System — Local Weather Archive](Project_088355/README.md) |
+| 088356 | [Design A Configurable Alert System — Student Club](Project_088356/README.md) |
+| 088357 | [Design A Configurable Alert System — Sports Tournament](Project_088357/README.md) |
+| 088358 | [Design A Configurable Alert System — Recycling Program](Project_088358/README.md) |
+| 088359 | [Design A Configurable Alert System — City Tree Inventory](Project_088359/README.md) |
+| 088360 | [Design A Configurable Alert System — Classroom Attendance](Project_088360/README.md) |
+| 088361 | [Design A Configurable Alert System — Volunteer Roster](Project_088361/README.md) |
+| 088362 | [Design A Configurable Alert System — Small Bookstore](Project_088362/README.md) |
+| 088363 | [Design A Configurable Alert System — Campus Cafeteria](Project_088363/README.md) |
+| 088364 | [Design A Configurable Alert System — Science Fair](Project_088364/README.md) |
+| 088365 | [Design A Configurable Alert System — Animal Shelter](Project_088365/README.md) |
+| 088366 | [Design A Configurable Alert System — Local History Archive](Project_088366/README.md) |
+| 088367 | [Design A Configurable Alert System — Neighborhood Events](Project_088367/README.md) |
+| 088368 | [Design A Configurable Alert System — Bike Share Station](Project_088368/README.md) |
+| 088369 | [Design A Configurable Alert System — School Timetable](Project_088369/README.md) |
+| 088370 | [Design A Configurable Alert System — Art Gallery](Project_088370/README.md) |
+| 088371 | [Design A Configurable Alert System — Community Health Education](Project_088371/README.md) |
+| 088372 | [Design A Configurable Alert System — Food Donation Inventory](Project_088372/README.md) |
+| 088373 | [Design A Configurable Alert System — Language Learning Group](Project_088373/README.md) |
+| 088374 | [Design A Configurable Alert System — Public Park Maintenance](Project_088374/README.md) |
+| 088375 | [Design A Configurable Alert System — Energy Usage Sample](Project_088375/README.md) |
+| 088376 | [Design A Configurable Alert System — Water Consumption Sample](Project_088376/README.md) |
+| 088377 | [Design A Configurable Alert System — School Equipment Checkout](Project_088377/README.md) |
+| 088378 | [Design A Configurable Alert System — Charity Fundraiser](Project_088378/README.md) |
+| 088379 | [Design A Configurable Alert System — Music Practice Log](Project_088379/README.md) |
+| 088380 | [Design A Configurable Alert System — Reading Challenge](Project_088380/README.md) |
+| 088381 | [Design A Configurable Alert System — Online Course Catalog](Project_088381/README.md) |
+| 088382 | [Design A Configurable Alert System — Farmers Market](Project_088382/README.md) |
+| 088383 | [Design A Configurable Alert System — Accessible Travel Guide](Project_088383/README.md) |
+| 088384 | [Design A Configurable Alert System — Wildlife Observation](Project_088384/README.md) |
+| 088385 | [Design A Configurable Alert System — Campus Room Booking](Project_088385/README.md) |
+| 088386 | [Design A Configurable Alert System — Photography Collection](Project_088386/README.md) |
+| 088387 | [Design A Configurable Alert System — Study Planner](Project_088387/README.md) |
+| 088388 | [Design A Configurable Alert System — Plant Nursery](Project_088388/README.md) |
+| 088389 | [Design A Configurable Alert System — Makerspace Equipment](Project_088389/README.md) |
+| 088390 | [Design A Configurable Alert System — Heritage Trail](Project_088390/README.md) |
+| 088391 | [Design A Configurable Alert System — Community Workshop](Project_088391/README.md) |
+| 088392 | [Design A Configurable Alert System — Movie Review Collection](Project_088392/README.md) |
+| 088393 | [Design A Configurable Alert System — Digital Recipe Book](Project_088393/README.md) |
+| 088394 | [Design A Configurable Alert System — School Newsletter](Project_088394/README.md) |
+| 088395 | [Design A Configurable Alert System — Science Experiment Log](Project_088395/README.md) |
+| 088396 | [Design A Configurable Alert System — Fictional Retail Store](Project_088396/README.md) |
+| 088397 | [Design A Configurable Alert System — Board Game Collection](Project_088397/README.md) |
+| 088398 | [Design A Configurable Alert System — Conference Schedule](Project_088398/README.md) |
+| 088399 | [Design A Configurable Alert System — Public Datasets Catalog](Project_088399/README.md) |
+| 088400 | [Design A Configurable Alert System — Personal Knowledge Base](Project_088400/README.md) |
 
 [Browse Programming](../README.md) · [Portfolio home](../../README.md)
