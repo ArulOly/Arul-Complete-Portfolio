@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows Server 2025. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 460
+**Projects documented** 480
 
 ## Technology and setup
 
@@ -474,5 +474,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 001458 | [Windows Server 2025: Scheduled Reporting — Recovery for Small Business](Project_001458/README.md) |
 | 001459 | [Windows Server 2025: Scheduled Reporting — Reporting for Small Business](Project_001459/README.md) |
 | 001460 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Small Business](Project_001460/README.md) |
+| 001461 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Home Development](Project_001461/README.md) |
+| 001462 | [Windows Server 2025: Scheduled Reporting — Automation for Home Development](Project_001462/README.md) |
+| 001463 | [Windows Server 2025: Scheduled Reporting — Recovery for Home Development](Project_001463/README.md) |
+| 001464 | [Windows Server 2025: Scheduled Reporting — Reporting for Home Development](Project_001464/README.md) |
+| 001465 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Home Development](Project_001465/README.md) |
+| 001466 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Public Dataset](Project_001466/README.md) |
+| 001467 | [Windows Server 2025: Scheduled Reporting — Automation for Public Dataset](Project_001467/README.md) |
+| 001468 | [Windows Server 2025: Scheduled Reporting — Recovery for Public Dataset](Project_001468/README.md) |
+| 001469 | [Windows Server 2025: Scheduled Reporting — Reporting for Public Dataset](Project_001469/README.md) |
+| 001470 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Public Dataset](Project_001470/README.md) |
+| 001471 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Branch Office Simulator](Project_001471/README.md) |
+| 001472 | [Windows Server 2025: Scheduled Reporting — Automation for Branch Office Simulator](Project_001472/README.md) |
+| 001473 | [Windows Server 2025: Scheduled Reporting — Recovery for Branch Office Simulator](Project_001473/README.md) |
+| 001474 | [Windows Server 2025: Scheduled Reporting — Reporting for Branch Office Simulator](Project_001474/README.md) |
+| 001475 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Branch Office Simulator](Project_001475/README.md) |
+| 001476 | [Windows Server 2025: Scheduled Reporting — Baseline Setup for Offline Classroom](Project_001476/README.md) |
+| 001477 | [Windows Server 2025: Scheduled Reporting — Automation for Offline Classroom](Project_001477/README.md) |
+| 001478 | [Windows Server 2025: Scheduled Reporting — Recovery for Offline Classroom](Project_001478/README.md) |
+| 001479 | [Windows Server 2025: Scheduled Reporting — Reporting for Offline Classroom](Project_001479/README.md) |
+| 001480 | [Windows Server 2025: Scheduled Reporting — Usability Improvement for Offline Classroom](Project_001480/README.md) |
 
 [Browse Windows Server](../README.md) · [Portfolio home](../../README.md)
