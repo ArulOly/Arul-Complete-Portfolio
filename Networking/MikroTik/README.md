@@ -4,7 +4,7 @@ This collection contains guide-based exercises for MikroTik. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 320
+**Projects documented** 340
 
 ## Technology and setup
 
@@ -334,5 +334,25 @@ MikroTik practice commands and a portable shell check for synthetic observations
 | 013318 | [MikroTik: Data Export — Recovery for Public Dataset](Project_013318/README.md) |
 | 013319 | [MikroTik: Data Export — Reporting for Public Dataset](Project_013319/README.md) |
 | 013320 | [MikroTik: Data Export — Usability Improvement for Public Dataset](Project_013320/README.md) |
+| 013321 | [MikroTik: Data Export — Baseline Setup for Branch Office Simulator](Project_013321/README.md) |
+| 013322 | [MikroTik: Data Export — Automation for Branch Office Simulator](Project_013322/README.md) |
+| 013323 | [MikroTik: Data Export — Recovery for Branch Office Simulator](Project_013323/README.md) |
+| 013324 | [MikroTik: Data Export — Reporting for Branch Office Simulator](Project_013324/README.md) |
+| 013325 | [MikroTik: Data Export — Usability Improvement for Branch Office Simulator](Project_013325/README.md) |
+| 013326 | [MikroTik: Data Export — Baseline Setup for Offline Classroom](Project_013326/README.md) |
+| 013327 | [MikroTik: Data Export — Automation for Offline Classroom](Project_013327/README.md) |
+| 013328 | [MikroTik: Data Export — Recovery for Offline Classroom](Project_013328/README.md) |
+| 013329 | [MikroTik: Data Export — Reporting for Offline Classroom](Project_013329/README.md) |
+| 013330 | [MikroTik: Data Export — Usability Improvement for Offline Classroom](Project_013330/README.md) |
+| 013331 | [MikroTik: Data Export — Baseline Setup for Single-Host Lab](Project_013331/README.md) |
+| 013332 | [MikroTik: Data Export — Automation for Single-Host Lab](Project_013332/README.md) |
+| 013333 | [MikroTik: Data Export — Recovery for Single-Host Lab](Project_013333/README.md) |
+| 013334 | [MikroTik: Data Export — Reporting for Single-Host Lab](Project_013334/README.md) |
+| 013335 | [MikroTik: Data Export — Usability Improvement for Single-Host Lab](Project_013335/README.md) |
+| 013336 | [MikroTik: Data Export — Baseline Setup for Two-Node Lab](Project_013336/README.md) |
+| 013337 | [MikroTik: Data Export — Automation for Two-Node Lab](Project_013337/README.md) |
+| 013338 | [MikroTik: Data Export — Recovery for Two-Node Lab](Project_013338/README.md) |
+| 013339 | [MikroTik: Data Export — Reporting for Two-Node Lab](Project_013339/README.md) |
+| 013340 | [MikroTik: Data Export — Usability Improvement for Two-Node Lab](Project_013340/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
