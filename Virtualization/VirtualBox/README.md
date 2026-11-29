@@ -4,7 +4,7 @@ This collection contains guide-based exercises for VirtualBox. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 840
+**Projects documented** 860
 
 ## Technology and setup
 
@@ -854,5 +854,25 @@ VirtualBox practice commands and a portable shell check for synthetic observatio
 | 008838 | [VirtualBox: Documentation Generation — Recovery for Two-Node Lab](Project_008838/README.md) |
 | 008839 | [VirtualBox: Documentation Generation — Reporting for Two-Node Lab](Project_008839/README.md) |
 | 008840 | [VirtualBox: Documentation Generation — Usability Improvement for Two-Node Lab](Project_008840/README.md) |
+| 008841 | [VirtualBox: Documentation Generation — Baseline Setup for Help Desk](Project_008841/README.md) |
+| 008842 | [VirtualBox: Documentation Generation — Automation for Help Desk](Project_008842/README.md) |
+| 008843 | [VirtualBox: Documentation Generation — Recovery for Help Desk](Project_008843/README.md) |
+| 008844 | [VirtualBox: Documentation Generation — Reporting for Help Desk](Project_008844/README.md) |
+| 008845 | [VirtualBox: Documentation Generation — Usability Improvement for Help Desk](Project_008845/README.md) |
+| 008846 | [VirtualBox: Documentation Generation — Baseline Setup for Portfolio Demo](Project_008846/README.md) |
+| 008847 | [VirtualBox: Documentation Generation — Automation for Portfolio Demo](Project_008847/README.md) |
+| 008848 | [VirtualBox: Documentation Generation — Recovery for Portfolio Demo](Project_008848/README.md) |
+| 008849 | [VirtualBox: Documentation Generation — Reporting for Portfolio Demo](Project_008849/README.md) |
+| 008850 | [VirtualBox: Documentation Generation — Usability Improvement for Portfolio Demo](Project_008850/README.md) |
+| 008851 | [VirtualBox: Automation — Baseline Setup for School Lab](Project_008851/README.md) |
+| 008852 | [VirtualBox: Automation — Automation for School Lab](Project_008852/README.md) |
+| 008853 | [VirtualBox: Automation — Recovery for School Lab](Project_008853/README.md) |
+| 008854 | [VirtualBox: Automation — Reporting for School Lab](Project_008854/README.md) |
+| 008855 | [VirtualBox: Automation — Usability Improvement for School Lab](Project_008855/README.md) |
+| 008856 | [VirtualBox: Automation — Baseline Setup for Small Business](Project_008856/README.md) |
+| 008857 | [VirtualBox: Automation — Automation for Small Business](Project_008857/README.md) |
+| 008858 | [VirtualBox: Automation — Recovery for Small Business](Project_008858/README.md) |
+| 008859 | [VirtualBox: Automation — Reporting for Small Business](Project_008859/README.md) |
+| 008860 | [VirtualBox: Automation — Usability Improvement for Small Business](Project_008860/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
