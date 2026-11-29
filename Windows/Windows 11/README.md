@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Windows 11. Each project incl
 
 **Guides discovered** 1000
 
-**Projects documented** 160
+**Projects documented** 180
 
 ## Technology and setup
 
@@ -174,5 +174,25 @@ PowerShell 7, local collections, and JSON. Choose a project, copy its source, an
 | 000158 | [Windows 11: Log Analysis — Recovery for Small Business](Project_000158/README.md) |
 | 000159 | [Windows 11: Log Analysis — Reporting for Small Business](Project_000159/README.md) |
 | 000160 | [Windows 11: Log Analysis — Usability Improvement for Small Business](Project_000160/README.md) |
+| 000161 | [Windows 11: Log Analysis — Baseline Setup for Home Development](Project_000161/README.md) |
+| 000162 | [Windows 11: Log Analysis — Automation for Home Development](Project_000162/README.md) |
+| 000163 | [Windows 11: Log Analysis — Recovery for Home Development](Project_000163/README.md) |
+| 000164 | [Windows 11: Log Analysis — Reporting for Home Development](Project_000164/README.md) |
+| 000165 | [Windows 11: Log Analysis — Usability Improvement for Home Development](Project_000165/README.md) |
+| 000166 | [Windows 11: Log Analysis — Baseline Setup for Public Dataset](Project_000166/README.md) |
+| 000167 | [Windows 11: Log Analysis — Automation for Public Dataset](Project_000167/README.md) |
+| 000168 | [Windows 11: Log Analysis — Recovery for Public Dataset](Project_000168/README.md) |
+| 000169 | [Windows 11: Log Analysis — Reporting for Public Dataset](Project_000169/README.md) |
+| 000170 | [Windows 11: Log Analysis — Usability Improvement for Public Dataset](Project_000170/README.md) |
+| 000171 | [Windows 11: Log Analysis — Baseline Setup for Branch Office Simulator](Project_000171/README.md) |
+| 000172 | [Windows 11: Log Analysis — Automation for Branch Office Simulator](Project_000172/README.md) |
+| 000173 | [Windows 11: Log Analysis — Recovery for Branch Office Simulator](Project_000173/README.md) |
+| 000174 | [Windows 11: Log Analysis — Reporting for Branch Office Simulator](Project_000174/README.md) |
+| 000175 | [Windows 11: Log Analysis — Usability Improvement for Branch Office Simulator](Project_000175/README.md) |
+| 000176 | [Windows 11: Log Analysis — Baseline Setup for Offline Classroom](Project_000176/README.md) |
+| 000177 | [Windows 11: Log Analysis — Automation for Offline Classroom](Project_000177/README.md) |
+| 000178 | [Windows 11: Log Analysis — Recovery for Offline Classroom](Project_000178/README.md) |
+| 000179 | [Windows 11: Log Analysis — Reporting for Offline Classroom](Project_000179/README.md) |
+| 000180 | [Windows 11: Log Analysis — Usability Improvement for Offline Classroom](Project_000180/README.md) |
 
 [Browse Windows](../README.md) · [Portfolio home](../../README.md)
