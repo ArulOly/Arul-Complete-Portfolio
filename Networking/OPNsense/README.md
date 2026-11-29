@@ -4,7 +4,7 @@ This collection contains guide-based exercises for OPNsense. Each project includ
 
 **Guides discovered** 1000
 
-**Projects documented** 640
+**Projects documented** 660
 
 ## Technology and setup
 
@@ -654,5 +654,25 @@ OPNsense practice commands and a portable shell check for synthetic observations
 | 012638 | [OPNsense: Service Check — Recovery for Two-Node Lab](Project_012638/README.md) |
 | 012639 | [OPNsense: Service Check — Reporting for Two-Node Lab](Project_012639/README.md) |
 | 012640 | [OPNsense: Service Check — Usability Improvement for Two-Node Lab](Project_012640/README.md) |
+| 012641 | [OPNsense: Service Check — Baseline Setup for Help Desk](Project_012641/README.md) |
+| 012642 | [OPNsense: Service Check — Automation for Help Desk](Project_012642/README.md) |
+| 012643 | [OPNsense: Service Check — Recovery for Help Desk](Project_012643/README.md) |
+| 012644 | [OPNsense: Service Check — Reporting for Help Desk](Project_012644/README.md) |
+| 012645 | [OPNsense: Service Check — Usability Improvement for Help Desk](Project_012645/README.md) |
+| 012646 | [OPNsense: Service Check — Baseline Setup for Portfolio Demo](Project_012646/README.md) |
+| 012647 | [OPNsense: Service Check — Automation for Portfolio Demo](Project_012647/README.md) |
+| 012648 | [OPNsense: Service Check — Recovery for Portfolio Demo](Project_012648/README.md) |
+| 012649 | [OPNsense: Service Check — Reporting for Portfolio Demo](Project_012649/README.md) |
+| 012650 | [OPNsense: Service Check — Usability Improvement for Portfolio Demo](Project_012650/README.md) |
+| 012651 | [OPNsense: Configuration Comparison — Baseline Setup for School Lab](Project_012651/README.md) |
+| 012652 | [OPNsense: Configuration Comparison — Automation for School Lab](Project_012652/README.md) |
+| 012653 | [OPNsense: Configuration Comparison — Recovery for School Lab](Project_012653/README.md) |
+| 012654 | [OPNsense: Configuration Comparison — Reporting for School Lab](Project_012654/README.md) |
+| 012655 | [OPNsense: Configuration Comparison — Usability Improvement for School Lab](Project_012655/README.md) |
+| 012656 | [OPNsense: Configuration Comparison — Baseline Setup for Small Business](Project_012656/README.md) |
+| 012657 | [OPNsense: Configuration Comparison — Automation for Small Business](Project_012657/README.md) |
+| 012658 | [OPNsense: Configuration Comparison — Recovery for Small Business](Project_012658/README.md) |
+| 012659 | [OPNsense: Configuration Comparison — Reporting for Small Business](Project_012659/README.md) |
+| 012660 | [OPNsense: Configuration Comparison — Usability Improvement for Small Business](Project_012660/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
