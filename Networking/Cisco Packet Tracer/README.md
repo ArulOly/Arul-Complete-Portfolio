@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Cisco Packet Tracer. Each pro
 
 **Guides discovered** 1000
 
-**Projects documented** 700
+**Projects documented** 720
 
 ## Technology and setup
 
@@ -714,5 +714,25 @@ Cisco Packet Tracer practice commands and a portable shell check for synthetic o
 | 006698 | [Cisco Packet Tracer: Configuration Comparison — Recovery for Portfolio Demo](Project_006698/README.md) |
 | 006699 | [Cisco Packet Tracer: Configuration Comparison — Reporting for Portfolio Demo](Project_006699/README.md) |
 | 006700 | [Cisco Packet Tracer: Configuration Comparison — Usability Improvement for Portfolio Demo](Project_006700/README.md) |
+| 006701 | [Cisco Packet Tracer: Error Handling — Baseline Setup for School Lab](Project_006701/README.md) |
+| 006702 | [Cisco Packet Tracer: Error Handling — Automation for School Lab](Project_006702/README.md) |
+| 006703 | [Cisco Packet Tracer: Error Handling — Recovery for School Lab](Project_006703/README.md) |
+| 006704 | [Cisco Packet Tracer: Error Handling — Reporting for School Lab](Project_006704/README.md) |
+| 006705 | [Cisco Packet Tracer: Error Handling — Usability Improvement for School Lab](Project_006705/README.md) |
+| 006706 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Small Business](Project_006706/README.md) |
+| 006707 | [Cisco Packet Tracer: Error Handling — Automation for Small Business](Project_006707/README.md) |
+| 006708 | [Cisco Packet Tracer: Error Handling — Recovery for Small Business](Project_006708/README.md) |
+| 006709 | [Cisco Packet Tracer: Error Handling — Reporting for Small Business](Project_006709/README.md) |
+| 006710 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Small Business](Project_006710/README.md) |
+| 006711 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Home Development](Project_006711/README.md) |
+| 006712 | [Cisco Packet Tracer: Error Handling — Automation for Home Development](Project_006712/README.md) |
+| 006713 | [Cisco Packet Tracer: Error Handling — Recovery for Home Development](Project_006713/README.md) |
+| 006714 | [Cisco Packet Tracer: Error Handling — Reporting for Home Development](Project_006714/README.md) |
+| 006715 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Home Development](Project_006715/README.md) |
+| 006716 | [Cisco Packet Tracer: Error Handling — Baseline Setup for Public Dataset](Project_006716/README.md) |
+| 006717 | [Cisco Packet Tracer: Error Handling — Automation for Public Dataset](Project_006717/README.md) |
+| 006718 | [Cisco Packet Tracer: Error Handling — Recovery for Public Dataset](Project_006718/README.md) |
+| 006719 | [Cisco Packet Tracer: Error Handling — Reporting for Public Dataset](Project_006719/README.md) |
+| 006720 | [Cisco Packet Tracer: Error Handling — Usability Improvement for Public Dataset](Project_006720/README.md) |
 
 [Browse Networking](../README.md) · [Portfolio home](../../README.md)
