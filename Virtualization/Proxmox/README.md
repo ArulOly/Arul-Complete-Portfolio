@@ -4,7 +4,7 @@ This collection contains guide-based exercises for Proxmox. Each project include
 
 **Guides discovered** 1000
 
-**Projects documented** 920
+**Projects documented** 940
 
 ## Technology and setup
 
@@ -934,5 +934,25 @@ Proxmox practice commands and a portable shell check for synthetic observations.
 | 010918 | [Proxmox: Visual Reporting — Recovery for Public Dataset](Project_010918/README.md) |
 | 010919 | [Proxmox: Visual Reporting — Reporting for Public Dataset](Project_010919/README.md) |
 | 010920 | [Proxmox: Visual Reporting — Usability Improvement for Public Dataset](Project_010920/README.md) |
+| 010921 | [Proxmox: Visual Reporting — Baseline Setup for Branch Office Simulator](Project_010921/README.md) |
+| 010922 | [Proxmox: Visual Reporting — Automation for Branch Office Simulator](Project_010922/README.md) |
+| 010923 | [Proxmox: Visual Reporting — Recovery for Branch Office Simulator](Project_010923/README.md) |
+| 010924 | [Proxmox: Visual Reporting — Reporting for Branch Office Simulator](Project_010924/README.md) |
+| 010925 | [Proxmox: Visual Reporting — Usability Improvement for Branch Office Simulator](Project_010925/README.md) |
+| 010926 | [Proxmox: Visual Reporting — Baseline Setup for Offline Classroom](Project_010926/README.md) |
+| 010927 | [Proxmox: Visual Reporting — Automation for Offline Classroom](Project_010927/README.md) |
+| 010928 | [Proxmox: Visual Reporting — Recovery for Offline Classroom](Project_010928/README.md) |
+| 010929 | [Proxmox: Visual Reporting — Reporting for Offline Classroom](Project_010929/README.md) |
+| 010930 | [Proxmox: Visual Reporting — Usability Improvement for Offline Classroom](Project_010930/README.md) |
+| 010931 | [Proxmox: Visual Reporting — Baseline Setup for Single-Host Lab](Project_010931/README.md) |
+| 010932 | [Proxmox: Visual Reporting — Automation for Single-Host Lab](Project_010932/README.md) |
+| 010933 | [Proxmox: Visual Reporting — Recovery for Single-Host Lab](Project_010933/README.md) |
+| 010934 | [Proxmox: Visual Reporting — Reporting for Single-Host Lab](Project_010934/README.md) |
+| 010935 | [Proxmox: Visual Reporting — Usability Improvement for Single-Host Lab](Project_010935/README.md) |
+| 010936 | [Proxmox: Visual Reporting — Baseline Setup for Two-Node Lab](Project_010936/README.md) |
+| 010937 | [Proxmox: Visual Reporting — Automation for Two-Node Lab](Project_010937/README.md) |
+| 010938 | [Proxmox: Visual Reporting — Recovery for Two-Node Lab](Project_010938/README.md) |
+| 010939 | [Proxmox: Visual Reporting — Reporting for Two-Node Lab](Project_010939/README.md) |
+| 010940 | [Proxmox: Visual Reporting — Usability Improvement for Two-Node Lab](Project_010940/README.md) |
 
 [Browse Virtualization](../README.md) · [Portfolio home](../../README.md)
